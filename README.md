@@ -2,6 +2,8 @@
 
 โปรเจกต์นี้มีไฟล์พจนานุกรม Yomitan ฉบับแปลภาษาไทย ดาวน์โหลด ZIP ที่ต้องการแล้วนำเข้าได้เลย
 
+ดู license และแหล่งที่มาของข้อมูลแต่ละชุดได้ที่ [dictionaries/LICENSES.md](dictionaries/LICENSES.md)
+
 - [DOJG — ไวยากรณ์ญี่ปุ่น](https://github.com/muimuz/Yomitan-Thai-Dictionaries/releases/latest/download/dojg-consolidated-thai.zip)
 - [KANJIDIC — คันจิ](https://github.com/muimuz/Yomitan-Thai-Dictionaries/releases/latest/download/KANJIDIC_thai.zip)
 - [Jitendex — คำศัพท์](https://github.com/muimuz/Yomitan-Thai-Dictionaries/releases/latest/download/jitendex-thai.zip)

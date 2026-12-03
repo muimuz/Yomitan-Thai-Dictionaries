@@ -27,6 +27,12 @@ UPDATE_CHANNELS = {
 
 REVISION_PATTERN = re.compile(r"^(\d+)\.(\d+)\.(\d+)$")
 
+KANJIDIC_ATTRIBUTION = (
+    "KANJIDIC material is from the Electronic Dictionary Research and Development Group (EDRDG) "
+    "and is licensed under CC BY-SA 4.0. This Thai edition is a modified version. "
+    "https://creativecommons.org/licenses/by-sa/4.0/"
+)
+
 
 def _next_revision(zip_path: Path) -> str:
     """Return the next patch version from the previously packaged dictionary."""
@@ -78,6 +84,12 @@ def package_dictionary(
                 original_title = idx_data.get("title", dict_name)
                 if title_suffix and title_suffix not in original_title:
                     idx_data["title"] = f"{original_title}{title_suffix}"
+                if dict_name == "kanjidic":
+                    attribution = str(idx_data.get("attribution", "")).strip()
+                    if KANJIDIC_ATTRIBUTION not in attribution:
+                        idx_data["attribution"] = "\n\n".join(
+                            value for value in (attribution, KANJIDIC_ATTRIBUTION) if value
+                        )
                 idx_data["targetLanguage"] = "th"
                 idx_data["revision"] = next_revision
                 update_channel = UPDATE_CHANNELS.get(dict_name)
