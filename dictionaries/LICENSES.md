@@ -1,6 +1,6 @@
 # Dictionary data licenses
 
-This file records the licenses for the dictionary data and reference data in this repository. It does not license the repository's code.
+This file records the licenses for the dictionary data and reference data in this repository. The project's original software code is licensed under the MIT License in the repository root; that license does not apply to the dictionary or reference data listed here.
 
 | Dictionary or data | Files | License | Attribution and source |
 | --- | --- | --- | --- |

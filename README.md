@@ -2,7 +2,9 @@
 
 โปรเจกต์นี้มีไฟล์พจนานุกรม Yomitan ฉบับแปลภาษาไทย ดาวน์โหลด ZIP ที่ต้องการแล้วนำเข้าได้เลย
 
-ดู license และแหล่งที่มาของข้อมูลแต่ละชุดได้ที่ [dictionaries/LICENSES.md](dictionaries/LICENSES.md)
+โค้ดเครื่องมือในโปรเจกต์นี้ใช้ [MIT License](LICENSE) โดยครอบคลุมเฉพาะโค้ด ไม่ครอบคลุมไฟล์พจนานุกรมและข้อมูลแปล
+
+ดู license และแหล่งที่มาของพจนานุกรมแต่ละชุดได้ที่ [dictionaries/LICENSES.md](dictionaries/LICENSES.md)
 
 - [DOJG — ไวยากรณ์ญี่ปุ่น](https://github.com/muimuz/Yomitan-Thai-Dictionaries/releases/latest/download/dojg-consolidated-thai.zip)
 - [KANJIDIC — คันจิ](https://github.com/muimuz/Yomitan-Thai-Dictionaries/releases/latest/download/KANJIDIC_thai.zip)
