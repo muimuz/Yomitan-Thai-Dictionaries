@@ -83,9 +83,9 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         shell: bash
         run: |
-          tag="thai-dictionaries-${GITHUB_RUN_ID}"
           version="${{ steps.prepare.outputs.version }}"
-          gh release create "$tag" release-assets/* \
+          gh release create "$version" release-assets/* \
+            --target "$GITHUB_SHA" \
             --title "$version" \
             --notes "Automated release of the latest Thai Yomitan dictionaries. Each archive includes its update channel metadata." \
             --latest
