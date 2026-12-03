@@ -32,6 +32,8 @@ KANJIDIC_ATTRIBUTION = (
     "and is licensed under CC BY-SA 4.0. This Thai edition is a modified version. "
     "https://creativecommons.org/licenses/by-sa/4.0/"
 )
+THAI_TRANSLATION_CREDIT = "คำแปลและจัดทำฉบับภาษาไทยโดย muimuz"
+THAI_TRANSLATION_ATTRIBUTION = "Thai translation and adaptation: muimuz (2026)."
 
 
 def _next_revision(zip_path: Path) -> str:
@@ -89,6 +91,17 @@ def package_dictionary(
                     if KANJIDIC_ATTRIBUTION not in attribution:
                         idx_data["attribution"] = "\n\n".join(
                             value for value in (attribution, KANJIDIC_ATTRIBUTION) if value
+                        )
+                if dict_name in UPDATE_CHANNELS:
+                    description = str(idx_data.get("description", "")).strip()
+                    if THAI_TRANSLATION_CREDIT not in description:
+                        idx_data["description"] = "\n\n".join(
+                            value for value in (THAI_TRANSLATION_CREDIT, description) if value
+                        )
+                    attribution = str(idx_data.get("attribution", "")).strip()
+                    if THAI_TRANSLATION_ATTRIBUTION not in attribution:
+                        idx_data["attribution"] = "\n\n".join(
+                            value for value in (attribution, THAI_TRANSLATION_ATTRIBUTION) if value
                         )
                 idx_data["targetLanguage"] = "th"
                 idx_data["revision"] = next_revision

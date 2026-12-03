@@ -1,4 +1,5 @@
 from typing import Any, Dict, List
+from src.yomitan_tool.parsers.bilingual import format_english_thai
 
 
 def parse_kanjidic_entry(entry: List[Any]) -> Dict[str, Any]:
@@ -33,11 +34,11 @@ def rebuild_kanjidic_entry(entry: List[Any], thai_meanings: List[str]) -> List[A
 
 
 def format_bilingual_kanjidic_entry(source_entry: List[Any], translated_entry: List[Any]) -> List[Any]:
-    """Keep English and Thai gloss groups separate when their mapping is unknown.
+    """Render English and Thai glosses inline, pairing only equal-length lists.
 
     KANJIDIC meanings and the translated Thai glosses are not parallel lists:
-    Thai entries may be reordered or contain additional synonyms. Pairing by
-    index can therefore produce incorrect translations.
+    Thai entries may contain additional synonyms. If their lengths differ,
+    preserve each group together on one line instead of guessing pairings.
     """
     output_entry = list(translated_entry)
     source_meanings = source_entry[4] if len(source_entry) > 4 else []
@@ -48,10 +49,16 @@ def format_bilingual_kanjidic_entry(source_entry: List[Any], translated_entry: L
         thai_values = translated_meanings if isinstance(translated_meanings, list) else []
         english = [str(value).strip() for value in english_values if str(value).strip()]
         thai = [str(value).strip() for value in thai_values if str(value).strip()]
-        output_entry[4] = []
-        if english:
-            output_entry[4].append(f"English: {'; '.join(english)}")
-        if thai:
-            output_entry[4].append(f"ไทย: {'; '.join(thai)}")
+        if english and thai and len(english) == len(thai):
+            output_entry[4] = [
+                format_english_thai(english_value, thai_value)
+                for english_value, thai_value in zip(english, thai)
+            ]
+        elif english and thai:
+            output_entry[4] = [
+                f"English: {'; '.join(english)} - ไทย: {'; '.join(thai)}"
+            ]
+        else:
+            output_entry[4] = english or thai
 
     return output_entry
