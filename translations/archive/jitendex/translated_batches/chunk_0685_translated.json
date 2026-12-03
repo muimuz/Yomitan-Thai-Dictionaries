@@ -1,0 +1,3522 @@
+[
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 893,
+    "entry_key": "追記型光ディスク",
+    "seq": 2375800,
+    "term": "追記型光ディスク",
+    "reading": "ついきがたひかりディスク",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "direct read after write optical disk"
+    ],
+    "g_th": [
+      "ดิสก์ออปติคัลที่อ่านข้อมูลได้ทันทีหลังเขียน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 894,
+    "entry_key": "追従保持要素",
+    "seq": 2375810,
+    "term": "追従保持要素",
+    "reading": "ついじゅうほじようそ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "track and hold unit",
+      "track and store unit"
+    ],
+    "g_th": [
+      "หน่วยติดตามและคงค่า",
+      "หน่วยติดตามและจัดเก็บ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 896,
+    "entry_key": "追跡プログラム",
+    "seq": 2375820,
+    "term": "追跡プログラム",
+    "reading": "ついせきプログラム",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "trace program"
+    ],
+    "g_th": [
+      "โปรแกรมติดตามการทำงาน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 897,
+    "entry_key": "追跡記号",
+    "seq": 2375830,
+    "term": "追跡記号",
+    "reading": "ついせききごう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "tracking symbol"
+    ],
+    "g_th": [
+      "สัญลักษณ์ติดตาม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 899,
+    "entry_key": "追補",
+    "seq": 2375840,
+    "term": "追補",
+    "reading": "ついほ",
+    "pos": [
+      "n",
+      "adj-no",
+      "vs",
+      "vt"
+    ],
+    "g": [
+      "supplement",
+      "appendix",
+      "addendum"
+    ],
+    "g_th": [
+      "ส่วนเสริม",
+      "ภาคผนวก",
+      "ภาคผนวกเพิ่มเติม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 900,
+    "entry_key": "通貨記号",
+    "seq": 2375850,
+    "term": "通貨記号",
+    "reading": "つうかきごう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "currency symbol",
+      "currency sign"
+    ],
+    "g_th": [
+      "สัญลักษณ์สกุลเงิน",
+      "เครื่องหมายสกุลเงิน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 902,
+    "entry_key": "通貨編集用文字",
+    "seq": 2375860,
+    "term": "通貨編集用文字",
+    "reading": "つうかへんしゅうようもじ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "currency symbol"
+    ],
+    "g_th": [
+      "สัญลักษณ์สกุลเงิน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 903,
+    "entry_key": "通過判定",
+    "seq": 2375870,
+    "term": "通過判定",
+    "reading": "つうかはんてい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "pass (verdict)"
+    ],
+    "g_th": [
+      "ผ่าน (ผลการตัดสิน)"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 904,
+    "entry_key": "通常ファイル",
+    "seq": 2375880,
+    "term": "通常ファイル",
+    "reading": "つうじょうファイル",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "regular file"
+    ],
+    "g_th": [
+      "ไฟล์ปกติ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 905,
+    "entry_key": "通常モード",
+    "seq": 2375890,
+    "term": "通常モード",
+    "reading": "つうじょうモード",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "normal mode",
+      "default mode"
+    ],
+    "g_th": [
+      "โหมดปกติ",
+      "โหมดเริ่มต้น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 906,
+    "entry_key": "通常表示",
+    "seq": 2375900,
+    "term": "通常表示",
+    "reading": "つうじょうひょうじ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "lowlight"
+    ],
+    "g_th": [
+      "สภาพแสงน้อย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 907,
+    "entry_key": "通常郵便",
+    "seq": 2375910,
+    "term": "通常郵便",
+    "reading": "つうじょうゆうびん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "ordinary mail",
+      "PD PR"
+    ],
+    "g_th": [
+      "ไปรษณีย์ธรรมดา",
+      "การส่งมอบทางกายภาพ; การจัดทำฉบับจริง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 908,
+    "entry_key": "通信アクセス方式",
+    "seq": 2375920,
+    "term": "通信アクセス方式",
+    "reading": "つうしんアクセスほうしき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Telecommunication Access Method"
+    ],
+    "g_th": [
+      "วิธีการเข้าถึงโทรคมนาคม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 909,
+    "entry_key": "通信カラオケ",
+    "seq": 2375930,
+    "term": "通信カラオケ",
+    "reading": "つうしんカラオケ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Karaoke on demand"
+    ],
+    "g_th": [
+      "คาราโอเกะตามสั่ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 910,
+    "entry_key": "通信キャリア",
+    "seq": 2375940,
+    "term": "通信キャリア",
+    "reading": "つうしんキャリア",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "communication carrier"
+    ],
+    "g_th": [
+      "ผู้ให้บริการสื่อสาร"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 911,
+    "entry_key": "通信システム",
+    "seq": 2375950,
+    "term": "通信システム",
+    "reading": "つうしんシステム",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "communication system"
+    ],
+    "g_th": [
+      "ระบบสื่อสาร"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 912,
+    "entry_key": "通信ソフト",
+    "seq": 2375960,
+    "term": "通信ソフト",
+    "reading": "つうしんソフト",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "communication software"
+    ],
+    "g_th": [
+      "ซอฟต์แวร์สื่อสาร"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 913,
+    "entry_key": "通信ソフトウェア",
+    "seq": 2375970,
+    "term": "通信ソフトウェア",
+    "reading": "つうしんソフトウェア",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "communications software"
+    ],
+    "g_th": [
+      "ซอฟต์แวร์สื่อสาร"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 914,
+    "entry_key": "通信チャネル",
+    "seq": 2375980,
+    "term": "通信チャネル",
+    "reading": "つうしんチャネル",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "communication channel"
+    ],
+    "g_th": [
+      "ช่องทางการสื่อสาร"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 915,
+    "entry_key": "通信プロトコル",
+    "seq": 2375990,
+    "term": "通信プロトコル",
+    "reading": "つうしんプロトコル",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "transmission protocol",
+      "communication protocol"
+    ],
+    "g_th": [
+      "โพรโทคอลการส่งข้อมูล",
+      "โพรโทคอลการสื่อสาร"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 916,
+    "entry_key": "通信ポート",
+    "seq": 2376000,
+    "term": "通信ポート",
+    "reading": "つうしんポート",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "communication port"
+    ],
+    "g_th": [
+      "พอร์ตสื่อสาร"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 917,
+    "entry_key": "通信回線",
+    "seq": 2376010,
+    "term": "通信回線",
+    "reading": "つうしんかいせん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "communication line"
+    ],
+    "g_th": [
+      "สายสื่อสาร"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 918,
+    "entry_key": "通信管理システム",
+    "seq": 2376020,
+    "term": "通信管理システム",
+    "reading": "つうしんかんりシステム",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "message control system",
+      "MCS"
+    ],
+    "g_th": [
+      "ระบบควบคุมข้อความ",
+      "ระบบควบคุมข้อความ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 919,
+    "entry_key": "通信機器",
+    "seq": 2376030,
+    "term": "通信機器",
+    "reading": "つうしんきき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "telecommunications equipment",
+      "communication device"
+    ],
+    "g_th": [
+      "อุปกรณ์โทรคมนาคม",
+      "อุปกรณ์สื่อสาร"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 921,
+    "entry_key": "通信規格",
+    "seq": 2376040,
+    "term": "通信規格",
+    "reading": "つうしんきかく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "telecommunications standard"
+    ],
+    "g_th": [
+      "มาตรฐานโทรคมนาคม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 922,
+    "entry_key": "通信規約",
+    "seq": 2376050,
+    "term": "通信規約",
+    "reading": "つうしんきやく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "protocol"
+    ],
+    "g_th": [
+      "โพรโทคอล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 923,
+    "entry_key": "通信記述項",
+    "seq": 2376060,
+    "term": "通信記述項",
+    "reading": "つうしんきじゅつこう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "communication description entry"
+    ],
+    "g_th": [
+      "รายการคำอธิบายการสื่อสาร"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 924,
+    "entry_key": "通信記述名",
+    "seq": 2376070,
+    "term": "通信記述名",
+    "reading": "つうしんきじゅつめい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cd-name"
+    ],
+    "g_th": [
+      "ชื่อคำอธิบายการสื่อสาร"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 925,
+    "entry_key": "通信行",
+    "seq": 2376080,
+    "term": "通信行",
+    "reading": "つうしんぎょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "message segment"
+    ],
+    "g_th": [
+      "ส่วนข้อความ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 926,
+    "entry_key": "通信事業者",
+    "seq": 2376090,
+    "term": "通信事業者",
+    "reading": "つうしんじぎょうしゃ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "carrier"
+    ],
+    "g_th": [
+      "ผู้ให้บริการสื่อสาร"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 928,
+    "entry_key": "通信手順",
+    "seq": 2376100,
+    "term": "通信手順",
+    "reading": "つうしんてじゅん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "transmission protocol"
+    ],
+    "g_th": [
+      "โพรโทคอลการส่งข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 929,
+    "entry_key": "通信条件",
+    "seq": 2376110,
+    "term": "通信条件",
+    "reading": "つうしんじょうけん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "communications protocol"
+    ],
+    "g_th": [
+      "โพรโทคอลการสื่อสาร"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 931,
+    "entry_key": "通信制御機構",
+    "seq": 2376120,
+    "term": "通信制御機構",
+    "reading": "つうしんせいぎょきこう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "communication control unit"
+    ],
+    "g_th": [
+      "หน่วยควบคุมการสื่อสาร"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 932,
+    "entry_key": "通信制御処理装置",
+    "seq": 2376130,
+    "term": "通信制御処理装置",
+    "reading": "つうしんせいぎょしょりそうち",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "CCP",
+      "Communication Control Processor"
+    ],
+    "g_th": [
+      "หน่วยประมวลผลควบคุมการสื่อสาร",
+      "หน่วยประมวลผลควบคุมการสื่อสาร"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 936,
+    "entry_key": "通信制御装置",
+    "seq": 2376140,
+    "term": "通信制御装置",
+    "reading": "つうしんせいぎょそうち",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "communication control unit"
+    ],
+    "g_th": [
+      "หน่วยควบคุมการสื่อสาร"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 938,
+    "entry_key": "通信設備",
+    "seq": 2376150,
+    "term": "通信設備",
+    "reading": "つうしんせつび",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "transmission equipment"
+    ],
+    "g_th": [
+      "อุปกรณ์ส่งข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 939,
+    "entry_key": "通信節",
+    "seq": 2376160,
+    "term": "通信節",
+    "reading": "つうしんせつ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "communication section"
+    ],
+    "g_th": [
+      "ส่วนการสื่อสาร"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 941,
+    "entry_key": "通信相手",
+    "seq": 2376170,
+    "term": "通信相手",
+    "reading": "つうしんあいて",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "communications partner",
+      "entity at the end of a communication"
+    ],
+    "g_th": [
+      "คู่สื่อสาร",
+      "คู่สื่อสารที่ปลายทาง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 942,
+    "entry_key": "通信端末",
+    "seq": 2376180,
+    "term": "通信端末",
+    "reading": "つうしんたんまつ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "communication terminal"
+    ],
+    "g_th": [
+      "เทอร์มินัลสื่อสาร"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 943,
+    "entry_key": "通信品位法",
+    "seq": 2376190,
+    "term": "通信品位法",
+    "reading": "つうしんひんいほう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Communications Decency Act",
+      "CDA"
+    ],
+    "g_th": [
+      "กฎหมายความเหมาะสมในการสื่อสาร",
+      "กฎหมายความเหมาะสมในการสื่อสาร"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 944,
+    "entry_key": "通信品質",
+    "seq": 2376200,
+    "term": "通信品質",
+    "reading": "つうしんひんしつ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "communication quality"
+    ],
+    "g_th": [
+      "คุณภาพการสื่อสาร"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 945,
+    "entry_key": "通信負荷",
+    "seq": 2376210,
+    "term": "通信負荷",
+    "reading": "つうしんふか",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "communication load"
+    ],
+    "g_th": [
+      "ภาระการสื่อสาร"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 946,
+    "entry_key": "通信文個数",
+    "seq": 2376220,
+    "term": "通信文個数",
+    "reading": "つうしんぶんこすう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "message count"
+    ],
+    "g_th": [
+      "จำนวนข้อความ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 948,
+    "entry_key": "通信理論",
+    "seq": 2376230,
+    "term": "通信理論",
+    "reading": "つうしんりろん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "communication theory"
+    ],
+    "g_th": [
+      "ทฤษฎีการสื่อสาร"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 949,
+    "entry_key": "通信料金",
+    "seq": 2376240,
+    "term": "通信料金",
+    "reading": "つうしんりょうきん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "communication fees, charges"
+    ],
+    "g_th": [
+      "ค่าธรรมเนียมและค่าบริการสื่อสาร"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 950,
+    "entry_key": "通信量",
+    "seq": 2376250,
+    "term": "通信量",
+    "reading": "つうしんりょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "traffic"
+    ],
+    "g_th": [
+      "การรับส่งข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 951,
+    "entry_key": "通信路",
+    "seq": 2376260,
+    "term": "通信路",
+    "reading": "つうしんろ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "channel",
+      "data transmission channel"
+    ],
+    "g_th": [
+      "ช่องสัญญาณ",
+      "ช่องทางส่งข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 952,
+    "entry_key": "通信路容量",
+    "seq": 2376270,
+    "term": "通信路容量",
+    "reading": "つうしんろようりょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "channel capacity"
+    ],
+    "g_th": [
+      "ความจุช่องสัญญาณ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 953,
+    "entry_key": "通知型",
+    "seq": 2376280,
+    "term": "通知型",
+    "reading": "つうちがた",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "notification type"
+    ],
+    "g_th": [
+      "ชนิดการแจ้งเตือน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 954,
+    "entry_key": "通知付き局留め",
+    "seq": 2376290,
+    "term": "通知付き局留め",
+    "reading": "つうちつききょくどめ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "counter collection with advice",
+      "PD PR"
+    ],
+    "g_th": [
+      "การรับสิ่งของที่เคาน์เตอร์พร้อมแจ้งผู้รับ",
+      "การส่งมอบทางกายภาพ; การจัดทำฉบับจริง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 955,
+    "entry_key": "通報受端",
+    "seq": 2376300,
+    "term": "通報受端",
+    "reading": "つうほうじゅたん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "message sink"
+    ],
+    "g_th": [
+      "ปลายทางรับข้อความ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 956,
+    "entry_key": "通話接続",
+    "seq": 2376310,
+    "term": "通話接続",
+    "reading": "つうわせつぞく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "call completion"
+    ],
+    "g_th": [
+      "การเชื่อมต่อสายให้สำเร็จ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 958,
+    "entry_key": "通話料金制",
+    "seq": 2376320,
+    "term": "通話料金制",
+    "reading": "つうわりょうきんせい",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "g": [
+      "message-rated"
+    ],
+    "g_th": [
+      "คิดค่าบริการตามหน่วยการโทร"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 959,
+    "entry_key": "低い優先順位",
+    "seq": 2376330,
+    "term": "低い優先順位",
+    "reading": "ひくいゆうせんじゅんい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "low priority (e.g. cell)"
+    ],
+    "g_th": [
+      "ลำดับความสำคัญต่ำ (เช่น เซลล์)"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 960,
+    "entry_key": "低コスト",
+    "seq": 2376340,
+    "term": "低コスト",
+    "reading": "ていコスト",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "low cost"
+    ],
+    "g_th": [
+      "ต้นทุนต่ำ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 961,
+    "entry_key": "低ビットレート",
+    "seq": 2376350,
+    "term": "低ビットレート",
+    "reading": "ていビットレート",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "low bit rate"
+    ],
+    "g_th": [
+      "อัตราบิตต่ำ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 962,
+    "entry_key": "低プライオリティ",
+    "seq": 2376360,
+    "term": "低プライオリティ",
+    "reading": "ていプライオリティ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "low priority"
+    ],
+    "g_th": [
+      "ลำดับความสำคัญต่ำ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 963,
+    "entry_key": "低レベル",
+    "seq": 2376370,
+    "term": "低レベル",
+    "reading": "ていレベル",
+    "pos": [
+      "adj-no",
+      "adj-na",
+      "n"
+    ],
+    "g": [
+      "low-level"
+    ],
+    "g_th": [
+      "ระดับต่ำ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 964,
+    "entry_key": "低域通過フィルタ",
+    "seq": 2376380,
+    "term": "低域通過フィルタ",
+    "reading": "ていいきつうかフィルタ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "low pass filter",
+      "LPF"
+    ],
+    "g_th": [
+      "ตัวกรองความถี่ต่ำ",
+      "ตัวกรองความถี่ต่ำ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 965,
+    "entry_key": "低解像度",
+    "seq": 2376390,
+    "term": "低解像度",
+    "reading": "ていかいぞうど",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "low resolution"
+    ],
+    "g_th": [
+      "ความละเอียดต่ำ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 966,
+    "entry_key": "低級言語",
+    "seq": 2376400,
+    "term": "低級言語",
+    "reading": "ていきゅうげんご",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "low-level language"
+    ],
+    "g_th": [
+      "ภาษาโปรแกรมระดับต่ำ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 967,
+    "entry_key": "低周波発振器",
+    "seq": 2376410,
+    "term": "低周波発振器",
+    "reading": "ていしゅうははっしんき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Low Frequency Oscillator",
+      "LFO"
+    ],
+    "g_th": [
+      "ออสซิลเลเตอร์ความถี่ต่ำ",
+      "ออสซิลเลเตอร์ความถี่ต่ำ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 971,
+    "entry_key": "低消費電力",
+    "seq": 2376420,
+    "term": "低消費電力",
+    "reading": "ていしょうひでんりょく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "low power consumption"
+    ],
+    "g_th": [
+      "การใช้พลังงานต่ำ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 972,
+    "entry_key": "低消費電力状態",
+    "seq": 2376430,
+    "term": "低消費電力状態",
+    "reading": "ていしょうひでんりょくじょうたい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "reduced power state"
+    ],
+    "g_th": [
+      "สถานะลดการใช้พลังงาน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 974,
+    "entry_key": "低水準言語",
+    "seq": 2376440,
+    "term": "低水準言語",
+    "reading": "ていすいじゅんげんご",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "low-level language"
+    ],
+    "g_th": [
+      "ภาษาโปรแกรมระดับต่ำ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 975,
+    "entry_key": "低速通信",
+    "seq": 2376450,
+    "term": "低速通信",
+    "reading": "ていそくつうしん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "low speed communication"
+    ],
+    "g_th": [
+      "การสื่อสารความเร็วต่ำ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 976,
+    "entry_key": "低損失",
+    "seq": 2376460,
+    "term": "低損失",
+    "reading": "ていそんしつ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "low loss"
+    ],
+    "g_th": [
+      "การสูญเสียน้อย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 977,
+    "entry_key": "低遅延",
+    "seq": 2376470,
+    "term": "低遅延",
+    "reading": "ていちえん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "low delay",
+      "low latency"
+    ],
+    "g_th": [
+      "ความหน่วงต่ำ",
+      "เวลาแฝงต่ำ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 979,
+    "entry_key": "低電圧版Ｘｅｏｎ",
+    "seq": 2376480,
+    "term": "低電圧版Ｘｅｏｎ",
+    "reading": "ていでんあつばんジーオン",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "low voltage xeon"
+    ],
+    "g_th": [
+      "ซีออนแรงดันต่ำ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 981,
+    "entry_key": "低電圧版モバイル",
+    "seq": 2376490,
+    "term": "低電圧版モバイル",
+    "reading": "ていでんあつばんモバイル",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "low voltage mobile (processor)"
+    ],
+    "g_th": [
+      "หน่วยประมวลผลมือถือแรงดันต่ำ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 983,
+    "entry_key": "低電力",
+    "seq": 2376500,
+    "term": "低電力",
+    "reading": "ていでんりょく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "low power (electrical)"
+    ],
+    "g_th": [
+      "กำลังไฟฟ้าต่ำ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 984,
+    "entry_key": "低密度ディスケット",
+    "seq": 2376510,
+    "term": "低密度ディスケット",
+    "reading": "ていみつどディスケット",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "low-density diskette"
+    ],
+    "g_th": [
+      "แผ่นดิสก์ความหนาแน่นต่ำ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 985,
+    "entry_key": "低容量",
+    "seq": 2376520,
+    "term": "低容量",
+    "reading": "ていようりょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "low capacity"
+    ],
+    "g_th": [
+      "ความจุต่ำ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 986,
+    "entry_key": "停止シグナル",
+    "seq": 2376530,
+    "term": "停止シグナル",
+    "reading": "ていしシグナル",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "quit signal"
+    ],
+    "g_th": [
+      "สัญญาณออกจากโปรแกรม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 987,
+    "entry_key": "定期業務",
+    "seq": 2376540,
+    "term": "定期業務",
+    "reading": "ていきぎょうむ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "fixed task",
+      "scheduled task"
+    ],
+    "g_th": [
+      "งานที่กำหนดตายตัว",
+      "งานตามกำหนดเวลา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 988,
+    "entry_key": "定期保守",
+    "seq": 2376560,
+    "term": "定期保守",
+    "reading": "ていきほしゅ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "scheduled maintenance"
+    ],
+    "g_th": [
+      "การบำรุงรักษาตามกำหนด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 989,
+    "entry_key": "定期保全",
+    "seq": 2376570,
+    "term": "定期保全",
+    "reading": "ていきほぜん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "scheduled maintenance"
+    ],
+    "g_th": [
+      "การบำรุงรักษาตามกำหนด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 990,
+    "entry_key": "定義可能",
+    "seq": 2376580,
+    "term": "定義可能",
+    "reading": "ていぎかのう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "definable"
+    ],
+    "g_th": [
+      "กำหนดได้"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 991,
+    "entry_key": "定義済み",
+    "seq": 2376590,
+    "term": "定義済み",
+    "reading": "ていぎずみ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "built-in",
+      "predefined"
+    ],
+    "g_th": [
+      "ติดตั้งมาในตัว",
+      "กำหนดไว้ล่วงหน้า"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 993,
+    "entry_key": "定義済み関数",
+    "seq": 2376600,
+    "term": "定義済み関数",
+    "reading": "ていぎずみかんすう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "predefined function"
+    ],
+    "g_th": [
+      "ฟังก์ชันที่กำหนดไว้ล่วงหน้า"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1001,
+    "entry_key": "定義済み変数",
+    "seq": 2376610,
+    "term": "定義済み変数",
+    "reading": "ていぎずみへんすう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "built-in variable",
+      "predefined variable"
+    ],
+    "g_th": [
+      "ตัวแปรติดตั้งมาในตัว",
+      "ตัวแปรที่กำหนดไว้ล่วงหน้า"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1009,
+    "entry_key": "定義文字実体集合",
+    "seq": 2376620,
+    "term": "定義文字実体集合",
+    "reading": "ていぎもじじったいしゅうごう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "definitional character entity set"
+    ],
+    "g_th": [
+      "ชุดเอนทิตีอักขระนิยาม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1013,
+    "entry_key": "定常情報源",
+    "seq": 2376640,
+    "term": "定常情報源",
+    "reading": "ていじょうじょうほうげん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "stationary message source",
+      "stationary information source"
+    ],
+    "g_th": [
+      "แหล่งข้อความคงที่",
+      "แหล่งข้อมูลคงที่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1014,
+    "entry_key": "定常性",
+    "seq": 2376650,
+    "term": "定常性",
+    "reading": "ていじょうせい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "being stationary (of a process)"
+    ],
+    "g_th": [
+      "การเป็นกระบวนการคงที่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1015,
+    "entry_key": "定数機能",
+    "seq": 2376660,
+    "term": "定数機能",
+    "reading": "ていすうきのう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "constant function"
+    ],
+    "g_th": [
+      "ฟังก์ชันค่าคงที่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1017,
+    "entry_key": "定数式",
+    "seq": 2376670,
+    "term": "定数式",
+    "reading": "ていすうしき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "constant expression"
+    ],
+    "g_th": [
+      "นิพจน์ค่าคงที่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1019,
+    "entry_key": "定数表現",
+    "seq": 2376680,
+    "term": "定数表現",
+    "reading": "ていすうひょうげん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "literal constant"
+    ],
+    "g_th": [
+      "ค่าคงตัวตามตัวอักษร"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1021,
+    "entry_key": "定電圧定周波数電源装置",
+    "seq": 2376690,
+    "term": "定電圧定周波数電源装置",
+    "reading": "ていでんあつていしゅうはすうでんげんそうち",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "CVCF",
+      "Constant Voltage Frequency Power Supply"
+    ],
+    "g_th": [
+      "เครื่องจ่ายไฟแรงดันและความถี่คงที่",
+      "เครื่องจ่ายไฟแรงดันและความถี่คงที่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1029,
+    "entry_key": "提案クラス",
+    "seq": 2376700,
+    "term": "提案クラス",
+    "reading": "ていあんクラス",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "proposed class"
+    ],
+    "g_th": [
+      "คลาสที่เสนอ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1030,
+    "entry_key": "適応デルタ変調",
+    "seq": 2376740,
+    "term": "適応デルタ変調",
+    "reading": "てきおうデルタへんちょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Adaptive Delta Modulation"
+    ],
+    "g_th": [
+      "การมอดูเลตเดลตาแบบปรับตัว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1034,
+    "entry_key": "適応制御系",
+    "seq": 2376750,
+    "term": "適応制御系",
+    "reading": "てきおうせいぎょけい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "adaptive control system"
+    ],
+    "g_th": [
+      "ระบบควบคุมแบบปรับตัว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1036,
+    "entry_key": "適応変換符号化",
+    "seq": 2376760,
+    "term": "適応変換符号化",
+    "reading": "てきおうへんかんふごうか",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Adaptive Transform Coding",
+      "ATC"
+    ],
+    "g_th": [
+      "การเข้ารหัสแปลงแบบปรับตัว",
+      "การเข้ารหัสแปลงแบบปรับตัว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1044,
+    "entry_key": "適格である",
+    "seq": 2376770,
+    "term": "適格である",
+    "reading": "てきかくである",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "eligible"
+    ],
+    "g_th": [
+      "มีคุณสมบัติเหมาะสม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1045,
+    "entry_key": "適合ＳＧＭＬ応用",
+    "seq": 2376780,
+    "term": "適合ＳＧＭＬ応用",
+    "reading": "てきごうエスジーエムエルおうよう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "conforming SGML application"
+    ],
+    "g_th": [
+      "แอปพลิเคชันเอสจีเอ็มแอลที่สอดคล้องตามข้อกำหนด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1047,
+    "entry_key": "適合ＳＧＭＬ文書",
+    "seq": 2376790,
+    "term": "適合ＳＧＭＬ文書",
+    "reading": "てきごうエスジーエムエルぶんしょ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "conforming SGML document"
+    ],
+    "g_th": [
+      "เอกสารเอสจีเอ็มแอลที่สอดคล้องตามข้อกำหนด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1048,
+    "entry_key": "適合する実装",
+    "seq": 2376800,
+    "term": "適合する実装",
+    "reading": "てきごうするじっそう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "conforming implementation"
+    ],
+    "g_th": [
+      "การนำไปใช้ที่สอดคล้องตามข้อกำหนด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1052,
+    "entry_key": "適合検査",
+    "seq": 2376810,
+    "term": "適合検査",
+    "reading": "てきごうけんさ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "conformance"
+    ],
+    "g_th": [
+      "ความสอดคล้องตามข้อกำหนด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1054,
+    "entry_key": "適合検査試験",
+    "seq": 2376820,
+    "term": "適合検査試験",
+    "reading": "てきごうけんさしけん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "conformance test"
+    ],
+    "g_th": [
+      "การทดสอบความสอดคล้อง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1058,
+    "entry_key": "適合性ログ",
+    "seq": 2376830,
+    "term": "適合性ログ",
+    "reading": "てきごうせいログ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "conformance log"
+    ],
+    "g_th": [
+      "บันทึกความสอดคล้อง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1059,
+    "entry_key": "適合性解決試験",
+    "seq": 2376840,
+    "term": "適合性解決試験",
+    "reading": "てきごうせいかいけつしけん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "conformance resolution tests"
+    ],
+    "g_th": [
+      "การทดสอบแก้ไขปัญหาความสอดคล้อง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1061,
+    "entry_key": "適合性試験",
+    "seq": 2376850,
+    "term": "適合性試験",
+    "reading": "てきごうせいしけん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "conformance testing"
+    ],
+    "g_th": [
+      "การทดสอบความสอดคล้อง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1063,
+    "entry_key": "適合性評価過程",
+    "seq": 2376860,
+    "term": "適合性評価過程",
+    "reading": "てきごうせいひょうかかてい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "conformance assessment process"
+    ],
+    "g_th": [
+      "กระบวนการประเมินความสอดคล้อง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1065,
+    "entry_key": "適合性文書",
+    "seq": 2376870,
+    "term": "適合性文書",
+    "reading": "てきごうせいぶんしょ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "conformance document"
+    ],
+    "g_th": [
+      "เอกสารแสดงความสอดคล้อง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1066,
+    "entry_key": "適正表示状態",
+    "seq": 2376880,
+    "term": "適正表示状態",
+    "reading": "てきせいひょうじじょうたい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "visually correct"
+    ],
+    "g_th": [
+      "ถูกต้องในเชิงภาพ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1068,
+    "entry_key": "適用業務ソフトウェア",
+    "seq": 2376900,
+    "term": "適用業務ソフトウェア",
+    "reading": "てきようぎょうむソフトウェア",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "application software"
+    ],
+    "g_th": [
+      "ซอฟต์แวร์ประยุกต์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1069,
+    "entry_key": "適用業務ソフトウェアプログラム",
+    "seq": 2376920,
+    "term": "適用業務ソフトウェアプログラム",
+    "reading": "てきようぎょうむソフトウェアプログラム",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "application software program"
+    ],
+    "g_th": [
+      "โปรแกรมซอฟต์แวร์ประยุกต์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1070,
+    "entry_key": "適用業務プログラム",
+    "seq": 2376930,
+    "term": "適用業務プログラム",
+    "reading": "てきようぎょうむプログラム",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "application software"
+    ],
+    "g_th": [
+      "ซอฟต์แวร์ประยุกต์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1071,
+    "entry_key": "適用業務問題",
+    "seq": 2376950,
+    "term": "適用業務問題",
+    "reading": "てきようぎょうむもんだい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "application problem"
+    ],
+    "g_th": [
+      "ปัญหาของแอปพลิเคชัน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1072,
+    "entry_key": "適用範囲",
+    "seq": 2376960,
+    "term": "適用範囲",
+    "reading": "てきようはんい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "range of use",
+      "range of application",
+      "range of applications",
+      "scope (of a document)"
+    ],
+    "g_th": [
+      "ขอบเขตการใช้งาน",
+      "ขอบเขตการใช้งาน",
+      "ขอบเขตการใช้งาน",
+      "ขอบเขต (ของเอกสาร)"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1074,
+    "entry_key": "適用分野",
+    "seq": 2376970,
+    "term": "適用分野",
+    "reading": "てきようぶんや",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "field of application"
+    ],
+    "g_th": [
+      "ขอบเขตการใช้งาน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1075,
+    "entry_key": "添え字付き変数",
+    "seq": 2377000,
+    "term": "添え字付き変数",
+    "reading": "そえじづきへんすう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "subscripted variable"
+    ],
+    "g_th": [
+      "ตัวแปรที่มีดัชนีย่อย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1079,
+    "entry_key": "添加部分要素",
+    "seq": 2377010,
+    "term": "添加部分要素",
+    "reading": "てんかぶぶんようそ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "included subelement"
+    ],
+    "g_th": [
+      "องค์ประกอบย่อยที่รวมอยู่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1080,
+    "entry_key": "添加要素",
+    "seq": 2377020,
+    "term": "添加要素",
+    "reading": "てんかようそ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "inclusions"
+    ],
+    "g_th": [
+      "สิ่งที่รวมไว้"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1081,
+    "entry_key": "添字三つ組",
+    "seq": 2377040,
+    "term": "添字三つ組",
+    "reading": "そえじみつぐみ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "subscript triplet"
+    ],
+    "g_th": [
+      "ชุดสามค่าอินเด็กซ์ย่อย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1082,
+    "entry_key": "添字指定",
+    "seq": 2377050,
+    "term": "添字指定",
+    "reading": "そえじしてい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "subscripting"
+    ],
+    "g_th": [
+      "การใช้ดัชนีย่อย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1083,
+    "entry_key": "添字付きデータ名",
+    "seq": 2377060,
+    "term": "添字付きデータ名",
+    "reading": "そえじつきデータめい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "subscripted data-name"
+    ],
+    "g_th": [
+      "ชื่อข้อมูลที่มีดัชนีย่อย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1084,
+    "entry_key": "転送システム",
+    "seq": 2377080,
+    "term": "転送システム",
+    "reading": "てんそうシステム",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "transfer system"
+    ],
+    "g_th": [
+      "ระบบถ่ายโอน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1086,
+    "entry_key": "転送ルート",
+    "seq": 2377090,
+    "term": "転送ルート",
+    "reading": "てんそうルート",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "transmission route"
+    ],
+    "g_th": [
+      "เส้นทางการส่งข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1088,
+    "entry_key": "転送レート",
+    "seq": 2377100,
+    "term": "転送レート",
+    "reading": "てんそうレート",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "transmission rate",
+      "transfer rate"
+    ],
+    "g_th": [
+      "อัตราการส่งข้อมูล",
+      "อัตราการถ่ายโอน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1090,
+    "entry_key": "転送構文",
+    "seq": 2377110,
+    "term": "転送構文",
+    "reading": "てんそうこうぶん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "transfer syntax"
+    ],
+    "g_th": [
+      "ไวยากรณ์การถ่ายโอน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1092,
+    "entry_key": "転送構文名",
+    "seq": 2377120,
+    "term": "転送構文名",
+    "reading": "てんそうこうぶんめい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "transfer syntax name"
+    ],
+    "g_th": [
+      "ชื่อไวยากรณ์การถ่ายโอน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1094,
+    "entry_key": "転送時間",
+    "seq": 2377140,
+    "term": "転送時間",
+    "reading": "てんそうじかん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "transfer time",
+      "transmission time"
+    ],
+    "g_th": [
+      "เวลาถ่ายโอน",
+      "เวลาส่งข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1096,
+    "entry_key": "転送処理",
+    "seq": 2377150,
+    "term": "転送処理",
+    "reading": "てんそうしょり",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "transmittal"
+    ],
+    "g_th": [
+      "การส่งต่อ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1100,
+    "entry_key": "転送穿孔翻訳機",
+    "seq": 2377160,
+    "term": "転送穿孔翻訳機",
+    "reading": "てんそうせんこうほんやくき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "transfer interpreter"
+    ],
+    "g_th": [
+      "ตัวแปลการถ่ายโอน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1101,
+    "entry_key": "転送穿孔飜訳機",
+    "seq": 2377160,
+    "term": "転送穿孔飜訳機",
+    "reading": "てんそうせんこうほんやくき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "transfer interpreter"
+    ],
+    "g_th": [
+      "ตัวแปลการถ่ายโอน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1108,
+    "entry_key": "転置",
+    "seq": 2377170,
+    "term": "転置",
+    "reading": "てんち",
+    "pos": [
+      "n",
+      "vs",
+      "adj-no"
+    ],
+    "g": [
+      "transposition"
+    ],
+    "g_th": [
+      "การสลับตำแหน่ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1110,
+    "entry_key": "点オクテット",
+    "seq": 2377190,
+    "term": "点オクテット",
+    "reading": "てんオクテット",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cell octet"
+    ],
+    "g_th": [
+      "ออคเต็ตของเซลล์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1112,
+    "entry_key": "点列入力装置",
+    "seq": 2377200,
+    "term": "点列入力装置",
+    "reading": "てんれつにゅうりょくそうち",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "stroke device"
+    ],
+    "g_th": [
+      "อุปกรณ์วาดเส้น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1116,
+    "entry_key": "伝送スピード",
+    "seq": 2377210,
+    "term": "伝送スピード",
+    "reading": "でんそうスピード",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "transmission speed"
+    ],
+    "g_th": [
+      "ความเร็วในการส่งข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1118,
+    "entry_key": "伝送パス",
+    "seq": 2377220,
+    "term": "伝送パス",
+    "reading": "でんそうパス",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "transmission path"
+    ],
+    "g_th": [
+      "เส้นทางส่งข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1120,
+    "entry_key": "伝送経路遅延",
+    "seq": 2377230,
+    "term": "伝送経路遅延",
+    "reading": "でんそうけいろちえん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "transmission path delay",
+      "one-way propagation time"
+    ],
+    "g_th": [
+      "ความหน่วงของเส้นทางส่งข้อมูล",
+      "เวลาแพร่กระจายทางเดียว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1128,
+    "entry_key": "伝送故障",
+    "seq": 2377240,
+    "term": "伝送故障",
+    "reading": "でんそうこしょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "transmission fault"
+    ],
+    "g_th": [
+      "ข้อขัดข้องในการส่งข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1130,
+    "entry_key": "伝送制御プロトコル",
+    "seq": 2377250,
+    "term": "伝送制御プロトコル",
+    "reading": "でんそうせいぎょプロトコル",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Transmission Control Protocol",
+      "TCP"
+    ],
+    "g_th": [
+      "โพรโทคอลควบคุมการส่ง",
+      "โพรโทคอลควบคุมการส่ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1132,
+    "entry_key": "伝送制御文字",
+    "seq": 2377260,
+    "term": "伝送制御文字",
+    "reading": "でんそうせいぎょもじ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "transmission control character"
+    ],
+    "g_th": [
+      "อักขระควบคุมการส่งข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1134,
+    "entry_key": "伝送損失",
+    "seq": 2377280,
+    "term": "伝送損失",
+    "reading": "でんそうそんしつ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "transmission loss"
+    ],
+    "g_th": [
+      "การสูญเสียระหว่างส่งข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1136,
+    "entry_key": "伝送遅延",
+    "seq": 2377290,
+    "term": "伝送遅延",
+    "reading": "でんそうちえん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "transmission delay"
+    ],
+    "g_th": [
+      "ความหน่วงในการส่งข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1140,
+    "entry_key": "伝送遅延変動",
+    "seq": 2377300,
+    "term": "伝送遅延変動",
+    "reading": "でんそうちえんへんどう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "transmission delay variation"
+    ],
+    "g_th": [
+      "ความแปรผันของความหน่วงในการส่งข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1148,
+    "entry_key": "伝送品質",
+    "seq": 2377310,
+    "term": "伝送品質",
+    "reading": "でんそうひんしつ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "transmission quality"
+    ],
+    "g_th": [
+      "คุณภาพการส่งข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1150,
+    "entry_key": "伝送路長",
+    "seq": 2377320,
+    "term": "伝送路長",
+    "reading": "でんそうろちょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "link length"
+    ],
+    "g_th": [
+      "ความยาวลิงก์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1152,
+    "entry_key": "伝達コスト",
+    "seq": 2377330,
+    "term": "伝達コスト",
+    "reading": "てんたつコスト",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "transmission cost"
+    ],
+    "g_th": [
+      "ค่าใช้จ่ายในการส่งข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1154,
+    "entry_key": "伝達情報量",
+    "seq": 2377340,
+    "term": "伝達情報量",
+    "reading": "でんたつじょうほうりょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "transinformation (content)",
+      "transferred information",
+      "transmitted information",
+      "mutual information"
+    ],
+    "g_th": [
+      "เนื้อหาสารสนเทศที่ส่งผ่าน",
+      "สารสนเทศที่ถ่ายโอน",
+      "สารสนเทศที่ส่งไป",
+      "สารสนเทศร่วม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1156,
+    "entry_key": "伝播側",
+    "seq": 2377350,
+    "term": "伝播側",
+    "reading": "でんぱんそく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "propagation law"
+    ],
+    "g_th": [
+      "กฎการแพร่กระจาย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1158,
+    "entry_key": "伝播遅延",
+    "seq": 2377360,
+    "term": "伝播遅延",
+    "reading": "でんぱちえん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "propagation delay"
+    ],
+    "g_th": [
+      "ความหน่วงการแพร่กระจาย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1162,
+    "entry_key": "伝搬遅延",
+    "seq": 2377370,
+    "term": "伝搬遅延",
+    "reading": "でんぱんちえん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "propagation delay"
+    ],
+    "g_th": [
+      "ความหน่วงการแพร่กระจาย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1166,
+    "entry_key": "電界効果トランジスター",
+    "seq": 2377410,
+    "term": "電界効果トランジスター",
+    "reading": "でんかいこうかトランジスター",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Field Effect Transistor",
+      "FET"
+    ],
+    "g_th": [
+      "ทรานซิสเตอร์สนามไฟฟ้า",
+      "ทรานซิสเตอร์สนามไฟฟ้า"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1167,
+    "entry_key": "電界効果トランジスタ",
+    "seq": 2377410,
+    "term": "電界効果トランジスタ",
+    "reading": "でんかいこうかトランジスタ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Field Effect Transistor",
+      "FET"
+    ],
+    "g_th": [
+      "ทรานซิสเตอร์สนามไฟฟ้า",
+      "ทรานซิสเตอร์สนามไฟฟ้า"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1170,
+    "entry_key": "電気回路ブレーカー",
+    "seq": 2377420,
+    "term": "電気回路ブレーカー",
+    "reading": "でんきかいろブレーカー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "(electric) circuit breaker"
+    ],
+    "g_th": [
+      "เบรกเกอร์ตัดวงจร"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1172,
+    "entry_key": "電源コード",
+    "seq": 2377430,
+    "term": "電源コード",
+    "reading": "でんげんコード",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "power cord"
+    ],
+    "g_th": [
+      "สายไฟ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1173,
+    "entry_key": "電源スイッチ",
+    "seq": 2377440,
+    "term": "電源スイッチ",
+    "reading": "でんげんスイッチ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "power switch"
+    ],
+    "g_th": [
+      "สวิตช์เปิดปิดเครื่อง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1174,
+    "entry_key": "電源ユニット",
+    "seq": 2377450,
+    "term": "電源ユニット",
+    "reading": "でんげんユニット",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "power supply unit",
+      "PSU",
+      "power module"
+    ],
+    "g_th": [
+      "หน่วยจ่ายไฟ",
+      "หน่วยจ่ายไฟ",
+      "มอดูลจ่ายไฟ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1175,
+    "entry_key": "電源ランプ",
+    "seq": 2377460,
+    "term": "電源ランプ",
+    "reading": "でんげんランプ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "power light",
+      "power indicator"
+    ],
+    "g_th": [
+      "ไฟแสดงสถานะพลังงาน",
+      "ตัวบ่งชี้สถานะพลังงาน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1176,
+    "entry_key": "電源回路",
+    "seq": 2377470,
+    "term": "電源回路",
+    "reading": "でんげんかいろ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "power supply"
+    ],
+    "g_th": [
+      "แหล่งจ่ายไฟ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1177,
+    "entry_key": "電源管理",
+    "seq": 2377480,
+    "term": "電源管理",
+    "reading": "でんげんかんり",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "power management"
+    ],
+    "g_th": [
+      "การจัดการพลังงาน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1178,
+    "entry_key": "電源切断状態",
+    "seq": 2377490,
+    "term": "電源切断状態",
+    "reading": "でんげんせつだんじょうたい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "power disconnected (state)"
+    ],
+    "g_th": [
+      "สถานะตัดการจ่ายไฟ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1182,
+    "entry_key": "電源投入",
+    "seq": 2377500,
+    "term": "電源投入",
+    "reading": "でんげんとうにゅう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "power-up"
+    ],
+    "g_th": [
+      "การเปิดเครื่อง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1183,
+    "entry_key": "電源投入シーケンス",
+    "seq": 2377510,
+    "term": "電源投入シーケンス",
+    "reading": "でんげんとうにゅうシーケンス",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "power-on sequence"
+    ],
+    "g_th": [
+      "ลำดับการเปิดเครื่อง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1184,
+    "entry_key": "電源投入時パスワード",
+    "seq": 2377520,
+    "term": "電源投入時パスワード",
+    "reading": "でんげんとうにゅうじパスワード",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "power-on password"
+    ],
+    "g_th": [
+      "รหัสผ่านตอนเปิดเครื่อง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1185,
+    "entry_key": "電子ビジネス",
+    "seq": 2377530,
+    "term": "電子ビジネス",
+    "reading": "でんしビジネス",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "e business"
+    ],
+    "g_th": [
+      "ธุรกิจอิเล็กทรอนิกส์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1186,
+    "entry_key": "電子ファイリング",
+    "seq": 2377540,
+    "term": "電子ファイリング",
+    "reading": "でんしファイリング",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "electronic filing"
+    ],
+    "g_th": [
+      "การยื่นเอกสารทางอิเล็กทรอนิกส์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1187,
+    "entry_key": "電子ファイリングシステム",
+    "seq": 2377550,
+    "term": "電子ファイリングシステム",
+    "reading": "でんしファイリングシステム",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "electronic filing system"
+    ],
+    "g_th": [
+      "ระบบยื่นเอกสารทางอิเล็กทรอนิกส์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1188,
+    "entry_key": "電子マネー",
+    "seq": 2377570,
+    "term": "電子マネー",
+    "reading": "でんしマネー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "electronic money"
+    ],
+    "g_th": [
+      "เงินอิเล็กทรอนิกส์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1189,
+    "entry_key": "電子メールシステム",
+    "seq": 2377580,
+    "term": "電子メールシステム",
+    "reading": "でんしメールシステム",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "email system",
+      "electronic mail system"
+    ],
+    "g_th": [
+      "ระบบอีเมล",
+      "ระบบจดหมายอิเล็กทรอนิกส์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1191,
+    "entry_key": "電子会議",
+    "seq": 2377600,
+    "term": "電子会議",
+    "reading": "でんしかいぎ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "electronic conference"
+    ],
+    "g_th": [
+      "การประชุมอิเล็กทรอนิกส์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1193,
+    "entry_key": "電子雑誌",
+    "seq": 2377610,
+    "term": "電子雑誌",
+    "reading": "でんしざっし",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "electronic magazine"
+    ],
+    "g_th": [
+      "นิตยสารอิเล็กทรอนิกส์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1195,
+    "entry_key": "電子紙幣",
+    "seq": 2377620,
+    "term": "電子紙幣",
+    "reading": "でんししへい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "electronic money"
+    ],
+    "g_th": [
+      "เงินอิเล็กทรอนิกส์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1196,
+    "entry_key": "電子資金移動",
+    "seq": 2377630,
+    "term": "電子資金移動",
+    "reading": "でんししきんいどう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "electronic funds transfer",
+      "EFT"
+    ],
+    "g_th": [
+      "การโอนเงินทางอิเล็กทรอนิกส์",
+      "การโอนเงินทางอิเล็กทรอนิกส์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1197,
+    "entry_key": "電子式",
+    "seq": 2377640,
+    "term": "電子式",
+    "reading": "でんししき",
+    "pos": [
+      "adj-no",
+      "n"
+    ],
+    "g": [
+      "electronic",
+      "electronic formula"
+    ],
+    "xr": [
+      "electron configuration"
+    ],
+    "g_th": [
+      "อิเล็กทรอนิกส์",
+      "สูตรอิเล็กตรอน"
+    ],
+    "xr_th": [
+      "การจัดเรียงอิเล็กตรอน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1198,
+    "entry_key": "電子手帳",
+    "seq": 2377650,
+    "term": "電子手帳",
+    "reading": "でんしてちょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "electronic organizer"
+    ],
+    "g_th": [
+      "อุปกรณ์จัดระเบียบข้อมูลอิเล็กทรอนิกส์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1199,
+    "entry_key": "電子振替決済",
+    "seq": 2377660,
+    "term": "電子振替決済",
+    "reading": "でんしふりかえけっさい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "electronic funds transfer",
+      "EFT"
+    ],
+    "g_th": [
+      "การโอนเงินทางอิเล็กทรอนิกส์",
+      "การโอนเงินทางอิเล็กทรอนิกส์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1201,
+    "entry_key": "電子新聞",
+    "seq": 2377670,
+    "term": "電子新聞",
+    "reading": "でんししんぶん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "electronic newspaper"
+    ],
+    "g_th": [
+      "หนังสือพิมพ์อิเล็กทรอนิกส์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1202,
+    "entry_key": "電子図書館",
+    "seq": 2377680,
+    "term": "電子図書館",
+    "reading": "でんしとしょかん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "electronic library",
+      "digital library",
+      "e-library",
+      "virtual library"
+    ],
+    "g_th": [
+      "ห้องสมุดอิเล็กทรอนิกส์",
+      "ห้องสมุดดิจิทัล",
+      "ห้องสมุดอิเล็กทรอนิกส์",
+      "ห้องสมุดเสมือน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1206,
+    "entry_key": "電子的",
+    "seq": 2377690,
+    "term": "電子的",
+    "reading": "でんしてき",
+    "pos": [
+      "adj-na"
+    ],
+    "g": [
+      "electronic"
+    ],
+    "g_th": [
+      "อิเล็กทรอนิกส์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1207,
+    "entry_key": "電子的資金移動",
+    "seq": 2377700,
+    "term": "電子的資金移動",
+    "reading": "でんしてきしきんいどう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "electronic funds transfer"
+    ],
+    "g_th": [
+      "การโอนเงินทางอิเล็กทรอนิกส์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1208,
+    "entry_key": "電磁界",
+    "seq": 2377710,
+    "term": "電磁界",
+    "reading": "でんじかい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "electromagnetic field"
+    ],
+    "g_th": [
+      "สนามแม่เหล็กไฟฟ้า"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1209,
+    "entry_key": "電磁波互換性",
+    "seq": 2377720,
+    "term": "電磁波互換性",
+    "reading": "でんじはごかんせい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "electromagnetic compatibility"
+    ],
+    "g_th": [
+      "ความเข้ากันได้ทางแม่เหล็กไฟฟ้า"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1210,
+    "entry_key": "電磁妨害",
+    "seq": 2377730,
+    "term": "電磁妨害",
+    "reading": "でんじぼうがい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "electromagnetic interference",
+      "EMI"
+    ],
+    "g_th": [
+      "การรบกวนทางแม่เหล็กไฟฟ้า",
+      "การรบกวนทางแม่เหล็กไฟฟ้า"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1211,
+    "entry_key": "電信電話会社",
+    "seq": 2377740,
+    "term": "電信電話会社",
+    "reading": "でんしんでんわがいしゃ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "common carrier"
+    ],
+    "g_th": [
+      "ผู้ให้บริการโทรคมนาคมสาธารณะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1215,
+    "entry_key": "電池式計算器",
+    "seq": 2377750,
+    "term": "電池式計算器",
+    "reading": "でんちしきけいさんき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "battery-powered calculator"
+    ],
+    "g_th": [
+      "เครื่องคิดเลขใช้แบตเตอรี่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1217,
+    "entry_key": "電流一致選択",
+    "seq": 2377760,
+    "term": "電流一致選択",
+    "reading": "でんりゅういっちせんたく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "coincident-current selection"
+    ],
+    "g_th": [
+      "การเลือกด้วยกระแสตรงกัน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1219,
+    "entry_key": "電力制限",
+    "seq": 2377770,
+    "term": "電力制限",
+    "reading": "でんりょくせいげん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "power limitation",
+      "power restriction"
+    ],
+    "g_th": [
+      "ข้อจำกัดด้านพลังงาน",
+      "การจำกัดพลังงาน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1220,
+    "entry_key": "電力切れ",
+    "seq": 2377780,
+    "term": "電力切れ",
+    "reading": "でんりょくぎれ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "power (supply) cutoff"
+    ],
+    "g_th": [
+      "การขาดหายของแหล่งจ่ายไฟ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1221,
+    "entry_key": "電力束密度",
+    "seq": 2377790,
+    "term": "電力束密度",
+    "reading": "でんりょくそくみつど",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "power flux density"
+    ],
+    "g_th": [
+      "ความหนาแน่นฟลักซ์กำลัง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1222,
+    "entry_key": "電話ワイヤ",
+    "seq": 2377800,
+    "term": "電話ワイヤ",
+    "reading": "でんわワイヤ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "telephone wire"
+    ],
+    "g_th": [
+      "สายโทรศัพท์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1223,
+    "entry_key": "電話機器",
+    "seq": 2377820,
+    "term": "電話機器",
+    "reading": "でんわきき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "telephone equipment"
+    ],
+    "g_th": [
+      "อุปกรณ์โทรศัพท์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1225,
+    "entry_key": "登録機",
+    "seq": 2377840,
+    "term": "登録機",
+    "reading": "とうろくき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "register (e.g. cash)"
+    ],
+    "g_th": [
+      "เครื่องบันทึกการขาย (เช่น เครื่องคิดเงิน)"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1226,
+    "entry_key": "登録器",
+    "seq": 2377840,
+    "term": "登録器",
+    "reading": "とうろくき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "register (e.g. cash)"
+    ],
+    "g_th": [
+      "เครื่องบันทึกการขาย (เช่น เครื่องคิดเงิน)"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1231,
+    "entry_key": "登録識別子",
+    "seq": 2377860,
+    "term": "登録識別子",
+    "reading": "とうろくしきべつし",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "registration-identifier"
+    ],
+    "g_th": [
+      "ตัวระบุการลงทะเบียน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1233,
+    "entry_key": "登録集名",
+    "seq": 2377880,
+    "term": "登録集名",
+    "reading": "とうろくしゅうめい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "library-name"
+    ],
+    "g_th": [
+      "ชื่อไลบรารี"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1235,
+    "entry_key": "凍結レファレンス",
+    "seq": 2377900,
+    "term": "凍結レファレンス",
+    "reading": "とうけつレファレンス",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "frozen reference"
+    ],
+    "g_th": [
+      "การอ้างอิงที่ตรึงไว้"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1236,
+    "entry_key": "投影線",
+    "seq": 2377930,
+    "term": "投影線",
+    "reading": "とうえいせん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "projection line"
+    ],
+    "g_th": [
+      "เส้นฉาย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1237,
+    "entry_key": "投資利益率",
+    "seq": 2377950,
+    "term": "投資利益率",
+    "reading": "とうしりえきりつ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "return of investment"
+    ],
+    "g_th": [
+      "ผลตอบแทนจากการลงทุน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1239,
+    "entry_key": "等化",
+    "seq": 2377970,
+    "term": "等化",
+    "reading": "とうか",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "equalization"
+    ],
+    "g_th": [
+      "การปรับสมดุล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1240,
+    "entry_key": "等化器",
+    "seq": 2377980,
+    "term": "等化器",
+    "reading": "とうかき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "equalizer (audio too)"
+    ],
+    "g_th": [
+      "อุปกรณ์ปรับสมดุล (รวมถึงอุปกรณ์เสียง)"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1242,
+    "entry_key": "等価演算",
+    "seq": 2377990,
+    "term": "等価演算",
+    "reading": "とうかえんざん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "equivalence operation",
+      "IF-AND-ONLY-IF operation",
+      "IFF"
+    ],
+    "g_th": [
+      "การดำเนินการสมมูล",
+      "การดำเนินการสมมูล",
+      "การดำเนินการสมมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1244,
+    "entry_key": "等価参照列",
+    "seq": 2378010,
+    "term": "等価参照列",
+    "reading": "とうかさんしょうれつ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "equivalent reference string"
+    ],
+    "g_th": [
+      "สตริงอ้างอิงที่เทียบเท่ากัน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1248,
+    "entry_key": "等価素子",
+    "seq": 2378020,
+    "term": "等価素子",
+    "reading": "とうかそし",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "IF-AND-ONLY-IF gate",
+      "IF-AND-ONLY-IF element"
+    ],
+    "g_th": [
+      "เกตสมมูล",
+      "องค์ประกอบตรรกะ “ก็ต่อเมื่อ”"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1250,
+    "entry_key": "等角速度",
+    "seq": 2378030,
+    "term": "等角速度",
+    "reading": "とうかくそくど",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "constant angular velocity"
+    ],
+    "g_th": [
+      "ความเร็วเชิงมุมคงที่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1251,
+    "entry_key": "等高線グラフ",
+    "seq": 2378040,
+    "term": "等高線グラフ",
+    "reading": "とうこうせんグラフ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "surface chart",
+      "contour plot"
+    ],
+    "g_th": [
+      "แผนภูมิพื้นผิว",
+      "กราฟเส้นชั้นความสูง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1252,
+    "entry_key": "等高線図",
+    "seq": 2378050,
+    "term": "等高線図",
+    "reading": "とうこうせんず",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "contour map",
+      "contour plot"
+    ],
+    "g_th": [
+      "แผนที่เส้นชั้นความสูง",
+      "กราฟเส้นชั้นความสูง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 1254,
+    "entry_key": "等時",
+    "seq": 2378060,
+    "term": "等時",
+    "reading": "とうじ",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "g": [
+      "isochronous"
+    ],
+    "g_th": [
+      "มีจังหวะเวลาสม่ำเสมอ"
+    ]
+  }
+]

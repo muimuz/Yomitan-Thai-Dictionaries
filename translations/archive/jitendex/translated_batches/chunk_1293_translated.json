@@ -1,0 +1,2399 @@
+[
+  {
+    "bank_file": "term_bank_114.json",
+    "bank_index": 1544,
+    "entry_key": "足元にも及ばない",
+    "term": "足元にも及ばない",
+    "reading": "あしもとにもおよばない",
+    "seq": 2191420,
+    "g": [
+      "to be no match for",
+      "to not hold a candle to"
+    ],
+    "g_th": [
+      "เทียบไม่ติด",
+      "สู้ไม่ได้หรือเทียบไม่ติด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "ディスコダンスに関しては、私はスーザンの足元にも及ばない。",
+        "en": "When it comes to disco dance, I can't hold a candle to Susan."
+      }
+    ],
+    "needs": [
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "When it comes to disco dance, I can't hold a candle to Susan.",
+        "context": {
+          "term": "足元にも及ばない",
+          "reading": "あしもとにもおよばない",
+          "japanese_example": "ディスコダンスに関しては、私はスーザンの足元にも及ばない。"
+        }
+      }
+    ],
+    "ex_th": [
+      "ถ้าเป็นเรื่องเต้นดิสโก้ ฉันสู้ซูซานไม่ได้เลย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_115.json",
+    "bank_index": 16,
+    "entry_key": "ベリー",
+    "term": "ベリー",
+    "reading": "ベリー",
+    "seq": 2193930,
+    "g": [
+      "very"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "very",
+        "context": {
+          "term": "ベリー",
+          "reading": "ベリー"
+        }
+      }
+    ],
+    "g_th": [
+      "มาก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_115.json",
+    "bank_index": 28,
+    "entry_key": "であ",
+    "term": "であ",
+    "reading": "であ",
+    "seq": 2194000,
+    "g": [
+      "to be"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to be",
+        "context": {
+          "term": "であ",
+          "reading": "であ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "be; is",
+        "context": {
+          "term": "であ",
+          "reading": "であ"
+        }
+      }
+    ],
+    "g_th": [
+      "เป็น; อยู่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "be; is"
+    ],
+    "xr_th": [
+      "เป็น; คือ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_115.json",
+    "bank_index": 29,
+    "entry_key": "で候",
+    "term": "で候",
+    "reading": "でそう",
+    "seq": 2194010,
+    "g": [
+      "be",
+      "is"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "be",
+        "context": {
+          "term": "で候",
+          "reading": "でそう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "is",
+        "context": {
+          "term": "で候",
+          "reading": "でそう"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "be; is",
+        "context": {
+          "term": "で候",
+          "reading": "でそう"
+        }
+      }
+    ],
+    "g_th": [
+      "เป็น",
+      "คือ; อยู่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "be; is"
+    ],
+    "xr_th": [
+      "เป็น; คือ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_115.json",
+    "bank_index": 30,
+    "entry_key": "肉が減る",
+    "term": "肉が減る",
+    "reading": "にくがへる",
+    "seq": 2194020,
+    "g": [
+      "to slim down",
+      "to lose weight"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to lose weight",
+        "context": {
+          "term": "肉が減る",
+          "reading": "にくがへる"
+        }
+      }
+    ],
+    "g_th": [
+      "ผอมลง",
+      "ลดน้ำหนัก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "to slim down; to lose weight"
+    ],
+    "xr_th": [
+      "ผอมลง; ลดน้ำหนัก"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_115.json",
+    "bank_index": 31,
+    "entry_key": "肉が減る",
+    "term": "肉が減る",
+    "reading": "ししがへる",
+    "seq": 2194020,
+    "g": [
+      "to slim down",
+      "to lose weight"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to lose weight",
+        "context": {
+          "term": "肉が減る",
+          "reading": "ししがへる"
+        }
+      }
+    ],
+    "g_th": [
+      "ผอมลง",
+      "ลดน้ำหนัก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "to slim down; to lose weight"
+    ],
+    "xr_th": [
+      "ผอมลง; ลดน้ำหนัก"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_115.json",
+    "bank_index": 32,
+    "entry_key": "肉が落ちる",
+    "term": "肉が落ちる",
+    "reading": "にくがおちる",
+    "seq": 2194030,
+    "g": [
+      "to slim down",
+      "to lose weight"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to lose weight",
+        "context": {
+          "term": "肉が落ちる",
+          "reading": "にくがおちる"
+        }
+      }
+    ],
+    "g_th": [
+      "ผอมลง",
+      "ลดน้ำหนัก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_115.json",
+    "bank_index": 34,
+    "entry_key": "えっ",
+    "term": "えっ",
+    "reading": "えっ",
+    "seq": 2194050,
+    "g": [
+      "huh?",
+      "what's up?"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "huh?",
+        "context": {
+          "term": "えっ",
+          "reading": "えっ"
+        }
+      }
+    ],
+    "g_th": [
+      "หา?; อะไรนะ?",
+      "เป็นอย่างไรบ้าง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "③ what?; huh?"
+    ],
+    "xr_th": [
+      "③ อะไรนะ?; หา?"
+    ],
+    "ex": [
+      {
+        "ja": "えっ嘘でしょ。",
+        "en": "Oh my God, I can't believe this."
+      }
+    ],
+    "ex_th": [
+      "โอ้พระเจ้า ฉันไม่อยากเชื่อเลย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_115.json",
+    "bank_index": 40,
+    "entry_key": "山の芋",
+    "term": "山の芋",
+    "reading": "やまのいも",
+    "seq": 2194090,
+    "g": [
+      "Japanese yam (Dioscorea japonica)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "Japanese yam (Dioscorea japonica)",
+        "context": {
+          "term": "山の芋",
+          "reading": "やまのいも"
+        }
+      }
+    ],
+    "g_th": [
+      "มันญี่ปุ่น (Dioscorea japonica)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_115.json",
+    "bank_index": 41,
+    "entry_key": "薯蕷",
+    "term": "薯蕷",
+    "reading": "やまのいも",
+    "seq": 2194090,
+    "g": [
+      "Japanese yam (Dioscorea japonica)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "Japanese yam (Dioscorea japonica)",
+        "context": {
+          "term": "薯蕷",
+          "reading": "やまのいも"
+        }
+      }
+    ],
+    "g_th": [
+      "มันญี่ปุ่น (Dioscorea japonica)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_115.json",
+    "bank_index": 42,
+    "entry_key": "薯蕷",
+    "term": "薯蕷",
+    "reading": "しょよ",
+    "seq": 2194090,
+    "g": [
+      "Japanese yam (Dioscorea japonica)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "Japanese yam (Dioscorea japonica)",
+        "context": {
+          "term": "薯蕷",
+          "reading": "しょよ"
+        }
+      }
+    ],
+    "g_th": [
+      "มันญี่ปุ่น (Dioscorea japonica)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_115.json",
+    "bank_index": 43,
+    "entry_key": "藷蕷",
+    "term": "藷蕷",
+    "reading": "しょよ",
+    "seq": 2194090,
+    "g": [
+      "Japanese yam (Dioscorea japonica)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "Japanese yam (Dioscorea japonica)",
+        "context": {
+          "term": "藷蕷",
+          "reading": "しょよ"
+        }
+      }
+    ],
+    "g_th": [
+      "มันญี่ปุ่น (Dioscorea japonica)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_115.json",
+    "bank_index": 44,
+    "entry_key": "薯蕷",
+    "term": "薯蕷",
+    "reading": "じょよ",
+    "seq": 2194090,
+    "g": [
+      "Japanese yam (Dioscorea japonica)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "Japanese yam (Dioscorea japonica)",
+        "context": {
+          "term": "薯蕷",
+          "reading": "じょよ"
+        }
+      }
+    ],
+    "g_th": [
+      "มันญี่ปุ่น (Dioscorea japonica)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_115.json",
+    "bank_index": 45,
+    "entry_key": "藷蕷",
+    "term": "藷蕷",
+    "reading": "じょよ",
+    "seq": 2194090,
+    "g": [
+      "Japanese yam (Dioscorea japonica)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "Japanese yam (Dioscorea japonica)",
+        "context": {
+          "term": "藷蕷",
+          "reading": "じょよ"
+        }
+      }
+    ],
+    "g_th": [
+      "มันญี่ปุ่น (Dioscorea japonica)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_115.json",
+    "bank_index": 46,
+    "entry_key": "薯蕷",
+    "term": "薯蕷",
+    "reading": "じょうよ",
+    "seq": 2194090,
+    "g": [
+      "Japanese yam (Dioscorea japonica)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "Japanese yam (Dioscorea japonica)",
+        "context": {
+          "term": "薯蕷",
+          "reading": "じょうよ"
+        }
+      }
+    ],
+    "g_th": [
+      "มันญี่ปุ่น (Dioscorea japonica)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_115.json",
+    "bank_index": 47,
+    "entry_key": "藷蕷",
+    "term": "藷蕷",
+    "reading": "じょうよ",
+    "seq": 2194090,
+    "g": [
+      "Japanese yam (Dioscorea japonica)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "Japanese yam (Dioscorea japonica)",
+        "context": {
+          "term": "藷蕷",
+          "reading": "じょうよ"
+        }
+      }
+    ],
+    "g_th": [
+      "มันญี่ปุ่น (Dioscorea japonica)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_115.json",
+    "bank_index": 48,
+    "entry_key": "ヤマノイモ",
+    "term": "ヤマノイモ",
+    "reading": "ヤマノイモ",
+    "seq": 2194090,
+    "g": [
+      "Japanese yam (Dioscorea japonica)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "Japanese yam (Dioscorea japonica)",
+        "context": {
+          "term": "ヤマノイモ",
+          "reading": "ヤマノイモ"
+        }
+      }
+    ],
+    "g_th": [
+      "มันญี่ปุ่น (Dioscorea japonica)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_115.json",
+    "bank_index": 49,
+    "entry_key": "世に説く",
+    "term": "世に説く",
+    "reading": "よにとく",
+    "seq": 2194100,
+    "g": [
+      "to set forth",
+      "to put forward",
+      "to present for consideration",
+      "to explain the facts of life",
+      "to preach"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to set forth",
+        "context": {
+          "term": "世に説く",
+          "reading": "よにとく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to put forward",
+        "context": {
+          "term": "世に説く",
+          "reading": "よにとく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to preach",
+        "context": {
+          "term": "世に説く",
+          "reading": "よにとく"
+        }
+      }
+    ],
+    "g_th": [
+      "กล่าวแสดง",
+      "เสนอ",
+      "เสนอให้พิจารณา",
+      "อธิบายเรื่องเพศและการสืบพันธุ์",
+      "เผยแผ่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_115.json",
+    "bank_index": 51,
+    "entry_key": "蕭寥",
+    "term": "蕭寥",
+    "reading": "しょうりょう",
+    "seq": 2194110,
+    "g": [
+      "desolate",
+      "lonely",
+      "barren"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "desolate",
+        "context": {
+          "term": "蕭寥",
+          "reading": "しょうりょう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "lonely",
+        "context": {
+          "term": "蕭寥",
+          "reading": "しょうりょう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "barren",
+        "context": {
+          "term": "蕭寥",
+          "reading": "しょうりょう"
+        }
+      }
+    ],
+    "g_th": [
+      "รกร้างว่างเปล่า",
+      "เปล่าเปลี่ยว",
+      "แห้งแล้ง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_115.json",
+    "bank_index": 72,
+    "entry_key": "完徹",
+    "term": "完徹",
+    "reading": "かんてつ",
+    "seq": 2194230,
+    "g": [
+      "all-nighter",
+      "staying up all night"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "staying up all night",
+        "context": {
+          "term": "完徹",
+          "reading": "かんてつ"
+        }
+      }
+    ],
+    "g_th": [
+      "การอดนอนทั้งคืน",
+      "การอดนอนตลอดคืน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "abbr. of 完全徹夜"
+    ],
+    "n_th": [
+      "คำย่อของการอดนอนตลอดคืน"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "おかげでほぼ完徹だ。",
+        "en": "Thanks to which I was up nearly all night."
+      }
+    ],
+    "ex_th": [
+      "เพราะเรื่องนั้นฉันจึงแทบไม่ได้นอนทั้งคืน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_115.json",
+    "bank_index": 87,
+    "entry_key": "大不敬",
+    "term": "大不敬",
+    "reading": "だいふけい",
+    "seq": 2194340,
+    "g": [
+      "great impropriety (esp. towards the imperial family)",
+      "crime against the imperial family (or a shrine dedicated to them, etc.)"
+    ],
+    "g_th": [
+      "การกระทำไม่เหมาะสมอย่างยิ่ง โดยเฉพาะต่อราชวงศ์",
+      "ความผิดฐานประทุษร้ายราชวงศ์หรือศาลเจ้าที่อุทิศให้ราชวงศ์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "eight unpardonable crimes (in ancient Japanese law)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "eight unpardonable crimes (in ancient Japanese law)",
+        "context": {
+          "term": "大不敬",
+          "reading": "だいふけい"
+        }
+      }
+    ],
+    "xr_th": [
+      "ความผิดมหันตโทษแปดประการ (ตามกฎหมายญี่ปุ่นโบราณ)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_115.json",
+    "bank_index": 1112,
+    "entry_key": "しめ",
+    "term": "しめ",
+    "reading": "しめ",
+    "seq": 2198970,
+    "g": [
+      "hawfinch (Coccothraustes coccothraustes)",
+      "grosbeak"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "grosbeak",
+        "context": {
+          "term": "しめ",
+          "reading": "しめ"
+        }
+      }
+    ],
+    "g_th": [
+      "นกฮอฟฟินช์",
+      "นกโกลด์ฟินช์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_115.json",
+    "bank_index": 1113,
+    "entry_key": "鴲",
+    "term": "鴲",
+    "reading": "しめ",
+    "seq": 2198970,
+    "g": [
+      "hawfinch (Coccothraustes coccothraustes)",
+      "grosbeak"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "grosbeak",
+        "context": {
+          "term": "鴲",
+          "reading": "しめ"
+        }
+      }
+    ],
+    "g_th": [
+      "นกฮอฟฟินช์",
+      "นกโกลด์ฟินช์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_115.json",
+    "bank_index": 1114,
+    "entry_key": "シメ",
+    "term": "シメ",
+    "reading": "シメ",
+    "seq": 2198970,
+    "g": [
+      "hawfinch (Coccothraustes coccothraustes)",
+      "grosbeak"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "grosbeak",
+        "context": {
+          "term": "シメ",
+          "reading": "シメ"
+        }
+      }
+    ],
+    "g_th": [
+      "นกฮอฟฟินช์",
+      "นกโกลด์ฟินช์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_115.json",
+    "bank_index": 1619,
+    "entry_key": "わい",
+    "term": "わい",
+    "reading": "わい",
+    "seq": 2201380,
+    "g": [
+      "indicates emotion or exclamation",
+      "hey",
+      "you"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "indicates emotion or exclamation",
+        "context": {
+          "term": "わい",
+          "reading": "わい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "hey",
+        "context": {
+          "term": "わい",
+          "reading": "わい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "you",
+        "context": {
+          "term": "わい",
+          "reading": "わい"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "at sentence end; used chiefly by the elderly",
+        "context": {
+          "term": "わい",
+          "reading": "わい"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 1,
+        "source": "dialectal; at sentence end; indicates certainty, emphasis, contempt, request, warning, etc.",
+        "context": {
+          "term": "わい",
+          "reading": "わい"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① indicates emotion or admiration",
+        "context": {
+          "term": "わい",
+          "reading": "わい"
+        }
+      }
+    ],
+    "g_th": [
+      "ใช้แสดงอารมณ์หรือคำอุทาน",
+      "นี่",
+      "คุณ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "at sentence end; used chiefly by the elderly",
+      "dialectal; at sentence end; indicates certainty, emphasis, contempt, request, warning, etc."
+    ],
+    "n_th": [
+      "ใช้ท้ายประโยค มักใช้โดยผู้สูงอายุ",
+      "ภาษาถิ่น; ใช้ท้ายประโยคเพื่อแสดงความแน่ใจ เน้นย้ำ ดูหมิ่น ขอร้อง เตือน ฯลฯ"
+    ],
+    "xr": [
+      "① indicates emotion or admiration",
+      "① hey; you"
+    ],
+    "xr_th": [
+      "① ใช้แสดงอารมณ์หรือความชื่นชม",
+      "① เฮ้; นี่คุณ"
+    ],
+    "ex": [
+      {
+        "ja": "「あなたはたしか・・・えーと、えーと・・・も」「頭文字から間違っとるわい！！」",
+        "en": "\"Let's see, you're ... er, um ... M-\" \"You're wrong from the first letter!!\""
+      }
+    ],
+    "ex_th": [
+      "“เดี๋ยวนะ คุณคือ...เอ่อ...มะ—” “ผิดตั้งแต่ตัวอักษรแรกแล้ว!”"
+    ]
+  },
+  {
+    "bank_file": "term_bank_115.json",
+    "bank_index": 1620,
+    "entry_key": "わえ",
+    "term": "わえ",
+    "reading": "わえ",
+    "seq": 2201380,
+    "g": [
+      "indicates emotion or exclamation",
+      "hey",
+      "you"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "indicates emotion or exclamation",
+        "context": {
+          "term": "わえ",
+          "reading": "わえ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "hey",
+        "context": {
+          "term": "わえ",
+          "reading": "わえ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "you",
+        "context": {
+          "term": "わえ",
+          "reading": "わえ"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "at sentence end; used chiefly by the elderly",
+        "context": {
+          "term": "わえ",
+          "reading": "わえ"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 1,
+        "source": "dialectal; at sentence end; indicates certainty, emphasis, contempt, request, warning, etc.",
+        "context": {
+          "term": "わえ",
+          "reading": "わえ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① indicates emotion or admiration",
+        "context": {
+          "term": "わえ",
+          "reading": "わえ"
+        }
+      }
+    ],
+    "g_th": [
+      "ใช้แสดงอารมณ์หรือคำอุทาน",
+      "นี่",
+      "คุณ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "at sentence end; used chiefly by the elderly",
+      "dialectal; at sentence end; indicates certainty, emphasis, contempt, request, warning, etc."
+    ],
+    "n_th": [
+      "ใช้ท้ายประโยค มักใช้โดยผู้สูงอายุ",
+      "ภาษาถิ่น; ใช้ท้ายประโยคเพื่อแสดงความแน่ใจ เน้นย้ำ ดูหมิ่น ขอร้อง เตือน ฯลฯ"
+    ],
+    "xr": [
+      "① indicates emotion or admiration",
+      "① hey; you"
+    ],
+    "xr_th": [
+      "① ใช้แสดงอารมณ์หรือความชื่นชม",
+      "① เฮ้; นี่คุณ"
+    ],
+    "ex": [
+      {
+        "ja": "「あなたはたしか・・・えーと、えーと・・・も」「頭文字から間違っとるわい！！」",
+        "en": "\"Let's see, you're ... er, um ... M-\" \"You're wrong from the first letter!!\""
+      }
+    ],
+    "ex_th": [
+      "“เดี๋ยวนะ คุณคือ...เอ่อ...มะ—” “ผิดตั้งแต่ตัวอักษรแรกแล้ว!”"
+    ]
+  },
+  {
+    "bank_file": "term_bank_116.json",
+    "bank_index": 1,
+    "entry_key": "っぷり",
+    "term": "っぷり",
+    "reading": "っぷり",
+    "seq": 2202980,
+    "g": [
+      "manner",
+      "style"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "manner",
+        "context": {
+          "term": "っぷり",
+          "reading": "っぷり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "style",
+        "context": {
+          "term": "っぷり",
+          "reading": "っぷり"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① way; manner; style",
+        "context": {
+          "term": "っぷり",
+          "reading": "っぷり"
+        }
+      }
+    ],
+    "g_th": [
+      "ลักษณะ",
+      "รูปแบบ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① way; manner; style"
+    ],
+    "xr_th": [
+      "① วิธี; ลักษณะ; รูปแบบ"
+    ],
+    "ex": [
+      {
+        "ja": "彼女のブラコンっぷりにも困ったものね。",
+        "en": "Bit of a worry with the way she dotes on her brother, isn't it?"
+      }
+    ],
+    "ex_th": [
+      "วิธีที่เธอเอาอกเอาใจพี่ชายแบบนั้นก็น่าหนักใจเหมือนกันนะ?"
+    ]
+  },
+  {
+    "bank_file": "term_bank_116.json",
+    "bank_index": 3,
+    "entry_key": "アメショー",
+    "term": "アメショー",
+    "reading": "アメショー",
+    "seq": 2203000,
+    "g": [
+      "American shorthair (cat breed)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "American shorthair (cat breed)",
+        "context": {
+          "term": "アメショー",
+          "reading": "アメショー"
+        }
+      }
+    ],
+    "g_th": [
+      "แมวพันธุ์อเมริกันชอร์ตแฮร์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "American shorthair (cat breed)"
+    ],
+    "xr_th": [
+      "แมวพันธุ์อเมริกันชอร์ตแฮร์"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_116.json",
+    "bank_index": 4,
+    "entry_key": "アメショ",
+    "term": "アメショ",
+    "reading": "アメショ",
+    "seq": 2203000,
+    "g": [
+      "American shorthair (cat breed)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "American shorthair (cat breed)",
+        "context": {
+          "term": "アメショ",
+          "reading": "アメショ"
+        }
+      }
+    ],
+    "g_th": [
+      "แมวพันธุ์อเมริกันชอร์ตแฮร์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "American shorthair (cat breed)"
+    ],
+    "xr_th": [
+      "แมวพันธุ์อเมริกันชอร์ตแฮร์"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_116.json",
+    "bank_index": 6,
+    "entry_key": "ピカッと",
+    "term": "ピカッと",
+    "reading": "ピカッと",
+    "seq": 2203020,
+    "g": [
+      "with a flash",
+      "brightly",
+      "dazzlingly",
+      "sparklingly",
+      "brilliantly (shining)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "brightly",
+        "context": {
+          "term": "ピカッと",
+          "reading": "ピカッと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "dazzlingly",
+        "context": {
+          "term": "ピカッと",
+          "reading": "ピカッと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "sparklingly",
+        "context": {
+          "term": "ピカッと",
+          "reading": "ピカッと"
+        }
+      }
+    ],
+    "g_th": [
+      "วาบขึ้น",
+      "อย่างสว่างจ้า",
+      "อย่างเจิดจ้า",
+      "อย่างระยิบระยับ",
+      "อย่างส่องประกายเจิดจ้า"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "with a flash; brightly; dazzlingly; sparklingly; brilliantly",
+      "① with a glitter; with a sparkle"
+    ],
+    "xr_th": [
+      "วาบหนึ่ง; สว่างจ้า; ระยิบระยับ; เจิดจ้า",
+      "① อย่างเปล่งประกาย"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_116.json",
+    "bank_index": 7,
+    "entry_key": "ぴかっと",
+    "term": "ぴかっと",
+    "reading": "ぴかっと",
+    "seq": 2203020,
+    "g": [
+      "with a flash",
+      "brightly",
+      "dazzlingly",
+      "sparklingly",
+      "brilliantly (shining)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "brightly",
+        "context": {
+          "term": "ぴかっと",
+          "reading": "ぴかっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "dazzlingly",
+        "context": {
+          "term": "ぴかっと",
+          "reading": "ぴかっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "sparklingly",
+        "context": {
+          "term": "ぴかっと",
+          "reading": "ぴかっと"
+        }
+      }
+    ],
+    "g_th": [
+      "วาบขึ้น",
+      "อย่างสว่างจ้า",
+      "อย่างเจิดจ้า",
+      "อย่างระยิบระยับ",
+      "อย่างส่องประกายเจิดจ้า"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "with a flash; brightly; dazzlingly; sparklingly; brilliantly",
+      "① with a glitter; with a sparkle"
+    ],
+    "xr_th": [
+      "วาบหนึ่ง; สว่างจ้า; ระยิบระยับ; เจิดจ้า",
+      "① อย่างเปล่งประกาย"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_116.json",
+    "bank_index": 8,
+    "entry_key": "軽銀",
+    "term": "軽銀",
+    "reading": "けいぎん",
+    "seq": 2203040,
+    "g": [
+      "aluminium",
+      "aluminum"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "aluminium",
+        "context": {
+          "term": "軽銀",
+          "reading": "けいぎん"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "aluminium (Al); aluminum",
+        "context": {
+          "term": "軽銀",
+          "reading": "けいぎん"
+        }
+      }
+    ],
+    "g_th": [
+      "อะลูมิเนียม",
+      "อะลูมิเนียม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "aluminium (Al); aluminum"
+    ],
+    "xr_th": [
+      "อะลูมิเนียม (Al)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_116.json",
+    "bank_index": 15,
+    "entry_key": "寝返りを打つ",
+    "term": "寝返りを打つ",
+    "reading": "ねがえりをうつ",
+    "seq": 2203070,
+    "g": [
+      "to turn over (in one's sleep)",
+      "to toss and turn (in bed)",
+      "to change sides",
+      "to double-cross",
+      "to betray"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to change sides",
+        "context": {
+          "term": "寝返りを打つ",
+          "reading": "ねがえりをうつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to double-cross",
+        "context": {
+          "term": "寝返りを打つ",
+          "reading": "ねがえりをうつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to betray",
+        "context": {
+          "term": "寝返りを打つ",
+          "reading": "ねがえりをうつ"
+        }
+      }
+    ],
+    "g_th": [
+      "พลิกตัวขณะหลับ",
+      "พลิกตัวไปมาบนเตียง",
+      "เปลี่ยนข้าง",
+      "หักหลัง",
+      "ทรยศ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "クッキーは寝返りを打った。",
+        "en": "Cookie turned over in his sleep."
+      }
+    ],
+    "ex_th": [
+      "คุกกี้พลิกตัวขณะหลับ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_116.json",
+    "bank_index": 17,
+    "entry_key": "当てにならない",
+    "term": "当てにならない",
+    "reading": "あてにならない",
+    "seq": 2203080,
+    "g": [
+      "unreliable",
+      "undependable",
+      "untrustworthy",
+      "not to be counted on"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "unreliable",
+        "context": {
+          "term": "当てにならない",
+          "reading": "あてにならない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "undependable",
+        "context": {
+          "term": "当てにならない",
+          "reading": "あてにならない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "untrustworthy",
+        "context": {
+          "term": "当てにならない",
+          "reading": "あてにならない"
+        }
+      }
+    ],
+    "g_th": [
+      "ไม่น่าเชื่อถือ",
+      "พึ่งพาไม่ได้",
+      "ไว้ใจไม่ได้",
+      "เชื่อถือไม่ได้"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "彼の約束はあてにならない。",
+        "en": "His promise cannot be relied on."
+      }
+    ],
+    "ex_th": [
+      "เชื่อคำสัญญาของเขาไม่ได้"
+    ]
+  },
+  {
+    "bank_file": "term_bank_116.json",
+    "bank_index": 18,
+    "entry_key": "アテにならない",
+    "term": "アテにならない",
+    "reading": "アテにならない",
+    "seq": 2203080,
+    "g": [
+      "unreliable",
+      "undependable",
+      "untrustworthy",
+      "not to be counted on"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "unreliable",
+        "context": {
+          "term": "アテにならない",
+          "reading": "アテにならない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "undependable",
+        "context": {
+          "term": "アテにならない",
+          "reading": "アテにならない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "untrustworthy",
+        "context": {
+          "term": "アテにならない",
+          "reading": "アテにならない"
+        }
+      }
+    ],
+    "g_th": [
+      "ไม่น่าเชื่อถือ",
+      "พึ่งพาไม่ได้",
+      "ไว้ใจไม่ได้",
+      "เชื่อถือไม่ได้"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "彼の約束はあてにならない。",
+        "en": "His promise cannot be relied on."
+      }
+    ],
+    "ex_th": [
+      "เชื่อคำสัญญาของเขาไม่ได้"
+    ]
+  },
+  {
+    "bank_file": "term_bank_116.json",
+    "bank_index": 20,
+    "entry_key": "ノートブック",
+    "term": "ノートブック",
+    "reading": "ノートブック",
+    "seq": 2203090,
+    "g": [
+      "notebook"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "notebook",
+        "context": {
+          "term": "ノートブック",
+          "reading": "ノートブック"
+        }
+      }
+    ],
+    "g_th": [
+      "สมุดบันทึก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① notebook; copy-book; exercise book"
+    ],
+    "xr_th": [
+      "① สมุดบันทึก; สมุดคัดลอก; สมุดแบบฝึกหัด"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_116.json",
+    "bank_index": 26,
+    "entry_key": "上気道",
+    "term": "上気道",
+    "reading": "じょうきどう",
+    "seq": 2203130,
+    "g": [
+      "upper respiratory tract",
+      "upper airway"
+    ],
+    "g_th": [
+      "ทางเดินหายใจส่วนบน",
+      "ทางเดินหายใจส่วนบน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "あお向けに寝ると、舌やノドチンコがノドの奥に下がるため、上気道が塞がりやすくなります。",
+        "en": "If you sleep on your back it's easier for your upper airway to be obstructed because your tongue, uvula, etc. slip towards the back of your throat."
+      }
+    ],
+    "needs": [
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "If you sleep on your back it's easier for your upper airway to be obstructed because your tongue, uvula, etc. slip towards the back of your throat.",
+        "context": {
+          "term": "上気道",
+          "reading": "じょうきどう",
+          "japanese_example": "あお向けに寝ると、舌やノドチンコがノドの奥に下がるため、上気道が塞がりやすくなります。"
+        }
+      }
+    ],
+    "ex_th": [
+      "ถ้านอนหงาย ลิ้น ลิ้นไก่ และส่วนอื่น ๆ จะเลื่อนไปทางด้านหลังคอ ทำให้ทางเดินหายใจส่วนบนอุดตันได้ง่าย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_116.json",
+    "bank_index": 87,
+    "entry_key": "共鳴器",
+    "term": "共鳴器",
+    "reading": "きょうめいき",
+    "seq": 2203310,
+    "g": [
+      "resonator"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "resonator",
+        "context": {
+          "term": "共鳴器",
+          "reading": "きょうめいき"
+        }
+      }
+    ],
+    "g_th": [
+      "ตัวกำทอนเสียง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_116.json",
+    "bank_index": 825,
+    "entry_key": "御座す",
+    "term": "御座す",
+    "reading": "おわす",
+    "seq": 2207210,
+    "g": [
+      "to be",
+      "to go",
+      "to come"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to be",
+        "context": {
+          "term": "御座す",
+          "reading": "おわす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to go",
+        "context": {
+          "term": "御座す",
+          "reading": "おわす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to come",
+        "context": {
+          "term": "御座す",
+          "reading": "おわす"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "God above helped us.",
+        "context": {
+          "term": "御座す",
+          "reading": "おわす",
+          "japanese_example": "天におわす神のお力添えがあった。"
+        }
+      }
+    ],
+    "g_th": [
+      "เป็น; อยู่",
+      "ไป",
+      "มา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "天におわす神のお力添えがあった。",
+        "en": "God above helped us."
+      }
+    ],
+    "ex_th": [
+      "พระเจ้าบนสรวงสวรรค์ทรงช่วยเหลือเรา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_116.json",
+    "bank_index": 826,
+    "entry_key": "在す",
+    "term": "在す",
+    "reading": "おわす",
+    "seq": 2207210,
+    "g": [
+      "to be",
+      "to go",
+      "to come"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to be",
+        "context": {
+          "term": "在す",
+          "reading": "おわす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to go",
+        "context": {
+          "term": "在す",
+          "reading": "おわす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to come",
+        "context": {
+          "term": "在す",
+          "reading": "おわす"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "God above helped us.",
+        "context": {
+          "term": "在す",
+          "reading": "おわす",
+          "japanese_example": "天におわす神のお力添えがあった。"
+        }
+      }
+    ],
+    "g_th": [
+      "เป็น; อยู่",
+      "ไป",
+      "มา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "天におわす神のお力添えがあった。",
+        "en": "God above helped us."
+      }
+    ],
+    "ex_th": [
+      "พระเจ้าบนสรวงสวรรค์ทรงช่วยเหลือเรา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_117.json",
+    "bank_index": 0,
+    "entry_key": "忍び歩き",
+    "term": "忍び歩き",
+    "reading": "しのびありき",
+    "seq": 2213090,
+    "g": [
+      "travelling incognito (traveling)",
+      "quiet steps",
+      "creeping around"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "travelling incognito (traveling)",
+        "context": {
+          "term": "忍び歩き",
+          "reading": "しのびありき"
+        }
+      }
+    ],
+    "g_th": [
+      "เดินทางอย่างปกปิดตัวตน",
+      "การก้าวเดินอย่างเงียบ ๆ",
+      "การย่องไปมา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "stealthy steps; soft steps"
+    ],
+    "xr_th": [
+      "การก้าวอย่างลอบเร้น; ก้าวเบา ๆ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_117.json",
+    "bank_index": 11,
+    "entry_key": "紡錘体",
+    "term": "紡錘体",
+    "reading": "ぼうすいたい",
+    "seq": 2213160,
+    "g": [
+      "spindle"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "spindle",
+        "context": {
+          "term": "紡錘体",
+          "reading": "ぼうすいたい"
+        }
+      }
+    ],
+    "g_th": [
+      "เส้นใยสปินเดิล"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_117.json",
+    "bank_index": 15,
+    "entry_key": "サブユニット",
+    "term": "サブユニット",
+    "reading": "サブユニット",
+    "seq": 2213190,
+    "g": [
+      "subunit",
+      "parts",
+      "accessories"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "parts",
+        "context": {
+          "term": "サブユニット",
+          "reading": "サブユニット"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "accessories",
+        "context": {
+          "term": "サブユニット",
+          "reading": "サブユニット"
+        }
+      }
+    ],
+    "g_th": [
+      "หน่วยย่อย",
+      "ชิ้นส่วน",
+      "อุปกรณ์เสริม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_117.json",
+    "bank_index": 16,
+    "entry_key": "歩き",
+    "term": "歩き",
+    "reading": "あるき",
+    "seq": 2213200,
+    "g": [
+      "walk",
+      "walking",
+      "foot messenger (of a town, village, etc.)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "walk",
+        "context": {
+          "term": "歩き",
+          "reading": "あるき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "walking",
+        "context": {
+          "term": "歩き",
+          "reading": "あるき"
+        }
+      }
+    ],
+    "g_th": [
+      "การเดิน",
+      "การเดินเท้า",
+      "ผู้ส่งสารด้วยการเดินเท้า (ของเมือง หมู่บ้าน เป็นต้น)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_117.json",
+    "bank_index": 17,
+    "entry_key": "歩き",
+    "term": "歩き",
+    "reading": "ありき",
+    "seq": 2213200,
+    "g": [
+      "walk",
+      "walking",
+      "foot messenger (of a town, village, etc.)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "walk",
+        "context": {
+          "term": "歩き",
+          "reading": "ありき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "walking",
+        "context": {
+          "term": "歩き",
+          "reading": "ありき"
+        }
+      }
+    ],
+    "g_th": [
+      "การเดิน",
+      "การเดินเท้า",
+      "ผู้ส่งสารด้วยการเดินเท้า (ของเมือง หมู่บ้าน เป็นต้น)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_117.json",
+    "bank_index": 19,
+    "entry_key": "忍び忍び",
+    "term": "忍び忍び",
+    "reading": "しのびしのび",
+    "seq": 2213210,
+    "g": [
+      "stealthily"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "stealthily",
+        "context": {
+          "term": "忍び忍び",
+          "reading": "しのびしのび"
+        }
+      }
+    ],
+    "g_th": [
+      "อย่างลอบเร้น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_117.json",
+    "bank_index": 20,
+    "entry_key": "考慮に入れる",
+    "term": "考慮に入れる",
+    "reading": "こうりょにいれる",
+    "seq": 2213220,
+    "g": [
+      "to take into consideration",
+      "to bear in mind"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to take into consideration",
+        "context": {
+          "term": "考慮に入れる",
+          "reading": "こうりょにいれる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to bear in mind",
+        "context": {
+          "term": "考慮に入れる",
+          "reading": "こうりょにいれる"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "We must allow for some delays.",
+        "context": {
+          "term": "考慮に入れる",
+          "reading": "こうりょにいれる",
+          "japanese_example": "私達は多少の遅れを考慮に入れなければいけません。"
+        }
+      }
+    ],
+    "g_th": [
+      "นำมาพิจารณา",
+      "คำนึงถึง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "私達は多少の遅れを考慮に入れなければいけません。",
+        "en": "We must allow for some delays."
+      }
+    ],
+    "ex_th": [
+      "เราต้องเผื่อเวลาไว้สำหรับความล่าช้าบ้าง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_117.json",
+    "bank_index": 21,
+    "entry_key": "考慮にいれる",
+    "term": "考慮にいれる",
+    "reading": "こうりょにいれる",
+    "seq": 2213220,
+    "g": [
+      "to take into consideration",
+      "to bear in mind"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to take into consideration",
+        "context": {
+          "term": "考慮にいれる",
+          "reading": "こうりょにいれる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to bear in mind",
+        "context": {
+          "term": "考慮にいれる",
+          "reading": "こうりょにいれる"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "We must allow for some delays.",
+        "context": {
+          "term": "考慮にいれる",
+          "reading": "こうりょにいれる",
+          "japanese_example": "私達は多少の遅れを考慮に入れなければいけません。"
+        }
+      }
+    ],
+    "g_th": [
+      "นำมาพิจารณา",
+      "คำนึงถึง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "私達は多少の遅れを考慮に入れなければいけません。",
+        "en": "We must allow for some delays."
+      }
+    ],
+    "ex_th": [
+      "เราต้องเผื่อเวลาไว้สำหรับความล่าช้าบ้าง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_117.json",
+    "bank_index": 22,
+    "entry_key": "お家",
+    "term": "お家",
+    "reading": "おうち",
+    "seq": 2213230,
+    "g": [
+      "your home",
+      "your family",
+      "their home",
+      "their family",
+      "(my) home"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "your home",
+        "context": {
+          "term": "お家",
+          "reading": "おうち"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "your family",
+        "context": {
+          "term": "お家",
+          "reading": "おうち"
+        }
+      }
+    ],
+    "g_th": [
+      "บ้านของคุณ",
+      "ครอบครัวของคุณ",
+      "บ้านของพวกเขา",
+      "ครอบครัวของพวกเขา",
+      "บ้าน (ของฉัน)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① your house; your home; your family"
+    ],
+    "xr_th": [
+      "① บ้านของคุณ; ที่อยู่อาศัยของคุณ; ครอบครัวของคุณ"
+    ],
+    "ex": [
+      {
+        "ja": "小さいおうちは野原の草が緑に変わるのをみました。",
+        "en": "She watched the grass turn green."
+      }
+    ],
+    "ex_th": [
+      "บ้านหลังน้อยเฝ้ามองต้นหญ้าในทุ่งกว้างเปลี่ยนเป็นสีเขียวขจี"
+    ]
+  },
+  {
+    "bank_file": "term_bank_117.json",
+    "bank_index": 23,
+    "entry_key": "御内",
+    "term": "御内",
+    "reading": "おうち",
+    "seq": 2213230,
+    "g": [
+      "your home",
+      "your family",
+      "their home",
+      "their family",
+      "(my) home"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "your home",
+        "context": {
+          "term": "御内",
+          "reading": "おうち"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "your family",
+        "context": {
+          "term": "御内",
+          "reading": "おうち"
+        }
+      }
+    ],
+    "g_th": [
+      "บ้านของคุณ",
+      "ครอบครัวของคุณ",
+      "บ้านของพวกเขา",
+      "ครอบครัวของพวกเขา",
+      "บ้าน (ของฉัน)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① your house; your home; your family"
+    ],
+    "xr_th": [
+      "① บ้านของคุณ; ที่อยู่อาศัยของคุณ; ครอบครัวของคุณ"
+    ],
+    "ex": [
+      {
+        "ja": "小さいおうちは野原の草が緑に変わるのをみました。",
+        "en": "She watched the grass turn green."
+      }
+    ],
+    "ex_th": [
+      "บ้านหลังน้อยเฝ้ามองต้นหญ้าในทุ่งกว้างเปลี่ยนเป็นสีเขียวขจี"
+    ]
+  }
+]

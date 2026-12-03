@@ -1,0 +1,4031 @@
+[
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 743,
+    "entry_key": "風が強い",
+    "seq": 2838593,
+    "term": "風が強い",
+    "reading": "かぜがつよい",
+    "pos": [
+      "exp",
+      "adj-i"
+    ],
+    "g": [
+      "windy",
+      "windswept",
+      "blowy"
+    ],
+    "g_th": [
+      "มีลมแรง",
+      "ถูกลมพัดกระหน่ำ",
+      "มีลมแรง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 744,
+    "entry_key": "雨の多い",
+    "seq": 2838594,
+    "term": "雨の多い",
+    "reading": "あめのおおい",
+    "pos": [
+      "exp",
+      "adj-f"
+    ],
+    "g": [
+      "rainy",
+      "showery",
+      "inclement"
+    ],
+    "g_th": [
+      "มีฝนตก",
+      "มีฝนตกเป็นช่วง ๆ",
+      "มีสภาพอากาศเลวร้าย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 745,
+    "entry_key": "雨が多い",
+    "seq": 2838595,
+    "term": "雨が多い",
+    "reading": "あめがおおい",
+    "pos": [
+      "exp",
+      "adj-i"
+    ],
+    "g": [
+      "rainy",
+      "showery",
+      "inclement"
+    ],
+    "g_th": [
+      "มีฝนตก",
+      "มีฝนตกเป็นช่วง ๆ",
+      "มีสภาพอากาศเลวร้าย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 746,
+    "entry_key": "簡易書留",
+    "seq": 2838596,
+    "term": "簡易書留",
+    "reading": "かんいかきとめ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "simplified registered mail",
+      "recorded delivery"
+    ],
+    "g_th": [
+      "ไปรษณีย์ลงทะเบียนแบบง่าย",
+      "ไปรษณีย์ลงทะเบียน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 747,
+    "entry_key": "カルソン",
+    "seq": 2838597,
+    "term": "カルソン",
+    "reading": "カルソン",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "leggings",
+      "boxer shorts",
+      "long johns"
+    ],
+    "xr": [
+      "leggings"
+    ],
+    "g_th": [
+      "เลกกิงส์",
+      "กางเกงบ็อกเซอร์",
+      "ลองจอน"
+    ],
+    "xr_th": [
+      "เลกกิงส์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 748,
+    "entry_key": "管理士",
+    "seq": 2838598,
+    "term": "管理士",
+    "reading": "かんりし",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "administrator (of a building)",
+      "manager"
+    ],
+    "g_th": [
+      "ผู้ดูแลอาคาร",
+      "ผู้จัดการ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 749,
+    "entry_key": "完全菜食主義者",
+    "seq": 2838599,
+    "term": "完全菜食主義者",
+    "reading": "かんぜんさいしょくしゅぎしゃ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "vegan"
+    ],
+    "xr": [
+      "vegan"
+    ],
+    "g_th": [
+      "วีแกน"
+    ],
+    "xr_th": [
+      "วีแกน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 751,
+    "entry_key": "完全菜食",
+    "seq": 2838600,
+    "term": "完全菜食",
+    "reading": "かんぜんさいしょく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "vegan diet",
+      "plant-based diet"
+    ],
+    "g_th": [
+      "อาหารวีแกน",
+      "อาหารจากพืช"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 752,
+    "entry_key": "未加工",
+    "seq": 2838601,
+    "term": "未加工",
+    "reading": "みかこう",
+    "pos": [
+      "adj-no"
+    ],
+    "g": [
+      "unprocessed",
+      "raw",
+      "unfinished"
+    ],
+    "g_th": [
+      "ไม่ผ่านการแปรรูป",
+      "ดิบ",
+      "ยังไม่เสร็จสิ้น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 753,
+    "entry_key": "超低床電車",
+    "seq": 2838602,
+    "term": "超低床電車",
+    "reading": "ちょうていしょうでんしゃ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "ultra low-floor tram",
+      "ultra low-floor light rail vehicle"
+    ],
+    "g_th": [
+      "รถรางพื้นต่ำพิเศษ",
+      "รถไฟฟ้ารางเบาพื้นต่ำพิเศษ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 754,
+    "entry_key": "歩行者空間",
+    "seq": 2838603,
+    "term": "歩行者空間",
+    "reading": "ほこうしゃくうかん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "pedestrian zone",
+      "pedestrian space"
+    ],
+    "g_th": [
+      "เขตคนเดิน",
+      "พื้นที่คนเดิน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 758,
+    "entry_key": "ブルースクリーン",
+    "seq": 2838604,
+    "term": "ブルースクリーン",
+    "reading": "ブルースクリーン",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Blue Screen of Death (Windows error screen)",
+      "BSoD"
+    ],
+    "g_th": [
+      "จอฟ้ามรณะ (หน้าจอผิดพลาดของวินโดวส์)",
+      "จอฟ้ามรณะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 759,
+    "entry_key": "ブルー・スクリーン",
+    "seq": 2838604,
+    "term": "ブルー・スクリーン",
+    "reading": "ブルー・スクリーン",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Blue Screen of Death (Windows error screen)",
+      "BSoD"
+    ],
+    "g_th": [
+      "จอฟ้ามรณะ (หน้าจอผิดพลาดของวินโดวส์)",
+      "จอฟ้ามรณะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 760,
+    "entry_key": "科学的根拠",
+    "seq": 2838605,
+    "term": "科学的根拠",
+    "reading": "かがくてきこんきょ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "scientific basis",
+      "scientific foundation",
+      "scientific grounds"
+    ],
+    "g_th": [
+      "หลักฐานทางวิทยาศาสตร์",
+      "พื้นฐานทางวิทยาศาสตร์",
+      "เหตุผลทางวิทยาศาสตร์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 764,
+    "entry_key": "今日のところは",
+    "seq": 2838606,
+    "term": "今日のところは",
+    "reading": "きょうのところは",
+    "pos": [
+      "exp"
+    ],
+    "g": [
+      "for today",
+      "for the time being"
+    ],
+    "g_th": [
+      "สำหรับวันนี้",
+      "ไปพลางๆ ก่อน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 765,
+    "entry_key": "今日の所は",
+    "seq": 2838606,
+    "term": "今日の所は",
+    "reading": "きょうのところは",
+    "pos": [
+      "exp"
+    ],
+    "g": [
+      "for today",
+      "for the time being"
+    ],
+    "g_th": [
+      "สำหรับวันนี้",
+      "ไปพลางๆ ก่อน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 766,
+    "entry_key": "スパンキング",
+    "seq": 2838607,
+    "term": "スパンキング",
+    "reading": "スパンキング",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "spanking (usu. erotic)"
+    ],
+    "g_th": [
+      "การตีบั้นท้าย (มักมีนัยทางเพศ)"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 767,
+    "entry_key": "尋常性ざ瘡",
+    "seq": 2838608,
+    "term": "尋常性ざ瘡",
+    "reading": "じんじょうせいざそう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "acne vulgaris",
+      "acne"
+    ],
+    "xr": [
+      "acne"
+    ],
+    "g_th": [
+      "สิว",
+      "สิว"
+    ],
+    "xr_th": [
+      "สิว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 768,
+    "entry_key": "尋常性痤瘡",
+    "seq": 2838608,
+    "term": "尋常性痤瘡",
+    "reading": "じんじょうせいざそう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "acne vulgaris",
+      "acne"
+    ],
+    "xr": [
+      "acne"
+    ],
+    "g_th": [
+      "สิว",
+      "สิว"
+    ],
+    "xr_th": [
+      "สิว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 769,
+    "entry_key": "尋常性座瘡",
+    "seq": 2838608,
+    "term": "尋常性座瘡",
+    "reading": "じんじょうせいざそう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "acne vulgaris",
+      "acne"
+    ],
+    "xr": [
+      "acne"
+    ],
+    "g_th": [
+      "สิว",
+      "สิว"
+    ],
+    "xr_th": [
+      "สิว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 770,
+    "entry_key": "一定数",
+    "seq": 2838609,
+    "term": "一定数",
+    "reading": "いっていすう",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "g": [
+      "fixed number",
+      "certain number",
+      "given number",
+      "definite number"
+    ],
+    "g_th": [
+      "จำนวนคงที่",
+      "จำนวนที่กำหนด",
+      "จำนวนที่กำหนด",
+      "จำนวนที่แน่นอน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 772,
+    "entry_key": "簡易的",
+    "seq": 2838610,
+    "term": "簡易的",
+    "reading": "かんいてき",
+    "pos": [
+      "adj-na"
+    ],
+    "g": [
+      "simple",
+      "easy",
+      "quick"
+    ],
+    "g_th": [
+      "เรียบง่าย",
+      "ง่าย",
+      "รวดเร็ว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 773,
+    "entry_key": "採用枠",
+    "seq": 2838611,
+    "term": "採用枠",
+    "reading": "さいようわく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "employment quota",
+      "number of positions available"
+    ],
+    "g_th": [
+      "โควตาการจ้างงาน",
+      "จำนวนตำแหน่งที่เปิดรับ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 774,
+    "entry_key": "蝃蝀",
+    "seq": 2838612,
+    "term": "蝃蝀",
+    "reading": "ていとう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "rainbow"
+    ],
+    "g_th": [
+      "รุ้ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 775,
+    "entry_key": "占城稲",
+    "seq": 2838613,
+    "term": "占城稲",
+    "reading": "せんじょうとう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Champa rice"
+    ],
+    "g_th": [
+      "ข้าวจามปา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 776,
+    "entry_key": "占城稲",
+    "seq": 2838613,
+    "term": "占城稲",
+    "reading": "チャンパとう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Champa rice"
+    ],
+    "g_th": [
+      "ข้าวจามปา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 778,
+    "entry_key": "唐法師",
+    "seq": 2838614,
+    "term": "唐法師",
+    "reading": "とうぼし",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Champa rice"
+    ],
+    "xr": [
+      "Champa rice"
+    ],
+    "g_th": [
+      "ข้าวจามปา"
+    ],
+    "xr_th": [
+      "ข้าวจามปา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 779,
+    "entry_key": "秈",
+    "seq": 2838614,
+    "term": "秈",
+    "reading": "とうぼし",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Champa rice"
+    ],
+    "xr": [
+      "Champa rice"
+    ],
+    "g_th": [
+      "ข้าวจามปา"
+    ],
+    "xr_th": [
+      "ข้าวจามปา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 780,
+    "entry_key": "大唐米",
+    "seq": 2838615,
+    "term": "大唐米",
+    "reading": "たいとうまい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Champa rice"
+    ],
+    "xr": [
+      "② variety of low-quality foreign rice"
+    ],
+    "g_th": [
+      "ข้าวจามปา"
+    ],
+    "xr_th": [
+      "② ข้าวต่างประเทศคุณภาพต่ำชนิดหนึ่ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 781,
+    "entry_key": "大唐米",
+    "seq": 2838615,
+    "term": "大唐米",
+    "reading": "たいとうごめ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Champa rice"
+    ],
+    "xr": [
+      "② variety of low-quality foreign rice"
+    ],
+    "g_th": [
+      "ข้าวจามปา"
+    ],
+    "xr_th": [
+      "② ข้าวต่างประเทศคุณภาพต่ำชนิดหนึ่ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 782,
+    "entry_key": "役所言葉",
+    "seq": 2838616,
+    "term": "役所言葉",
+    "reading": "やくしょことば",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "bureaucratic jargon",
+      "officialese",
+      "gobbledygook"
+    ],
+    "xr": [
+      "bureaucratic jargon; officialese; gobbledygook"
+    ],
+    "g_th": [
+      "ศัพท์ราชการ",
+      "ภาษาทางการ",
+      "ภาษาที่ฟังไม่รู้เรื่อง"
+    ],
+    "xr_th": [
+      "ศัพท์ราชการ; ภาษาทางการ; ภาษาที่เข้าใจยาก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 783,
+    "entry_key": "お役所言葉",
+    "seq": 2838617,
+    "term": "お役所言葉",
+    "reading": "おやくしょことば",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "bureaucratic jargon",
+      "officialese",
+      "gobbledygook"
+    ],
+    "g_th": [
+      "ศัพท์ราชการ",
+      "ภาษาทางการ",
+      "ภาษาที่ฟังไม่รู้เรื่อง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 784,
+    "entry_key": "ホーム柵",
+    "seq": 2838618,
+    "term": "ホーム柵",
+    "reading": "ホームさく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "platform gate"
+    ],
+    "xr": [
+      "platform screen door; platform edge door; automatic platform gate"
+    ],
+    "g_th": [
+      "ประตูกั้นชานชาลา"
+    ],
+    "xr_th": [
+      "ประตูกั้นชานชาลา; ประตูกั้นขอบชานชาลา; ประตูกั้นชานชาลาอัตโนมัติ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 785,
+    "entry_key": "ホームドア",
+    "seq": 2838619,
+    "term": "ホームドア",
+    "reading": "ホームドア",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "platform screen door",
+      "platform edge door",
+      "automatic platform gate"
+    ],
+    "xr": [
+      "platform"
+    ],
+    "g_th": [
+      "ประตูกั้นชานชาลา",
+      "ประตูกั้นขอบชานชาลา",
+      "ประตูกั้นชานชาลาอัตโนมัติ"
+    ],
+    "xr_th": [
+      "เวที"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 786,
+    "entry_key": "ホーム・ドア",
+    "seq": 2838619,
+    "term": "ホーム・ドア",
+    "reading": "ホーム・ドア",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "platform screen door",
+      "platform edge door",
+      "automatic platform gate"
+    ],
+    "xr": [
+      "platform"
+    ],
+    "g_th": [
+      "ประตูกั้นชานชาลา",
+      "ประตูกั้นขอบชานชาลา",
+      "ประตูกั้นชานชาลาอัตโนมัติ"
+    ],
+    "xr_th": [
+      "เวที"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 787,
+    "entry_key": "ファンゴ",
+    "seq": 2838620,
+    "term": "ファンゴ",
+    "reading": "ファンゴ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "fango"
+    ],
+    "g_th": [
+      "แฟงโก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 788,
+    "entry_key": "温泉泥",
+    "seq": 2838621,
+    "term": "温泉泥",
+    "reading": "おんせんどろ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "fango",
+      "mud taken from a hot spring"
+    ],
+    "xr": [
+      "fango"
+    ],
+    "g_th": [
+      "แฟงโก",
+      "โคลนจากบ่อน้ำพุร้อน"
+    ],
+    "xr_th": [
+      "แฟงโก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 790,
+    "entry_key": "気のいい",
+    "seq": 2838622,
+    "term": "気のいい",
+    "reading": "きのいい",
+    "pos": [
+      "exp",
+      "adj-ix"
+    ],
+    "g": [
+      "good-natured"
+    ],
+    "g_th": [
+      "นิสัยดี"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 791,
+    "entry_key": "気の良い",
+    "seq": 2838622,
+    "term": "気の良い",
+    "reading": "きのいい",
+    "pos": [
+      "exp",
+      "adj-ix"
+    ],
+    "g": [
+      "good-natured"
+    ],
+    "g_th": [
+      "นิสัยดี"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 792,
+    "entry_key": "気の良い",
+    "seq": 2838622,
+    "term": "気の良い",
+    "reading": "きのよい",
+    "pos": [
+      "exp",
+      "adj-ix"
+    ],
+    "g": [
+      "good-natured"
+    ],
+    "g_th": [
+      "นิสัยดี"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 793,
+    "entry_key": "気のよい",
+    "seq": 2838622,
+    "term": "気のよい",
+    "reading": "きのよい",
+    "pos": [
+      "exp",
+      "adj-ix"
+    ],
+    "g": [
+      "good-natured"
+    ],
+    "g_th": [
+      "นิสัยดี"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 794,
+    "entry_key": "気の好い",
+    "seq": 2838622,
+    "term": "気の好い",
+    "reading": "きのよい",
+    "pos": [
+      "exp",
+      "adj-ix"
+    ],
+    "g": [
+      "good-natured"
+    ],
+    "g_th": [
+      "นิสัยดี"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 799,
+    "entry_key": "平方ミリメートル",
+    "seq": 2838623,
+    "term": "平方ミリメートル",
+    "reading": "へいほうミリメートル",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "square millimeter",
+      "square millimetre"
+    ],
+    "g_th": [
+      "ตารางมิลลิเมตร",
+      "ตารางมิลลิเมตร"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 800,
+    "entry_key": "母者人",
+    "seq": 2838624,
+    "term": "母者人",
+    "reading": "ははじゃひと",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "mother"
+    ],
+    "g_th": [
+      "แม่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 801,
+    "entry_key": "母じゃ人",
+    "seq": 2838624,
+    "term": "母じゃ人",
+    "reading": "ははじゃひと",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "mother"
+    ],
+    "g_th": [
+      "แม่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 802,
+    "entry_key": "母者人",
+    "seq": 2838624,
+    "term": "母者人",
+    "reading": "はわじゃひと",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "mother"
+    ],
+    "g_th": [
+      "แม่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 803,
+    "entry_key": "母じゃ人",
+    "seq": 2838624,
+    "term": "母じゃ人",
+    "reading": "はわじゃひと",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "mother"
+    ],
+    "g_th": [
+      "แม่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 805,
+    "entry_key": "父者人",
+    "seq": 2838625,
+    "term": "父者人",
+    "reading": "ちちじゃひと",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "father"
+    ],
+    "g_th": [
+      "พ่อ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 806,
+    "entry_key": "父じゃ人",
+    "seq": 2838625,
+    "term": "父じゃ人",
+    "reading": "ちちじゃひと",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "father"
+    ],
+    "g_th": [
+      "พ่อ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 807,
+    "entry_key": "父者人",
+    "seq": 2838625,
+    "term": "父者人",
+    "reading": "ててじゃひと",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "father"
+    ],
+    "g_th": [
+      "พ่อ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 808,
+    "entry_key": "父じゃ人",
+    "seq": 2838625,
+    "term": "父じゃ人",
+    "reading": "ててじゃひと",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "father"
+    ],
+    "g_th": [
+      "พ่อ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 810,
+    "entry_key": "母者",
+    "seq": 2838626,
+    "term": "母者",
+    "reading": "ははじゃ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "mother"
+    ],
+    "xr": [
+      "mother"
+    ],
+    "g_th": [
+      "แม่"
+    ],
+    "xr_th": [
+      "แม่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 811,
+    "entry_key": "母じゃ",
+    "seq": 2838626,
+    "term": "母じゃ",
+    "reading": "ははじゃ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "mother"
+    ],
+    "xr": [
+      "mother"
+    ],
+    "g_th": [
+      "แม่"
+    ],
+    "xr_th": [
+      "แม่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 812,
+    "entry_key": "母者",
+    "seq": 2838626,
+    "term": "母者",
+    "reading": "はわじゃ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "mother"
+    ],
+    "xr": [
+      "mother"
+    ],
+    "g_th": [
+      "แม่"
+    ],
+    "xr_th": [
+      "แม่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 813,
+    "entry_key": "母じゃ",
+    "seq": 2838626,
+    "term": "母じゃ",
+    "reading": "はわじゃ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "mother"
+    ],
+    "xr": [
+      "mother"
+    ],
+    "g_th": [
+      "แม่"
+    ],
+    "xr_th": [
+      "แม่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 815,
+    "entry_key": "愚図ら愚図ら",
+    "seq": 2838627,
+    "term": "愚図ら愚図ら",
+    "reading": "ぐずらぐずら",
+    "pos": [
+      "adv",
+      "adv-to"
+    ],
+    "g": [
+      "very slowly",
+      "sluggishly",
+      "with a grumble",
+      "while complaining"
+    ],
+    "g_th": [
+      "อย่างช้ามาก",
+      "อย่างเชื่องช้า",
+      "พร้อมกับเสียงบ่น",
+      "ไปพร้อมกับการบ่น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 817,
+    "entry_key": "酸っぱみ",
+    "seq": 2838628,
+    "term": "酸っぱみ",
+    "reading": "すっぱみ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "sourness (in taste)",
+      "acidity"
+    ],
+    "g_th": [
+      "รสเปรี้ยว",
+      "ความเป็นกรด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 818,
+    "entry_key": "酸っぱ味",
+    "seq": 2838628,
+    "term": "酸っぱ味",
+    "reading": "すっぱみ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "sourness (in taste)",
+      "acidity"
+    ],
+    "g_th": [
+      "รสเปรี้ยว",
+      "ความเป็นกรด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 819,
+    "entry_key": "伯父者人",
+    "seq": 2838629,
+    "term": "伯父者人",
+    "reading": "おじじゃひと",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "uncle"
+    ],
+    "n": [
+      "者 is ateji"
+    ],
+    "xr": [
+      "① uncle"
+    ],
+    "g_th": [
+      "ลุงหรืออา"
+    ],
+    "n_th": [
+      "อักษร 者 ใช้แทนเสียง ไม่ได้ใช้ตามความหมาย"
+    ],
+    "xr_th": [
+      "① ลุงหรืออา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 820,
+    "entry_key": "叔父者人",
+    "seq": 2838629,
+    "term": "叔父者人",
+    "reading": "おじじゃひと",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "uncle"
+    ],
+    "n": [
+      "者 is ateji"
+    ],
+    "xr": [
+      "① uncle"
+    ],
+    "g_th": [
+      "ลุงหรืออา"
+    ],
+    "n_th": [
+      "อักษร 者 ใช้แทนเสียง ไม่ได้ใช้ตามความหมาย"
+    ],
+    "xr_th": [
+      "① ลุงหรืออา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 823,
+    "entry_key": "これに懲りよ道才坊",
+    "seq": 2838630,
+    "term": "これに懲りよ道才坊",
+    "reading": "これにこりよどうさいぼう",
+    "pos": [
+      "exp"
+    ],
+    "g": [
+      "take it as a lesson learned",
+      "learn from this (mistake)"
+    ],
+    "n": [
+      "道才坊, 道斎坊 are ateji"
+    ],
+    "g_th": [
+      "ถือเป็นบทเรียน",
+      "เรียนรู้จากความผิดพลาดนี้"
+    ],
+    "n_th": [
+      "道才坊 และ 道斎坊 เป็นการใช้อักษรแทนเสียง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 824,
+    "entry_key": "これに懲りよ道斎坊",
+    "seq": 2838630,
+    "term": "これに懲りよ道斎坊",
+    "reading": "これにこりよどうさいぼう",
+    "pos": [
+      "exp"
+    ],
+    "g": [
+      "take it as a lesson learned",
+      "learn from this (mistake)"
+    ],
+    "n": [
+      "道才坊, 道斎坊 are ateji"
+    ],
+    "g_th": [
+      "ถือเป็นบทเรียน",
+      "เรียนรู้จากความผิดพลาดนี้"
+    ],
+    "n_th": [
+      "道才坊 และ 道斎坊 เป็นการใช้อักษรแทนเสียง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 825,
+    "entry_key": "此れに懲りよ道才坊",
+    "seq": 2838630,
+    "term": "此れに懲りよ道才坊",
+    "reading": "これにこりよどうさいぼう",
+    "pos": [
+      "exp"
+    ],
+    "g": [
+      "take it as a lesson learned",
+      "learn from this (mistake)"
+    ],
+    "n": [
+      "道才坊, 道斎坊 are ateji"
+    ],
+    "g_th": [
+      "ถือเป็นบทเรียน",
+      "เรียนรู้จากความผิดพลาดนี้"
+    ],
+    "n_th": [
+      "道才坊 และ 道斎坊 เป็นการใช้อักษรแทนเสียง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 831,
+    "entry_key": "平方センチメートル",
+    "seq": 2838631,
+    "term": "平方センチメートル",
+    "reading": "へいほうセンチメートル",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "square centimeter",
+      "square centimetre"
+    ],
+    "g_th": [
+      "ตารางเซนติเมตร",
+      "ตารางเซนติเมตร"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 832,
+    "entry_key": "無風区",
+    "seq": 2838632,
+    "term": "無風区",
+    "reading": "むふうく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "safe electoral seat",
+      "safe electorate"
+    ],
+    "xr": [
+      "② quiet (state of affairs); peaceful; stable; safe (electoral seat)"
+    ],
+    "g_th": [
+      "เขตเลือกตั้งที่พรรคมีฐานเสียงมั่นคง",
+      "เขตเลือกตั้งที่พรรคมีฐานเสียงมั่นคง"
+    ],
+    "xr_th": [
+      "② เงียบสงบ; สงบ; มั่นคง; (เขตเลือกตั้ง) ที่พรรคมีฐานเสียงมั่นคง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 834,
+    "entry_key": "無風選挙",
+    "seq": 2838633,
+    "term": "無風選挙",
+    "reading": "むふうせんきょ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "election in a safe seat"
+    ],
+    "g_th": [
+      "การเลือกตั้งในเขตที่พรรคมีฐานเสียงมั่นคง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 836,
+    "entry_key": "熱帯収束帯",
+    "seq": 2838634,
+    "term": "熱帯収束帯",
+    "reading": "ねったいしゅうそくたい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "intertropical convergence zone",
+      "ITCZ"
+    ],
+    "g_th": [
+      "เขตบรรจบกันระหว่างเขตร้อน",
+      "เขตบรรจบกันระหว่างเขตร้อน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 840,
+    "entry_key": "出職",
+    "seq": 2838635,
+    "term": "出職",
+    "reading": "でしょく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "job that requires traveling to work sites (e.g. repairman, gardener)"
+    ],
+    "g_th": [
+      "งานที่ต้องเดินทางไปยังสถานที่ทำงาน (เช่น ช่างซ่อม คนสวน)"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 841,
+    "entry_key": "恒信風",
+    "seq": 2838636,
+    "term": "恒信風",
+    "reading": "こうしんふう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "trade wind"
+    ],
+    "xr": [
+      "trade wind"
+    ],
+    "g_th": [
+      "ลมค้า"
+    ],
+    "xr_th": [
+      "ลมค้า"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 843,
+    "entry_key": "居職",
+    "seq": 2838637,
+    "term": "居職",
+    "reading": "いじょく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "job performed in one's home (e.g. tailor, seal engraver)",
+      "domestic occupation"
+    ],
+    "g_th": [
+      "งานที่ทำในบ้าน (เช่น ช่างตัดเสื้อ ช่างแกะตราประทับ)",
+      "งานที่ทำที่บ้าน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 844,
+    "entry_key": "献残",
+    "seq": 2838638,
+    "term": "献残",
+    "reading": "けんざん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "left-overs from gifts received by samurai or feudal lords (Edo period)"
+    ],
+    "g_th": [
+      "ของเหลือจากของกำนัลที่ซามูไรหรือเจ้าแคว้นได้รับ (สมัยเอโดะ)"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 848,
+    "entry_key": "献上物",
+    "seq": 2838639,
+    "term": "献上物",
+    "reading": "けんじょうもの",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "gifts given to or received by a shogun or daimyo (Edo period)"
+    ],
+    "g_th": [
+      "ของกำนัลที่โชกุนหรือไดเมียวมอบให้หรือได้รับ (สมัยเอโดะ)"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 850,
+    "entry_key": "献残屋",
+    "seq": 2838640,
+    "term": "献残屋",
+    "reading": "けんざんや",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "person who bought and resold surplus gifts given to daimyo or samurai (Edo period)"
+    ],
+    "g_th": [
+      "ผู้ซื้อของกำนัลส่วนเกินจากไดเมียวหรือซามูไรมาขายต่อ (สมัยเอโดะ)"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 854,
+    "entry_key": "ウインドカーム",
+    "seq": 2838641,
+    "term": "ウインドカーム",
+    "reading": "ウインドカーム",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "wind calm",
+      "absence of wind"
+    ],
+    "g_th": [
+      "ลมสงบ",
+      "สภาวะไร้ลม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 855,
+    "entry_key": "ウィンドカーム",
+    "seq": 2838641,
+    "term": "ウィンドカーム",
+    "reading": "ウィンドカーム",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "wind calm",
+      "absence of wind"
+    ],
+    "g_th": [
+      "ลมสงบ",
+      "สภาวะไร้ลม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 856,
+    "entry_key": "ウインド・カーム",
+    "seq": 2838641,
+    "term": "ウインド・カーム",
+    "reading": "ウインド・カーム",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "wind calm",
+      "absence of wind"
+    ],
+    "g_th": [
+      "ลมสงบ",
+      "สภาวะไร้ลม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 857,
+    "entry_key": "ウィンド・カーム",
+    "seq": 2838641,
+    "term": "ウィンド・カーム",
+    "reading": "ウィンド・カーム",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "wind calm",
+      "absence of wind"
+    ],
+    "g_th": [
+      "ลมสงบ",
+      "สภาวะไร้ลม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 858,
+    "entry_key": "うｐ主",
+    "seq": 2838642,
+    "term": "うｐ主",
+    "reading": "うぷぬし",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "uploader (of a video, image, etc.)"
+    ],
+    "xr": [
+      "upload"
+    ],
+    "g_th": [
+      "ผู้อัปโหลดวิดีโอ ภาพ เป็นต้น"
+    ],
+    "xr_th": [
+      "อัปโหลด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 859,
+    "entry_key": "ｕｐ主",
+    "seq": 2838642,
+    "term": "ｕｐ主",
+    "reading": "うぷぬし",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "uploader (of a video, image, etc.)"
+    ],
+    "xr": [
+      "upload"
+    ],
+    "g_th": [
+      "ผู้อัปโหลดวิดีโอ ภาพ เป็นต้น"
+    ],
+    "xr_th": [
+      "อัปโหลด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 860,
+    "entry_key": "ガッデム",
+    "seq": 2838643,
+    "term": "ガッデム",
+    "reading": "ガッデム",
+    "pos": [
+      "int"
+    ],
+    "g": [
+      "goddamn"
+    ],
+    "g_th": [
+      "ไอ้บ้าเอ๊ย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 862,
+    "entry_key": "催乳薬",
+    "seq": 2838644,
+    "term": "催乳薬",
+    "reading": "さいにゅうやく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "galactogogue",
+      "galactagogue"
+    ],
+    "g_th": [
+      "สารกระตุ้นการสร้างน้ำนม",
+      "สารกระตุ้นการสร้างน้ำนม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 864,
+    "entry_key": "青漢",
+    "seq": 2838645,
+    "term": "青漢",
+    "reading": "せいかん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "wide open sky",
+      "the blue",
+      "heavens",
+      "firmament"
+    ],
+    "xr": [
+      "wide open sky; the blue; heavens; firmament"
+    ],
+    "g_th": [
+      "ท้องฟ้ากว้างเปิดโล่ง",
+      "ท้องฟ้าสีคราม",
+      "นภา",
+      "ท้องฟ้า"
+    ],
+    "xr_th": [
+      "ท้องฟ้ากว้างเปิดโล่ง; ท้องฟ้าสีคราม; นภา; เวิ้งฟ้า"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 868,
+    "entry_key": "山居",
+    "seq": 2838646,
+    "term": "山居",
+    "reading": "やまい",
+    "pos": [
+      "n",
+      "vs"
+    ],
+    "g": [
+      "living in the mountains",
+      "house in the mountains"
+    ],
+    "g_th": [
+      "การอาศัยอยู่บนภูเขา",
+      "บ้านบนภูเขา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 869,
+    "entry_key": "山住み",
+    "seq": 2838647,
+    "term": "山住み",
+    "reading": "やまずみ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "living in the mountains",
+      "person living in the mountains"
+    ],
+    "g_th": [
+      "การอาศัยอยู่บนภูเขา",
+      "คนที่อาศัยอยู่บนภูเขา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 870,
+    "entry_key": "山井",
+    "seq": 2838648,
+    "term": "山井",
+    "reading": "やまい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "mountain well"
+    ],
+    "g_th": [
+      "บ่อน้ำบนภูเขา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 871,
+    "entry_key": "山の井",
+    "seq": 2838649,
+    "term": "山の井",
+    "reading": "やまのい",
+    "pos": [
+      "exp",
+      "n"
+    ],
+    "g": [
+      "mountain well"
+    ],
+    "g_th": [
+      "บ่อน้ำบนภูเขา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 872,
+    "entry_key": "インシュロック",
+    "seq": 2838650,
+    "term": "インシュロック",
+    "reading": "インシュロック",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cable tie"
+    ],
+    "n": [
+      "from the brand name \"Insulok\""
+    ],
+    "xr": [
+      "cable tie; zip tie"
+    ],
+    "g_th": [
+      "สายรัดเคเบิล"
+    ],
+    "n_th": [
+      "มาจากชื่อแบรนด์อินซูล็อก"
+    ],
+    "xr_th": [
+      "เคเบิลไทร์; สายรัดพลาสติก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 873,
+    "entry_key": "勘が鈍る",
+    "seq": 2838651,
+    "term": "勘が鈍る",
+    "reading": "かんがにぶる",
+    "pos": [
+      "exp",
+      "v5r"
+    ],
+    "g": [
+      "to become insensitive",
+      "to become less perceptive",
+      "to lose one's touch",
+      "to get out of practice"
+    ],
+    "g_th": [
+      "สูญเสียความรู้สึกไว",
+      "รับรู้น้อยลง",
+      "สูญเสียความชำนาญ",
+      "ฝีมือตกเพราะไม่ได้ฝึก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 874,
+    "entry_key": "早発性脱毛症",
+    "seq": 2838653,
+    "term": "早発性脱毛症",
+    "reading": "そうはつせいだつもうしょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "premature alopecia"
+    ],
+    "xr": [
+      "premature baldness"
+    ],
+    "g_th": [
+      "ภาวะผมร่วงก่อนวัย"
+    ],
+    "xr_th": [
+      "ภาวะศีรษะล้านก่อนวัย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 878,
+    "entry_key": "引き込み式",
+    "seq": 2838654,
+    "term": "引き込み式",
+    "reading": "ひきこみしき",
+    "pos": [
+      "adj-no",
+      "n"
+    ],
+    "g": [
+      "retractable (e.g. tape measure, landing gear)"
+    ],
+    "g_th": [
+      "หดเก็บได้ (เช่น ตลับเมตร ชุดล้อลงจอด)"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 879,
+    "entry_key": "告解場",
+    "seq": 2838655,
+    "term": "告解場",
+    "reading": "こっかいじょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "confessional"
+    ],
+    "g_th": [
+      "ห้องสารภาพบาป"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 881,
+    "entry_key": "ホスチア",
+    "seq": 2838656,
+    "term": "ホスチア",
+    "reading": "ホスチア",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "host",
+      "holy wafer"
+    ],
+    "ig": [
+      "consecrated bread in communion services"
+    ],
+    "g_th": [
+      "แผ่นศีล",
+      "แผ่นขนมปังศักดิ์สิทธิ์"
+    ],
+    "ig_th": [
+      "ขนมปังที่ผ่านพิธีเสกในพิธีศีลมหาสนิท"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 882,
+    "entry_key": "ホスティア",
+    "seq": 2838656,
+    "term": "ホスティア",
+    "reading": "ホスティア",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "host",
+      "holy wafer"
+    ],
+    "ig": [
+      "consecrated bread in communion services"
+    ],
+    "g_th": [
+      "แผ่นศีล",
+      "แผ่นขนมปังศักดิ์สิทธิ์"
+    ],
+    "ig_th": [
+      "ขนมปังที่ผ่านพิธีเสกในพิธีศีลมหาสนิท"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 883,
+    "entry_key": "オスチヤ",
+    "seq": 2838656,
+    "term": "オスチヤ",
+    "reading": "オスチヤ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "host",
+      "holy wafer"
+    ],
+    "ig": [
+      "consecrated bread in communion services"
+    ],
+    "g_th": [
+      "แผ่นศีล",
+      "แผ่นขนมปังศักดิ์สิทธิ์"
+    ],
+    "ig_th": [
+      "ขนมปังที่ผ่านพิธีเสกในพิธีศีลมหาสนิท"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 884,
+    "entry_key": "チャズブル",
+    "seq": 2838657,
+    "term": "チャズブル",
+    "reading": "チャズブル",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "chasuble (liturgical vestment)"
+    ],
+    "xr": [
+      "chasuble; phelonion"
+    ],
+    "g_th": [
+      "เสื้อคลุมพิธีกรรมของบาทหลวง"
+    ],
+    "xr_th": [
+      "เสื้อคลุมพิธีกรรมของบาทหลวง; เฟโลเนียน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 885,
+    "entry_key": "缶石",
+    "seq": 2838659,
+    "term": "缶石",
+    "reading": "かんせき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "scale on the inside of a boiler"
+    ],
+    "g_th": [
+      "ตะกรันด้านในหม้อไอน้ำ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 887,
+    "entry_key": "鳶の者",
+    "seq": 2838660,
+    "term": "鳶の者",
+    "reading": "とびのもの",
+    "pos": [
+      "exp",
+      "n"
+    ],
+    "g": [
+      "firefighter (Edo period)",
+      "construction worker",
+      "scaffolding builder"
+    ],
+    "g_th": [
+      "นักดับเพลิงสมัยเอโดะ",
+      "คนงานก่อสร้าง",
+      "ช่างติดตั้งนั่งร้าน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 889,
+    "entry_key": "最終責任",
+    "seq": 2838661,
+    "term": "最終責任",
+    "reading": "さいしゅうせきにん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "final responsibility",
+      "ultimate responsibility"
+    ],
+    "g_th": [
+      "ความรับผิดชอบขั้นสุดท้าย",
+      "ความรับผิดชอบสูงสุด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 890,
+    "entry_key": "世界旅行",
+    "seq": 2838662,
+    "term": "世界旅行",
+    "reading": "せかいりょこう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "globe-trotting",
+      "traveling (around) the world"
+    ],
+    "g_th": [
+      "การเดินทางรอบโลก",
+      "การเดินทางรอบโลก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 892,
+    "entry_key": "カズラ",
+    "seq": 2838663,
+    "term": "カズラ",
+    "reading": "カズラ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "chasuble"
+    ],
+    "xr": [
+      "chasuble (liturgical vestment)"
+    ],
+    "g_th": [
+      "เสื้อคลุมพิธีกรรมของบาทหลวง"
+    ],
+    "xr_th": [
+      "เสื้อคลุมพิธีกรรมของบาทหลวง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 893,
+    "entry_key": "上祭服",
+    "seq": 2838664,
+    "term": "上祭服",
+    "reading": "じょうさいふく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "chasuble",
+      "phelonion"
+    ],
+    "g_th": [
+      "เสื้อคลุมพิธีกรรมของบาทหลวง",
+      "เฟโลเนียน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 894,
+    "entry_key": "聖人",
+    "seq": 2838665,
+    "term": "聖人",
+    "reading": "しょうにん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "person on the path to enlightenment",
+      "Buddha",
+      "bodhisattva",
+      "high priest"
+    ],
+    "xr": [
+      "① high priest; highly ranked priest"
+    ],
+    "g_th": [
+      "ผู้มุ่งสู่การตรัสรู้",
+      "พระพุทธเจ้า",
+      "พระโพธิสัตว์",
+      "พระชั้นผู้ใหญ่"
+    ],
+    "xr_th": [
+      "① พระชั้นผู้ใหญ่; พระที่มีตำแหน่งสูง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 895,
+    "entry_key": "波羅提木叉",
+    "seq": 2838666,
+    "term": "波羅提木叉",
+    "reading": "はらだいもくしゃ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "pratimokṣa",
+      "pratimoksha"
+    ],
+    "ig": [
+      "rules governing the behaviour of Buddhist monks and nuns"
+    ],
+    "g_th": [
+      "ปาติโมกข์",
+      "ปาติโมกข์"
+    ],
+    "ig_th": [
+      "ข้อกำหนดควบคุมความประพฤติของพระภิกษุและภิกษุณี"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 896,
+    "entry_key": "高踏主義",
+    "seq": 2838667,
+    "term": "高踏主義",
+    "reading": "こうとうしゅぎ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "transcendentalism (literary style)",
+      "Parnassianism"
+    ],
+    "g_th": [
+      "ลัทธิเหนือธรรมชาติ (รูปแบบวรรณกรรม)",
+      "ลัทธิปาร์นาสเซียน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 897,
+    "entry_key": "新古典主義",
+    "seq": 2838668,
+    "term": "新古典主義",
+    "reading": "しんこてんしゅぎ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "neoclassicism"
+    ],
+    "g_th": [
+      "ลัทธินีโอคลาสสิก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 898,
+    "entry_key": "半角スペース",
+    "seq": 2838669,
+    "term": "半角スペース",
+    "reading": "はんかくスペース",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "half-width space",
+      "en space"
+    ],
+    "g_th": [
+      "ช่องว่างครึ่งความกว้าง",
+      "ช่องว่างกว้างหนึ่งเอ็น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 899,
+    "entry_key": "全角スペース",
+    "seq": 2838670,
+    "term": "全角スペース",
+    "reading": "ぜんかくスペース",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "full-width space",
+      "em space"
+    ],
+    "g_th": [
+      "ช่องว่างเต็มความกว้าง",
+      "ช่องว่างกว้างหนึ่งเอ็ม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 900,
+    "entry_key": "反響を呼ぶ",
+    "seq": 2838671,
+    "term": "反響を呼ぶ",
+    "reading": "はんきょうをよぶ",
+    "pos": [
+      "exp",
+      "v5b"
+    ],
+    "g": [
+      "to make a splash",
+      "to evoke a response",
+      "to meet with a reaction"
+    ],
+    "xr": [
+      "② response; reaction; repercussions; sensation; influence"
+    ],
+    "g_th": [
+      "สร้างกระแส",
+      "กระตุ้นให้เกิดการตอบสนอง",
+      "ได้รับการตอบรับ"
+    ],
+    "xr_th": [
+      "② การตอบรับ; ปฏิกิริยา; ผลสะเทือน; ความฮือฮา; อิทธิพล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 902,
+    "entry_key": "大反響",
+    "seq": 2838672,
+    "term": "大反響",
+    "reading": "だいはんきょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "massive response",
+      "huge reaction",
+      "big stir",
+      "sensation",
+      "major repercussions"
+    ],
+    "g_th": [
+      "กระแสตอบรับอย่างล้นหลาม",
+      "กระแสตอบรับอย่างล้นหลาม",
+      "ความฮือฮาครั้งใหญ่",
+      "กระแสฮือฮา",
+      "ผลสะเทือนครั้งใหญ่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 904,
+    "entry_key": "トイレ掃除",
+    "seq": 2838673,
+    "term": "トイレ掃除",
+    "reading": "トイレそうじ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "toilet cleaning"
+    ],
+    "g_th": [
+      "การทำความสะอาดห้องน้ำ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 905,
+    "entry_key": "バスステーション",
+    "seq": 2838674,
+    "term": "バスステーション",
+    "reading": "バスステーション",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "bus station"
+    ],
+    "g_th": [
+      "สถานีรถโดยสาร"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 906,
+    "entry_key": "バス・ステーション",
+    "seq": 2838674,
+    "term": "バス・ステーション",
+    "reading": "バス・ステーション",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "bus station"
+    ],
+    "g_th": [
+      "สถานีรถโดยสาร"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 907,
+    "entry_key": "バス乗り場",
+    "seq": 2838675,
+    "term": "バス乗り場",
+    "reading": "バスのりば",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "bus terminal",
+      "bus station"
+    ],
+    "g_th": [
+      "สถานีขนส่ง",
+      "สถานีรถโดยสาร"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 909,
+    "entry_key": "アポ電",
+    "seq": 2838676,
+    "term": "アポ電",
+    "reading": "アポでん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "making appointment plans over the phone"
+    ],
+    "ig": [
+      "telephone fraud where the caller pretends to be a relative of the victim"
+    ],
+    "xr": [
+      "telephone fraud where the caller pretends to be a relative of the victim"
+    ],
+    "g_th": [
+      "การนัดหมายทางโทรศัพท์"
+    ],
+    "ig_th": [
+      "การหลอกลวงทางโทรศัพท์โดยแอบอ้างเป็นญาติของเหยื่อ"
+    ],
+    "xr_th": [
+      "การหลอกลวงทางโทรศัพท์โดยแอบอ้างเป็นญาติของเหยื่อ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 910,
+    "entry_key": "淮南子",
+    "seq": 2838677,
+    "term": "淮南子",
+    "reading": "えなんじ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Huainanzi (ancient Chinese collection of essays)"
+    ],
+    "g_th": [
+      "หวยหนานจื่อ (รวมบทความจีนโบราณ)"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 911,
+    "entry_key": "泣いて馬謖を斬る",
+    "seq": 2838678,
+    "term": "泣いて馬謖を斬る",
+    "reading": "ないてばしょくをきる",
+    "pos": [
+      "exp"
+    ],
+    "g": [
+      "being just before one is generous",
+      "punishing someone you love or value to uphold the rules"
+    ],
+    "ig": [
+      "shedding tears while beheading Ma Su"
+    ],
+    "g_th": [
+      "การลงโทษคนใกล้ชิดอย่างเด็ดขาดทั้งที่รู้สึกสงสาร",
+      "การลงโทษคนที่รักหรือเห็นคุณค่าเพื่อรักษากฎ"
+    ],
+    "ig_th": [
+      "การร่ำไห้ขณะประหารม้าซู่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 912,
+    "entry_key": "モールドカップブラ",
+    "seq": 2838679,
+    "term": "モールドカップブラ",
+    "reading": "モールドカップブラ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "molded cup bra"
+    ],
+    "g_th": [
+      "เสื้อชั้นในคัพขึ้นรูป"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 913,
+    "entry_key": "モールド・カップ・ブラ",
+    "seq": 2838679,
+    "term": "モールド・カップ・ブラ",
+    "reading": "モールド・カップ・ブラ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "molded cup bra"
+    ],
+    "g_th": [
+      "เสื้อชั้นในคัพขึ้นรูป"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 914,
+    "entry_key": "スポーツブラ",
+    "seq": 2838680,
+    "term": "スポーツブラ",
+    "reading": "スポーツブラ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "sports bra"
+    ],
+    "g_th": [
+      "สปอร์ตบรา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 915,
+    "entry_key": "スポーツ・ブラ",
+    "seq": 2838680,
+    "term": "スポーツ・ブラ",
+    "reading": "スポーツ・ブラ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "sports bra"
+    ],
+    "g_th": [
+      "สปอร์ตบรา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 916,
+    "entry_key": "スポブラ",
+    "seq": 2838681,
+    "term": "スポブラ",
+    "reading": "スポブラ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "sports bra"
+    ],
+    "xr": [
+      "sports bra"
+    ],
+    "g_th": [
+      "สปอร์ตบรา"
+    ],
+    "xr_th": [
+      "สปอร์ตบรา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 917,
+    "entry_key": "メンズブラ",
+    "seq": 2838682,
+    "term": "メンズブラ",
+    "reading": "メンズブラ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "male bra",
+      "bra for men"
+    ],
+    "g_th": [
+      "เสื้อชั้นในผู้ชาย",
+      "เสื้อชั้นในสำหรับผู้ชาย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 918,
+    "entry_key": "メンズ・ブラ",
+    "seq": 2838682,
+    "term": "メンズ・ブラ",
+    "reading": "メンズ・ブラ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "male bra",
+      "bra for men"
+    ],
+    "g_th": [
+      "เสื้อชั้นในผู้ชาย",
+      "เสื้อชั้นในสำหรับผู้ชาย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 919,
+    "entry_key": "ナイトブラ",
+    "seq": 2838683,
+    "term": "ナイトブラ",
+    "reading": "ナイトブラ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "night bra",
+      "sleep bra"
+    ],
+    "g_th": [
+      "เสื้อชั้นในสำหรับใส่นอน",
+      "เสื้อชั้นในสำหรับใส่นอน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 920,
+    "entry_key": "ナイト・ブラ",
+    "seq": 2838683,
+    "term": "ナイト・ブラ",
+    "reading": "ナイト・ブラ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "night bra",
+      "sleep bra"
+    ],
+    "g_th": [
+      "เสื้อชั้นในสำหรับใส่นอน",
+      "เสื้อชั้นในสำหรับใส่นอน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 921,
+    "entry_key": "レディースインナー",
+    "seq": 2838684,
+    "term": "レディースインナー",
+    "reading": "レディースインナー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "women's undergarments"
+    ],
+    "g_th": [
+      "ชุดชั้นในสตรี"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 922,
+    "entry_key": "レディスインナー",
+    "seq": 2838684,
+    "term": "レディスインナー",
+    "reading": "レディスインナー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "women's undergarments"
+    ],
+    "g_th": [
+      "ชุดชั้นในสตรี"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 923,
+    "entry_key": "レディース・インナー",
+    "seq": 2838684,
+    "term": "レディース・インナー",
+    "reading": "レディース・インナー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "women's undergarments"
+    ],
+    "g_th": [
+      "ชุดชั้นในสตรี"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 924,
+    "entry_key": "レディス・インナー",
+    "seq": 2838684,
+    "term": "レディス・インナー",
+    "reading": "レディス・インナー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "women's undergarments"
+    ],
+    "g_th": [
+      "ชุดชั้นในสตรี"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 925,
+    "entry_key": "ブラスト",
+    "seq": 2838685,
+    "term": "ブラスト",
+    "reading": "ブラスト",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "blast (wind)",
+      "blast (explosion)"
+    ],
+    "g_th": [
+      "ลมกระโชกแรง",
+      "แรงระเบิด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 926,
+    "entry_key": "ブラストラップ",
+    "seq": 2838686,
+    "term": "ブラストラップ",
+    "reading": "ブラストラップ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "bra strap"
+    ],
+    "g_th": [
+      "สายเสื้อชั้นใน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 927,
+    "entry_key": "ブラ・ストラップ",
+    "seq": 2838686,
+    "term": "ブラ・ストラップ",
+    "reading": "ブラ・ストラップ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "bra strap"
+    ],
+    "g_th": [
+      "สายเสื้อชั้นใน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 928,
+    "entry_key": "ブラキャミ",
+    "seq": 2838687,
+    "term": "ブラキャミ",
+    "reading": "ブラキャミ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "bra cami",
+      "bra camisole",
+      "camisole with built-in bra"
+    ],
+    "xr": [
+      "bra camisole; bra cami; camisole with built-in bra"
+    ],
+    "g_th": [
+      "เสื้อชั้นในแบบคามิ",
+      "เสื้อชั้นในแบบคามิโซล",
+      "เสื้อสายเดี่ยวที่มีบราในตัว"
+    ],
+    "xr_th": [
+      "เสื้อชั้นในแบบคามิโซล; เสื้อชั้นในแบบคามิ; เสื้อสายเดี่ยวที่มีบราในตัว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 929,
+    "entry_key": "ブラキャミソール",
+    "seq": 2838688,
+    "term": "ブラキャミソール",
+    "reading": "ブラキャミソール",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "bra camisole",
+      "bra cami",
+      "camisole with built-in bra"
+    ],
+    "g_th": [
+      "เสื้อชั้นในแบบคามิโซล",
+      "เสื้อชั้นในแบบคามิ",
+      "เสื้อสายเดี่ยวที่มีบราในตัว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 930,
+    "entry_key": "ブラ・キャミソール",
+    "seq": 2838688,
+    "term": "ブラ・キャミソール",
+    "reading": "ブラ・キャミソール",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "bra camisole",
+      "bra cami",
+      "camisole with built-in bra"
+    ],
+    "g_th": [
+      "เสื้อชั้นในแบบคามิโซล",
+      "เสื้อชั้นในแบบคามิ",
+      "เสื้อสายเดี่ยวที่มีบราในตัว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 931,
+    "entry_key": "モールドカップ",
+    "seq": 2838689,
+    "term": "モールドカップ",
+    "reading": "モールドカップ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "molded cup (e.g. bra)"
+    ],
+    "g_th": [
+      "คัพขึ้นรูป (เช่น คัพเสื้อชั้นใน)"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 932,
+    "entry_key": "モールド・カップ",
+    "seq": 2838689,
+    "term": "モールド・カップ",
+    "reading": "モールド・カップ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "molded cup (e.g. bra)"
+    ],
+    "g_th": [
+      "คัพขึ้นรูป (เช่น คัพเสื้อชั้นใน)"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 933,
+    "entry_key": "プチバスト",
+    "seq": 2838690,
+    "term": "プチバスト",
+    "reading": "プチバスト",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "small bust",
+      "small breasts"
+    ],
+    "g_th": [
+      "หน้าอกขนาดเล็ก",
+      "หน้าอกเล็ก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 934,
+    "entry_key": "プチ・バスト",
+    "seq": 2838690,
+    "term": "プチ・バスト",
+    "reading": "プチ・バスト",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "small bust",
+      "small breasts"
+    ],
+    "g_th": [
+      "หน้าอกขนาดเล็ก",
+      "หน้าอกเล็ก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 935,
+    "entry_key": "ノンワイヤー",
+    "seq": 2838691,
+    "term": "ノンワイヤー",
+    "reading": "ノンワイヤー",
+    "pos": [
+      "adj-no",
+      "n"
+    ],
+    "g": [
+      "non-wired (of a bra)",
+      "no-wire",
+      "wireless"
+    ],
+    "g_th": [
+      "ไร้โครงลวด (เสื้อชั้นใน)",
+      "ไม่มีโครงลวด",
+      "ไร้สาย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 936,
+    "entry_key": "ノンワイヤ",
+    "seq": 2838691,
+    "term": "ノンワイヤ",
+    "reading": "ノンワイヤ",
+    "pos": [
+      "adj-no",
+      "n"
+    ],
+    "g": [
+      "non-wired (of a bra)",
+      "no-wire",
+      "wireless"
+    ],
+    "g_th": [
+      "ไร้โครงลวด (เสื้อชั้นใน)",
+      "ไม่มีโครงลวด",
+      "ไร้สาย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 937,
+    "entry_key": "ノンワイヤーブラ",
+    "seq": 2838692,
+    "term": "ノンワイヤーブラ",
+    "reading": "ノンワイヤーブラ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "non-wired bra",
+      "no-wire bra",
+      "wireless bra"
+    ],
+    "g_th": [
+      "เสื้อชั้นในไร้โครง",
+      "เสื้อชั้นในไร้โครง",
+      "เสื้อชั้นในไร้โครง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 938,
+    "entry_key": "ノンワイヤブラ",
+    "seq": 2838692,
+    "term": "ノンワイヤブラ",
+    "reading": "ノンワイヤブラ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "non-wired bra",
+      "no-wire bra",
+      "wireless bra"
+    ],
+    "g_th": [
+      "เสื้อชั้นในไร้โครง",
+      "เสื้อชั้นในไร้โครง",
+      "เสื้อชั้นในไร้โครง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 939,
+    "entry_key": "ノンワイヤー・ブラ",
+    "seq": 2838692,
+    "term": "ノンワイヤー・ブラ",
+    "reading": "ノンワイヤー・ブラ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "non-wired bra",
+      "no-wire bra",
+      "wireless bra"
+    ],
+    "g_th": [
+      "เสื้อชั้นในไร้โครง",
+      "เสื้อชั้นในไร้โครง",
+      "เสื้อชั้นในไร้โครง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 940,
+    "entry_key": "ノンワイヤ・ブラ",
+    "seq": 2838692,
+    "term": "ノンワイヤ・ブラ",
+    "reading": "ノンワイヤ・ブラ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "non-wired bra",
+      "no-wire bra",
+      "wireless bra"
+    ],
+    "g_th": [
+      "เสื้อชั้นในไร้โครง",
+      "เสื้อชั้นในไร้โครง",
+      "เสื้อชั้นในไร้โครง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 941,
+    "entry_key": "再挑戦",
+    "seq": 2838693,
+    "term": "再挑戦",
+    "reading": "さいちょうせん",
+    "pos": [
+      "n",
+      "vs"
+    ],
+    "g": [
+      "retry",
+      "another try",
+      "another go"
+    ],
+    "g_th": [
+      "ลองใหม่",
+      "ลองอีกครั้ง",
+      "ลองอีกครั้ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 943,
+    "entry_key": "バストボリューム",
+    "seq": 2838694,
+    "term": "バストボリューム",
+    "reading": "バストボリューム",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "bust size",
+      "breast size"
+    ],
+    "g_th": [
+      "ขนาดหน้าอก",
+      "ขนาดหน้าอก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 944,
+    "entry_key": "バスト・ボリューム",
+    "seq": 2838694,
+    "term": "バスト・ボリューム",
+    "reading": "バスト・ボリューム",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "bust size",
+      "breast size"
+    ],
+    "g_th": [
+      "ขนาดหน้าอก",
+      "ขนาดหน้าอก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 945,
+    "entry_key": "３／４カップ",
+    "seq": 2838695,
+    "term": "３／４カップ",
+    "reading": "よんぶんのさんカップ",
+    "pos": [
+      "adj-no",
+      "n"
+    ],
+    "g": [
+      "3/4 cup (bra)"
+    ],
+    "g_th": [
+      "คัพบราไซซ์สามส่วนสี่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 946,
+    "entry_key": "４分の３カップ",
+    "seq": 2838695,
+    "term": "４分の３カップ",
+    "reading": "よんぶんのさんカップ",
+    "pos": [
+      "adj-no",
+      "n"
+    ],
+    "g": [
+      "3/4 cup (bra)"
+    ],
+    "g_th": [
+      "คัพบราไซซ์สามส่วนสี่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 947,
+    "entry_key": "３／４カップブラ",
+    "seq": 2838696,
+    "term": "３／４カップブラ",
+    "reading": "よんぶんのさんカップブラ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "3/4 cup bra"
+    ],
+    "g_th": [
+      "ยกทรงคัพสามส่วนสี่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 948,
+    "entry_key": "４分の３カップブラ",
+    "seq": 2838696,
+    "term": "４分の３カップブラ",
+    "reading": "よんぶんのさんカップブラ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "3/4 cup bra"
+    ],
+    "g_th": [
+      "ยกทรงคัพสามส่วนสี่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 949,
+    "entry_key": "３／４カップ・ブラ",
+    "seq": 2838696,
+    "term": "３／４カップ・ブラ",
+    "reading": "よんぶんのさんカップ・ブラ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "3/4 cup bra"
+    ],
+    "g_th": [
+      "ยกทรงคัพสามส่วนสี่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 950,
+    "entry_key": "４分の３カップ・ブラ",
+    "seq": 2838696,
+    "term": "４分の３カップ・ブラ",
+    "reading": "よんぶんのさんカップ・ブラ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "3/4 cup bra"
+    ],
+    "g_th": [
+      "ยกทรงคัพสามส่วนสี่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 951,
+    "entry_key": "ソフトブラ",
+    "seq": 2838697,
+    "term": "ソフトブラ",
+    "reading": "ソフトブラ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "soft bra",
+      "bra without pads, wires or hooks"
+    ],
+    "g_th": [
+      "เสื้อชั้นในเนื้อนุ่ม",
+      "เสื้อชั้นในที่ไม่มีฟองน้ำ โครงลวด หรือตะขอ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 952,
+    "entry_key": "ソフト・ブラ",
+    "seq": 2838697,
+    "term": "ソフト・ブラ",
+    "reading": "ソフト・ブラ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "soft bra",
+      "bra without pads, wires or hooks"
+    ],
+    "g_th": [
+      "เสื้อชั้นในเนื้อนุ่ม",
+      "เสื้อชั้นในที่ไม่มีฟองน้ำ โครงลวด หรือตะขอ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 953,
+    "entry_key": "ジュニアブラ",
+    "seq": 2838698,
+    "term": "ジュニアブラ",
+    "reading": "ジュニアブラ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "junior bra",
+      "junior's bra"
+    ],
+    "g_th": [
+      "เสื้อชั้นในสำหรับวัยรุ่น",
+      "เสื้อชั้นในสำหรับวัยรุ่น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 954,
+    "entry_key": "ジュニア・ブラ",
+    "seq": 2838698,
+    "term": "ジュニア・ブラ",
+    "reading": "ジュニア・ブラ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "junior bra",
+      "junior's bra"
+    ],
+    "g_th": [
+      "เสื้อชั้นในสำหรับวัยรุ่น",
+      "เสื้อชั้นในสำหรับวัยรุ่น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 955,
+    "entry_key": "マタニティブラ",
+    "seq": 2838699,
+    "term": "マタニティブラ",
+    "reading": "マタニティブラ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "maternity bra",
+      "nursing bra"
+    ],
+    "g_th": [
+      "เสื้อชั้นในสำหรับคนท้อง",
+      "เสื้อชั้นในให้นมบุตร"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 956,
+    "entry_key": "マタニティーブラ",
+    "seq": 2838699,
+    "term": "マタニティーブラ",
+    "reading": "マタニティーブラ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "maternity bra",
+      "nursing bra"
+    ],
+    "g_th": [
+      "เสื้อชั้นในสำหรับคนท้อง",
+      "เสื้อชั้นในให้นมบุตร"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 957,
+    "entry_key": "マタニティ・ブラ",
+    "seq": 2838699,
+    "term": "マタニティ・ブラ",
+    "reading": "マタニティ・ブラ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "maternity bra",
+      "nursing bra"
+    ],
+    "g_th": [
+      "เสื้อชั้นในสำหรับคนท้อง",
+      "เสื้อชั้นในให้นมบุตร"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 958,
+    "entry_key": "マタニティー・ブラ",
+    "seq": 2838699,
+    "term": "マタニティー・ブラ",
+    "reading": "マタニティー・ブラ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "maternity bra",
+      "nursing bra"
+    ],
+    "g_th": [
+      "เสื้อชั้นในสำหรับคนท้อง",
+      "เสื้อชั้นในให้นมบุตร"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 959,
+    "entry_key": "シームレスブラジャー",
+    "seq": 2838700,
+    "term": "シームレスブラジャー",
+    "reading": "シームレスブラジャー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "seamless bra"
+    ],
+    "g_th": [
+      "เสื้อชั้นในไร้ตะเข็บ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 960,
+    "entry_key": "シームレス・ブラジャー",
+    "seq": 2838700,
+    "term": "シームレス・ブラジャー",
+    "reading": "シームレス・ブラジャー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "seamless bra"
+    ],
+    "g_th": [
+      "เสื้อชั้นในไร้ตะเข็บ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 961,
+    "entry_key": "シームレスブラ",
+    "seq": 2838701,
+    "term": "シームレスブラ",
+    "reading": "シームレスブラ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "seamless bra"
+    ],
+    "g_th": [
+      "เสื้อชั้นในไร้ตะเข็บ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 962,
+    "entry_key": "シームレス・ブラ",
+    "seq": 2838701,
+    "term": "シームレス・ブラ",
+    "reading": "シームレス・ブラ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "seamless bra"
+    ],
+    "g_th": [
+      "เสื้อชั้นในไร้ตะเข็บ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 963,
+    "entry_key": "ショットブラスト",
+    "seq": 2838702,
+    "term": "ショットブラスト",
+    "reading": "ショットブラスト",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "shotblasting",
+      "sandblasting",
+      "abrasive blasting"
+    ],
+    "g_th": [
+      "การพ่นเม็ดโลหะขัดผิว",
+      "การพ่นทราย",
+      "การพ่นวัสดุขัดผิว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 964,
+    "entry_key": "トビリシ",
+    "seq": 2838703,
+    "term": "トビリシ",
+    "reading": "トビリシ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Tbilisi (Georgia)"
+    ],
+    "g_th": [
+      "ทบิลิซี (จอร์เจีย)"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 965,
+    "entry_key": "奇獣",
+    "seq": 2838704,
+    "term": "奇獣",
+    "reading": "きじゅう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "unusual beast",
+      "strange beast"
+    ],
+    "g_th": [
+      "สัตว์ประหลาด",
+      "สัตว์ประหลาด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 967,
+    "entry_key": "ちょい悪",
+    "seq": 2838705,
+    "term": "ちょい悪",
+    "reading": "ちょいわる",
+    "pos": [
+      "adj-na"
+    ],
+    "g": [
+      "slightly wild-looking (fashion; esp. of a middle-aged man)"
+    ],
+    "g_th": [
+      "ดูดิบเถื่อนเล็กน้อย (แฟชั่น โดยเฉพาะผู้ชายวัยกลางคน)"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 968,
+    "entry_key": "ちょい不良",
+    "seq": 2838705,
+    "term": "ちょい不良",
+    "reading": "ちょいわる",
+    "pos": [
+      "adj-na"
+    ],
+    "g": [
+      "slightly wild-looking (fashion; esp. of a middle-aged man)"
+    ],
+    "g_th": [
+      "ดูดิบเถื่อนเล็กน้อย (แฟชั่น โดยเฉพาะผู้ชายวัยกลางคน)"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 969,
+    "entry_key": "ちょいワル",
+    "seq": 2838705,
+    "term": "ちょいワル",
+    "reading": "ちょいワル",
+    "pos": [
+      "adj-na"
+    ],
+    "g": [
+      "slightly wild-looking (fashion; esp. of a middle-aged man)"
+    ],
+    "g_th": [
+      "ดูดิบเถื่อนเล็กน้อย (แฟชั่น โดยเฉพาะผู้ชายวัยกลางคน)"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 971,
+    "entry_key": "休眠打破",
+    "seq": 2838706,
+    "term": "休眠打破",
+    "reading": "きゅうみんだは",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "dormancy breaking"
+    ],
+    "g_th": [
+      "การทำลายภาวะพักตัว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 972,
+    "entry_key": "属人化",
+    "seq": 2838707,
+    "term": "属人化",
+    "reading": "ぞくじんか",
+    "pos": [
+      "n",
+      "vs"
+    ],
+    "g": [
+      "individualization (of a task or job; as opposed to standardization)",
+      "personalization"
+    ],
+    "xr": [
+      "standardization; manualization; compiling into a manual; formalization"
+    ],
+    "g_th": [
+      "การผูกงานไว้กับบุคคล (ตรงข้ามกับการทำให้เป็นมาตรฐาน)",
+      "การปรับให้เหมาะกับแต่ละบุคคล"
+    ],
+    "xr_th": [
+      "การทำให้เป็นมาตรฐาน; การจัดทำคู่มือ; การรวบรวมเป็นคู่มือ; การทำให้เป็นทางการ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 974,
+    "entry_key": "スティレット",
+    "seq": 2838710,
+    "term": "スティレット",
+    "reading": "スティレット",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "stiletto (dagger)",
+      "stiletto heel"
+    ],
+    "g_th": [
+      "มีดสั้นปลายแหลม",
+      "รองเท้าส้นเข็ม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 975,
+    "entry_key": "シームレスストッキング",
+    "seq": 2838711,
+    "term": "シームレスストッキング",
+    "reading": "シームレスストッキング",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "seamless stockings"
+    ],
+    "g_th": [
+      "ถุงน่องไร้ตะเข็บ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 976,
+    "entry_key": "シームレス・ストッキング",
+    "seq": 2838711,
+    "term": "シームレス・ストッキング",
+    "reading": "シームレス・ストッキング",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "seamless stockings"
+    ],
+    "g_th": [
+      "ถุงน่องไร้ตะเข็บ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 977,
+    "entry_key": "シーム",
+    "seq": 2838712,
+    "term": "シーム",
+    "reading": "シーム",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "seam"
+    ],
+    "g_th": [
+      "ตะเข็บ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 978,
+    "entry_key": "バシュー",
+    "seq": 2838714,
+    "term": "バシュー",
+    "reading": "バシュー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "basketball shoes"
+    ],
+    "xr": [
+      "basketball shoes"
+    ],
+    "g_th": [
+      "รองเท้าบาสเกตบอล"
+    ],
+    "xr_th": [
+      "รองเท้าบาสเกตบอล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 979,
+    "entry_key": "途切れがち",
+    "seq": 2838716,
+    "term": "途切れがち",
+    "reading": "とぎれがち",
+    "pos": [
+      "adj-na"
+    ],
+    "g": [
+      "disjointed",
+      "frequently interrupted",
+      "in fits and starts"
+    ],
+    "g_th": [
+      "ไม่ต่อเนื่องกัน",
+      "ถูกขัดจังหวะบ่อยครั้ง",
+      "อย่างติด ๆ ขัด ๆ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 980,
+    "entry_key": "途切れ勝ち",
+    "seq": 2838716,
+    "term": "途切れ勝ち",
+    "reading": "とぎれがち",
+    "pos": [
+      "adj-na"
+    ],
+    "g": [
+      "disjointed",
+      "frequently interrupted",
+      "in fits and starts"
+    ],
+    "g_th": [
+      "ไม่ต่อเนื่องกัน",
+      "ถูกขัดจังหวะบ่อยครั้ง",
+      "อย่างติด ๆ ขัด ๆ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 981,
+    "entry_key": "インクボトル",
+    "seq": 2838717,
+    "term": "インクボトル",
+    "reading": "インクボトル",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "ink bottle"
+    ],
+    "g_th": [
+      "ขวดหมึก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 982,
+    "entry_key": "インク・ボトル",
+    "seq": 2838717,
+    "term": "インク・ボトル",
+    "reading": "インク・ボトル",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "ink bottle"
+    ],
+    "g_th": [
+      "ขวดหมึก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 983,
+    "entry_key": "社会的少数者",
+    "seq": 2838718,
+    "term": "社会的少数者",
+    "reading": "しゃかいてきしょうすうしゃ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "minority group"
+    ],
+    "g_th": [
+      "กลุ่มชนส่วนน้อย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 999,
+    "entry_key": "排外主義",
+    "seq": 2838719,
+    "term": "排外主義",
+    "reading": "はいがいしゅぎ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "antiforeignism",
+      "exclusionism",
+      "exclusivism",
+      "chauvinism"
+    ],
+    "g_th": [
+      "แนวคิดต่อต้านชาวต่างชาติ",
+      "ลัทธิกีดกัน",
+      "ลัทธิแบ่งแยกกีดกัน",
+      "ลัทธิชาตินิยมคลั่งชาติ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 1000,
+    "entry_key": "反露",
+    "seq": 2838721,
+    "term": "反露",
+    "reading": "はんろ",
+    "pos": [
+      "adj-no",
+      "n"
+    ],
+    "g": [
+      "anti-Russian"
+    ],
+    "g_th": [
+      "ต่อต้านรัสเซีย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 1001,
+    "entry_key": "反韓",
+    "seq": 2838722,
+    "term": "反韓",
+    "reading": "はんかん",
+    "pos": [
+      "adj-no",
+      "n"
+    ],
+    "g": [
+      "anti-South Korean"
+    ],
+    "xr": [
+      "pro-South Korean"
+    ],
+    "g_th": [
+      "ต่อต้านเกาหลีใต้"
+    ],
+    "xr_th": [
+      "สนับสนุนเกาหลีใต้"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 1002,
+    "entry_key": "伯国",
+    "seq": 2838723,
+    "term": "伯国",
+    "reading": "はっこく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Brazil",
+      "county"
+    ],
+    "xr": [
+      "Brazil"
+    ],
+    "g_th": [
+      "บราซิล",
+      "มณฑล"
+    ],
+    "xr_th": [
+      "บราซิล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 1003,
+    "entry_key": "伯国",
+    "seq": 2838723,
+    "term": "伯国",
+    "reading": "はくこく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Brazil",
+      "county"
+    ],
+    "xr": [
+      "Brazil"
+    ],
+    "g_th": [
+      "บราซิล",
+      "มณฑล"
+    ],
+    "xr_th": [
+      "บราซิล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 1005,
+    "entry_key": "たびレジ",
+    "seq": 2838724,
+    "term": "たびレジ",
+    "reading": "たびレジ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "registration system for Japanese citizens travelling abroad (used to send safety information and alerts)"
+    ],
+    "g_th": [
+      "ระบบลงทะเบียนสำหรับชาวญี่ปุ่นที่เดินทางไปต่างประเทศ เพื่อรับข้อมูลและประกาศด้านความปลอดภัย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 1006,
+    "entry_key": "押し包む",
+    "seq": 2838725,
+    "term": "押し包む",
+    "reading": "おしつつむ",
+    "pos": [
+      "v5m",
+      "vt"
+    ],
+    "g": [
+      "to envelop",
+      "to blanket",
+      "to cloak"
+    ],
+    "g_th": [
+      "โอบล้อม",
+      "ปกคลุม",
+      "ปกปิด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 1007,
+    "entry_key": "押しつつむ",
+    "seq": 2838725,
+    "term": "押しつつむ",
+    "reading": "おしつつむ",
+    "pos": [
+      "v5m",
+      "vt"
+    ],
+    "g": [
+      "to envelop",
+      "to blanket",
+      "to cloak"
+    ],
+    "g_th": [
+      "โอบล้อม",
+      "ปกคลุม",
+      "ปกปิด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 1008,
+    "entry_key": "押包む",
+    "seq": 2838725,
+    "term": "押包む",
+    "reading": "おしつつむ",
+    "pos": [
+      "v5m",
+      "vt"
+    ],
+    "g": [
+      "to envelop",
+      "to blanket",
+      "to cloak"
+    ],
+    "g_th": [
+      "โอบล้อม",
+      "ปกคลุม",
+      "ปกปิด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 1009,
+    "entry_key": "ズル剥け",
+    "seq": 2838726,
+    "term": "ズル剥け",
+    "reading": "ズルむけ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "(skin) peeling fully off"
+    ],
+    "g_th": [
+      "การลอกผิวหนังออกทั้งหมด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 1010,
+    "entry_key": "ずる剥け",
+    "seq": 2838726,
+    "term": "ずる剥け",
+    "reading": "ずるむけ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "(skin) peeling fully off"
+    ],
+    "g_th": [
+      "การลอกผิวหนังออกทั้งหมด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 1011,
+    "entry_key": "ズル剝け",
+    "seq": 2838726,
+    "term": "ズル剝け",
+    "reading": "ズルむけ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "(skin) peeling fully off"
+    ],
+    "g_th": [
+      "การลอกผิวหนังออกทั้งหมด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 1012,
+    "entry_key": "ずる剝け",
+    "seq": 2838726,
+    "term": "ずる剝け",
+    "reading": "ずるむけ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "(skin) peeling fully off"
+    ],
+    "g_th": [
+      "การลอกผิวหนังออกทั้งหมด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 1013,
+    "entry_key": "ズルムケ",
+    "seq": 2838726,
+    "term": "ズルムケ",
+    "reading": "ズルムケ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "(skin) peeling fully off"
+    ],
+    "g_th": [
+      "การลอกผิวหนังออกทั้งหมด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 1014,
+    "entry_key": "下衆の勘繰り",
+    "seq": 2838728,
+    "term": "下衆の勘繰り",
+    "reading": "げすのかんぐり",
+    "pos": [
+      "exp",
+      "n"
+    ],
+    "g": [
+      "putting a deliberately bad interpretation (on a person's actions)",
+      "petty-minded suspicion"
+    ],
+    "g_th": [
+      "การตีความการกระทำของผู้อื่นในแง่ร้ายโดยเจตนา",
+      "ความระแวงแบบใจแคบ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_186.json",
+    "bank_index": 1015,
+    "entry_key": "下種の勘繰り",
+    "seq": 2838728,
+    "term": "下種の勘繰り",
+    "reading": "げすのかんぐり",
+    "pos": [
+      "exp",
+      "n"
+    ],
+    "g": [
+      "putting a deliberately bad interpretation (on a person's actions)",
+      "petty-minded suspicion"
+    ],
+    "g_th": [
+      "การตีความการกระทำของผู้อื่นในแง่ร้ายโดยเจตนา",
+      "ความระแวงแบบใจแคบ"
+    ]
+  }
+]

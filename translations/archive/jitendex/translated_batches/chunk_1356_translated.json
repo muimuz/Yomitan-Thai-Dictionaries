@@ -1,0 +1,4196 @@
+[
+  {
+    "bank_file": "term_bank_34.json",
+    "bank_index": 11,
+    "entry_key": "尽力",
+    "term": "尽力",
+    "reading": "じんりょく",
+    "seq": 1370100,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "efforts",
+        "context": {
+          "term": "尽力",
+          "reading": "じんりょく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "exertion",
+        "context": {
+          "term": "尽力",
+          "reading": "じんりょく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "endeavour",
+        "context": {
+          "term": "尽力",
+          "reading": "じんりょく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "assistance",
+        "context": {
+          "term": "尽力",
+          "reading": "じんりょく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "services",
+        "context": {
+          "term": "尽力",
+          "reading": "じんりょく"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "He worked hard to promote peace.",
+        "context": {
+          "term": "尽力",
+          "reading": "じんりょく",
+          "japanese_example": "彼は平和を促進するために尽力した。"
+        }
+      }
+    ],
+    "g": [
+      "efforts",
+      "exertion",
+      "endeavour",
+      "assistance",
+      "services"
+    ],
+    "g_th": [
+      "ความพยายาม",
+      "การทุ่มเทแรงกาย",
+      "ความพยายาม",
+      "ความช่วยเหลือ",
+      "การบริการ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "彼は平和を促進するために尽力した。",
+        "en": "He worked hard to promote peace."
+      }
+    ],
+    "ex_th": [
+      "เขาทำงานอย่างหนักเพื่อส่งเสริมสันติภาพ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_34.json",
+    "bank_index": 272,
+    "entry_key": "水菓子",
+    "term": "水菓子",
+    "reading": "みずがし",
+    "seq": 1371360,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "jellied dessert (e.g. yōkan)",
+        "context": {
+          "term": "水菓子",
+          "reading": "みずがし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "sweets with a high moisture content",
+        "context": {
+          "term": "水菓子",
+          "reading": "みずがし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "fruit",
+        "context": {
+          "term": "水菓子",
+          "reading": "みずがし"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "often considered incorrect",
+        "context": {
+          "term": "水菓子",
+          "reading": "みずがし"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "yōkan",
+        "context": {
+          "term": "水菓子",
+          "reading": "みずがし"
+        }
+      }
+    ],
+    "g": [
+      "jellied dessert (e.g. yōkan)",
+      "sweets with a high moisture content",
+      "fruit"
+    ],
+    "g_th": [
+      "ขนมวุ้น (เช่น โยกัง)",
+      "ขนมที่มีความชื้นสูง",
+      "ผลไม้"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "often considered incorrect",
+      "orig. meaning"
+    ],
+    "n_th": [
+      "มักถือว่าใช้ไม่ถูกต้อง",
+      "ความหมายดั้งเดิม"
+    ],
+    "xr": [
+      "yōkan",
+      "fruit"
+    ],
+    "xr_th": [
+      "โยกัง (ขนมถั่วแดงกวนแข็ง)",
+      "ดอกผล"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_34.json",
+    "bank_index": 560,
+    "entry_key": "数える",
+    "term": "数える",
+    "reading": "かぞえる",
+    "seq": 1372900,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to count",
+        "context": {
+          "term": "数える",
+          "reading": "かぞえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to enumerate",
+        "context": {
+          "term": "数える",
+          "reading": "かぞえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to number",
+        "context": {
+          "term": "数える",
+          "reading": "かぞえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to total",
+        "context": {
+          "term": "数える",
+          "reading": "かぞえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to amount to",
+        "context": {
+          "term": "数える",
+          "reading": "かぞえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "to count as",
+        "context": {
+          "term": "数える",
+          "reading": "かぞえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "to include among",
+        "context": {
+          "term": "数える",
+          "reading": "かぞえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "to regard as",
+        "context": {
+          "term": "数える",
+          "reading": "かぞえる"
+        }
+      }
+    ],
+    "g": [
+      "to count",
+      "to enumerate",
+      "to number",
+      "to total",
+      "to amount to",
+      "to count as",
+      "to include among",
+      "to regard as"
+    ],
+    "g_th": [
+      "นับ",
+      "แจกแจงเป็นรายการ",
+      "กำหนดหมายเลข",
+      "รวมเป็นยอด",
+      "รวมเป็นจำนวน",
+      "นับว่าเป็น",
+      "นับรวมอยู่ใน",
+      "ถือว่าเป็น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_34.json",
+    "bank_index": 561,
+    "entry_key": "算える",
+    "term": "算える",
+    "reading": "かぞえる",
+    "seq": 1372900,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to count",
+        "context": {
+          "term": "算える",
+          "reading": "かぞえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to enumerate",
+        "context": {
+          "term": "算える",
+          "reading": "かぞえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to number",
+        "context": {
+          "term": "算える",
+          "reading": "かぞえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to total",
+        "context": {
+          "term": "算える",
+          "reading": "かぞえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to amount to",
+        "context": {
+          "term": "算える",
+          "reading": "かぞえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "to count as",
+        "context": {
+          "term": "算える",
+          "reading": "かぞえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "to include among",
+        "context": {
+          "term": "算える",
+          "reading": "かぞえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "to regard as",
+        "context": {
+          "term": "算える",
+          "reading": "かぞえる"
+        }
+      }
+    ],
+    "g": [
+      "to count",
+      "to enumerate",
+      "to number",
+      "to total",
+      "to amount to",
+      "to count as",
+      "to include among",
+      "to regard as"
+    ],
+    "g_th": [
+      "นับ",
+      "แจกแจงเป็นรายการ",
+      "กำหนดหมายเลข",
+      "รวมเป็นยอด",
+      "รวมเป็นจำนวน",
+      "นับว่าเป็น",
+      "นับรวมอยู่ใน",
+      "ถือว่าเป็น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_34.json",
+    "bank_index": 1127,
+    "entry_key": "なるほど",
+    "term": "なるほど",
+    "reading": "なるほど",
+    "seq": 1375820,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "I see",
+        "context": {
+          "term": "なるほど",
+          "reading": "なるほど"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "indeed",
+        "context": {
+          "term": "なるほど",
+          "reading": "なるほど"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "fair enough",
+        "context": {
+          "term": "なるほど",
+          "reading": "なるほど"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "really",
+        "context": {
+          "term": "なるほど",
+          "reading": "なるほど"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "truly",
+        "context": {
+          "term": "なるほど",
+          "reading": "なるほど"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "quite",
+        "context": {
+          "term": "なるほど",
+          "reading": "なるほど"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "indeed",
+        "context": {
+          "term": "なるほど",
+          "reading": "なるほど"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "certainly ... (although)",
+        "context": {
+          "term": "なるほど",
+          "reading": "なるほど"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "sure ... (but)",
+        "context": {
+          "term": "なるほど",
+          "reading": "なるほど"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "admittedly ... (however)",
+        "context": {
+          "term": "なるほど",
+          "reading": "なるほど"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 11,
+        "source": "it is true that ... (but)",
+        "context": {
+          "term": "なるほど",
+          "reading": "なるほど"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "paired with a concessive, e.g. しかし, が, etc.",
+        "context": {
+          "term": "なるほど",
+          "reading": "なるほど"
+        }
+      }
+    ],
+    "g": [
+      "I see",
+      "that's right!",
+      "indeed",
+      "fair enough",
+      "really",
+      "truly",
+      "quite",
+      "indeed",
+      "certainly ... (although)",
+      "sure ... (but)",
+      "admittedly ... (however)",
+      "it is true that ... (but)"
+    ],
+    "g_th": [
+      "เข้าใจแล้ว",
+      "ใช่แล้ว!",
+      "จริงทีเดียว",
+      "ก็สมเหตุสมผล",
+      "จริงๆ",
+      "อย่างแท้จริง",
+      "ค่อนข้าง",
+      "จริงทีเดียว",
+      "แน่นอนว่า... (แม้ว่า)",
+      "ใช่... (แต่)",
+      "ยอมรับว่า... (อย่างไรก็ตาม)",
+      "เป็นความจริงที่ว่า... (แต่)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "paired with a concessive, e.g. しかし, が, etc."
+    ],
+    "n_th": [
+      "ใช้คู่กับคำเชื่อมแสดงความขัดแย้ง เช่น しかし, が เป็นต้น"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_34.json",
+    "bank_index": 1128,
+    "entry_key": "成る程",
+    "term": "成る程",
+    "reading": "なるほど",
+    "seq": 1375820,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "I see",
+        "context": {
+          "term": "成る程",
+          "reading": "なるほど"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "indeed",
+        "context": {
+          "term": "成る程",
+          "reading": "なるほど"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "fair enough",
+        "context": {
+          "term": "成る程",
+          "reading": "なるほど"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "really",
+        "context": {
+          "term": "成る程",
+          "reading": "なるほど"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "truly",
+        "context": {
+          "term": "成る程",
+          "reading": "なるほど"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "quite",
+        "context": {
+          "term": "成る程",
+          "reading": "なるほど"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "indeed",
+        "context": {
+          "term": "成る程",
+          "reading": "なるほど"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "certainly ... (although)",
+        "context": {
+          "term": "成る程",
+          "reading": "なるほど"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "sure ... (but)",
+        "context": {
+          "term": "成る程",
+          "reading": "なるほど"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "admittedly ... (however)",
+        "context": {
+          "term": "成る程",
+          "reading": "なるほど"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 11,
+        "source": "it is true that ... (but)",
+        "context": {
+          "term": "成る程",
+          "reading": "なるほど"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "paired with a concessive, e.g. しかし, が, etc.",
+        "context": {
+          "term": "成る程",
+          "reading": "なるほど"
+        }
+      }
+    ],
+    "g": [
+      "I see",
+      "that's right!",
+      "indeed",
+      "fair enough",
+      "really",
+      "truly",
+      "quite",
+      "indeed",
+      "certainly ... (although)",
+      "sure ... (but)",
+      "admittedly ... (however)",
+      "it is true that ... (but)"
+    ],
+    "g_th": [
+      "เข้าใจแล้ว",
+      "ใช่แล้ว!",
+      "จริงทีเดียว",
+      "ก็สมเหตุสมผล",
+      "จริงๆ",
+      "อย่างแท้จริง",
+      "ค่อนข้าง",
+      "จริงทีเดียว",
+      "แน่นอนว่า... (แม้ว่า)",
+      "ใช่... (แต่)",
+      "ยอมรับว่า... (อย่างไรก็ตาม)",
+      "เป็นความจริงที่ว่า... (แต่)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "paired with a concessive, e.g. しかし, が, etc."
+    ],
+    "n_th": [
+      "ใช้คู่กับคำเชื่อมแสดงความขัดแย้ง เช่น しかし, が เป็นต้น"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_34.json",
+    "bank_index": 1324,
+    "entry_key": "正訓",
+    "term": "正訓",
+    "reading": "せいくん",
+    "seq": 1377000,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "kun reading of a kanji based on the original meaning",
+        "context": {
+          "term": "正訓",
+          "reading": "せいくん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "(traditionally) correct kun reading",
+        "context": {
+          "term": "正訓",
+          "reading": "せいくん"
+        }
+      }
+    ],
+    "g": [
+      "kun reading of a kanji based on the original meaning",
+      "(traditionally) correct kun reading"
+    ],
+    "g_th": [
+      "เสียงอ่านคุนของคันจิที่อิงจากความหมายดั้งเดิม",
+      "เสียงอ่านคุนที่ (ตามธรรมเนียมถือว่า) ถูกต้อง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_34.json",
+    "bank_index": 1569,
+    "entry_key": "生",
+    "term": "生",
+    "reading": "なま",
+    "seq": 1378450,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "raw",
+        "context": {
+          "term": "生",
+          "reading": "なま"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "fresh",
+        "context": {
+          "term": "生",
+          "reading": "なま"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "natural",
+        "context": {
+          "term": "生",
+          "reading": "なま"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "as it is",
+        "context": {
+          "term": "生",
+          "reading": "なま"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "unedited",
+        "context": {
+          "term": "生",
+          "reading": "なま"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "unprocessed",
+        "context": {
+          "term": "生",
+          "reading": "なま"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "raw",
+        "context": {
+          "term": "生",
+          "reading": "なま"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 11,
+        "source": "inexperienced",
+        "context": {
+          "term": "生",
+          "reading": "なま"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 12,
+        "source": "unpolished",
+        "context": {
+          "term": "生",
+          "reading": "なま"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 13,
+        "source": "green",
+        "context": {
+          "term": "生",
+          "reading": "なま"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 14,
+        "source": "crude",
+        "context": {
+          "term": "生",
+          "reading": "なま"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 15,
+        "source": "impudence",
+        "context": {
+          "term": "生",
+          "reading": "なま"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 16,
+        "source": "sauciness",
+        "context": {
+          "term": "生",
+          "reading": "なま"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 18,
+        "source": "draft beer",
+        "context": {
+          "term": "生",
+          "reading": "なま"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 19,
+        "source": "draught beer",
+        "context": {
+          "term": "生",
+          "reading": "なま"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 21,
+        "source": "unused",
+        "context": {
+          "term": "生",
+          "reading": "なま"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 22,
+        "source": "just a little",
+        "context": {
+          "term": "生",
+          "reading": "なま"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 23,
+        "source": "somehow",
+        "context": {
+          "term": "生",
+          "reading": "なま"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 24,
+        "source": "vaguely",
+        "context": {
+          "term": "生",
+          "reading": "なま"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 25,
+        "source": "partially",
+        "context": {
+          "term": "生",
+          "reading": "なま"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 26,
+        "source": "somewhat",
+        "context": {
+          "term": "生",
+          "reading": "なま"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 27,
+        "source": "half-",
+        "context": {
+          "term": "生",
+          "reading": "なま"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 28,
+        "source": "semi-",
+        "context": {
+          "term": "生",
+          "reading": "なま"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 29,
+        "source": "insufficient",
+        "context": {
+          "term": "生",
+          "reading": "なま"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 30,
+        "source": "incomplete",
+        "context": {
+          "term": "生",
+          "reading": "なま"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 31,
+        "source": "half-baked",
+        "context": {
+          "term": "生",
+          "reading": "なま"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 32,
+        "source": "half-hearted",
+        "context": {
+          "term": "生",
+          "reading": "なま"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 33,
+        "source": "perfunctory",
+        "context": {
+          "term": "生",
+          "reading": "なま"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 35,
+        "source": "tipsiness",
+        "context": {
+          "term": "生",
+          "reading": "なま"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "before an adjective",
+        "context": {
+          "term": "生",
+          "reading": "なま"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "unpasteurized beer",
+        "context": {
+          "term": "生",
+          "reading": "なま"
+        }
+      }
+    ],
+    "g": [
+      "raw",
+      "uncooked",
+      "fresh",
+      "natural",
+      "as it is",
+      "unedited",
+      "unprocessed",
+      "unprotected (sex)",
+      "raw",
+      "bareback",
+      "live (i.e. not recorded)",
+      "inexperienced",
+      "unpolished",
+      "green",
+      "crude",
+      "impudence",
+      "sauciness",
+      "unpasteurized beer",
+      "draft beer",
+      "draught beer",
+      "blank (e.g. disk)",
+      "unused",
+      "just a little",
+      "somehow",
+      "vaguely",
+      "partially",
+      "somewhat",
+      "half-",
+      "semi-",
+      "insufficient",
+      "incomplete",
+      "half-baked",
+      "half-hearted",
+      "perfunctory",
+      "cash",
+      "tipsiness"
+    ],
+    "g_th": [
+      "ดิบ",
+      "ยังไม่สุก",
+      "สด",
+      "เป็นธรรมชาติ",
+      "ตามสภาพ",
+      "ไม่ได้ตัดต่อ",
+      "ไม่ผ่านการแปรรูป",
+      "ไม่สวมถุงยางอนามัย (การมีเพศสัมพันธ์)",
+      "ดิบ",
+      "ไม่ป้องกัน",
+      "สด (เช่น การแสดงสด ไม่ได้บันทึกเทปไว้)",
+      "ไม่มีประสบการณ์",
+      "ไม่ขัดเกลา",
+      "อ่อนหัด",
+      "หยาบ; ไม่ประณีต",
+      "ความทะลึ่ง",
+      "ความทะเล้น",
+      "เบียร์สดไม่ผ่านการพาสเจอไรซ์",
+      "เบียร์สด",
+      "เบียร์สด",
+      "แผ่นเปล่า (เช่น แผ่นดิสก์)",
+      "ไม่ได้ใช้",
+      "เพียงเล็กน้อย",
+      "อย่างใดอย่างหนึ่ง",
+      "อย่างคลุมเครือ",
+      "บางส่วน",
+      "ค่อนข้าง; อยู่บ้าง",
+      "กึ่ง-",
+      "กึ่ง-",
+      "ไม่เพียงพอ",
+      "ไม่สมบูรณ์",
+      "ครึ่งๆ กลางๆ",
+      "ไม่เต็มใจ; ทำแบบขอไปที",
+      "ทำอย่างขอไปที",
+      "เงินสด",
+      "อาการมึนเมาเล็กน้อย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "before an adjective"
+    ],
+    "n_th": [
+      "ใช้หน้าคำคุณศัพท์"
+    ],
+    "xr": [
+      "impertinent; saucy; cheeky; impudent; audacious; cocky; pert; brash",
+      "unpasteurized beer",
+      "blank video tape; blank audio cassette",
+      "tipsy"
+    ],
+    "xr_th": [
+      "แก่นแก้ว; ทะลึ่ง; อวดดี; สามหาว; ไม่เกรงใจใคร; หยิ่งผยอง; บังอาจ; ก๋ากั่น",
+      "เบียร์ที่ไม่ผ่านการพาสเจอร์ไรซ์",
+      "วิดีโอเทปเปล่า; ตลับเทปเปล่า",
+      "มึนเมาเล็กน้อย; กรึ่ม ๆ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_34.json",
+    "bank_index": 1634,
+    "entry_key": "生まれる",
+    "term": "生まれる",
+    "reading": "うまれる",
+    "seq": 1378690,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to be born",
+        "context": {
+          "term": "生まれる",
+          "reading": "うまれる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to arise",
+        "context": {
+          "term": "生まれる",
+          "reading": "うまれる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to originate",
+        "context": {
+          "term": "生まれる",
+          "reading": "うまれる"
+        }
+      }
+    ],
+    "g": [
+      "to be born",
+      "to arise",
+      "to come into being",
+      "to be created",
+      "to originate"
+    ],
+    "g_th": [
+      "เกิด",
+      "เกิดขึ้น",
+      "เกิดขึ้น",
+      "ถูกสร้างขึ้น",
+      "มีต้นกำเนิด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_34.json",
+    "bank_index": 1635,
+    "entry_key": "産まれる",
+    "term": "産まれる",
+    "reading": "うまれる",
+    "seq": 1378690,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to be born",
+        "context": {
+          "term": "産まれる",
+          "reading": "うまれる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to arise",
+        "context": {
+          "term": "産まれる",
+          "reading": "うまれる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to originate",
+        "context": {
+          "term": "産まれる",
+          "reading": "うまれる"
+        }
+      }
+    ],
+    "g": [
+      "to be born",
+      "to arise",
+      "to come into being",
+      "to be created",
+      "to originate"
+    ],
+    "g_th": [
+      "เกิด",
+      "เกิดขึ้น",
+      "เกิดขึ้น",
+      "ถูกสร้างขึ้น",
+      "มีต้นกำเนิด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_34.json",
+    "bank_index": 1669,
+    "entry_key": "生ビール",
+    "term": "生ビール",
+    "reading": "なまビール",
+    "seq": 1378780,
+    "needs": [
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "often (mis)translated as \"draft beer\"",
+        "context": {
+          "term": "生ビール",
+          "reading": "なまビール"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "draft beer; draught beer",
+        "context": {
+          "term": "生ビール",
+          "reading": "なまビール"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "Draft beer tastes especially good on a hot day.",
+        "context": {
+          "term": "生ビール",
+          "reading": "なまビール",
+          "japanese_example": "暑い日の生ビールの味はまた格別だ。"
+        }
+      }
+    ],
+    "g": [
+      "unpasteurized beer"
+    ],
+    "g_th": [
+      "เบียร์สดไม่ผ่านการพาสเจอไรซ์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "often (mis)translated as \"draft beer\""
+    ],
+    "n_th": [
+      "มักแปล (ผิด) ว่า \"เบียร์สด\""
+    ],
+    "xr": [
+      "draft beer; draught beer"
+    ],
+    "xr_th": [
+      "เบียร์สด"
+    ],
+    "ex": [
+      {
+        "ja": "暑い日の生ビールの味はまた格別だ。",
+        "en": "Draft beer tastes especially good on a hot day."
+      }
+    ],
+    "ex_th": [
+      "เบียร์สดอร่อยเป็นพิเศษในวันที่อากาศร้อน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_35.json",
+    "bank_index": 0,
+    "entry_key": "精読",
+    "term": "精読",
+    "reading": "せいどく",
+    "seq": 1380120,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "careful reading",
+        "context": {
+          "term": "精読",
+          "reading": "せいどく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "close reading",
+        "context": {
+          "term": "精読",
+          "reading": "せいどく"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "Extensive reading is as important as intensive reading.",
+        "context": {
+          "term": "精読",
+          "reading": "せいどく",
+          "japanese_example": "多読は精読と同様重要である。"
+        }
+      }
+    ],
+    "g": [
+      "careful reading",
+      "close reading",
+      "intensive reading"
+    ],
+    "g_th": [
+      "การอ่านอย่างละเอียด",
+      "การอ่านอย่างพินิจพิเคราะห์",
+      "การอ่านแบบเจาะลึก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "多読は精読と同様重要である。",
+        "en": "Extensive reading is as important as intensive reading."
+      }
+    ],
+    "ex_th": [
+      "การอ่านแบบกว้างขวางสำคัญพอๆ กับการอ่านอย่างละเอียด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_35.json",
+    "bank_index": 4,
+    "entry_key": "精肉",
+    "term": "精肉",
+    "reading": "せいにく",
+    "seq": 1380130,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "processed meat",
+        "context": {
+          "term": "精肉",
+          "reading": "せいにく"
+        }
+      }
+    ],
+    "g": [
+      "(good quality) meat",
+      "processed meat",
+      "small goods"
+    ],
+    "g_th": [
+      "เนื้อสัตว์คุณภาพดี",
+      "เนื้อสัตว์แปรรูป",
+      "ผลิตภัณฑ์เนื้อสัตว์แปรรูป"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "彼は逃げるように野菜売り場を立ち去って、精肉コーナーへ。",
+        "en": "As if fleeing, he left the vegetable aisle to go to the meat corner."
+      }
+    ],
+    "ex_th": [
+      "เขารีบผละออกจากแผนกผักเหมือนกำลังวิ่งหนี แล้วมุ่งตรงไปยังแผนกเนื้อสด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_35.json",
+    "bank_index": 12,
+    "entry_key": "精薄",
+    "term": "精薄",
+    "reading": "せいはく",
+    "seq": 1380170,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "feeble-mindedness",
+        "context": {
+          "term": "精薄",
+          "reading": "せいはく"
+        }
+      }
+    ],
+    "g": [
+      "feeble-mindedness",
+      "intellectual disability"
+    ],
+    "g_th": [
+      "ภาวะบกพร่องทางสติปัญญา",
+      "ความบกพร่องทางสติปัญญา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "feeble-mindedness; intellectual disability"
+    ],
+    "xr_th": [
+      "ภาวะปัญญาอ่อน; ความบกพร่องทางสติปัญญา"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_35.json",
+    "bank_index": 14,
+    "entry_key": "精米",
+    "term": "精米",
+    "reading": "せいまい",
+    "seq": 1380180,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "rice polishing",
+        "context": {
+          "term": "精米",
+          "reading": "せいまい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "polished rice",
+        "context": {
+          "term": "精米",
+          "reading": "せいまい"
+        }
+      }
+    ],
+    "g": [
+      "rice polishing",
+      "polished rice"
+    ],
+    "g_th": [
+      "การขัดสีข้าว",
+      "ข้าวขัดสี"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_35.json",
+    "bank_index": 16,
+    "entry_key": "精密",
+    "term": "精密",
+    "reading": "せいみつ",
+    "seq": 1380190,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "precise",
+        "context": {
+          "term": "精密",
+          "reading": "せいみつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "exact",
+        "context": {
+          "term": "精密",
+          "reading": "せいみつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "detailed",
+        "context": {
+          "term": "精密",
+          "reading": "せいみつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "accurate",
+        "context": {
+          "term": "精密",
+          "reading": "せいみつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "minute",
+        "context": {
+          "term": "精密",
+          "reading": "せいみつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "close",
+        "context": {
+          "term": "精密",
+          "reading": "せいみつ"
+        }
+      }
+    ],
+    "g": [
+      "precise",
+      "exact",
+      "detailed",
+      "accurate",
+      "minute",
+      "close"
+    ],
+    "g_th": [
+      "แม่นยำ",
+      "ถูกต้องตรงเป๊ะ",
+      "ละเอียด",
+      "ถูกต้องแม่นยำ",
+      "ละเอียดมาก",
+      "ใกล้ชิด; ละเอียด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "なぜならば、精密に検査しても何か欠点が現れないほど美しいものは存在しないからである。",
+        "en": "This is because there is nothing so beautiful that, even on close inspection, no defects will be found."
+      }
+    ],
+    "ex_th": [
+      "ทั้งนี้ก็เพราะไม่มีสิ่งใดที่งดงามถึงขนาดที่ว่า แม้จะตรวจดูอย่างละเอียดถี่ถ้วนแล้วก็ยังไม่พบข้อบกพร่องใด ๆ เลย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_35.json",
+    "bank_index": 20,
+    "entry_key": "精力",
+    "term": "精力",
+    "reading": "せいりょく",
+    "seq": 1380210,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "energy",
+        "context": {
+          "term": "精力",
+          "reading": "せいりょく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "vigor",
+        "context": {
+          "term": "精力",
+          "reading": "せいりょく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "vigour",
+        "context": {
+          "term": "精力",
+          "reading": "せいりょく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "vitality",
+        "context": {
+          "term": "精力",
+          "reading": "せいりょく"
+        }
+      }
+    ],
+    "g": [
+      "energy",
+      "vigor",
+      "vigour",
+      "vitality"
+    ],
+    "g_th": [
+      "พลังงาน",
+      "กำลังวังชา",
+      "กำลังวังชา",
+      "พลังชีวิต"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "彼女はその仕事に精力を傾けた。",
+        "en": "She addressed herself to the task."
+      }
+    ],
+    "ex_th": [
+      "เธอทุ่มเทกำลังแรงกายทั้งหมดให้แก่งานนั้น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_35.json",
+    "bank_index": 206,
+    "entry_key": "請け合う",
+    "term": "請け合う",
+    "reading": "うけあう",
+    "seq": 1381290,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to undertake",
+        "context": {
+          "term": "請け合う",
+          "reading": "うけあう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to guarantee",
+        "context": {
+          "term": "請け合う",
+          "reading": "うけあう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "to promise",
+        "context": {
+          "term": "請け合う",
+          "reading": "うけあう"
+        }
+      }
+    ],
+    "g": [
+      "to undertake",
+      "to take on (task)",
+      "to assure",
+      "to guarantee",
+      "to vouch (for)",
+      "to promise"
+    ],
+    "g_th": [
+      "รับทำ; รับดำเนินการ",
+      "รับทำงาน (ภารกิจ)",
+      "ให้ความมั่นใจ",
+      "รับประกัน",
+      "รับรอง",
+      "สัญญา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_35.json",
+    "bank_index": 207,
+    "entry_key": "受け合う",
+    "term": "受け合う",
+    "reading": "うけあう",
+    "seq": 1381290,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to undertake",
+        "context": {
+          "term": "受け合う",
+          "reading": "うけあう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to guarantee",
+        "context": {
+          "term": "受け合う",
+          "reading": "うけあう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "to promise",
+        "context": {
+          "term": "受け合う",
+          "reading": "うけあう"
+        }
+      }
+    ],
+    "g": [
+      "to undertake",
+      "to take on (task)",
+      "to assure",
+      "to guarantee",
+      "to vouch (for)",
+      "to promise"
+    ],
+    "g_th": [
+      "รับทำ; รับดำเนินการ",
+      "รับทำงาน (ภารกิจ)",
+      "ให้ความมั่นใจ",
+      "รับประกัน",
+      "รับรอง",
+      "สัญญา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_35.json",
+    "bank_index": 395,
+    "entry_key": "静止画",
+    "term": "静止画",
+    "reading": "せいしが",
+    "seq": 1381890,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "still picture",
+        "context": {
+          "term": "静止画",
+          "reading": "せいしが"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "still frame",
+        "context": {
+          "term": "静止画",
+          "reading": "せいしが"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "A display, aka monitor, is an appliance that displays video signal of still images and moving pictures produced by a computer or similar device.",
+        "context": {
+          "term": "静止画",
+          "reading": "せいしが",
+          "japanese_example": "ディスプレイはモニタともいい、コンピュータなどの機器から出力される静止画または動画の映像信号を表示する機器である。"
+        }
+      }
+    ],
+    "g": [
+      "static image",
+      "still picture",
+      "still frame"
+    ],
+    "g_th": [
+      "ภาพนิ่ง",
+      "ภาพนิ่ง",
+      "เฟรมภาพนิ่ง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "ディスプレイはモニタともいい、コンピュータなどの機器から出力される静止画または動画の映像信号を表示する機器である。",
+        "en": "A display, aka monitor, is an appliance that displays video signal of still images and moving pictures produced by a computer or similar device."
+      }
+    ],
+    "ex_th": [
+      "จอแสดงผล หรือมอนิเตอร์ เป็นอุปกรณ์ที่แสดงสัญญาณภาพนิ่งและภาพเคลื่อนไหวที่สร้างจากคอมพิวเตอร์หรืออุปกรณ์ที่คล้ายกัน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_35.json",
+    "bank_index": 1494,
+    "entry_key": "舌先",
+    "term": "舌先",
+    "reading": "したさき",
+    "seq": 1387040,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "glib talk",
+        "context": {
+          "term": "舌先",
+          "reading": "したさき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "fair words",
+        "context": {
+          "term": "舌先",
+          "reading": "したさき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "lip service",
+        "context": {
+          "term": "舌先",
+          "reading": "したさき"
+        }
+      }
+    ],
+    "g": [
+      "tip of tongue",
+      "glib talk",
+      "fair words",
+      "lip service"
+    ],
+    "g_th": [
+      "ปลายลิ้น",
+      "คำพูดคล่องปากแต่ไร้สาระ",
+      "ถ้อยคำไพเราะ",
+      "คำพูดเอาใจที่ไม่ได้ทำจริง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_36.json",
+    "bank_index": 0,
+    "entry_key": "専門家",
+    "term": "専門家",
+    "reading": "せんもんか",
+    "seq": 1389890,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "specialist",
+        "context": {
+          "term": "専門家",
+          "reading": "せんもんか"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "expert",
+        "context": {
+          "term": "専門家",
+          "reading": "せんもんか"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "professional",
+        "context": {
+          "term": "専門家",
+          "reading": "せんもんか"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "authority",
+        "context": {
+          "term": "専門家",
+          "reading": "せんもんか"
+        }
+      }
+    ],
+    "g": [
+      "specialist",
+      "expert",
+      "professional",
+      "authority",
+      "pundit"
+    ],
+    "g_th": [
+      "ผู้เชี่ยวชาญเฉพาะทาง",
+      "ผู้เชี่ยวชาญ",
+      "มืออาชีพ",
+      "ผู้มีความเชี่ยวชาญ",
+      "กูรูผู้รู้ลึก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "それは専門家に任せたほうがいいよ。",
+        "en": "Leave that job to the experts!"
+      }
+    ],
+    "ex_th": [
+      "เรื่องนั้นปล่อยให้เป็นหน้าที่ของผู้เชี่ยวชาญจัดการจะดีกว่านะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_36.json",
+    "bank_index": 2,
+    "entry_key": "専門語",
+    "term": "専門語",
+    "reading": "せんもんご",
+    "seq": 1389900,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "technical term",
+        "context": {
+          "term": "専門語",
+          "reading": "せんもんご"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "jargon",
+        "context": {
+          "term": "専門語",
+          "reading": "せんもんご"
+        }
+      }
+    ],
+    "g": [
+      "technical term",
+      "(specialist) terminology",
+      "jargon"
+    ],
+    "g_th": [
+      "ศัพท์เทคนิค",
+      "คำศัพท์เฉพาะทาง",
+      "ศัพท์เฉพาะวงการ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_36.json",
+    "bank_index": 6,
+    "entry_key": "専門的",
+    "term": "専門的",
+    "reading": "せんもんてき",
+    "seq": 1389920,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "technical",
+        "context": {
+          "term": "専門的",
+          "reading": "せんもんてき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "specialist",
+        "context": {
+          "term": "専門的",
+          "reading": "せんもんてき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "professional",
+        "context": {
+          "term": "専門的",
+          "reading": "せんもんてき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "exclusive",
+        "context": {
+          "term": "専門的",
+          "reading": "せんもんてき"
+        }
+      }
+    ],
+    "g": [
+      "technical",
+      "specialist",
+      "professional",
+      "exclusive"
+    ],
+    "g_th": [
+      "ทางเทคนิค",
+      "ผู้เชี่ยวชาญเฉพาะทาง",
+      "มืออาชีพ",
+      "เฉพาะทาง; เฉพาะกลุ่ม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "英語を教えることが彼の専門的職業です。",
+        "en": "Teaching English is his profession."
+      }
+    ],
+    "ex_th": [
+      "การสอนภาษาอังกฤษคือวิชาชีพเฉพาะทางของเขา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_36.json",
+    "bank_index": 8,
+    "entry_key": "専門店",
+    "term": "専門店",
+    "reading": "せんもんてん",
+    "seq": 1389930,
+    "needs": [
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "Do you know a good specialty store dealing in herbs?",
+        "context": {
+          "term": "専門店",
+          "reading": "せんもんてん",
+          "japanese_example": "ハーブの専門店を聞いたことがありませんか。"
+        }
+      }
+    ],
+    "g": [
+      "specialist shop",
+      "shop specializing in a particular type of product"
+    ],
+    "g_th": [
+      "ร้านค้าเฉพาะทาง",
+      "ร้านค้าที่จำหน่ายสินค้าเฉพาะประเภทใดประเภทหนึ่ง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "ハーブの専門店を聞いたことがありませんか。",
+        "en": "Do you know a good specialty store dealing in herbs?"
+      }
+    ],
+    "ex_th": [
+      "คุณรู้จักร้านเฉพาะทางดีๆ ที่ขายสมุนไพรไหม?"
+    ]
+  },
+  {
+    "bank_file": "term_bank_36.json",
+    "bank_index": 10,
+    "entry_key": "専用回線",
+    "term": "専用回線",
+    "reading": "せんようかいせん",
+    "seq": 1389940,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "leased line",
+        "context": {
+          "term": "専用回線",
+          "reading": "せんようかいせん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "private circuit",
+        "context": {
+          "term": "専用回線",
+          "reading": "せんようかいせん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "private line",
+        "context": {
+          "term": "専用回線",
+          "reading": "せんようかいせん"
+        }
+      }
+    ],
+    "g": [
+      "leased line",
+      "private circuit",
+      "private line"
+    ],
+    "g_th": [
+      "วงจรเช่า",
+      "วงจรส่วนตัว",
+      "สายสื่อสารส่วนตัว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_36.json",
+    "bank_index": 14,
+    "entry_key": "尖った",
+    "term": "尖った",
+    "reading": "とがった",
+    "seq": 1389960,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "pointed",
+        "context": {
+          "term": "尖った",
+          "reading": "とがった"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "sharp",
+        "context": {
+          "term": "尖った",
+          "reading": "とがった"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "harsh",
+        "context": {
+          "term": "尖った",
+          "reading": "とがった"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "angry",
+        "context": {
+          "term": "尖った",
+          "reading": "とがった"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "provocative",
+        "context": {
+          "term": "尖った",
+          "reading": "とがった"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "radical",
+        "context": {
+          "term": "尖った",
+          "reading": "とがった"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "rebellious",
+        "context": {
+          "term": "尖った",
+          "reading": "とがった"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "outstanding",
+        "context": {
+          "term": "尖った",
+          "reading": "とがった"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "cutting edge",
+        "context": {
+          "term": "尖った",
+          "reading": "とがった"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 11,
+        "source": "superior",
+        "context": {
+          "term": "尖った",
+          "reading": "とがった"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① to taper to a point; to become pointed; to become sharp",
+        "context": {
+          "term": "尖った",
+          "reading": "とがった"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "Woodpeckers peck tree trunks with their long pointed beaks and eat insects found there.",
+        "context": {
+          "term": "尖った",
+          "reading": "とがった",
+          "japanese_example": "きつつきは、長く尖ったくちばしで、木の幹をつついて、中にいる虫を食べます。"
+        }
+      }
+    ],
+    "g": [
+      "pointed",
+      "sharp",
+      "sharp (voice, words, etc.)",
+      "harsh",
+      "angry",
+      "on edge (nerves)",
+      "provocative",
+      "radical",
+      "rebellious",
+      "outstanding",
+      "cutting edge",
+      "superior"
+    ],
+    "g_th": [
+      "แหลม",
+      "คม",
+      "แหลมคม (เช่น เสียง คำพูด)",
+      "รุนแรง; แข็งกร้าว",
+      "โกรธ",
+      "ตึงเครียด (อารมณ์)",
+      "ยั่วยุ",
+      "หัวรุนแรง; สุดโต่ง",
+      "ขบถ",
+      "โดดเด่น",
+      "ล้ำสมัย",
+      "เหนือกว่า"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① to taper to a point; to become pointed; to become sharp"
+    ],
+    "xr_th": [
+      "① ค่อยๆ เรียวแหลม; แหลมขึ้น; คมขึ้น"
+    ],
+    "ex": [
+      {
+        "ja": "きつつきは、長く尖ったくちばしで、木の幹をつついて、中にいる虫を食べます。",
+        "en": "Woodpeckers peck tree trunks with their long pointed beaks and eat insects found there."
+      }
+    ],
+    "ex_th": [
+      "นกหัวขวานใช้จะงอยปากยาวแหลมเจาะลำต้นไม้ แล้วกินแมลงที่พบอยู่ในนั้น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_36.json",
+    "bank_index": 15,
+    "entry_key": "尖がった",
+    "term": "尖がった",
+    "reading": "とがった",
+    "seq": 1389960,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "pointed",
+        "context": {
+          "term": "尖がった",
+          "reading": "とがった"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "sharp",
+        "context": {
+          "term": "尖がった",
+          "reading": "とがった"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "harsh",
+        "context": {
+          "term": "尖がった",
+          "reading": "とがった"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "angry",
+        "context": {
+          "term": "尖がった",
+          "reading": "とがった"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "provocative",
+        "context": {
+          "term": "尖がった",
+          "reading": "とがった"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "radical",
+        "context": {
+          "term": "尖がった",
+          "reading": "とがった"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "rebellious",
+        "context": {
+          "term": "尖がった",
+          "reading": "とがった"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "outstanding",
+        "context": {
+          "term": "尖がった",
+          "reading": "とがった"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "cutting edge",
+        "context": {
+          "term": "尖がった",
+          "reading": "とがった"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 11,
+        "source": "superior",
+        "context": {
+          "term": "尖がった",
+          "reading": "とがった"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① to taper to a point; to become pointed; to become sharp",
+        "context": {
+          "term": "尖がった",
+          "reading": "とがった"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "Woodpeckers peck tree trunks with their long pointed beaks and eat insects found there.",
+        "context": {
+          "term": "尖がった",
+          "reading": "とがった",
+          "japanese_example": "きつつきは、長く尖ったくちばしで、木の幹をつついて、中にいる虫を食べます。"
+        }
+      }
+    ],
+    "g": [
+      "pointed",
+      "sharp",
+      "sharp (voice, words, etc.)",
+      "harsh",
+      "angry",
+      "on edge (nerves)",
+      "provocative",
+      "radical",
+      "rebellious",
+      "outstanding",
+      "cutting edge",
+      "superior"
+    ],
+    "g_th": [
+      "แหลม",
+      "คม",
+      "แหลมคม (เช่น เสียง คำพูด)",
+      "รุนแรง; แข็งกร้าว",
+      "โกรธ",
+      "ตึงเครียด (อารมณ์)",
+      "ยั่วยุ",
+      "หัวรุนแรง; สุดโต่ง",
+      "ขบถ",
+      "โดดเด่น",
+      "ล้ำสมัย",
+      "เหนือกว่า"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① to taper to a point; to become pointed; to become sharp"
+    ],
+    "xr_th": [
+      "① ค่อยๆ เรียวแหลม; แหลมขึ้น; คมขึ้น"
+    ],
+    "ex": [
+      {
+        "ja": "きつつきは、長く尖ったくちばしで、木の幹をつついて、中にいる虫を食べます。",
+        "en": "Woodpeckers peck tree trunks with their long pointed beaks and eat insects found there."
+      }
+    ],
+    "ex_th": [
+      "นกหัวขวานใช้จะงอยปากยาวแหลมเจาะลำต้นไม้ แล้วกินแมลงที่พบอยู่ในนั้น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_36.json",
+    "bank_index": 16,
+    "entry_key": "尖った",
+    "term": "尖った",
+    "reading": "とんがった",
+    "seq": 1389960,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "pointed",
+        "context": {
+          "term": "尖った",
+          "reading": "とんがった"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "sharp",
+        "context": {
+          "term": "尖った",
+          "reading": "とんがった"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "harsh",
+        "context": {
+          "term": "尖った",
+          "reading": "とんがった"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "angry",
+        "context": {
+          "term": "尖った",
+          "reading": "とんがった"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "provocative",
+        "context": {
+          "term": "尖った",
+          "reading": "とんがった"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "radical",
+        "context": {
+          "term": "尖った",
+          "reading": "とんがった"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "rebellious",
+        "context": {
+          "term": "尖った",
+          "reading": "とんがった"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "outstanding",
+        "context": {
+          "term": "尖った",
+          "reading": "とんがった"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "cutting edge",
+        "context": {
+          "term": "尖った",
+          "reading": "とんがった"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 11,
+        "source": "superior",
+        "context": {
+          "term": "尖った",
+          "reading": "とんがった"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① to taper to a point; to become pointed; to become sharp",
+        "context": {
+          "term": "尖った",
+          "reading": "とんがった"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "Woodpeckers peck tree trunks with their long pointed beaks and eat insects found there.",
+        "context": {
+          "term": "尖った",
+          "reading": "とんがった",
+          "japanese_example": "きつつきは、長く尖ったくちばしで、木の幹をつついて、中にいる虫を食べます。"
+        }
+      }
+    ],
+    "g": [
+      "pointed",
+      "sharp",
+      "sharp (voice, words, etc.)",
+      "harsh",
+      "angry",
+      "on edge (nerves)",
+      "provocative",
+      "radical",
+      "rebellious",
+      "outstanding",
+      "cutting edge",
+      "superior"
+    ],
+    "g_th": [
+      "แหลม",
+      "คม",
+      "แหลมคม (เช่น เสียง คำพูด)",
+      "รุนแรง; แข็งกร้าว",
+      "โกรธ",
+      "ตึงเครียด (อารมณ์)",
+      "ยั่วยุ",
+      "หัวรุนแรง; สุดโต่ง",
+      "ขบถ",
+      "โดดเด่น",
+      "ล้ำสมัย",
+      "เหนือกว่า"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① to taper to a point; to become pointed; to become sharp"
+    ],
+    "xr_th": [
+      "① ค่อยๆ เรียวแหลม; แหลมขึ้น; คมขึ้น"
+    ],
+    "ex": [
+      {
+        "ja": "きつつきは、長く尖ったくちばしで、木の幹をつついて、中にいる虫を食べます。",
+        "en": "Woodpeckers peck tree trunks with their long pointed beaks and eat insects found there."
+      }
+    ],
+    "ex_th": [
+      "นกหัวขวานใช้จะงอยปากยาวแหลมเจาะลำต้นไม้ แล้วกินแมลงที่พบอยู่ในนั้น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_36.json",
+    "bank_index": 17,
+    "entry_key": "尖がった",
+    "term": "尖がった",
+    "reading": "とんがった",
+    "seq": 1389960,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "pointed",
+        "context": {
+          "term": "尖がった",
+          "reading": "とんがった"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "sharp",
+        "context": {
+          "term": "尖がった",
+          "reading": "とんがった"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "harsh",
+        "context": {
+          "term": "尖がった",
+          "reading": "とんがった"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "angry",
+        "context": {
+          "term": "尖がった",
+          "reading": "とんがった"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "provocative",
+        "context": {
+          "term": "尖がった",
+          "reading": "とんがった"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "radical",
+        "context": {
+          "term": "尖がった",
+          "reading": "とんがった"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "rebellious",
+        "context": {
+          "term": "尖がった",
+          "reading": "とんがった"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "outstanding",
+        "context": {
+          "term": "尖がった",
+          "reading": "とんがった"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "cutting edge",
+        "context": {
+          "term": "尖がった",
+          "reading": "とんがった"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 11,
+        "source": "superior",
+        "context": {
+          "term": "尖がった",
+          "reading": "とんがった"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① to taper to a point; to become pointed; to become sharp",
+        "context": {
+          "term": "尖がった",
+          "reading": "とんがった"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "Woodpeckers peck tree trunks with their long pointed beaks and eat insects found there.",
+        "context": {
+          "term": "尖がった",
+          "reading": "とんがった",
+          "japanese_example": "きつつきは、長く尖ったくちばしで、木の幹をつついて、中にいる虫を食べます。"
+        }
+      }
+    ],
+    "g": [
+      "pointed",
+      "sharp",
+      "sharp (voice, words, etc.)",
+      "harsh",
+      "angry",
+      "on edge (nerves)",
+      "provocative",
+      "radical",
+      "rebellious",
+      "outstanding",
+      "cutting edge",
+      "superior"
+    ],
+    "g_th": [
+      "แหลม",
+      "คม",
+      "แหลมคม (เช่น เสียง คำพูด)",
+      "รุนแรง; แข็งกร้าว",
+      "โกรธ",
+      "ตึงเครียด (อารมณ์)",
+      "ยั่วยุ",
+      "หัวรุนแรง; สุดโต่ง",
+      "ขบถ",
+      "โดดเด่น",
+      "ล้ำสมัย",
+      "เหนือกว่า"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① to taper to a point; to become pointed; to become sharp"
+    ],
+    "xr_th": [
+      "① ค่อยๆ เรียวแหลม; แหลมขึ้น; คมขึ้น"
+    ],
+    "ex": [
+      {
+        "ja": "きつつきは、長く尖ったくちばしで、木の幹をつついて、中にいる虫を食べます。",
+        "en": "Woodpeckers peck tree trunks with their long pointed beaks and eat insects found there."
+      }
+    ],
+    "ex_th": [
+      "นกหัวขวานใช้จะงอยปากยาวแหลมเจาะลำต้นไม้ แล้วกินแมลงที่พบอยู่ในนั้น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_36.json",
+    "bank_index": 19,
+    "entry_key": "尖る",
+    "term": "尖る",
+    "reading": "とがる",
+    "seq": 1389970,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to be on edge",
+        "context": {
+          "term": "尖る",
+          "reading": "とがる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to be nervous",
+        "context": {
+          "term": "尖る",
+          "reading": "とがる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "to be angry",
+        "context": {
+          "term": "尖る",
+          "reading": "とがる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "to look displeased",
+        "context": {
+          "term": "尖る",
+          "reading": "とがる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 11,
+        "source": "to look sour",
+        "context": {
+          "term": "尖る",
+          "reading": "とがる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 14,
+        "source": "to be rebellious",
+        "context": {
+          "term": "尖る",
+          "reading": "とがる"
+        }
+      }
+    ],
+    "g": [
+      "to taper to a point",
+      "to become pointed",
+      "to become sharp",
+      "to be on edge",
+      "to be nervous",
+      "to be irritable",
+      "to be touchy",
+      "to be sharp (of a voice, words, etc.)",
+      "to be harsh",
+      "to be angry",
+      "to look displeased",
+      "to look sour",
+      "to be provocative",
+      "to be radical",
+      "to be rebellious"
+    ],
+    "g_th": [
+      "เรียวแหลมขึ้น",
+      "แหลมคม",
+      "คมกริบ",
+      "รู้สึกตึงเครียด",
+      "ประหม่า",
+      "หงุดหงิดง่าย",
+      "อารมณ์ฉุนเฉียวไว",
+      "แหลมสูงบาดหู (น้ำเสียง คำพูด เป็นต้น)",
+      "เกรี้ยวกราดรุนแรง",
+      "โกรธ",
+      "ดูไม่พอใจ",
+      "ทำหน้าบึ้ง",
+      "ยั่วยุอารมณ์",
+      "สุดโต่งล้ำยุค",
+      "มีท่าทีขบถ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_36.json",
+    "bank_index": 20,
+    "entry_key": "尖がる",
+    "term": "尖がる",
+    "reading": "とがる",
+    "seq": 1389970,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to be on edge",
+        "context": {
+          "term": "尖がる",
+          "reading": "とがる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to be nervous",
+        "context": {
+          "term": "尖がる",
+          "reading": "とがる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "to be angry",
+        "context": {
+          "term": "尖がる",
+          "reading": "とがる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "to look displeased",
+        "context": {
+          "term": "尖がる",
+          "reading": "とがる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 11,
+        "source": "to look sour",
+        "context": {
+          "term": "尖がる",
+          "reading": "とがる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 14,
+        "source": "to be rebellious",
+        "context": {
+          "term": "尖がる",
+          "reading": "とがる"
+        }
+      }
+    ],
+    "g": [
+      "to taper to a point",
+      "to become pointed",
+      "to become sharp",
+      "to be on edge",
+      "to be nervous",
+      "to be irritable",
+      "to be touchy",
+      "to be sharp (of a voice, words, etc.)",
+      "to be harsh",
+      "to be angry",
+      "to look displeased",
+      "to look sour",
+      "to be provocative",
+      "to be radical",
+      "to be rebellious"
+    ],
+    "g_th": [
+      "เรียวแหลมขึ้น",
+      "แหลมคม",
+      "คมกริบ",
+      "รู้สึกตึงเครียด",
+      "ประหม่า",
+      "หงุดหงิดง่าย",
+      "อารมณ์ฉุนเฉียวไว",
+      "แหลมสูงบาดหู (น้ำเสียง คำพูด เป็นต้น)",
+      "เกรี้ยวกราดรุนแรง",
+      "โกรธ",
+      "ดูไม่พอใจ",
+      "ทำหน้าบึ้ง",
+      "ยั่วยุอารมณ์",
+      "สุดโต่งล้ำยุค",
+      "มีท่าทีขบถ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_36.json",
+    "bank_index": 489,
+    "entry_key": "煽り",
+    "term": "煽り",
+    "reading": "あおり",
+    "seq": 1391610,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "gust (of wind)",
+        "context": {
+          "term": "煽り",
+          "reading": "あおり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "blast",
+        "context": {
+          "term": "煽り",
+          "reading": "あおり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "influence",
+        "context": {
+          "term": "煽り",
+          "reading": "あおり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "impact",
+        "context": {
+          "term": "煽り",
+          "reading": "あおり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "instigation",
+        "context": {
+          "term": "煽り",
+          "reading": "あおり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "agitation",
+        "context": {
+          "term": "煽り",
+          "reading": "あおり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "incitement",
+        "context": {
+          "term": "煽り",
+          "reading": "あおり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "teaser copy",
+        "context": {
+          "term": "煽り",
+          "reading": "あおり"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "Having fallen victim to increased competition, the company went bankrupt.",
+        "context": {
+          "term": "煽り",
+          "reading": "あおり",
+          "japanese_example": "その会社は競争の激化のあおりを受けて、倒産した。"
+        }
+      }
+    ],
+    "g": [
+      "gust (of wind)",
+      "blast",
+      "influence",
+      "impact",
+      "instigation",
+      "agitation",
+      "incitement",
+      "tailgating",
+      "low angle (photo or drawing)",
+      "teaser copy",
+      "blurb"
+    ],
+    "g_th": [
+      "ลมกระโชก",
+      "กระแสลมแรง",
+      "อิทธิพล",
+      "ผลกระทบ",
+      "การยุยง",
+      "การปลุกปั่น",
+      "การยั่วยุ",
+      "การขับรถจี้ท้าย",
+      "มุมกล้องงัดขึ้น (ภาพถ่ายหรือภาพวาดมุมต่ำ)",
+      "ข้อความโปรยเรียกความสนใจ",
+      "คำโปรย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "その会社は競争の激化のあおりを受けて、倒産した。",
+        "en": "Having fallen victim to increased competition, the company went bankrupt."
+      }
+    ],
+    "ex_th": [
+      "หลังตกเป็นเหยื่อของการแข่งขันที่เพิ่มขึ้น บริษัทก็ล้มละลาย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_36.json",
+    "bank_index": 1460,
+    "entry_key": "組み替える",
+    "term": "組み替える",
+    "reading": "くみかえる",
+    "seq": 1397530,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to recompose",
+        "context": {
+          "term": "組み替える",
+          "reading": "くみかえる"
+        }
+      }
+    ],
+    "g": [
+      "to rearrange (classes)",
+      "to recompose",
+      "to reset",
+      "to recombine (genes)"
+    ],
+    "g_th": [
+      "จัดเรียงใหม่ (เช่น จัดห้องเรียนหรือกลุ่มใหม่)",
+      "เรียบเรียงใหม่",
+      "ตั้งค่าใหม่",
+      "ตัดต่อดัดแปลงพันธุกรรม (ยีน)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "足を温かくするために足を交互に組み替えなければならなかった。",
+        "en": "In order to keep our feet warm we had to shift from one foot to another and keep moving."
+      }
+    ],
+    "ex_th": [
+      "เพื่อทำให้เท้าอุ่นขึ้น เราจึงต้องสลับเปลี่ยนท่ายืนจากเท้าข้างหนึ่งไปอีกข้างหนึ่งและขยับตัวอยู่ตลอดเวลา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_36.json",
+    "bank_index": 1461,
+    "entry_key": "組み換える",
+    "term": "組み換える",
+    "reading": "くみかえる",
+    "seq": 1397530,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to recompose",
+        "context": {
+          "term": "組み換える",
+          "reading": "くみかえる"
+        }
+      }
+    ],
+    "g": [
+      "to rearrange (classes)",
+      "to recompose",
+      "to reset",
+      "to recombine (genes)"
+    ],
+    "g_th": [
+      "จัดเรียงใหม่ (เช่น จัดห้องเรียนหรือกลุ่มใหม่)",
+      "เรียบเรียงใหม่",
+      "ตั้งค่าใหม่",
+      "ตัดต่อดัดแปลงพันธุกรรม (ยีน)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "足を温かくするために足を交互に組み替えなければならなかった。",
+        "en": "In order to keep our feet warm we had to shift from one foot to another and keep moving."
+      }
+    ],
+    "ex_th": [
+      "เพื่อทำให้เท้าอุ่นขึ้น เราจึงต้องสลับเปลี่ยนท่ายืนจากเท้าข้างหนึ่งไปอีกข้างหนึ่งและขยับตัวอยู่ตลอดเวลา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_36.json",
+    "bank_index": 1822,
+    "entry_key": "喪心",
+    "term": "喪心",
+    "reading": "そうしん",
+    "seq": 1399320,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "absent-mindedness",
+        "context": {
+          "term": "喪心",
+          "reading": "そうしん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "stupor",
+        "context": {
+          "term": "喪心",
+          "reading": "そうしん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "stupefaction",
+        "context": {
+          "term": "喪心",
+          "reading": "そうしん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "abstraction",
+        "context": {
+          "term": "喪心",
+          "reading": "そうしん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "devastation",
+        "context": {
+          "term": "喪心",
+          "reading": "そうしん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "fainting",
+        "context": {
+          "term": "喪心",
+          "reading": "そうしん"
+        }
+      }
+    ],
+    "g": [
+      "absent-mindedness",
+      "stupor",
+      "stupefaction",
+      "abstraction",
+      "being stunned (e.g. by the news)",
+      "devastation",
+      "fainting"
+    ],
+    "g_th": [
+      "อาการเหม่อลอย",
+      "อาการมึนงง",
+      "อาการตะลึงงัน",
+      "อาการใจลอย",
+      "การตกใจจนแทบสิ้นสติ (เช่น เมื่อได้ยินข่าวร้าย)",
+      "ความเสียหายอย่างหนัก",
+      "การเป็นลม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_36.json",
+    "bank_index": 1823,
+    "entry_key": "喪神",
+    "term": "喪神",
+    "reading": "そうしん",
+    "seq": 1399320,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "absent-mindedness",
+        "context": {
+          "term": "喪神",
+          "reading": "そうしん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "stupor",
+        "context": {
+          "term": "喪神",
+          "reading": "そうしん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "stupefaction",
+        "context": {
+          "term": "喪神",
+          "reading": "そうしん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "abstraction",
+        "context": {
+          "term": "喪神",
+          "reading": "そうしん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "devastation",
+        "context": {
+          "term": "喪神",
+          "reading": "そうしん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "fainting",
+        "context": {
+          "term": "喪神",
+          "reading": "そうしん"
+        }
+      }
+    ],
+    "g": [
+      "absent-mindedness",
+      "stupor",
+      "stupefaction",
+      "abstraction",
+      "being stunned (e.g. by the news)",
+      "devastation",
+      "fainting"
+    ],
+    "g_th": [
+      "อาการเหม่อลอย",
+      "อาการมึนงง",
+      "อาการตะลึงงัน",
+      "อาการใจลอย",
+      "การตกใจจนแทบสิ้นสติ (เช่น เมื่อได้ยินข่าวร้าย)",
+      "ความเสียหายอย่างหนัก",
+      "การเป็นลม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_37.json",
+    "bank_index": 0,
+    "entry_key": "掻き毟る",
+    "term": "掻き毟る",
+    "reading": "かきむしる",
+    "seq": 1399960,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to tear off",
+        "context": {
+          "term": "掻き毟る",
+          "reading": "かきむしる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to pluck",
+        "context": {
+          "term": "掻き毟る",
+          "reading": "かきむしる"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "She doubled over, clutching her side.",
+        "context": {
+          "term": "掻き毟る",
+          "reading": "かきむしる",
+          "japanese_example": "彼女は身体を折り曲げておなかをかきむしった。"
+        }
+      }
+    ],
+    "g": [
+      "to tear off",
+      "to pluck",
+      "to scratch off"
+    ],
+    "g_th": [
+      "ฉีกออก",
+      "ถอน; ดึงออก",
+      "เกาขูดอย่างบ้าคลั่ง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "彼女は身体を折り曲げておなかをかきむしった。",
+        "en": "She doubled over, clutching her side."
+      }
+    ],
+    "ex_th": [
+      "เธอตัวงอด้วยความเจ็บปวด พลางกุมสีข้างไว้"
+    ]
+  },
+  {
+    "bank_file": "term_bank_37.json",
+    "bank_index": 1,
+    "entry_key": "掻きむしる",
+    "term": "掻きむしる",
+    "reading": "かきむしる",
+    "seq": 1399960,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to tear off",
+        "context": {
+          "term": "掻きむしる",
+          "reading": "かきむしる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to pluck",
+        "context": {
+          "term": "掻きむしる",
+          "reading": "かきむしる"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "She doubled over, clutching her side.",
+        "context": {
+          "term": "掻きむしる",
+          "reading": "かきむしる",
+          "japanese_example": "彼女は身体を折り曲げておなかをかきむしった。"
+        }
+      }
+    ],
+    "g": [
+      "to tear off",
+      "to pluck",
+      "to scratch off"
+    ],
+    "g_th": [
+      "ฉีกออก",
+      "ถอน; ดึงออก",
+      "เกาขูดอย่างบ้าคลั่ง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "彼女は身体を折り曲げておなかをかきむしった。",
+        "en": "She doubled over, clutching her side."
+      }
+    ],
+    "ex_th": [
+      "เธอตัวงอด้วยความเจ็บปวด พลางกุมสีข้างไว้"
+    ]
+  },
+  {
+    "bank_file": "term_bank_37.json",
+    "bank_index": 2,
+    "entry_key": "搔き毟る",
+    "term": "搔き毟る",
+    "reading": "かきむしる",
+    "seq": 1399960,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to tear off",
+        "context": {
+          "term": "搔き毟る",
+          "reading": "かきむしる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to pluck",
+        "context": {
+          "term": "搔き毟る",
+          "reading": "かきむしる"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "She doubled over, clutching her side.",
+        "context": {
+          "term": "搔き毟る",
+          "reading": "かきむしる",
+          "japanese_example": "彼女は身体を折り曲げておなかをかきむしった。"
+        }
+      }
+    ],
+    "g": [
+      "to tear off",
+      "to pluck",
+      "to scratch off"
+    ],
+    "g_th": [
+      "ฉีกออก",
+      "ถอน; ดึงออก",
+      "เกาขูดอย่างบ้าคลั่ง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "彼女は身体を折り曲げておなかをかきむしった。",
+        "en": "She doubled over, clutching her side."
+      }
+    ],
+    "ex_th": [
+      "เธอตัวงอด้วยความเจ็บปวด พลางกุมสีข้างไว้"
+    ]
+  },
+  {
+    "bank_file": "term_bank_37.json",
+    "bank_index": 3,
+    "entry_key": "搔きむしる",
+    "term": "搔きむしる",
+    "reading": "かきむしる",
+    "seq": 1399960,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to tear off",
+        "context": {
+          "term": "搔きむしる",
+          "reading": "かきむしる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to pluck",
+        "context": {
+          "term": "搔きむしる",
+          "reading": "かきむしる"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "She doubled over, clutching her side.",
+        "context": {
+          "term": "搔きむしる",
+          "reading": "かきむしる",
+          "japanese_example": "彼女は身体を折り曲げておなかをかきむしった。"
+        }
+      }
+    ],
+    "g": [
+      "to tear off",
+      "to pluck",
+      "to scratch off"
+    ],
+    "g_th": [
+      "ฉีกออก",
+      "ถอน; ดึงออก",
+      "เกาขูดอย่างบ้าคลั่ง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "彼女は身体を折り曲げておなかをかきむしった。",
+        "en": "She doubled over, clutching her side."
+      }
+    ],
+    "ex_th": [
+      "เธอตัวงอด้วยความเจ็บปวด พลางกุมสีข้างไว้"
+    ]
+  },
+  {
+    "bank_file": "term_bank_37.json",
+    "bank_index": 4,
+    "entry_key": "掻く",
+    "term": "掻く",
+    "reading": "かく",
+    "seq": 1399970,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to scratch",
+        "context": {
+          "term": "掻く",
+          "reading": "かく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to paddle",
+        "context": {
+          "term": "掻く",
+          "reading": "かく"
+        }
+      }
+    ],
+    "g": [
+      "to scratch",
+      "to perspire",
+      "to shovel",
+      "to paddle"
+    ],
+    "g_th": [
+      "เกา",
+      "เหงื่อออก",
+      "โกย",
+      "พายเรือ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "to perspire; to sweat"
+    ],
+    "xr_th": [
+      "เหงื่อออก ขับเหงื่อ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_37.json",
+    "bank_index": 5,
+    "entry_key": "搔く",
+    "term": "搔く",
+    "reading": "かく",
+    "seq": 1399970,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to scratch",
+        "context": {
+          "term": "搔く",
+          "reading": "かく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to paddle",
+        "context": {
+          "term": "搔く",
+          "reading": "かく"
+        }
+      }
+    ],
+    "g": [
+      "to scratch",
+      "to perspire",
+      "to shovel",
+      "to paddle"
+    ],
+    "g_th": [
+      "เกา",
+      "เหงื่อออก",
+      "โกย",
+      "พายเรือ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "to perspire; to sweat"
+    ],
+    "xr_th": [
+      "เหงื่อออก ขับเหงื่อ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_37.json",
+    "bank_index": 6,
+    "entry_key": "掻痒",
+    "term": "掻痒",
+    "reading": "そうよう",
+    "seq": 1399980,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "itch",
+        "context": {
+          "term": "掻痒",
+          "reading": "そうよう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "itching",
+        "context": {
+          "term": "掻痒",
+          "reading": "そうよう"
+        }
+      }
+    ],
+    "g": [
+      "itch",
+      "itching"
+    ],
+    "g_th": [
+      "อาการคัน",
+      "อาการคัน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_37.json",
+    "bank_index": 7,
+    "entry_key": "そう痒",
+    "term": "そう痒",
+    "reading": "そうよう",
+    "seq": 1399980,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "itch",
+        "context": {
+          "term": "そう痒",
+          "reading": "そうよう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "itching",
+        "context": {
+          "term": "そう痒",
+          "reading": "そうよう"
+        }
+      }
+    ],
+    "g": [
+      "itch",
+      "itching"
+    ],
+    "g_th": [
+      "อาการคัน",
+      "อาการคัน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_37.json",
+    "bank_index": 8,
+    "entry_key": "瘙痒",
+    "term": "瘙痒",
+    "reading": "そうよう",
+    "seq": 1399980,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "itch",
+        "context": {
+          "term": "瘙痒",
+          "reading": "そうよう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "itching",
+        "context": {
+          "term": "瘙痒",
+          "reading": "そうよう"
+        }
+      }
+    ],
+    "g": [
+      "itch",
+      "itching"
+    ],
+    "g_th": [
+      "อาการคัน",
+      "อาการคัน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_37.json",
+    "bank_index": 9,
+    "entry_key": "掻癢",
+    "term": "掻癢",
+    "reading": "そうよう",
+    "seq": 1399980,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "itch",
+        "context": {
+          "term": "掻癢",
+          "reading": "そうよう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "itching",
+        "context": {
+          "term": "掻癢",
+          "reading": "そうよう"
+        }
+      }
+    ],
+    "g": [
+      "itch",
+      "itching"
+    ],
+    "g_th": [
+      "อาการคัน",
+      "อาการคัน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_37.json",
+    "bank_index": 10,
+    "entry_key": "搔痒",
+    "term": "搔痒",
+    "reading": "そうよう",
+    "seq": 1399980,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "itch",
+        "context": {
+          "term": "搔痒",
+          "reading": "そうよう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "itching",
+        "context": {
+          "term": "搔痒",
+          "reading": "そうよう"
+        }
+      }
+    ],
+    "g": [
+      "itch",
+      "itching"
+    ],
+    "g_th": [
+      "อาการคัน",
+      "อาการคัน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_37.json",
+    "bank_index": 11,
+    "entry_key": "搔癢",
+    "term": "搔癢",
+    "reading": "そうよう",
+    "seq": 1399980,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "itch",
+        "context": {
+          "term": "搔癢",
+          "reading": "そうよう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "itching",
+        "context": {
+          "term": "搔癢",
+          "reading": "そうよう"
+        }
+      }
+    ],
+    "g": [
+      "itch",
+      "itching"
+    ],
+    "g_th": [
+      "อาการคัน",
+      "อาการคัน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_37.json",
+    "bank_index": 12,
+    "entry_key": "操",
+    "term": "操",
+    "reading": "みさお",
+    "seq": 1399990,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "fidelity",
+        "context": {
+          "term": "操",
+          "reading": "みさお"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "honour",
+        "context": {
+          "term": "操",
+          "reading": "みさお"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "honor",
+        "context": {
+          "term": "操",
+          "reading": "みさお"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "constancy",
+        "context": {
+          "term": "操",
+          "reading": "みさお"
+        }
+      }
+    ],
+    "g": [
+      "fidelity",
+      "honour",
+      "honor",
+      "constancy",
+      "chastity (of a woman)",
+      "faithfulness (e.g. to one's husband)"
+    ],
+    "g_th": [
+      "ความซื่อสัตย์",
+      "เกียรติยศ",
+      "เกียรติยศ",
+      "ความมั่นคง",
+      "ความบริสุทธิ์ผุดผ่อง (ของสตรี)",
+      "ความซื่อสัตย์รักเดียวใจเดียว (เช่น ต่อสามี)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  }
+]

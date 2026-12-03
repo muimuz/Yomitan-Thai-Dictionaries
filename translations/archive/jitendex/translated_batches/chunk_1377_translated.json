@@ -1,0 +1,2077 @@
+[
+  {
+    "bank_file": "term_bank_81.json",
+    "bank_index": 1,
+    "entry_key": "遊君",
+    "term": "遊君",
+    "reading": "ゆうくん",
+    "seq": 1826700,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "prostitute",
+        "context": {
+          "term": "遊君",
+          "reading": "ゆうくん"
+        }
+      }
+    ],
+    "g": [
+      "prostitute"
+    ],
+    "g_th": [
+      "โสเภณี; หญิงคณิกา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_81.json",
+    "bank_index": 4,
+    "entry_key": "遊歩",
+    "term": "遊歩",
+    "reading": "ゆうほ",
+    "seq": 1826730,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "walk",
+        "context": {
+          "term": "遊歩",
+          "reading": "ゆうほ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "promenade",
+        "context": {
+          "term": "遊歩",
+          "reading": "ゆうほ"
+        }
+      }
+    ],
+    "g": [
+      "walk",
+      "promenade"
+    ],
+    "g_th": [
+      "เดิน",
+      "เดินเล่น; เดินเล่นชมวิว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_81.json",
+    "bank_index": 6,
+    "entry_key": "遊牧民",
+    "term": "遊牧民",
+    "reading": "ゆうぼくみん",
+    "seq": 1826740,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "nomad",
+        "context": {
+          "term": "遊牧民",
+          "reading": "ゆうぼくみん"
+        }
+      }
+    ],
+    "g": [
+      "nomad"
+    ],
+    "g_th": [
+      "ชนเผ่าเร่ร่อน; ชนเผ่าเลี้ยงสัตว์เร่ร่อน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_81.json",
+    "bank_index": 7,
+    "entry_key": "遊金",
+    "term": "遊金",
+    "reading": "ゆうきん",
+    "seq": 1826750,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "idle money",
+        "context": {
+          "term": "遊金",
+          "reading": "ゆうきん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "idle capital",
+        "context": {
+          "term": "遊金",
+          "reading": "ゆうきん"
+        }
+      }
+    ],
+    "g": [
+      "idle money",
+      "idle capital"
+    ],
+    "g_th": [
+      "เงินที่ไม่ได้ใช้",
+      "เงินทุนที่ไม่ได้ใช้งาน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_81.json",
+    "bank_index": 8,
+    "entry_key": "遊侠",
+    "term": "遊侠",
+    "reading": "ゆうきょう",
+    "seq": 1826760,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "chivalrous person",
+        "context": {
+          "term": "遊侠",
+          "reading": "ゆうきょう"
+        }
+      }
+    ],
+    "g": [
+      "chivalrous person"
+    ],
+    "g_th": [
+      "ผู้กล้าผดุงคุณธรรม; ผู้มีจิตใจนักเลง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_81.json",
+    "bank_index": 9,
+    "entry_key": "游侠",
+    "term": "游侠",
+    "reading": "ゆうきょう",
+    "seq": 1826760,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "chivalrous person",
+        "context": {
+          "term": "游侠",
+          "reading": "ゆうきょう"
+        }
+      }
+    ],
+    "g": [
+      "chivalrous person"
+    ],
+    "g_th": [
+      "ผู้กล้าผดุงคุณธรรม; ผู้มีจิตใจนักเลง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_81.json",
+    "bank_index": 10,
+    "entry_key": "遊俠",
+    "term": "遊俠",
+    "reading": "ゆうきょう",
+    "seq": 1826760,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "chivalrous person",
+        "context": {
+          "term": "遊俠",
+          "reading": "ゆうきょう"
+        }
+      }
+    ],
+    "g": [
+      "chivalrous person"
+    ],
+    "g_th": [
+      "ผู้กล้าผดุงคุณธรรม; ผู้มีจิตใจนักเลง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_81.json",
+    "bank_index": 11,
+    "entry_key": "游俠",
+    "term": "游俠",
+    "reading": "ゆうきょう",
+    "seq": 1826760,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "chivalrous person",
+        "context": {
+          "term": "游俠",
+          "reading": "ゆうきょう"
+        }
+      }
+    ],
+    "g": [
+      "chivalrous person"
+    ],
+    "g_th": [
+      "ผู้กล้าผดุงคุณธรรม; ผู้มีจิตใจนักเลง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_81.json",
+    "bank_index": 14,
+    "entry_key": "遊客",
+    "term": "遊客",
+    "reading": "ゆうかく",
+    "seq": 1826780,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "sightseer",
+        "context": {
+          "term": "遊客",
+          "reading": "ゆうかく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "playboy",
+        "context": {
+          "term": "遊客",
+          "reading": "ゆうかく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "loafer",
+        "context": {
+          "term": "遊客",
+          "reading": "ゆうかく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "slacker",
+        "context": {
+          "term": "遊客",
+          "reading": "ゆうかく"
+        }
+      }
+    ],
+    "g": [
+      "sightseer",
+      "playboy",
+      "loafer",
+      "slacker",
+      "frequenter of red-light districts"
+    ],
+    "g_th": [
+      "นักท่องเที่ยวชมสถานที่",
+      "เพลย์บอย; ชายเจ้าชู้",
+      "คนเกียจคร้าน",
+      "คนอู้งาน",
+      "ขาประจำย่านโคมแดง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_81.json",
+    "bank_index": 15,
+    "entry_key": "遊び時間",
+    "term": "遊び時間",
+    "reading": "あそびじかん",
+    "seq": 1826790,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "recess",
+        "context": {
+          "term": "遊び時間",
+          "reading": "あそびじかん"
+        }
+      }
+    ],
+    "g": [
+      "playtime",
+      "recess"
+    ],
+    "g_th": [
+      "เวลาเล่น",
+      "เวลาพัก; เวลาว่าง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_81.json",
+    "bank_index": 16,
+    "entry_key": "遊動円木",
+    "term": "遊動円木",
+    "reading": "ゆうどうえんぼく",
+    "seq": 1826800,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "horizontal bar",
+        "context": {
+          "term": "遊動円木",
+          "reading": "ゆうどうえんぼく"
+        }
+      }
+    ],
+    "g": [
+      "swinging log",
+      "horizontal bar"
+    ],
+    "g_th": [
+      "คานไม้แกว่งในสนามเด็กเล่น",
+      "คานแกว่ง; บาร์แนวนอน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_81.json",
+    "bank_index": 18,
+    "entry_key": "遊猟",
+    "term": "遊猟",
+    "reading": "ゆうりょう",
+    "seq": 1826810,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "hunting",
+        "context": {
+          "term": "遊猟",
+          "reading": "ゆうりょう"
+        }
+      }
+    ],
+    "g": [
+      "hunting"
+    ],
+    "g_th": [
+      "การล่าสัตว์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_81.json",
+    "bank_index": 20,
+    "entry_key": "遊惰",
+    "term": "遊惰",
+    "reading": "ゆうだ",
+    "seq": 1826830,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "indolence",
+        "context": {
+          "term": "遊惰",
+          "reading": "ゆうだ"
+        }
+      }
+    ],
+    "g": [
+      "indolence"
+    ],
+    "g_th": [
+      "ความเกียจคร้าน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_81.json",
+    "bank_index": 21,
+    "entry_key": "遊資",
+    "term": "遊資",
+    "reading": "ゆうし",
+    "seq": 1826840,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "idle capital",
+        "context": {
+          "term": "遊資",
+          "reading": "ゆうし"
+        }
+      }
+    ],
+    "g": [
+      "idle funds",
+      "idle capital"
+    ],
+    "g_th": [
+      "เงินทุนที่ไม่ได้ใช้งาน",
+      "เงินทุนที่ไม่ได้ใช้งาน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_81.json",
+    "bank_index": 22,
+    "entry_key": "遊歴",
+    "term": "遊歴",
+    "reading": "ゆうれき",
+    "seq": 1826850,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "tour",
+        "context": {
+          "term": "遊歴",
+          "reading": "ゆうれき"
+        }
+      }
+    ],
+    "g": [
+      "tour"
+    ],
+    "g_th": [
+      "การเดินทางท่องเที่ยว; การตระเวนเที่ยว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_81.json",
+    "bank_index": 28,
+    "entry_key": "遊戯的",
+    "term": "遊戯的",
+    "reading": "ゆうぎてき",
+    "seq": 1826880,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "playful",
+        "context": {
+          "term": "遊戯的",
+          "reading": "ゆうぎてき"
+        }
+      }
+    ],
+    "g": [
+      "playful"
+    ],
+    "g_th": [
+      "ขี้เล่น; มีลักษณะสนุกสนาน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_81.json",
+    "bank_index": 32,
+    "entry_key": "遊興費",
+    "term": "遊興費",
+    "reading": "ゆうきょうひ",
+    "seq": 1826900,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "entertainment expenses",
+        "context": {
+          "term": "遊興費",
+          "reading": "ゆうきょうひ"
+        }
+      }
+    ],
+    "g": [
+      "entertainment expenses"
+    ],
+    "g_th": [
+      "ค่าใช้จ่ายเพื่อความบันเทิง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_81.json",
+    "bank_index": 33,
+    "entry_key": "遊覧地",
+    "term": "遊覧地",
+    "reading": "ゆうらんち",
+    "seq": 1826910,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "resort",
+        "context": {
+          "term": "遊覧地",
+          "reading": "ゆうらんち"
+        }
+      }
+    ],
+    "g": [
+      "resort"
+    ],
+    "g_th": [
+      "สถานที่ท่องเที่ยว; แหล่งท่องเที่ยว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_81.json",
+    "bank_index": 35,
+    "entry_key": "遊覧客",
+    "term": "遊覧客",
+    "reading": "ゆうらんきゃく",
+    "seq": 1826920,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "sightseer",
+        "context": {
+          "term": "遊覧客",
+          "reading": "ゆうらんきゃく"
+        }
+      }
+    ],
+    "g": [
+      "sightseer",
+      "tourist"
+    ],
+    "g_th": [
+      "นักท่องเที่ยว; ผู้มาเที่ยวชม",
+      "นักท่องเที่ยว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_81.json",
+    "bank_index": 51,
+    "entry_key": "農作",
+    "term": "農作",
+    "reading": "のうさく",
+    "seq": 1827040,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "farming",
+        "context": {
+          "term": "農作",
+          "reading": "のうさく"
+        }
+      }
+    ],
+    "g": [
+      "farming"
+    ],
+    "g_th": [
+      "การเพาะปลูก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_81.json",
+    "bank_index": 52,
+    "entry_key": "農作物",
+    "term": "農作物",
+    "reading": "のうさくぶつ",
+    "seq": 1827050,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "crops",
+        "context": {
+          "term": "農作物",
+          "reading": "のうさくぶつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "agricultural produce",
+        "context": {
+          "term": "農作物",
+          "reading": "のうさくぶつ"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "The crops are up to the average.",
+        "context": {
+          "term": "農作物",
+          "reading": "のうさくぶつ",
+          "japanese_example": "農作物は平年並みだ。"
+        }
+      }
+    ],
+    "g": [
+      "crops",
+      "agricultural produce"
+    ],
+    "g_th": [
+      "พืชผล",
+      "ผลผลิตทางการเกษตร"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "農作物は平年並みだ。",
+        "en": "The crops are up to the average."
+      }
+    ],
+    "ex_th": [
+      "ผลผลิตทางการเกษตรอยู่ในระดับเฉลี่ยของปีปกติ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_81.json",
+    "bank_index": 53,
+    "entry_key": "農作物",
+    "term": "農作物",
+    "reading": "のうさくもつ",
+    "seq": 1827050,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "crops",
+        "context": {
+          "term": "農作物",
+          "reading": "のうさくもつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "agricultural produce",
+        "context": {
+          "term": "農作物",
+          "reading": "のうさくもつ"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "The crops are up to the average.",
+        "context": {
+          "term": "農作物",
+          "reading": "のうさくもつ",
+          "japanese_example": "農作物は平年並みだ。"
+        }
+      }
+    ],
+    "g": [
+      "crops",
+      "agricultural produce"
+    ],
+    "g_th": [
+      "พืชผล",
+      "ผลผลิตทางการเกษตร"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "農作物は平年並みだ。",
+        "en": "The crops are up to the average."
+      }
+    ],
+    "ex_th": [
+      "ผลผลิตทางการเกษตรอยู่ในระดับเฉลี่ยของปีปกติ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_81.json",
+    "bank_index": 1342,
+    "entry_key": "霊迎え",
+    "term": "霊迎え",
+    "reading": "たまむかえ",
+    "seq": 1833220,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "welcoming the spirits of one's ancestors on the first day of the Bon Festival (by lighting small fires)",
+        "context": {
+          "term": "霊迎え",
+          "reading": "たまむかえ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① Obon; Bon Festival",
+        "context": {
+          "term": "霊迎え",
+          "reading": "たまむかえ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "sending off the spirits of one's ancestors on the last day of the Bon Festival (by lighting small fires)",
+        "context": {
+          "term": "霊迎え",
+          "reading": "たまむかえ"
+        }
+      }
+    ],
+    "g": [
+      "welcoming the spirits of one's ancestors on the first day of the Bon Festival (by lighting small fires)"
+    ],
+    "g_th": [
+      "การจุดไฟเล็ก ๆ เพื่อต้อนรับดวงวิญญาณบรรพบุรุษในวันแรกของเทศกาลโอบง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① Obon; Bon Festival",
+      "sending off the spirits of one's ancestors on the last day of the Bon Festival (by lighting small fires)"
+    ],
+    "xr_th": [
+      "① เทศกาลโอบง; เทศกาลบง",
+      "การจุดไฟเล็ก ๆ เพื่อส่งดวงวิญญาณบรรพบุรุษกลับในวันสุดท้ายของเทศกาลโอบง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_81.json",
+    "bank_index": 1343,
+    "entry_key": "魂迎え",
+    "term": "魂迎え",
+    "reading": "たまむかえ",
+    "seq": 1833220,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "welcoming the spirits of one's ancestors on the first day of the Bon Festival (by lighting small fires)",
+        "context": {
+          "term": "魂迎え",
+          "reading": "たまむかえ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① Obon; Bon Festival",
+        "context": {
+          "term": "魂迎え",
+          "reading": "たまむかえ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "sending off the spirits of one's ancestors on the last day of the Bon Festival (by lighting small fires)",
+        "context": {
+          "term": "魂迎え",
+          "reading": "たまむかえ"
+        }
+      }
+    ],
+    "g": [
+      "welcoming the spirits of one's ancestors on the first day of the Bon Festival (by lighting small fires)"
+    ],
+    "g_th": [
+      "การจุดไฟเล็ก ๆ เพื่อต้อนรับดวงวิญญาณบรรพบุรุษในวันแรกของเทศกาลโอบง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① Obon; Bon Festival",
+      "sending off the spirits of one's ancestors on the last day of the Bon Festival (by lighting small fires)"
+    ],
+    "xr_th": [
+      "① เทศกาลโอบง; เทศกาลบง",
+      "การจุดไฟเล็ก ๆ เพื่อส่งดวงวิญญาณบรรพบุรุษกลับในวันสุดท้ายของเทศกาลโอบง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_82.json",
+    "bank_index": 4,
+    "entry_key": "腰あて",
+    "term": "腰あて",
+    "reading": "こしあて",
+    "seq": 1836370,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "bustle",
+        "context": {
+          "term": "腰あて",
+          "reading": "こしあて"
+        }
+      }
+    ],
+    "g": [
+      "bustle",
+      "crinolette",
+      "patch lining the seat (kimono)",
+      "hip pad (football)",
+      "loin guard (armor)",
+      "tasse"
+    ],
+    "g_th": [
+      "โครงเสริมสะโพกของกระโปรง",
+      "โครงกระโปรงเสริมสะโพก",
+      "ผ้าบุเสริมบริเวณก้น (กิโมโน)",
+      "สนับสะโพก (อเมริกันฟุตบอล)",
+      "เกราะป้องกันเอว (ชุดเกราะ)",
+      "เกราะสะโพก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_82.json",
+    "bank_index": 5,
+    "entry_key": "腰当て",
+    "term": "腰当て",
+    "reading": "こしあて",
+    "seq": 1836370,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "bustle",
+        "context": {
+          "term": "腰当て",
+          "reading": "こしあて"
+        }
+      }
+    ],
+    "g": [
+      "bustle",
+      "crinolette",
+      "patch lining the seat (kimono)",
+      "hip pad (football)",
+      "loin guard (armor)",
+      "tasse"
+    ],
+    "g_th": [
+      "โครงเสริมสะโพกของกระโปรง",
+      "โครงกระโปรงเสริมสะโพก",
+      "ผ้าบุเสริมบริเวณก้น (กิโมโน)",
+      "สนับสะโพก (อเมริกันฟุตบอล)",
+      "เกราะป้องกันเอว (ชุดเกราะ)",
+      "เกราะสะโพก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_82.json",
+    "bank_index": 11,
+    "entry_key": "腰の物",
+    "term": "腰の物",
+    "reading": "こしのもの",
+    "seq": 1836420,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "sword worn on the hip",
+        "context": {
+          "term": "腰の物",
+          "reading": "こしのもの"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "something worn on the hip (e.g. sword, pill box, money pouch)",
+        "context": {
+          "term": "腰の物",
+          "reading": "こしのもの"
+        }
+      }
+    ],
+    "g": [
+      "sword worn on the hip",
+      "something worn on the hip (e.g. sword, pill box, money pouch)"
+    ],
+    "g_th": [
+      "ดาบที่เหน็บไว้ข้างเอว",
+      "สิ่งของที่พกไว้ข้างเอว (เช่น ดาบ กล่องยา หรือถุงเงิน)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "something worn on the hip (e.g. sword, pill box, money pouch)"
+    ],
+    "xr_th": [
+      "ของใช้ที่พกติดเอว (เช่น ดาบ ตลับยา ถุงเงิน)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_82.json",
+    "bank_index": 13,
+    "entry_key": "腰高",
+    "term": "腰高",
+    "reading": "こしだか",
+    "seq": 1836450,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "overbearing",
+        "context": {
+          "term": "腰高",
+          "reading": "こしだか"
+        }
+      }
+    ],
+    "g": [
+      "overbearing",
+      "unstable wrestling stance"
+    ],
+    "g_th": [
+      "วางท่าข่มคน; วางตัวเหนือกว่า",
+      "ท่ายืนมวยปล้ำที่ไม่มั่นคงเพราะจุดศูนย์ถ่วงสูง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_82.json",
+    "bank_index": 15,
+    "entry_key": "腰弱",
+    "term": "腰弱",
+    "reading": "こしよわ",
+    "seq": 1836470,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "spineless person",
+        "context": {
+          "term": "腰弱",
+          "reading": "こしよわ"
+        }
+      }
+    ],
+    "g": [
+      "bad back",
+      "spineless person"
+    ],
+    "g_th": [
+      "อาการปวดหลังหรือเอวไม่ดี",
+      "คนหลังไม่แข็งแรง; คนปวดหลัง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_82.json",
+    "bank_index": 18,
+    "entry_key": "腰張り",
+    "term": "腰張り",
+    "reading": "こしばり",
+    "seq": 1836500,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "wainscoting",
+        "context": {
+          "term": "腰張り",
+          "reading": "こしばり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "wainscotting",
+        "context": {
+          "term": "腰張り",
+          "reading": "こしばり"
+        }
+      }
+    ],
+    "g": [
+      "wainscoting",
+      "wainscotting",
+      "sliding door's decorative paper skirt"
+    ],
+    "g_th": [
+      "กรุผนังช่วงล่าง",
+      "แผ่นกรุผนังช่วงล่าง",
+      "กระดาษตกแต่งช่วงล่างของประตูบานเลื่อน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_82.json",
+    "bank_index": 19,
+    "entry_key": "腰張",
+    "term": "腰張",
+    "reading": "こしばり",
+    "seq": 1836500,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "wainscoting",
+        "context": {
+          "term": "腰張",
+          "reading": "こしばり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "wainscotting",
+        "context": {
+          "term": "腰張",
+          "reading": "こしばり"
+        }
+      }
+    ],
+    "g": [
+      "wainscoting",
+      "wainscotting",
+      "sliding door's decorative paper skirt"
+    ],
+    "g_th": [
+      "กรุผนังช่วงล่าง",
+      "แผ่นกรุผนังช่วงล่าง",
+      "กระดาษตกแต่งช่วงล่างของประตูบานเลื่อน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_82.json",
+    "bank_index": 21,
+    "entry_key": "腰縄",
+    "term": "腰縄",
+    "reading": "こしなわ",
+    "seq": 1836530,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "leash",
+        "context": {
+          "term": "腰縄",
+          "reading": "こしなわ"
+        }
+      }
+    ],
+    "g": [
+      "leash",
+      "rope tied round prisoner's waists"
+    ],
+    "g_th": [
+      "สายจูง; เชือกจูง",
+      "เชือกมัดเอวนักโทษ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_82.json",
+    "bank_index": 23,
+    "entry_key": "約手",
+    "term": "約手",
+    "reading": "やくて",
+    "seq": 1836540,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "promissory note",
+        "context": {
+          "term": "約手",
+          "reading": "やくて"
+        }
+      }
+    ],
+    "g": [
+      "promissory note"
+    ],
+    "g_th": [
+      "ตั๋วสัญญาใช้เงิน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_82.json",
+    "bank_index": 24,
+    "entry_key": "約束手形",
+    "term": "約束手形",
+    "reading": "やくそくてがた",
+    "seq": 1836550,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "promissory note",
+        "context": {
+          "term": "約束手形",
+          "reading": "やくそくてがた"
+        }
+      }
+    ],
+    "g": [
+      "promissory note"
+    ],
+    "g_th": [
+      "ตั๋วสัญญาใช้เงิน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_82.json",
+    "bank_index": 25,
+    "entry_key": "約束事",
+    "term": "約束事",
+    "reading": "やくそくごと",
+    "seq": 1836560,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "promise",
+        "context": {
+          "term": "約束事",
+          "reading": "やくそくごと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "vow",
+        "context": {
+          "term": "約束事",
+          "reading": "やくそくごと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "engagement",
+        "context": {
+          "term": "約束事",
+          "reading": "やくそくごと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "convention",
+        "context": {
+          "term": "約束事",
+          "reading": "やくそくごと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "rule",
+        "context": {
+          "term": "約束事",
+          "reading": "やくそくごと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "resolution",
+        "context": {
+          "term": "約束事",
+          "reading": "やくそくごと"
+        }
+      }
+    ],
+    "g": [
+      "promise",
+      "vow",
+      "engagement",
+      "convention",
+      "rule",
+      "resolution"
+    ],
+    "g_th": [
+      "คำสัญญา",
+      "คำปฏิญาณ",
+      "การหมั้นหมาย",
+      "ธรรมเนียมปฏิบัติ",
+      "กฎ",
+      "ปณิธาน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_82.json",
+    "bank_index": 26,
+    "entry_key": "約束ごと",
+    "term": "約束ごと",
+    "reading": "やくそくごと",
+    "seq": 1836560,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "promise",
+        "context": {
+          "term": "約束ごと",
+          "reading": "やくそくごと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "vow",
+        "context": {
+          "term": "約束ごと",
+          "reading": "やくそくごと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "engagement",
+        "context": {
+          "term": "約束ごと",
+          "reading": "やくそくごと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "convention",
+        "context": {
+          "term": "約束ごと",
+          "reading": "やくそくごと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "rule",
+        "context": {
+          "term": "約束ごと",
+          "reading": "やくそくごと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "resolution",
+        "context": {
+          "term": "約束ごと",
+          "reading": "やくそくごと"
+        }
+      }
+    ],
+    "g": [
+      "promise",
+      "vow",
+      "engagement",
+      "convention",
+      "rule",
+      "resolution"
+    ],
+    "g_th": [
+      "คำสัญญา",
+      "คำปฏิญาณ",
+      "การหมั้นหมาย",
+      "ธรรมเนียมปฏิบัติ",
+      "กฎ",
+      "ปณิธาน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_82.json",
+    "bank_index": 27,
+    "entry_key": "約言",
+    "term": "約言",
+    "reading": "やくげん",
+    "seq": 1836570,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "summary",
+        "context": {
+          "term": "約言",
+          "reading": "やくげん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "contraction",
+        "context": {
+          "term": "約言",
+          "reading": "やくげん"
+        }
+      }
+    ],
+    "g": [
+      "summary",
+      "contraction",
+      "verbal agreement"
+    ],
+    "g_th": [
+      "บทสรุป",
+      "คำย่อ",
+      "ข้อตกลงด้วยวาจา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_82.json",
+    "bank_index": 29,
+    "entry_key": "約定済み",
+    "term": "約定済み",
+    "reading": "やくじょうずみ",
+    "seq": 1836590,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "promised",
+        "context": {
+          "term": "約定済み",
+          "reading": "やくじょうずみ"
+        }
+      }
+    ],
+    "g": [
+      "promised"
+    ],
+    "g_th": [
+      "ได้ให้สัญญาไว้แล้ว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_82.json",
+    "bank_index": 31,
+    "entry_key": "約諾",
+    "term": "約諾",
+    "reading": "やくだく",
+    "seq": 1836600,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "agreement",
+        "context": {
+          "term": "約諾",
+          "reading": "やくだく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "promise",
+        "context": {
+          "term": "約諾",
+          "reading": "やくだく"
+        }
+      }
+    ],
+    "g": [
+      "agreement",
+      "promise"
+    ],
+    "g_th": [
+      "ข้อตกลง",
+      "คำสัญญา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_82.json",
+    "bank_index": 32,
+    "entry_key": "殻竿",
+    "term": "殻竿",
+    "reading": "からざお",
+    "seq": 1836610,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "flail (for threshing grain)",
+        "context": {
+          "term": "殻竿",
+          "reading": "からざお"
+        }
+      }
+    ],
+    "g": [
+      "flail (for threshing grain)"
+    ],
+    "g_th": [
+      "คราดนวดข้าว; เครื่องตีเมล็ดข้าว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_82.json",
+    "bank_index": 33,
+    "entry_key": "連枷",
+    "term": "連枷",
+    "reading": "からざお",
+    "seq": 1836610,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "flail (for threshing grain)",
+        "context": {
+          "term": "連枷",
+          "reading": "からざお"
+        }
+      }
+    ],
+    "g": [
+      "flail (for threshing grain)"
+    ],
+    "g_th": [
+      "คราดนวดข้าว; เครื่องตีเมล็ดข้าว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_82.json",
+    "bank_index": 34,
+    "entry_key": "唐竿",
+    "term": "唐竿",
+    "reading": "からざお",
+    "seq": 1836610,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "flail (for threshing grain)",
+        "context": {
+          "term": "唐竿",
+          "reading": "からざお"
+        }
+      }
+    ],
+    "g": [
+      "flail (for threshing grain)"
+    ],
+    "g_th": [
+      "คราดนวดข้าว; เครื่องตีเมล็ดข้าว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_82.json",
+    "bank_index": 35,
+    "entry_key": "唐棹",
+    "term": "唐棹",
+    "reading": "からざお",
+    "seq": 1836610,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "flail (for threshing grain)",
+        "context": {
+          "term": "唐棹",
+          "reading": "からざお"
+        }
+      }
+    ],
+    "g": [
+      "flail (for threshing grain)"
+    ],
+    "g_th": [
+      "คราดนวดข้าว; เครื่องตีเมล็ดข้าว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_82.json",
+    "bank_index": 36,
+    "entry_key": "殻竿",
+    "term": "殻竿",
+    "reading": "からさお",
+    "seq": 1836610,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "flail (for threshing grain)",
+        "context": {
+          "term": "殻竿",
+          "reading": "からさお"
+        }
+      }
+    ],
+    "g": [
+      "flail (for threshing grain)"
+    ],
+    "g_th": [
+      "คราดนวดข้าว; เครื่องตีเมล็ดข้าว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_82.json",
+    "bank_index": 37,
+    "entry_key": "連枷",
+    "term": "連枷",
+    "reading": "からさお",
+    "seq": 1836610,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "flail (for threshing grain)",
+        "context": {
+          "term": "連枷",
+          "reading": "からさお"
+        }
+      }
+    ],
+    "g": [
+      "flail (for threshing grain)"
+    ],
+    "g_th": [
+      "คราดนวดข้าว; เครื่องตีเมล็ดข้าว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_82.json",
+    "bank_index": 38,
+    "entry_key": "唐竿",
+    "term": "唐竿",
+    "reading": "からさお",
+    "seq": 1836610,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "flail (for threshing grain)",
+        "context": {
+          "term": "唐竿",
+          "reading": "からさお"
+        }
+      }
+    ],
+    "g": [
+      "flail (for threshing grain)"
+    ],
+    "g_th": [
+      "คราดนวดข้าว; เครื่องตีเมล็ดข้าว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_82.json",
+    "bank_index": 39,
+    "entry_key": "唐棹",
+    "term": "唐棹",
+    "reading": "からさお",
+    "seq": 1836610,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "flail (for threshing grain)",
+        "context": {
+          "term": "唐棹",
+          "reading": "からさお"
+        }
+      }
+    ],
+    "g": [
+      "flail (for threshing grain)"
+    ],
+    "g_th": [
+      "คราดนวดข้าว; เครื่องตีเมล็ดข้าว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_82.json",
+    "bank_index": 40,
+    "entry_key": "連枷",
+    "term": "連枷",
+    "reading": "れんか",
+    "seq": 1836610,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "flail (for threshing grain)",
+        "context": {
+          "term": "連枷",
+          "reading": "れんか"
+        }
+      }
+    ],
+    "g": [
+      "flail (for threshing grain)"
+    ],
+    "g_th": [
+      "คราดนวดข้าว; เครื่องตีเมล็ดข้าว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_82.json",
+    "bank_index": 41,
+    "entry_key": "連架",
+    "term": "連架",
+    "reading": "れんか",
+    "seq": 1836610,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "flail (for threshing grain)",
+        "context": {
+          "term": "連架",
+          "reading": "れんか"
+        }
+      }
+    ],
+    "g": [
+      "flail (for threshing grain)"
+    ],
+    "g_th": [
+      "คราดนวดข้าว; เครื่องตีเมล็ดข้าว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_82.json",
+    "bank_index": 54,
+    "entry_key": "穀潰し",
+    "term": "穀潰し",
+    "reading": "ごくつぶし",
+    "seq": 1836640,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "good-for-nothing",
+        "context": {
+          "term": "穀潰し",
+          "reading": "ごくつぶし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "parasite",
+        "context": {
+          "term": "穀潰し",
+          "reading": "ごくつぶし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "deadbeat",
+        "context": {
+          "term": "穀潰し",
+          "reading": "ごくつぶし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "loafer",
+        "context": {
+          "term": "穀潰し",
+          "reading": "ごくつぶし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "drone",
+        "context": {
+          "term": "穀潰し",
+          "reading": "ごくつぶし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "idler",
+        "context": {
+          "term": "穀潰し",
+          "reading": "ごくつぶし"
+        }
+      }
+    ],
+    "g": [
+      "good-for-nothing",
+      "parasite",
+      "deadbeat",
+      "loafer",
+      "drone",
+      "idler"
+    ],
+    "g_th": [
+      "คนไร้ประโยชน์",
+      "ปรสิต; คนเกาะคนอื่นกิน",
+      "คนเบี้ยวหนี้; คนไม่ยอมจ่ายหนี้",
+      "คนเกียจคร้าน",
+      "คนเอาแต่กินไม่ทำงาน",
+      "คนไม่เอาถ่าน; คนขี้เกียจ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  }
+]

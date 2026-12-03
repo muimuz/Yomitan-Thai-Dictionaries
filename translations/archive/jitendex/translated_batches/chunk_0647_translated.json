@@ -1,0 +1,3610 @@
+[
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1427,
+    "entry_key": "スロット時間",
+    "seq": 2304850,
+    "term": "スロット時間",
+    "reading": "スロットじかん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "slot time (in CSMA-CD)"
+    ],
+    "g_th": [
+      "ช่วงเวลาช่องสัญญาณ (ระบบซีเอสเอ็มเอ-ซีดี)"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1428,
+    "entry_key": "スワップアウト",
+    "seq": 2304860,
+    "term": "スワップアウト",
+    "reading": "スワップアウト",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "g": [
+      "swapping out (data from main memory to secondary storage)"
+    ],
+    "xr": [
+      "swapping in (data from secondary storage to main memory)"
+    ],
+    "g_th": [
+      "การย้ายข้อมูลจากหน่วยความจำหลักไปยังหน่วยเก็บข้อมูลรอง"
+    ],
+    "xr_th": [
+      "การนำข้อมูลจากหน่วยเก็บข้อมูลรองเข้าสู่หน่วยความจำหลัก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1429,
+    "entry_key": "スワップ・アウト",
+    "seq": 2304860,
+    "term": "スワップ・アウト",
+    "reading": "スワップ・アウト",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "g": [
+      "swapping out (data from main memory to secondary storage)"
+    ],
+    "xr": [
+      "swapping in (data from secondary storage to main memory)"
+    ],
+    "g_th": [
+      "การย้ายข้อมูลจากหน่วยความจำหลักไปยังหน่วยเก็บข้อมูลรอง"
+    ],
+    "xr_th": [
+      "การนำข้อมูลจากหน่วยเก็บข้อมูลรองเข้าสู่หน่วยความจำหลัก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1430,
+    "entry_key": "スワップイン",
+    "seq": 2304870,
+    "term": "スワップイン",
+    "reading": "スワップイン",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "g": [
+      "swapping in (data from secondary storage to main memory)"
+    ],
+    "xr": [
+      "swapping out (data from main memory to secondary storage)"
+    ],
+    "g_th": [
+      "การนำข้อมูลจากหน่วยเก็บข้อมูลรองเข้าสู่หน่วยความจำหลัก"
+    ],
+    "xr_th": [
+      "การย้ายข้อมูลจากหน่วยความจำหลักไปยังหน่วยเก็บข้อมูลรอง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1431,
+    "entry_key": "スワップ・イン",
+    "seq": 2304870,
+    "term": "スワップ・イン",
+    "reading": "スワップ・イン",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "g": [
+      "swapping in (data from secondary storage to main memory)"
+    ],
+    "xr": [
+      "swapping out (data from main memory to secondary storage)"
+    ],
+    "g_th": [
+      "การนำข้อมูลจากหน่วยเก็บข้อมูลรองเข้าสู่หน่วยความจำหลัก"
+    ],
+    "xr_th": [
+      "การย้ายข้อมูลจากหน่วยความจำหลักไปยังหน่วยเก็บข้อมูลรอง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1432,
+    "entry_key": "スワップファイル",
+    "seq": 2304890,
+    "term": "スワップファイル",
+    "reading": "スワップファイル",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "swap file"
+    ],
+    "g_th": [
+      "แฟ้มสลับหน่วยความจำ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1433,
+    "entry_key": "スワップ・ファイル",
+    "seq": 2304890,
+    "term": "スワップ・ファイル",
+    "reading": "スワップ・ファイル",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "swap file"
+    ],
+    "g_th": [
+      "แฟ้มสลับหน่วยความจำ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1434,
+    "entry_key": "スワップ領域",
+    "seq": 2304900,
+    "term": "スワップ領域",
+    "reading": "スワップりょういき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "swap space",
+      "swap area"
+    ],
+    "g_th": [
+      "พื้นที่สลับหน่วยความจำ",
+      "พื้นที่สลับหน่วยความจำ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1435,
+    "entry_key": "ズームボックス",
+    "seq": 2304910,
+    "term": "ズームボックス",
+    "reading": "ズームボックス",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "zoom box"
+    ],
+    "g_th": [
+      "กรอบขยายภาพ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1436,
+    "entry_key": "ズーム・ボックス",
+    "seq": 2304910,
+    "term": "ズーム・ボックス",
+    "reading": "ズーム・ボックス",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "zoom box"
+    ],
+    "g_th": [
+      "กรอบขยายภาพ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1437,
+    "entry_key": "セカンダリＤＮＳサーバ",
+    "seq": 2304920,
+    "term": "セカンダリＤＮＳサーバ",
+    "reading": "セカンダリディーエヌエスサーバ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "secondary DNS server"
+    ],
+    "g_th": [
+      "เซิร์ฟเวอร์ชื่อโดเมนสำรอง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1438,
+    "entry_key": "セカンダリキャッシュ",
+    "seq": 2304930,
+    "term": "セカンダリキャッシュ",
+    "reading": "セカンダリキャッシュ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "secondary cache"
+    ],
+    "g_th": [
+      "แคชระดับรอง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1439,
+    "entry_key": "セカンダリ・キャッシュ",
+    "seq": 2304930,
+    "term": "セカンダリ・キャッシュ",
+    "reading": "セカンダリ・キャッシュ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "secondary cache"
+    ],
+    "g_th": [
+      "แคชระดับรอง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1440,
+    "entry_key": "セカンダリサイト",
+    "seq": 2304940,
+    "term": "セカンダリサイト",
+    "reading": "セカンダリサイト",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "secondary site"
+    ],
+    "g_th": [
+      "ไซต์สำรอง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1441,
+    "entry_key": "セカンダリ・サイト",
+    "seq": 2304940,
+    "term": "セカンダリ・サイト",
+    "reading": "セカンダリ・サイト",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "secondary site"
+    ],
+    "g_th": [
+      "ไซต์สำรอง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1442,
+    "entry_key": "セカンダリリング",
+    "seq": 2304960,
+    "term": "セカンダリリング",
+    "reading": "セカンダリリング",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "secondary ring"
+    ],
+    "g_th": [
+      "วงแหวนสำรอง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1443,
+    "entry_key": "セカンダリ・リング",
+    "seq": 2304960,
+    "term": "セカンダリ・リング",
+    "reading": "セカンダリ・リング",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "secondary ring"
+    ],
+    "g_th": [
+      "วงแหวนสำรอง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1444,
+    "entry_key": "セカンドソース",
+    "seq": 2304970,
+    "term": "セカンドソース",
+    "reading": "セカンドソース",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "second source"
+    ],
+    "g_th": [
+      "แหล่งสำรองที่สอง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1445,
+    "entry_key": "セカンド・ソース",
+    "seq": 2304970,
+    "term": "セカンド・ソース",
+    "reading": "セカンド・ソース",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "second source"
+    ],
+    "g_th": [
+      "แหล่งสำรองที่สอง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1446,
+    "entry_key": "セカンドバッテリー",
+    "seq": 2304980,
+    "term": "セカンドバッテリー",
+    "reading": "セカンドバッテリー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "second battery",
+      "backup battery"
+    ],
+    "g_th": [
+      "แบตเตอรี่สำรอง",
+      "แบตเตอรี่สำรอง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1447,
+    "entry_key": "セカンドバッテリ",
+    "seq": 2304980,
+    "term": "セカンドバッテリ",
+    "reading": "セカンドバッテリ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "second battery",
+      "backup battery"
+    ],
+    "g_th": [
+      "แบตเตอรี่สำรอง",
+      "แบตเตอรี่สำรอง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1448,
+    "entry_key": "セカンド・バッテリー",
+    "seq": 2304980,
+    "term": "セカンド・バッテリー",
+    "reading": "セカンド・バッテリー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "second battery",
+      "backup battery"
+    ],
+    "g_th": [
+      "แบตเตอรี่สำรอง",
+      "แบตเตอรี่สำรอง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1449,
+    "entry_key": "セカンド・バッテリ",
+    "seq": 2304980,
+    "term": "セカンド・バッテリ",
+    "reading": "セカンド・バッテリ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "second battery",
+      "backup battery"
+    ],
+    "g_th": [
+      "แบตเตอรี่สำรอง",
+      "แบตเตอรี่สำรอง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1450,
+    "entry_key": "セキュアハッシュアルゴリズム",
+    "seq": 2305010,
+    "term": "セキュアハッシュアルゴリズム",
+    "reading": "セキュアハッシュアルゴリズム",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "secure hash algorithm"
+    ],
+    "g_th": [
+      "อัลกอริทึมแฮชที่ปลอดภัย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1451,
+    "entry_key": "セキュア・ハッシュ・アルゴリズム",
+    "seq": 2305010,
+    "term": "セキュア・ハッシュ・アルゴリズム",
+    "reading": "セキュア・ハッシュ・アルゴリズム",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "secure hash algorithm"
+    ],
+    "g_th": [
+      "อัลกอริทึมแฮชที่ปลอดภัย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1452,
+    "entry_key": "セキュアビット",
+    "seq": 2305020,
+    "term": "セキュアビット",
+    "reading": "セキュアビット",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "secure bit"
+    ],
+    "g_th": [
+      "บิตความปลอดภัย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1453,
+    "entry_key": "セキュア・ビット",
+    "seq": 2305020,
+    "term": "セキュア・ビット",
+    "reading": "セキュア・ビット",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "secure bit"
+    ],
+    "g_th": [
+      "บิตความปลอดภัย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1454,
+    "entry_key": "セキュリティＩＤ",
+    "seq": 2305030,
+    "term": "セキュリティＩＤ",
+    "reading": "セキュリティアイディー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "security ID"
+    ],
+    "g_th": [
+      "รหัสประจำตัวด้านความปลอดภัย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1455,
+    "entry_key": "セキュリティコンテキスト",
+    "seq": 2305040,
+    "term": "セキュリティコンテキスト",
+    "reading": "セキュリティコンテキスト",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "security context"
+    ],
+    "g_th": [
+      "บริบทความปลอดภัย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1456,
+    "entry_key": "セキュリティ・コンテキスト",
+    "seq": 2305040,
+    "term": "セキュリティ・コンテキスト",
+    "reading": "セキュリティ・コンテキスト",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "security context"
+    ],
+    "g_th": [
+      "บริบทความปลอดภัย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1457,
+    "entry_key": "セキュリティシステム",
+    "seq": 2305050,
+    "term": "セキュリティシステム",
+    "reading": "セキュリティシステム",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "security system"
+    ],
+    "g_th": [
+      "ระบบรักษาความปลอดภัย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1458,
+    "entry_key": "セキュリティーシステム",
+    "seq": 2305050,
+    "term": "セキュリティーシステム",
+    "reading": "セキュリティーシステム",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "security system"
+    ],
+    "g_th": [
+      "ระบบรักษาความปลอดภัย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1459,
+    "entry_key": "セキュリティ・システム",
+    "seq": 2305050,
+    "term": "セキュリティ・システム",
+    "reading": "セキュリティ・システム",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "security system"
+    ],
+    "g_th": [
+      "ระบบรักษาความปลอดภัย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1460,
+    "entry_key": "セキュリティー・システム",
+    "seq": 2305050,
+    "term": "セキュリティー・システム",
+    "reading": "セキュリティー・システム",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "security system"
+    ],
+    "g_th": [
+      "ระบบรักษาความปลอดภัย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1461,
+    "entry_key": "セキュリティファイル",
+    "seq": 2305060,
+    "term": "セキュリティファイル",
+    "reading": "セキュリティファイル",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "security file"
+    ],
+    "g_th": [
+      "แฟ้มความปลอดภัย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1462,
+    "entry_key": "セキュリティ・ファイル",
+    "seq": 2305060,
+    "term": "セキュリティ・ファイル",
+    "reading": "セキュリティ・ファイル",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "security file"
+    ],
+    "g_th": [
+      "แฟ้มความปลอดภัย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1463,
+    "entry_key": "セキュリティプリンシパル",
+    "seq": 2305070,
+    "term": "セキュリティプリンシパル",
+    "reading": "セキュリティプリンシパル",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "security principal"
+    ],
+    "g_th": [
+      "ตัวตนหลักด้านความปลอดภัย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1464,
+    "entry_key": "セキュリティ・プリンシパル",
+    "seq": 2305070,
+    "term": "セキュリティ・プリンシパル",
+    "reading": "セキュリティ・プリンシパル",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "security principal"
+    ],
+    "g_th": [
+      "ตัวตนหลักด้านความปลอดภัย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1466,
+    "entry_key": "セキュリティプロトコル",
+    "seq": 2305080,
+    "term": "セキュリティプロトコル",
+    "reading": "セキュリティプロトコル",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "security protocol"
+    ],
+    "g_th": [
+      "โพรโทคอลความปลอดภัย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1467,
+    "entry_key": "セキュリティ・プロトコル",
+    "seq": 2305080,
+    "term": "セキュリティ・プロトコル",
+    "reading": "セキュリティ・プロトコル",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "security protocol"
+    ],
+    "g_th": [
+      "โพรโทคอลความปลอดภัย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1468,
+    "entry_key": "セキュリティホスト",
+    "seq": 2305090,
+    "term": "セキュリティホスト",
+    "reading": "セキュリティホスト",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "security host"
+    ],
+    "g_th": [
+      "โฮสต์ความปลอดภัย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1469,
+    "entry_key": "セキュリティ・ホスト",
+    "seq": 2305090,
+    "term": "セキュリティ・ホスト",
+    "reading": "セキュリティ・ホスト",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "security host"
+    ],
+    "g_th": [
+      "โฮสต์ความปลอดภัย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1470,
+    "entry_key": "セキュリティリスク",
+    "seq": 2305100,
+    "term": "セキュリティリスク",
+    "reading": "セキュリティリスク",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "security risk"
+    ],
+    "g_th": [
+      "ความเสี่ยงด้านความปลอดภัย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1471,
+    "entry_key": "セキュリティ・リスク",
+    "seq": 2305100,
+    "term": "セキュリティ・リスク",
+    "reading": "セキュリティ・リスク",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "security risk"
+    ],
+    "g_th": [
+      "ความเสี่ยงด้านความปลอดภัย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1472,
+    "entry_key": "セキュリティログ",
+    "seq": 2305110,
+    "term": "セキュリティログ",
+    "reading": "セキュリティログ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "security log"
+    ],
+    "g_th": [
+      "บันทึกเหตุการณ์ความปลอดภัย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1473,
+    "entry_key": "セキュリティ・ログ",
+    "seq": 2305110,
+    "term": "セキュリティ・ログ",
+    "reading": "セキュリティ・ログ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "security log"
+    ],
+    "g_th": [
+      "บันทึกเหตุการณ์ความปลอดภัย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1474,
+    "entry_key": "セキュリティ管理",
+    "seq": 2305120,
+    "term": "セキュリティ管理",
+    "reading": "セキュリティかんり",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "security management"
+    ],
+    "g_th": [
+      "การจัดการความปลอดภัย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1475,
+    "entry_key": "セクション区画",
+    "seq": 2305130,
+    "term": "セクション区画",
+    "reading": "セクションくかく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "section"
+    ],
+    "g_th": [
+      "ส่วน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1479,
+    "entry_key": "セクタアンテナ",
+    "seq": 2305150,
+    "term": "セクタアンテナ",
+    "reading": "セクタアンテナ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "sectored antenna"
+    ],
+    "g_th": [
+      "เสาอากาศแบ่งภาค"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1480,
+    "entry_key": "セクタ・アンテナ",
+    "seq": 2305150,
+    "term": "セクタ・アンテナ",
+    "reading": "セクタ・アンテナ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "sectored antenna"
+    ],
+    "g_th": [
+      "เสาอากาศแบ่งภาค"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1481,
+    "entry_key": "セグメントテーブル",
+    "seq": 2305170,
+    "term": "セグメントテーブル",
+    "reading": "セグメントテーブル",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "segment table"
+    ],
+    "g_th": [
+      "ตารางเซกเมนต์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1482,
+    "entry_key": "セグメント・テーブル",
+    "seq": 2305170,
+    "term": "セグメント・テーブル",
+    "reading": "セグメント・テーブル",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "segment table"
+    ],
+    "g_th": [
+      "ตารางเซกเมนต์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1483,
+    "entry_key": "セグメント化",
+    "seq": 2305180,
+    "term": "セグメント化",
+    "reading": "セグメントか",
+    "pos": [
+      "n",
+      "vs"
+    ],
+    "g": [
+      "segmentation"
+    ],
+    "g_th": [
+      "การแบ่งส่วน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1484,
+    "entry_key": "セグメント属性",
+    "seq": 2305190,
+    "term": "セグメント属性",
+    "reading": "セグメントぞくせい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "segment attributes"
+    ],
+    "g_th": [
+      "คุณลักษณะเซกเมนต์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1486,
+    "entry_key": "セグメント変換",
+    "seq": 2305200,
+    "term": "セグメント変換",
+    "reading": "セグメントへんかん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "segment transformation"
+    ],
+    "g_th": [
+      "การแปลงเซกเมนต์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1488,
+    "entry_key": "セグメント優先度",
+    "seq": 2305210,
+    "term": "セグメント優先度",
+    "reading": "セグメントゆうせんど",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "segment priority"
+    ],
+    "g_th": [
+      "ลำดับความสำคัญของเซกเมนต์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1489,
+    "entry_key": "セションプロトコル機械",
+    "seq": 2305250,
+    "term": "セションプロトコル機械",
+    "reading": "セションプロトコルきかい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "session protocol machine",
+      "SPM"
+    ],
+    "g_th": [
+      "เครื่องสถานะโพรโทคอลเซสชัน",
+      "เครื่องสถานะโปรโตคอล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1490,
+    "entry_key": "セッション層",
+    "seq": 2305300,
+    "term": "セッション層",
+    "reading": "セッションそう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "session layer"
+    ],
+    "g_th": [
+      "ชั้นเซสชัน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1492,
+    "entry_key": "セットアップ時間",
+    "seq": 2305340,
+    "term": "セットアップ時間",
+    "reading": "セットアップじかん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "setup time"
+    ],
+    "g_th": [
+      "เวลาเตรียมการ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1493,
+    "entry_key": "セットアップ手続き",
+    "seq": 2305350,
+    "term": "セットアップ手続き",
+    "reading": "セットアップてつづき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "(call) setup procedure"
+    ],
+    "g_th": [
+      "ขั้นตอนตั้งค่า (การโทร)"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1495,
+    "entry_key": "セットトップ",
+    "seq": 2305360,
+    "term": "セットトップ",
+    "reading": "セットトップ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "set-top (box, device)"
+    ],
+    "g_th": [
+      "กล่องรับสัญญาณโทรทัศน์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1496,
+    "entry_key": "セット・トップ",
+    "seq": 2305360,
+    "term": "セット・トップ",
+    "reading": "セット・トップ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "set-top (box, device)"
+    ],
+    "g_th": [
+      "กล่องรับสัญญาณโทรทัศน์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1497,
+    "entry_key": "セット販売",
+    "seq": 2305370,
+    "term": "セット販売",
+    "reading": "セットはんばい",
+    "pos": [
+      "n",
+      "vs"
+    ],
+    "g": [
+      "product bundling",
+      "tie-in-sale",
+      "package deal"
+    ],
+    "g_th": [
+      "การรวมสินค้าเป็นชุด",
+      "การขายพ่วง",
+      "ข้อเสนอขายเป็นชุด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1499,
+    "entry_key": "セパレータ",
+    "seq": 2305380,
+    "term": "セパレータ",
+    "reading": "セパレータ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "separator",
+      "sorter",
+      "extractor",
+      "delimiter",
+      "separator",
+      "separator (membrane)",
+      "release paper",
+      "release liner"
+    ],
+    "xr": [
+      "release paper; releasing paper; sticker release paper; release liner"
+    ],
+    "g_th": [
+      "ตัวคั่น",
+      "เครื่องคัดแยก",
+      "ตัวแยกข้อมูล",
+      "ตัวคั่น",
+      "ตัวคั่น",
+      "แผ่นกั้น (เยื่อ)",
+      "กระดาษรองกาว",
+      "กระดาษรองกาว"
+    ],
+    "xr_th": [
+      "กระดาษรองลอกสติกเกอร์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1500,
+    "entry_key": "セパレーター",
+    "seq": 2305380,
+    "term": "セパレーター",
+    "reading": "セパレーター",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "separator",
+      "sorter",
+      "extractor",
+      "delimiter",
+      "separator",
+      "separator (membrane)",
+      "release paper",
+      "release liner"
+    ],
+    "xr": [
+      "release paper; releasing paper; sticker release paper; release liner"
+    ],
+    "g_th": [
+      "ตัวคั่น",
+      "เครื่องคัดแยก",
+      "ตัวแยกข้อมูล",
+      "ตัวคั่น",
+      "ตัวคั่น",
+      "แผ่นกั้น (เยื่อ)",
+      "กระดาษรองกาว",
+      "กระดาษรองกาว"
+    ],
+    "xr_th": [
+      "กระดาษรองลอกสติกเกอร์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1501,
+    "entry_key": "セパレートアドレッシング",
+    "seq": 2305390,
+    "term": "セパレートアドレッシング",
+    "reading": "セパレートアドレッシング",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "separate addressing"
+    ],
+    "g_th": [
+      "การระบุที่อยู่แยกกัน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1502,
+    "entry_key": "セパレート・アドレッシング",
+    "seq": 2305390,
+    "term": "セパレート・アドレッシング",
+    "reading": "セパレート・アドレッシング",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "separate addressing"
+    ],
+    "g_th": [
+      "การระบุที่อยู่แยกกัน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1503,
+    "entry_key": "セマンティックエラー",
+    "seq": 2305400,
+    "term": "セマンティックエラー",
+    "reading": "セマンティックエラー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "semantic error"
+    ],
+    "g_th": [
+      "ข้อผิดพลาดทางความหมาย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1504,
+    "entry_key": "セマンティック・エラー",
+    "seq": 2305400,
+    "term": "セマンティック・エラー",
+    "reading": "セマンティック・エラー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "semantic error"
+    ],
+    "g_th": [
+      "ข้อผิดพลาดทางความหมาย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1505,
+    "entry_key": "セルアニメーション",
+    "seq": 2305410,
+    "term": "セルアニメーション",
+    "reading": "セルアニメーション",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cel animation",
+      "hand-drawn animation",
+      "traditional animation"
+    ],
+    "g_th": [
+      "แอนิเมชันเซลวาดมือ",
+      "แอนิเมชันวาดมือ",
+      "แอนิเมชันดั้งเดิม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1506,
+    "entry_key": "セル・アニメーション",
+    "seq": 2305410,
+    "term": "セル・アニメーション",
+    "reading": "セル・アニメーション",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cel animation",
+      "hand-drawn animation",
+      "traditional animation"
+    ],
+    "g_th": [
+      "แอนิเมชันเซลวาดมือ",
+      "แอนิเมชันวาดมือ",
+      "แอนิเมชันดั้งเดิม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1507,
+    "entry_key": "セルスイッチング",
+    "seq": 2305420,
+    "term": "セルスイッチング",
+    "reading": "セルスイッチング",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cell switching"
+    ],
+    "g_th": [
+      "การสลับเซลล์ข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1508,
+    "entry_key": "セル・スイッチング",
+    "seq": 2305420,
+    "term": "セル・スイッチング",
+    "reading": "セル・スイッチング",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cell switching"
+    ],
+    "g_th": [
+      "การสลับเซลล์ข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1509,
+    "entry_key": "セルスイッチング容量",
+    "seq": 2305430,
+    "term": "セルスイッチング容量",
+    "reading": "セルスイッチングようりょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cell switching capacity"
+    ],
+    "g_th": [
+      "ความจุการสลับเซลล์ข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1510,
+    "entry_key": "セルスクランブル",
+    "seq": 2305440,
+    "term": "セルスクランブル",
+    "reading": "セルスクランブル",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cell scrambling"
+    ],
+    "g_th": [
+      "การสลับลำดับเซลล์ข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1511,
+    "entry_key": "セル・スクランブル",
+    "seq": 2305440,
+    "term": "セル・スクランブル",
+    "reading": "セル・スクランブル",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cell scrambling"
+    ],
+    "g_th": [
+      "การสลับลำดับเซลล์ข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1512,
+    "entry_key": "セルバス",
+    "seq": 2305450,
+    "term": "セルバス",
+    "reading": "セルバス",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cell path"
+    ],
+    "g_th": [
+      "เส้นทางเซลล์ข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1513,
+    "entry_key": "セル・バス",
+    "seq": 2305450,
+    "term": "セル・バス",
+    "reading": "セル・バス",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cell path"
+    ],
+    "g_th": [
+      "เส้นทางเซลล์ข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1514,
+    "entry_key": "セルバッファ",
+    "seq": 2305460,
+    "term": "セルバッファ",
+    "reading": "セルバッファ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cell buffer"
+    ],
+    "g_th": [
+      "บัฟเฟอร์เซลล์ข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1515,
+    "entry_key": "セル・バッファ",
+    "seq": 2305460,
+    "term": "セル・バッファ",
+    "reading": "セル・バッファ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cell buffer"
+    ],
+    "g_th": [
+      "บัฟเฟอร์เซลล์ข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1516,
+    "entry_key": "セルフタッピングネジ",
+    "seq": 2305470,
+    "term": "セルフタッピングネジ",
+    "reading": "セルフタッピングネジ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "self-tapping screws"
+    ],
+    "g_th": [
+      "สกรูเกลียวปล่อย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1517,
+    "entry_key": "セルヘッダー",
+    "seq": 2305480,
+    "term": "セルヘッダー",
+    "reading": "セルヘッダー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cell header"
+    ],
+    "g_th": [
+      "ส่วนหัวเซลล์ข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1518,
+    "entry_key": "セル・ヘッダー",
+    "seq": 2305480,
+    "term": "セル・ヘッダー",
+    "reading": "セル・ヘッダー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cell header"
+    ],
+    "g_th": [
+      "ส่วนหัวเซลล์ข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1519,
+    "entry_key": "セルベース",
+    "seq": 2305490,
+    "term": "セルベース",
+    "reading": "セルベース",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cell based"
+    ],
+    "g_th": [
+      "ใช้เซลล์ข้อมูลเป็นพื้นฐาน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1520,
+    "entry_key": "セル・ベース",
+    "seq": 2305490,
+    "term": "セル・ベース",
+    "reading": "セル・ベース",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cell based"
+    ],
+    "g_th": [
+      "ใช้เซลล์ข้อมูลเป็นพื้นฐาน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1521,
+    "entry_key": "セルポインタ",
+    "seq": 2305500,
+    "term": "セルポインタ",
+    "reading": "セルポインタ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cell pointer"
+    ],
+    "g_th": [
+      "ตัวชี้เซลล์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1522,
+    "entry_key": "セルポインター",
+    "seq": 2305500,
+    "term": "セルポインター",
+    "reading": "セルポインター",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cell pointer"
+    ],
+    "g_th": [
+      "ตัวชี้เซลล์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1523,
+    "entry_key": "セル・ポインタ",
+    "seq": 2305500,
+    "term": "セル・ポインタ",
+    "reading": "セル・ポインタ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cell pointer"
+    ],
+    "g_th": [
+      "ตัวชี้เซลล์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1524,
+    "entry_key": "セル・ポインター",
+    "seq": 2305500,
+    "term": "セル・ポインター",
+    "reading": "セル・ポインター",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cell pointer"
+    ],
+    "g_th": [
+      "ตัวชี้เซลล์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1525,
+    "entry_key": "セルラー",
+    "seq": 2305510,
+    "term": "セルラー",
+    "reading": "セルラー",
+    "pos": [
+      "adj-f"
+    ],
+    "g": [
+      "cellular (phone, network, etc.)"
+    ],
+    "g_th": [
+      "เซลลูลาร์ (โทรศัพท์ เครือข่าย ฯลฯ)"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1526,
+    "entry_key": "セルラーフォン",
+    "seq": 2305520,
+    "term": "セルラーフォン",
+    "reading": "セルラーフォン",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cellular phone"
+    ],
+    "xr": [
+      "cellular phone; mobile phone"
+    ],
+    "g_th": [
+      "โทรศัพท์มือถือ"
+    ],
+    "xr_th": [
+      "โทรศัพท์มือถือ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1527,
+    "entry_key": "セルラーホン",
+    "seq": 2305520,
+    "term": "セルラーホン",
+    "reading": "セルラーホン",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cellular phone"
+    ],
+    "xr": [
+      "cellular phone; mobile phone"
+    ],
+    "g_th": [
+      "โทรศัพท์มือถือ"
+    ],
+    "xr_th": [
+      "โทรศัพท์มือถือ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1528,
+    "entry_key": "セルラー・フォン",
+    "seq": 2305520,
+    "term": "セルラー・フォン",
+    "reading": "セルラー・フォン",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cellular phone"
+    ],
+    "xr": [
+      "cellular phone; mobile phone"
+    ],
+    "g_th": [
+      "โทรศัพท์มือถือ"
+    ],
+    "xr_th": [
+      "โทรศัพท์มือถือ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1529,
+    "entry_key": "セルラー・ホン",
+    "seq": 2305520,
+    "term": "セルラー・ホン",
+    "reading": "セルラー・ホン",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cellular phone"
+    ],
+    "xr": [
+      "cellular phone; mobile phone"
+    ],
+    "g_th": [
+      "โทรศัพท์มือถือ"
+    ],
+    "xr_th": [
+      "โทรศัพท์มือถือ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1530,
+    "entry_key": "セルラー方式",
+    "seq": 2305540,
+    "term": "セルラー方式",
+    "reading": "セルラーほうしき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cellular system"
+    ],
+    "g_th": [
+      "ระบบเซลลูลาร์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1531,
+    "entry_key": "セルリレー",
+    "seq": 2305550,
+    "term": "セルリレー",
+    "reading": "セルリレー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cell relay"
+    ],
+    "g_th": [
+      "การส่งต่อเซลล์ข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1532,
+    "entry_key": "セル・リレー",
+    "seq": 2305550,
+    "term": "セル・リレー",
+    "reading": "セル・リレー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cell relay"
+    ],
+    "g_th": [
+      "การส่งต่อเซลล์ข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1533,
+    "entry_key": "セルリレーサービス",
+    "seq": 2305560,
+    "term": "セルリレーサービス",
+    "reading": "セルリレーサービス",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cell relay service"
+    ],
+    "g_th": [
+      "บริการส่งต่อเซลล์ข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1534,
+    "entry_key": "セル・リレー・サービス",
+    "seq": 2305560,
+    "term": "セル・リレー・サービス",
+    "reading": "セル・リレー・サービス",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cell relay service"
+    ],
+    "g_th": [
+      "บริการส่งต่อเซลล์ข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1535,
+    "entry_key": "セルループバック試験",
+    "seq": 2305570,
+    "term": "セルループバック試験",
+    "reading": "セルループバックしけん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cell loopback test"
+    ],
+    "g_th": [
+      "การทดสอบวนกลับเซลล์ข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1537,
+    "entry_key": "セルレートアルゴリズム",
+    "seq": 2305580,
+    "term": "セルレートアルゴリズム",
+    "reading": "セルレートアルゴリズム",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cell rate algorithm"
+    ],
+    "g_th": [
+      "อัลกอริทึมอัตราเซลล์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1538,
+    "entry_key": "セル・レート・アルゴリズム",
+    "seq": 2305580,
+    "term": "セル・レート・アルゴリズム",
+    "reading": "セル・レート・アルゴリズム",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cell rate algorithm"
+    ],
+    "g_th": [
+      "อัลกอริทึมอัตราเซลล์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1539,
+    "entry_key": "セルロス",
+    "seq": 2305590,
+    "term": "セルロス",
+    "reading": "セルロス",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cell loss"
+    ],
+    "g_th": [
+      "การสูญหายของเซลล์ข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1540,
+    "entry_key": "セル・ロス",
+    "seq": 2305590,
+    "term": "セル・ロス",
+    "reading": "セル・ロス",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cell loss"
+    ],
+    "g_th": [
+      "การสูญหายของเซลล์ข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1541,
+    "entry_key": "セル化",
+    "seq": 2305610,
+    "term": "セル化",
+    "reading": "セルか",
+    "pos": [
+      "n",
+      "vs"
+    ],
+    "g": [
+      "cell encapsulation",
+      "conversion into cells"
+    ],
+    "g_th": [
+      "การห่อหุ้มเซลล์ข้อมูล",
+      "การแปลงเป็นเซลล์ข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1542,
+    "entry_key": "セル化遅延",
+    "seq": 2305620,
+    "term": "セル化遅延",
+    "reading": "セルかちえん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "(cell) encapsulation delay"
+    ],
+    "g_th": [
+      "ความล่าช้าในการห่อหุ้มเซลล์ข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1544,
+    "entry_key": "セル間の到着時間",
+    "seq": 2305630,
+    "term": "セル間の到着時間",
+    "reading": "セルかんのとうちゃくじかん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cell inter-arrival time"
+    ],
+    "g_th": [
+      "ช่วงเวลาระหว่างเซลล์ข้อมูลมาถึง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1545,
+    "entry_key": "セル交換",
+    "seq": 2305640,
+    "term": "セル交換",
+    "reading": "セルこうかん",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "g": [
+      "cell switching"
+    ],
+    "g_th": [
+      "การสลับเซลล์ข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1546,
+    "entry_key": "セルラー電話",
+    "seq": 2305650,
+    "term": "セルラー電話",
+    "reading": "セルラーでんわ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cellular phone",
+      "mobile phone"
+    ],
+    "xr": [
+      "mobile phone; cell phone"
+    ],
+    "g_th": [
+      "โทรศัพท์มือถือ",
+      "โทรศัพท์มือถือ"
+    ],
+    "xr_th": [
+      "โทรศัพท์มือถือ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1547,
+    "entry_key": "セル処理",
+    "seq": 2305660,
+    "term": "セル処理",
+    "reading": "セルしょり",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cell processing"
+    ],
+    "g_th": [
+      "การประมวลผลเซลล์ข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1549,
+    "entry_key": "セル組立分解",
+    "seq": 2305670,
+    "term": "セル組立分解",
+    "reading": "セルくみたてぶんかい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cell assembly and disassembly"
+    ],
+    "g_th": [
+      "การประกอบและแยกเซลล์ข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1550,
+    "entry_key": "セル損失",
+    "seq": 2305680,
+    "term": "セル損失",
+    "reading": "セルそんしつ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cell loss"
+    ],
+    "g_th": [
+      "การสูญหายของเซลล์ข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1551,
+    "entry_key": "セル損失プライオリティ",
+    "seq": 2305690,
+    "term": "セル損失プライオリティ",
+    "reading": "セルそんしつプライオリティ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cell loss priority",
+      "CLP"
+    ],
+    "g_th": [
+      "ลำดับความสำคัญเมื่อเซลล์สูญหาย",
+      "ลำดับความสำคัญในการทิ้งเซลล์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1552,
+    "entry_key": "セル損失比",
+    "seq": 2305700,
+    "term": "セル損失比",
+    "reading": "セルそんしつひ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cell loss ratio"
+    ],
+    "g_th": [
+      "สัดส่วนการสูญหายของเซลล์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1553,
+    "entry_key": "セル損失率",
+    "seq": 2305720,
+    "term": "セル損失率",
+    "reading": "セルそんしつりつ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cell loss rate"
+    ],
+    "g_th": [
+      "อัตราการสูญหายของเซลล์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1554,
+    "entry_key": "セル遅延変動",
+    "seq": 2305740,
+    "term": "セル遅延変動",
+    "reading": "セルちえんへんどう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cell delay variation",
+      "CDV"
+    ],
+    "g_th": [
+      "ความแปรปรวนของความล่าช้าของเซลล์",
+      "ความแปรปรวนของความล่าช้าของเซลล์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1558,
+    "entry_key": "セル廃棄",
+    "seq": 2305750,
+    "term": "セル廃棄",
+    "reading": "セルはいき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cell discarding"
+    ],
+    "g_th": [
+      "การทิ้งเซลล์ข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1560,
+    "entry_key": "セル廃棄率",
+    "seq": 2305760,
+    "term": "セル廃棄率",
+    "reading": "セルはいきりつ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cell loss rate"
+    ],
+    "g_th": [
+      "อัตราการสูญหายของเซลล์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1562,
+    "entry_key": "セル配列",
+    "seq": 2305770,
+    "term": "セル配列",
+    "reading": "セルはいれつ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cell array"
+    ],
+    "g_th": [
+      "อาร์เรย์เซลล์ข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1563,
+    "entry_key": "セル分割",
+    "seq": 2305780,
+    "term": "セル分割",
+    "reading": "セルぶんかつ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cell splitting"
+    ],
+    "g_th": [
+      "การแบ่งเซลล์ข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1564,
+    "entry_key": "セレクタチャネル",
+    "seq": 2305790,
+    "term": "セレクタチャネル",
+    "reading": "セレクタチャネル",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "selector channel"
+    ],
+    "g_th": [
+      "ช่องสัญญาณเลือก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1565,
+    "entry_key": "セレクタ・チャネル",
+    "seq": 2305790,
+    "term": "セレクタ・チャネル",
+    "reading": "セレクタ・チャネル",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "selector channel"
+    ],
+    "g_th": [
+      "ช่องสัญญาณเลือก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1566,
+    "entry_key": "セレクティング",
+    "seq": 2305800,
+    "term": "セレクティング",
+    "reading": "セレクティング",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "selecting"
+    ],
+    "g_th": [
+      "การคัดเลือก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1567,
+    "entry_key": "センシティブ",
+    "seq": 2305820,
+    "term": "センシティブ",
+    "reading": "センシティブ",
+    "pos": [
+      "adj-na"
+    ],
+    "g": [
+      "sensitive"
+    ],
+    "g_th": [
+      "อ่อนไหว; เปราะบาง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1568,
+    "entry_key": "センスデータ",
+    "seq": 2305830,
+    "term": "センスデータ",
+    "reading": "センスデータ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "sense data"
+    ],
+    "g_th": [
+      "ข้อมูลตรวจจับ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1569,
+    "entry_key": "センタノード",
+    "seq": 2305840,
+    "term": "センタノード",
+    "reading": "センタノード",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "center node"
+    ],
+    "g_th": [
+      "โหนดกลาง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1570,
+    "entry_key": "センタ・ノード",
+    "seq": 2305840,
+    "term": "センタ・ノード",
+    "reading": "センタ・ノード",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "center node"
+    ],
+    "g_th": [
+      "โหนดกลาง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1571,
+    "entry_key": "セントラルプロセシングユニット",
+    "seq": 2305880,
+    "term": "セントラルプロセシングユニット",
+    "reading": "セントラルプロセシングユニット",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "central processing unit"
+    ],
+    "g_th": [
+      "หน่วยประมวลผลกลาง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1572,
+    "entry_key": "セントラル・プロセシング・ユニット",
+    "seq": 2305880,
+    "term": "セントラル・プロセシング・ユニット",
+    "reading": "セントラル・プロセシング・ユニット",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "central processing unit"
+    ],
+    "g_th": [
+      "หน่วยประมวลผลกลาง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1573,
+    "entry_key": "ゼットモデム",
+    "seq": 2305930,
+    "term": "ゼットモデム",
+    "reading": "ゼットモデム",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "ZMODEM"
+    ],
+    "g_th": [
+      "โพรโทคอลถ่ายโอนไฟล์ซีโมเด็ม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1574,
+    "entry_key": "ゼロサプレス",
+    "seq": 2305950,
+    "term": "ゼロサプレス",
+    "reading": "ゼロサプレス",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "zero suppression"
+    ],
+    "g_th": [
+      "การละเลขศูนย์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1575,
+    "entry_key": "ゼロ・サプレス",
+    "seq": 2305950,
+    "term": "ゼロ・サプレス",
+    "reading": "ゼロ・サプレス",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "zero suppression"
+    ],
+    "g_th": [
+      "การละเลขศูนย์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1576,
+    "entry_key": "ゼロ以外",
+    "seq": 2305970,
+    "term": "ゼロ以外",
+    "reading": "ゼロいがい",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "g": [
+      "non-zero"
+    ],
+    "g_th": [
+      "ไม่เป็นศูนย์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1577,
+    "entry_key": "ゼロ行列",
+    "seq": 2305980,
+    "term": "ゼロ行列",
+    "reading": "ゼロぎょうれつ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "zero matrix",
+      "null matrix"
+    ],
+    "xr": [
+      "zero matrix; null matrix"
+    ],
+    "g_th": [
+      "เมทริกซ์ศูนย์",
+      "เมทริกซ์ศูนย์"
+    ],
+    "xr_th": [
+      "เมทริกซ์ศูนย์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1578,
+    "entry_key": "ゼロ復帰記録",
+    "seq": 2306010,
+    "term": "ゼロ復帰記録",
+    "reading": "ゼロふっききろく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "return-to-zero recording",
+      "RZ"
+    ],
+    "g_th": [
+      "การบันทึกแบบกลับสู่ศูนย์",
+      "การเข้ารหัสแบบกลับสู่ศูนย์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1582,
+    "entry_key": "ゼロ抑制",
+    "seq": 2306020,
+    "term": "ゼロ抑制",
+    "reading": "ゼロよくせい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "zero suppression"
+    ],
+    "g_th": [
+      "การละเลขศูนย์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1583,
+    "entry_key": "ソーシャルエンジニアリング",
+    "seq": 2306040,
+    "term": "ソーシャルエンジニアリング",
+    "reading": "ソーシャルエンジニアリング",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "social engineering",
+      "social engineering (in information security)"
+    ],
+    "xr": [
+      "social engineering"
+    ],
+    "g_th": [
+      "วิศวกรรมสังคม",
+      "วิศวกรรมสังคม (ความมั่นคงปลอดภัยสารสนเทศ)"
+    ],
+    "xr_th": [
+      "วิศวกรรมสังคม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1584,
+    "entry_key": "ソーシャル・エンジニアリング",
+    "seq": 2306040,
+    "term": "ソーシャル・エンジニアリング",
+    "reading": "ソーシャル・エンジニアリング",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "social engineering",
+      "social engineering (in information security)"
+    ],
+    "xr": [
+      "social engineering"
+    ],
+    "g_th": [
+      "วิศวกรรมสังคม",
+      "วิศวกรรมสังคม (ความมั่นคงปลอดภัยสารสนเทศ)"
+    ],
+    "xr_th": [
+      "วิศวกรรมสังคม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1585,
+    "entry_key": "ソースイメージ",
+    "seq": 2306050,
+    "term": "ソースイメージ",
+    "reading": "ソースイメージ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "source image"
+    ],
+    "g_th": [
+      "ภาพต้นฉบับ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1586,
+    "entry_key": "ソース・イメージ",
+    "seq": 2306050,
+    "term": "ソース・イメージ",
+    "reading": "ソース・イメージ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "source image"
+    ],
+    "g_th": [
+      "ภาพต้นฉบับ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1587,
+    "entry_key": "ソースコード管理システム",
+    "seq": 2306060,
+    "term": "ソースコード管理システム",
+    "reading": "ソースコードかんりシステム",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "source code control system"
+    ],
+    "g_th": [
+      "ระบบควบคุมซอร์สโค้ด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1588,
+    "entry_key": "ソーストラヒック",
+    "seq": 2306070,
+    "term": "ソーストラヒック",
+    "reading": "ソーストラヒック",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "source traffic"
+    ],
+    "g_th": [
+      "การรับส่งข้อมูลต้นทาง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1589,
+    "entry_key": "ソース・トラヒック",
+    "seq": 2306070,
+    "term": "ソース・トラヒック",
+    "reading": "ソース・トラヒック",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "source traffic"
+    ],
+    "g_th": [
+      "การรับส่งข้อมูลต้นทาง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1590,
+    "entry_key": "ソースドライブ",
+    "seq": 2306080,
+    "term": "ソースドライブ",
+    "reading": "ソースドライブ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "source drive"
+    ],
+    "g_th": [
+      "ไดรฟ์ต้นทาง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1591,
+    "entry_key": "ソース・ドライブ",
+    "seq": 2306080,
+    "term": "ソース・ドライブ",
+    "reading": "ソース・ドライブ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "source drive"
+    ],
+    "g_th": [
+      "ไดรฟ์ต้นทาง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1592,
+    "entry_key": "ソースプログラム",
+    "seq": 2306090,
+    "term": "ソースプログラム",
+    "reading": "ソースプログラム",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "source program",
+      "source code"
+    ],
+    "xr": [
+      "source code"
+    ],
+    "g_th": [
+      "โปรแกรมต้นฉบับ",
+      "ซอร์สโค้ด"
+    ],
+    "xr_th": [
+      "ซอร์สโค้ด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1593,
+    "entry_key": "ソース・プログラム",
+    "seq": 2306090,
+    "term": "ソース・プログラム",
+    "reading": "ソース・プログラム",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "source program",
+      "source code"
+    ],
+    "xr": [
+      "source code"
+    ],
+    "g_th": [
+      "โปรแกรมต้นฉบับ",
+      "ซอร์สโค้ด"
+    ],
+    "xr_th": [
+      "ซอร์สโค้ด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1594,
+    "entry_key": "ソースモジュール",
+    "seq": 2306100,
+    "term": "ソースモジュール",
+    "reading": "ソースモジュール",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "source module"
+    ],
+    "g_th": [
+      "มอดูลต้นฉบับ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1595,
+    "entry_key": "ソース・モジュール",
+    "seq": 2306100,
+    "term": "ソース・モジュール",
+    "reading": "ソース・モジュール",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "source module"
+    ],
+    "g_th": [
+      "มอดูลต้นฉบับ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1596,
+    "entry_key": "ソースルーティング",
+    "seq": 2306110,
+    "term": "ソースルーティング",
+    "reading": "ソースルーティング",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "source routing"
+    ],
+    "g_th": [
+      "การกำหนดเส้นทางจากต้นทาง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1597,
+    "entry_key": "ソース・ルーティング",
+    "seq": 2306110,
+    "term": "ソース・ルーティング",
+    "reading": "ソース・ルーティング",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "source routing"
+    ],
+    "g_th": [
+      "การกำหนดเส้นทางจากต้นทาง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1598,
+    "entry_key": "ソースルート",
+    "seq": 2306120,
+    "term": "ソースルート",
+    "reading": "ソースルート",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "source route"
+    ],
+    "g_th": [
+      "เส้นทางต้นทาง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1599,
+    "entry_key": "ソース・ルート",
+    "seq": 2306120,
+    "term": "ソース・ルート",
+    "reading": "ソース・ルート",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "source route"
+    ],
+    "g_th": [
+      "เส้นทางต้นทาง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1600,
+    "entry_key": "ソートキー",
+    "seq": 2306150,
+    "term": "ソートキー",
+    "reading": "ソートキー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "sort key"
+    ],
+    "g_th": [
+      "คีย์เรียงลำดับ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1601,
+    "entry_key": "ソート・キー",
+    "seq": 2306150,
+    "term": "ソート・キー",
+    "reading": "ソート・キー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "sort key"
+    ],
+    "g_th": [
+      "คีย์เรียงลำดับ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1602,
+    "entry_key": "ＳＯＨＯ",
+    "seq": 2306160,
+    "term": "ＳＯＨＯ",
+    "reading": "ソーホー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "small office home office",
+      "SOHO"
+    ],
+    "g_th": [
+      "สำนักงานขนาดเล็กหรือสำนักงานที่บ้าน",
+      "สำนักงานขนาดเล็กหรือสำนักงานที่บ้าน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1603,
+    "entry_key": "ソケットサービス",
+    "seq": 2306170,
+    "term": "ソケットサービス",
+    "reading": "ソケットサービス",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "socket services"
+    ],
+    "g_th": [
+      "บริการซ็อกเก็ต"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1604,
+    "entry_key": "ソケット・サービス",
+    "seq": 2306170,
+    "term": "ソケット・サービス",
+    "reading": "ソケット・サービス",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "socket services"
+    ],
+    "g_th": [
+      "บริการซ็อกเก็ต"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1605,
+    "entry_key": "ソフトウェアエンジニアリング",
+    "seq": 2306210,
+    "term": "ソフトウェアエンジニアリング",
+    "reading": "ソフトウェアエンジニアリング",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "software engineering",
+      "SE"
+    ],
+    "g_th": [
+      "วิศวกรรมซอฟต์แวร์",
+      "วิศวกรรมซอฟต์แวร์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1606,
+    "entry_key": "ソフトウェア・エンジニアリング",
+    "seq": 2306210,
+    "term": "ソフトウェア・エンジニアリング",
+    "reading": "ソフトウェア・エンジニアリング",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "software engineering",
+      "SE"
+    ],
+    "g_th": [
+      "วิศวกรรมซอฟต์แวร์",
+      "วิศวกรรมซอฟต์แวร์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1608,
+    "entry_key": "ソフトウェアガイド",
+    "seq": 2306220,
+    "term": "ソフトウェアガイド",
+    "reading": "ソフトウェアガイド",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "software guide"
+    ],
+    "g_th": [
+      "คู่มือซอฟต์แวร์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1609,
+    "entry_key": "ソフトウェア・ガイド",
+    "seq": 2306220,
+    "term": "ソフトウェア・ガイド",
+    "reading": "ソフトウェア・ガイド",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "software guide"
+    ],
+    "g_th": [
+      "คู่มือซอฟต์แวร์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1610,
+    "entry_key": "ソフトウェアキーボード",
+    "seq": 2306230,
+    "term": "ソフトウェアキーボード",
+    "reading": "ソフトウェアキーボード",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "software keyboard"
+    ],
+    "g_th": [
+      "แป้นพิมพ์เสมือน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1611,
+    "entry_key": "ソフトウェア・キーボード",
+    "seq": 2306230,
+    "term": "ソフトウェア・キーボード",
+    "reading": "ソフトウェア・キーボード",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "software keyboard"
+    ],
+    "g_th": [
+      "แป้นพิมพ์เสมือน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1612,
+    "entry_key": "ソフトウェアディベロッパキット",
+    "seq": 2306250,
+    "term": "ソフトウェアディベロッパキット",
+    "reading": "ソフトウェアディベロッパキット",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "software developer kit"
+    ],
+    "g_th": [
+      "ชุดพัฒนาซอฟต์แวร์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1613,
+    "entry_key": "ソフトウェアハウス",
+    "seq": 2306260,
+    "term": "ソフトウェアハウス",
+    "reading": "ソフトウェアハウス",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "software house"
+    ],
+    "g_th": [
+      "บริษัทพัฒนาซอฟต์แวร์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1614,
+    "entry_key": "ソフトウェア・ハウス",
+    "seq": 2306260,
+    "term": "ソフトウェア・ハウス",
+    "reading": "ソフトウェア・ハウス",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "software house"
+    ],
+    "g_th": [
+      "บริษัทพัฒนาซอฟต์แวร์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1615,
+    "entry_key": "ソフトウェアパッケージ",
+    "seq": 2306270,
+    "term": "ソフトウェアパッケージ",
+    "reading": "ソフトウェアパッケージ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "software package"
+    ],
+    "g_th": [
+      "ชุดซอฟต์แวร์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1616,
+    "entry_key": "ソフトウェア・パッケージ",
+    "seq": 2306270,
+    "term": "ソフトウェア・パッケージ",
+    "reading": "ソフトウェア・パッケージ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "software package"
+    ],
+    "g_th": [
+      "ชุดซอฟต์แวร์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1617,
+    "entry_key": "ソフトウェアモデム",
+    "seq": 2306290,
+    "term": "ソフトウェアモデム",
+    "reading": "ソフトウェアモデム",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "software modem"
+    ],
+    "g_th": [
+      "โมเด็มซอฟต์แวร์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1618,
+    "entry_key": "ソフトウェア・モデム",
+    "seq": 2306290,
+    "term": "ソフトウェア・モデム",
+    "reading": "ソフトウェア・モデム",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "software modem"
+    ],
+    "g_th": [
+      "โมเด็มซอฟต์แวร์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1619,
+    "entry_key": "ソフトウェアライセンス",
+    "seq": 2306300,
+    "term": "ソフトウェアライセンス",
+    "reading": "ソフトウェアライセンス",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "software license"
+    ],
+    "g_th": [
+      "ใบอนุญาตซอฟต์แวร์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1620,
+    "entry_key": "ソフトウェア・ライセンス",
+    "seq": 2306300,
+    "term": "ソフトウェア・ライセンス",
+    "reading": "ソフトウェア・ライセンス",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "software license"
+    ],
+    "g_th": [
+      "ใบอนุญาตซอฟต์แวร์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1621,
+    "entry_key": "ソフトウェア開発",
+    "seq": 2306310,
+    "term": "ソフトウェア開発",
+    "reading": "ソフトウェアかいはつ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "software development"
+    ],
+    "ex": [
+      {
+        "ja": "「ソフトウェア開発」は「モノ作り」ではない。",
+        "en": "\"Software development\" isn't \"manufacture\"."
+      }
+    ],
+    "g_th": [
+      "การพัฒนาซอฟต์แวร์"
+    ],
+    "ex_th": [
+      "“การพัฒนาซอฟต์แวร์” ไม่ใช่ “การผลิต”"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1623,
+    "entry_key": "ソフトウェア割り込み",
+    "seq": 2306320,
+    "term": "ソフトウェア割り込み",
+    "reading": "ソフトウェアわりこみ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "software interrupt"
+    ],
+    "g_th": [
+      "อินเทอร์รัพท์ซอฟต์แวร์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1624,
+    "entry_key": "ソフトウェア工学",
+    "seq": 2306340,
+    "term": "ソフトウェア工学",
+    "reading": "ソフトウェアこうがく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "software engineering"
+    ],
+    "xr": [
+      "software engineering; SE"
+    ],
+    "g_th": [
+      "วิศวกรรมซอฟต์แวร์"
+    ],
+    "xr_th": [
+      "วิศวกรรมซอฟต์แวร์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1628,
+    "entry_key": "ソフトウェア構成",
+    "seq": 2306350,
+    "term": "ソフトウェア構成",
+    "reading": "ソフトウェアこうせい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "software configuration"
+    ],
+    "g_th": [
+      "การกำหนดค่าซอฟต์แวร์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1629,
+    "entry_key": "ソフトウェア使用許諾契約",
+    "seq": 2306360,
+    "term": "ソフトウェア使用許諾契約",
+    "reading": "ソフトウェアしようきょだくけいやく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "software product license"
+    ],
+    "g_th": [
+      "ใบอนุญาตผลิตภัณฑ์ซอฟต์แวร์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1633,
+    "entry_key": "ソフトウェア製品",
+    "seq": 2306390,
+    "term": "ソフトウェア製品",
+    "reading": "ソフトウェアせいひん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "software product"
+    ],
+    "g_th": [
+      "ผลิตภัณฑ์ซอฟต์แวร์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1635,
+    "entry_key": "ソフトエラー",
+    "seq": 2306440,
+    "term": "ソフトエラー",
+    "reading": "ソフトエラー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "soft error",
+      "transient error"
+    ],
+    "g_th": [
+      "ข้อผิดพลาดชั่วคราว",
+      "ข้อผิดพลาดชั่วคราว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1636,
+    "entry_key": "ソフト・エラー",
+    "seq": 2306440,
+    "term": "ソフト・エラー",
+    "reading": "ソフト・エラー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "soft error",
+      "transient error"
+    ],
+    "g_th": [
+      "ข้อผิดพลาดชั่วคราว",
+      "ข้อผิดพลาดชั่วคราว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1637,
+    "entry_key": "ソフトコピー",
+    "seq": 2306450,
+    "term": "ソフトコピー",
+    "reading": "ソフトコピー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "soft copy"
+    ],
+    "g_th": [
+      "สำเนาดิจิทัล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1638,
+    "entry_key": "ソフト・コピー",
+    "seq": 2306450,
+    "term": "ソフト・コピー",
+    "reading": "ソフト・コピー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "soft copy"
+    ],
+    "g_th": [
+      "สำเนาดิจิทัล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1639,
+    "entry_key": "ソフトハイフン",
+    "seq": 2306480,
+    "term": "ソフトハイフン",
+    "reading": "ソフトハイフン",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "soft hyphen"
+    ],
+    "g_th": [
+      "ยัติภังค์เสริม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1640,
+    "entry_key": "ソフト・ハイフン",
+    "seq": 2306480,
+    "term": "ソフト・ハイフン",
+    "reading": "ソフト・ハイフン",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "soft hyphen"
+    ],
+    "g_th": [
+      "ยัติภังค์เสริม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1641,
+    "entry_key": "ソフトハウス",
+    "seq": 2306490,
+    "term": "ソフトハウス",
+    "reading": "ソフトハウス",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "software house"
+    ],
+    "g_th": [
+      "บริษัทพัฒนาซอฟต์แวร์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1642,
+    "entry_key": "ソフト・ハウス",
+    "seq": 2306490,
+    "term": "ソフト・ハウス",
+    "reading": "ソフト・ハウス",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "software house"
+    ],
+    "g_th": [
+      "บริษัทพัฒนาซอฟต์แวร์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1643,
+    "entry_key": "ソフトパッチ",
+    "seq": 2306500,
+    "term": "ソフトパッチ",
+    "reading": "ソフトパッチ",
+    "pos": [
+      "n",
+      "vs"
+    ],
+    "g": [
+      "soft patch"
+    ],
+    "g_th": [
+      "แพตช์แก้ไขเล็กน้อย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1644,
+    "entry_key": "ソフト・パッチ",
+    "seq": 2306500,
+    "term": "ソフト・パッチ",
+    "reading": "ソフト・パッチ",
+    "pos": [
+      "n",
+      "vs"
+    ],
+    "g": [
+      "soft patch"
+    ],
+    "g_th": [
+      "แพตช์แก้ไขเล็กน้อย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1645,
+    "entry_key": "ソフトリターン",
+    "seq": 2306530,
+    "term": "ソフトリターン",
+    "reading": "ソフトリターン",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "soft return"
+    ],
+    "g_th": [
+      "การขึ้นบรรทัดใหม่แบบไม่ขึ้นย่อหน้า"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1646,
+    "entry_key": "ソフト・リターン",
+    "seq": 2306530,
+    "term": "ソフト・リターン",
+    "reading": "ソフト・リターン",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "soft return"
+    ],
+    "g_th": [
+      "การขึ้นบรรทัดใหม่แบบไม่ขึ้นย่อหน้า"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1647,
+    "entry_key": "ソリッドモデル",
+    "seq": 2306560,
+    "term": "ソリッドモデル",
+    "reading": "ソリッドモデル",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "solid model"
+    ],
+    "g_th": [
+      "แบบจำลองตัน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1648,
+    "entry_key": "ソリッド・モデル",
+    "seq": 2306560,
+    "term": "ソリッド・モデル",
+    "reading": "ソリッド・モデル",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "solid model"
+    ],
+    "g_th": [
+      "แบบจำลองตัน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1649,
+    "entry_key": "ソリューションプロバイダー",
+    "seq": 2306570,
+    "term": "ソリューションプロバイダー",
+    "reading": "ソリューションプロバイダー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "solution provider"
+    ],
+    "g_th": [
+      "ผู้ให้บริการโซลูชัน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1650,
+    "entry_key": "ソリューションプロバイダ",
+    "seq": 2306570,
+    "term": "ソリューションプロバイダ",
+    "reading": "ソリューションプロバイダ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "solution provider"
+    ],
+    "g_th": [
+      "ผู้ให้บริการโซลูชัน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1651,
+    "entry_key": "ソリューション・プロバイダー",
+    "seq": 2306570,
+    "term": "ソリューション・プロバイダー",
+    "reading": "ソリューション・プロバイダー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "solution provider"
+    ],
+    "g_th": [
+      "ผู้ให้บริการโซลูชัน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1652,
+    "entry_key": "ソリューション・プロバイダ",
+    "seq": 2306570,
+    "term": "ソリューション・プロバイダ",
+    "reading": "ソリューション・プロバイダ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "solution provider"
+    ],
+    "g_th": [
+      "ผู้ให้บริการโซลูชัน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1653,
+    "entry_key": "ソルバー",
+    "seq": 2306580,
+    "term": "ソルバー",
+    "reading": "ソルバー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "solver"
+    ],
+    "g_th": [
+      "ตัวแก้สมการ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1654,
+    "entry_key": "ゾーン形式",
+    "seq": 2306610,
+    "term": "ゾーン形式",
+    "reading": "ゾーンけいしき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "zoned decimal format"
+    ],
+    "g_th": [
+      "รูปแบบเลขฐานสิบแบ่งเขต"
+    ]
+  },
+  {
+    "bank_file": "term_bank_125.json",
+    "bank_index": 1655,
+    "entry_key": "ターゲットドライブ",
+    "seq": 2306620,
+    "term": "ターゲットドライブ",
+    "reading": "ターゲットドライブ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "target drive"
+    ],
+    "g_th": [
+      "ไดรฟ์เป้าหมาย"
+    ]
+  }
+]

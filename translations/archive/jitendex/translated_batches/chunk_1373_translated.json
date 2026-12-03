@@ -1,0 +1,2239 @@
+[
+  {
+    "bank_file": "term_bank_72.json",
+    "bank_index": 14,
+    "entry_key": "水苔",
+    "term": "水苔",
+    "reading": "みずごけ",
+    "seq": 1737080,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "peat moss",
+        "context": {
+          "term": "水苔",
+          "reading": "みずごけ"
+        }
+      }
+    ],
+    "g": [
+      "sphagnum",
+      "peat moss",
+      "bog moss"
+    ],
+    "g_th": [
+      "สแฟกนัมมอสส์",
+      "มอสพีต",
+      "มอสส์น้ำ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_72.json",
+    "bank_index": 15,
+    "entry_key": "ミズゴケ",
+    "term": "ミズゴケ",
+    "reading": "ミズゴケ",
+    "seq": 1737080,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "peat moss",
+        "context": {
+          "term": "ミズゴケ",
+          "reading": "ミズゴケ"
+        }
+      }
+    ],
+    "g": [
+      "sphagnum",
+      "peat moss",
+      "bog moss"
+    ],
+    "g_th": [
+      "สแฟกนัมมอสส์",
+      "มอสพีต",
+      "มอสส์น้ำ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_72.json",
+    "bank_index": 22,
+    "entry_key": "水物",
+    "term": "水物",
+    "reading": "みずもの",
+    "seq": 1737130,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "beverage",
+        "context": {
+          "term": "水物",
+          "reading": "みずもの"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "drink",
+        "context": {
+          "term": "水物",
+          "reading": "みずもの"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "gamble",
+        "context": {
+          "term": "水物",
+          "reading": "みずもの"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "matter of chance",
+        "context": {
+          "term": "水物",
+          "reading": "みずもの"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① kaiseki",
+        "context": {
+          "term": "水物",
+          "reading": "みずもの"
+        }
+      }
+    ],
+    "g": [
+      "liquid",
+      "beverage",
+      "drink",
+      "food with high water content (esp. sorbet or fruit served as a dessert in a kaiseki dinner)",
+      "gamble",
+      "uncertain affair",
+      "matter of chance"
+    ],
+    "g_th": [
+      "ของเหลว",
+      "เครื่องดื่ม",
+      "เครื่องดื่ม",
+      "อาหารที่มีน้ำมาก (โดยเฉพาะซอร์เบต์หรือผลไม้ที่เสิร์ฟเป็นของหวานในชุดอาหารไคเซกิ)",
+      "การพนัน",
+      "เรื่องที่ไม่แน่นอน",
+      "เรื่องที่ขึ้นอยู่กับโชค"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① kaiseki"
+    ],
+    "xr_th": [
+      "① อาหารไคเซกิ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_72.json",
+    "bank_index": 23,
+    "entry_key": "水性",
+    "term": "水性",
+    "reading": "みずしょう",
+    "seq": 1737140,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "fluidity",
+        "context": {
+          "term": "水性",
+          "reading": "みずしょう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "wanton",
+        "context": {
+          "term": "水性",
+          "reading": "みずしょう"
+        }
+      }
+    ],
+    "g": [
+      "fluidity",
+      "wanton"
+    ],
+    "g_th": [
+      "ความลื่นไหล",
+      "สำส่อน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_72.json",
+    "bank_index": 24,
+    "entry_key": "水性塗料",
+    "term": "水性塗料",
+    "reading": "すいせいとりょう",
+    "seq": 1737150,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "water-based paint",
+        "context": {
+          "term": "水性塗料",
+          "reading": "すいせいとりょう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "emulsion",
+        "context": {
+          "term": "水性塗料",
+          "reading": "すいせいとりょう"
+        }
+      }
+    ],
+    "g": [
+      "water-based paint",
+      "emulsion"
+    ],
+    "g_th": [
+      "สีน้ำ",
+      "สีอิมัลชัน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_72.json",
+    "bank_index": 25,
+    "entry_key": "水風呂",
+    "term": "水風呂",
+    "reading": "みずぶろ",
+    "seq": 1737160,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "cold bath",
+        "context": {
+          "term": "水風呂",
+          "reading": "みずぶろ"
+        }
+      }
+    ],
+    "g": [
+      "cold bath",
+      "taking a cold bath"
+    ],
+    "g_th": [
+      "การอาบน้ำเย็น",
+      "การอาบน้ำเย็น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_72.json",
+    "bank_index": 26,
+    "entry_key": "水垢",
+    "term": "水垢",
+    "reading": "みずあか",
+    "seq": 1737170,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "fur",
+        "context": {
+          "term": "水垢",
+          "reading": "みずあか"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "incrustation",
+        "context": {
+          "term": "水垢",
+          "reading": "みずあか"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "limescale",
+        "context": {
+          "term": "水垢",
+          "reading": "みずあか"
+        }
+      }
+    ],
+    "g": [
+      "fur",
+      "incrustation",
+      "limescale"
+    ],
+    "g_th": [
+      "คราบตะกรัน",
+      "คราบแข็งเกาะ",
+      "คราบหินปูน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_72.json",
+    "bank_index": 27,
+    "entry_key": "水あか",
+    "term": "水あか",
+    "reading": "みずあか",
+    "seq": 1737170,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "fur",
+        "context": {
+          "term": "水あか",
+          "reading": "みずあか"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "incrustation",
+        "context": {
+          "term": "水あか",
+          "reading": "みずあか"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "limescale",
+        "context": {
+          "term": "水あか",
+          "reading": "みずあか"
+        }
+      }
+    ],
+    "g": [
+      "fur",
+      "incrustation",
+      "limescale"
+    ],
+    "g_th": [
+      "คราบตะกรัน",
+      "คราบแข็งเกาะ",
+      "คราบหินปูน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_72.json",
+    "bank_index": 30,
+    "entry_key": "水茶屋",
+    "term": "水茶屋",
+    "reading": "みずぢゃや",
+    "seq": 1737190,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "erotic tea house (employing prostitutes)",
+        "context": {
+          "term": "水茶屋",
+          "reading": "みずぢゃや"
+        }
+      }
+    ],
+    "g": [
+      "(Edo-period) roadside teahouse where one would go to relax (in comparison with a restaurant style teahouse and teahouse offering sexual services)"
+    ],
+    "g_th": [
+      "ร้านน้ำชาริมทางสำหรับนั่งพักผ่อน (สมัยเอโดะ แตกต่างจากร้านน้ำชาที่เป็นภัตตาคารหรือร้านที่มีบริการทางเพศ)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "erotic tea house (employing prostitutes)",
+      "(Edo-period) restaurant"
+    ],
+    "xr_th": [
+      "โรงน้ำชาที่ให้บริการทางเพศ",
+      "ภัตตาคาร (สมัยเอโดะ)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_72.json",
+    "bank_index": 31,
+    "entry_key": "水茶屋",
+    "term": "水茶屋",
+    "reading": "みずちゃや",
+    "seq": 1737190,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "erotic tea house (employing prostitutes)",
+        "context": {
+          "term": "水茶屋",
+          "reading": "みずちゃや"
+        }
+      }
+    ],
+    "g": [
+      "(Edo-period) roadside teahouse where one would go to relax (in comparison with a restaurant style teahouse and teahouse offering sexual services)"
+    ],
+    "g_th": [
+      "ร้านน้ำชาริมทางสำหรับนั่งพักผ่อน (สมัยเอโดะ แตกต่างจากร้านน้ำชาที่เป็นภัตตาคารหรือร้านที่มีบริการทางเพศ)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "erotic tea house (employing prostitutes)",
+      "(Edo-period) restaurant"
+    ],
+    "xr_th": [
+      "โรงน้ำชาที่ให้บริการทางเพศ",
+      "ภัตตาคาร (สมัยเอโดะ)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_72.json",
+    "bank_index": 32,
+    "entry_key": "水屋",
+    "term": "水屋",
+    "reading": "みずや",
+    "seq": 1737200,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "cupboard",
+        "context": {
+          "term": "水屋",
+          "reading": "みずや"
+        }
+      }
+    ],
+    "g": [
+      "purificatory font at shrines and temples",
+      "kitchen",
+      "cupboard",
+      "room adjacent to a tea ceremony room, where utensils are washed",
+      "vendor of drinking water",
+      "building for taking refuge during a flood"
+    ],
+    "g_th": [
+      "อ่างน้ำสำหรับชำระล้างร่างกายที่ศาลเจ้าและวัด",
+      "ห้องครัว",
+      "ตู้เก็บของ",
+      "ห้องเตรียมและล้างอุปกรณ์ที่อยู่ติดกับห้องชงชา",
+      "ผู้ขายน้ำดื่ม",
+      "อาคารสำหรับหลบภัยในช่วงน้ำท่วม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_72.json",
+    "bank_index": 37,
+    "entry_key": "水耕",
+    "term": "水耕",
+    "reading": "すいこう",
+    "seq": 1737240,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "hydroponics",
+        "context": {
+          "term": "水耕",
+          "reading": "すいこう"
+        }
+      }
+    ],
+    "g": [
+      "hydroponics"
+    ],
+    "g_th": [
+      "การปลูกพืชไร้ดิน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_72.json",
+    "bank_index": 38,
+    "entry_key": "水耕法",
+    "term": "水耕法",
+    "reading": "すいこうほう",
+    "seq": 1737250,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "hydroponics",
+        "context": {
+          "term": "水耕法",
+          "reading": "すいこうほう"
+        }
+      }
+    ],
+    "g": [
+      "hydroponics"
+    ],
+    "g_th": [
+      "การปลูกพืชไร้ดิน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_72.json",
+    "bank_index": 39,
+    "entry_key": "水浴",
+    "term": "水浴",
+    "reading": "すいよく",
+    "seq": 1737260,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "bathing",
+        "context": {
+          "term": "水浴",
+          "reading": "すいよく"
+        }
+      }
+    ],
+    "g": [
+      "a bath",
+      "bathing"
+    ],
+    "g_th": [
+      "การอาบน้ำ",
+      "การอาบน้ำ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "この河で水浴するのは危険だ。",
+        "en": "It is dangerous to bathe in this river."
+      }
+    ],
+    "ex_th": [
+      "การลงเล่นน้ำในแม่น้ำสายนี้เป็นเรื่องอันตราย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_72.json",
+    "bank_index": 40,
+    "entry_key": "水はけ",
+    "term": "水はけ",
+    "reading": "みずはけ",
+    "seq": 1737270,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "drainage",
+        "context": {
+          "term": "水はけ",
+          "reading": "みずはけ"
+        }
+      }
+    ],
+    "g": [
+      "drainage"
+    ],
+    "g_th": [
+      "การระบายน้ำ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_72.json",
+    "bank_index": 41,
+    "entry_key": "水捌け",
+    "term": "水捌け",
+    "reading": "みずはけ",
+    "seq": 1737270,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "drainage",
+        "context": {
+          "term": "水捌け",
+          "reading": "みずはけ"
+        }
+      }
+    ],
+    "g": [
+      "drainage"
+    ],
+    "g_th": [
+      "การระบายน้ำ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_72.json",
+    "bank_index": 45,
+    "entry_key": "水栽培",
+    "term": "水栽培",
+    "reading": "みずさいばい",
+    "seq": 1737300,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "hydroponics",
+        "context": {
+          "term": "水栽培",
+          "reading": "みずさいばい"
+        }
+      }
+    ],
+    "g": [
+      "hydroponics"
+    ],
+    "g_th": [
+      "การปลูกพืชไร้ดิน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_72.json",
+    "bank_index": 47,
+    "entry_key": "水疱",
+    "term": "水疱",
+    "reading": "すいほう",
+    "seq": 1737320,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "blister",
+        "context": {
+          "term": "水疱",
+          "reading": "すいほう"
+        }
+      }
+    ],
+    "g": [
+      "blister"
+    ],
+    "g_th": [
+      "ตุ่มพอง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_72.json",
+    "bank_index": 48,
+    "entry_key": "水ほう",
+    "term": "水ほう",
+    "reading": "すいほう",
+    "seq": 1737320,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "blister",
+        "context": {
+          "term": "水ほう",
+          "reading": "すいほう"
+        }
+      }
+    ],
+    "g": [
+      "blister"
+    ],
+    "g_th": [
+      "ตุ่มพอง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_72.json",
+    "bank_index": 610,
+    "entry_key": "北方領土",
+    "term": "北方領土",
+    "reading": "ほっぽうりょうど",
+    "seq": 1740500,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "Northern Territories (administered by Russia, claimed by Japan)",
+        "context": {
+          "term": "北方領土",
+          "reading": "ほっぽうりょうど"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "Southern Kuril Islands",
+        "context": {
+          "term": "北方領土",
+          "reading": "ほっぽうりょうど"
+        }
+      }
+    ],
+    "g": [
+      "Northern Territories (administered by Russia, claimed by Japan)",
+      "Southern Kuril Islands"
+    ],
+    "g_th": [
+      "หมู่เกาะคูริลใต้ (รัสเซียปกครอง ญี่ปุ่นอ้างสิทธิ์)",
+      "หมู่เกาะคูริลใต้"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "日本は北方領土を日本固有のものにしたがっている。",
+        "en": "Japan claims the Northern Territories for its own."
+      }
+    ],
+    "ex_th": [
+      "ญี่ปุ่นต้องการให้ดินแดนทางเหนือเป็นกรรมสิทธิ์ของญี่ปุ่นโดยชอบธรรม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_72.json",
+    "bank_index": 619,
+    "entry_key": "背戸",
+    "term": "背戸",
+    "reading": "せど",
+    "seq": 1740560,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "back door",
+        "context": {
+          "term": "背戸",
+          "reading": "せど"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "back (of a building)",
+        "context": {
+          "term": "背戸",
+          "reading": "せど"
+        }
+      }
+    ],
+    "g": [
+      "back door",
+      "back entrance",
+      "backyard",
+      "back (of a building)"
+    ],
+    "g_th": [
+      "ประตูหลัง",
+      "ทางเข้าด้านหลัง",
+      "สวนหลังบ้าน",
+      "ด้านหลัง (ของอาคาร)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_73.json",
+    "bank_index": 0,
+    "entry_key": "遠称",
+    "term": "遠称",
+    "reading": "えんしょう",
+    "seq": 1747650,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "proximal pronoun (indicating proximity to the speaker)",
+        "context": {
+          "term": "遠称",
+          "reading": "えんしょう"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "mesioproximal pronoun (indicating proximity to the listener)",
+        "context": {
+          "term": "遠称",
+          "reading": "えんしょう"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 2,
+        "source": "① indefinite pronoun",
+        "context": {
+          "term": "遠称",
+          "reading": "えんしょう"
+        }
+      }
+    ],
+    "g": [
+      "distal pronoun (indicating distance from both speaker and listener)"
+    ],
+    "g_th": [
+      "สรรพนามชี้ระยะไกล (บ่งชี้ระยะห่างจากทั้งผู้พูดและผู้ฟัง)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "e.g. あれ, あそこ, あちら"
+    ],
+    "n_th": [
+      "เช่น あれ, あそこ, あちら"
+    ],
+    "xr": [
+      "proximal pronoun (indicating proximity to the speaker)",
+      "mesioproximal pronoun (indicating proximity to the listener)",
+      "① indefinite pronoun"
+    ],
+    "xr_th": [
+      "คำสรรพนามระยะใกล้ (ใกล้ผู้พูด)",
+      "คำสรรพนามระยะกลางใกล้ (ใกล้ผู้ฟัง)",
+      "① คำสรรพนามไม่ชี้เฉพาะ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_73.json",
+    "bank_index": 4,
+    "entry_key": "遠視眼",
+    "term": "遠視眼",
+    "reading": "えんしがん",
+    "seq": 1747670,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "farsightedness",
+        "context": {
+          "term": "遠視眼",
+          "reading": "えんしがん"
+        }
+      }
+    ],
+    "g": [
+      "farsightedness"
+    ],
+    "g_th": [
+      "สายตายาว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_73.json",
+    "bank_index": 8,
+    "entry_key": "遠慮深い",
+    "term": "遠慮深い",
+    "reading": "えんりょぶかい",
+    "seq": 1747690,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "reserved",
+        "context": {
+          "term": "遠慮深い",
+          "reading": "えんりょぶかい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "shy",
+        "context": {
+          "term": "遠慮深い",
+          "reading": "えんりょぶかい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "timid",
+        "context": {
+          "term": "遠慮深い",
+          "reading": "えんりょぶかい"
+        }
+      }
+    ],
+    "g": [
+      "reserved",
+      "shy",
+      "timid"
+    ],
+    "g_th": [
+      "เก็บตัว",
+      "ขี้อาย",
+      "ขี้กลัว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_73.json",
+    "bank_index": 10,
+    "entry_key": "寛仁",
+    "term": "寛仁",
+    "reading": "かんじん",
+    "seq": 1747700,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "magnanimous",
+        "context": {
+          "term": "寛仁",
+          "reading": "かんじん"
+        }
+      }
+    ],
+    "g": [
+      "magnanimous"
+    ],
+    "g_th": [
+      "ใจกว้างและมีเมตตา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_73.json",
+    "bank_index": 12,
+    "entry_key": "寛恕",
+    "term": "寛恕",
+    "reading": "かんじょ",
+    "seq": 1747710,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "magnanimity",
+        "context": {
+          "term": "寛恕",
+          "reading": "かんじょ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "forgiveness",
+        "context": {
+          "term": "寛恕",
+          "reading": "かんじょ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "generosity",
+        "context": {
+          "term": "寛恕",
+          "reading": "かんじょ"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "The princess begged forgiveness from the emperor.",
+        "context": {
+          "term": "寛恕",
+          "reading": "かんじょ",
+          "japanese_example": "姫君は皇帝に寛恕を請いました。"
+        }
+      }
+    ],
+    "g": [
+      "magnanimity",
+      "forgiveness",
+      "generosity"
+    ],
+    "g_th": [
+      "ความใจกว้าง",
+      "การให้อภัย",
+      "ความเอื้อเฟื้อ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "姫君は皇帝に寛恕を請いました。",
+        "en": "The princess begged forgiveness from the emperor."
+      }
+    ],
+    "ex_th": [
+      "เจ้าหญิงวิงวอนขออภัยโทษจากจักรพรรดิ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_73.json",
+    "bank_index": 14,
+    "entry_key": "豁然",
+    "term": "豁然",
+    "reading": "かつぜん",
+    "seq": 1747720,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "widely",
+        "context": {
+          "term": "豁然",
+          "reading": "かつぜん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "broadly",
+        "context": {
+          "term": "豁然",
+          "reading": "かつぜん"
+        }
+      }
+    ],
+    "g": [
+      "(open up) suddenly (of a view)",
+      "widely",
+      "broadly",
+      "(disappear) suddenly (of doubt, hesitation, etc.)"
+    ],
+    "g_th": [
+      "(เปิดออก) อย่างกะทันหัน (เช่น ทิวทัศน์)",
+      "อย่างกว้างขวาง",
+      "อย่างครอบคลุม",
+      "(มลายหายไป) อย่างฉับพลัน (เช่น ความสงสัย ความลังเล เป็นต้น)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_73.json",
+    "bank_index": 15,
+    "entry_key": "抱き合わせ",
+    "term": "抱き合わせ",
+    "reading": "だきあわせ",
+    "seq": 1747740,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "tie-in",
+        "context": {
+          "term": "抱き合わせ",
+          "reading": "だきあわせ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "package deal",
+        "context": {
+          "term": "抱き合わせ",
+          "reading": "だきあわせ"
+        }
+      }
+    ],
+    "g": [
+      "tie-in",
+      "package deal"
+    ],
+    "g_th": [
+      "การขายพ่วง",
+      "ข้อเสนอแบบเหมารวม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_73.json",
+    "bank_index": 16,
+    "entry_key": "抱合せ",
+    "term": "抱合せ",
+    "reading": "だきあわせ",
+    "seq": 1747740,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "tie-in",
+        "context": {
+          "term": "抱合せ",
+          "reading": "だきあわせ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "package deal",
+        "context": {
+          "term": "抱合せ",
+          "reading": "だきあわせ"
+        }
+      }
+    ],
+    "g": [
+      "tie-in",
+      "package deal"
+    ],
+    "g_th": [
+      "การขายพ่วง",
+      "ข้อเสนอแบบเหมารวม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_73.json",
+    "bank_index": 26,
+    "entry_key": "泡だて器",
+    "term": "泡だて器",
+    "reading": "あわだてき",
+    "seq": 1747780,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "whisk",
+        "context": {
+          "term": "泡だて器",
+          "reading": "あわだてき"
+        }
+      }
+    ],
+    "g": [
+      "eggbeater",
+      "whisk"
+    ],
+    "g_th": [
+      "เครื่องตีไข่",
+      "ตะกร้อมือ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_73.json",
+    "bank_index": 27,
+    "entry_key": "泡立て器",
+    "term": "泡立て器",
+    "reading": "あわだてき",
+    "seq": 1747780,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "whisk",
+        "context": {
+          "term": "泡立て器",
+          "reading": "あわだてき"
+        }
+      }
+    ],
+    "g": [
+      "eggbeater",
+      "whisk"
+    ],
+    "g_th": [
+      "เครื่องตีไข่",
+      "ตะกร้อมือ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_73.json",
+    "bank_index": 28,
+    "entry_key": "泡立て器",
+    "term": "泡立て器",
+    "reading": "あわたてき",
+    "seq": 1747780,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "whisk",
+        "context": {
+          "term": "泡立て器",
+          "reading": "あわたてき"
+        }
+      }
+    ],
+    "g": [
+      "eggbeater",
+      "whisk"
+    ],
+    "g_th": [
+      "เครื่องตีไข่",
+      "ตะกร้อมือ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_73.json",
+    "bank_index": 43,
+    "entry_key": "あぶく銭",
+    "term": "あぶく銭",
+    "reading": "あぶくぜに",
+    "seq": 1747810,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "easy money",
+        "context": {
+          "term": "あぶく銭",
+          "reading": "あぶくぜに"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "They're some developers who aim to make a fast buck!",
+        "context": {
+          "term": "あぶく銭",
+          "reading": "あぶくぜに",
+          "japanese_example": "あぶく銭を稼ごうとする開発業者たちよ。"
+        }
+      }
+    ],
+    "g": [
+      "easy money"
+    ],
+    "g_th": [
+      "เงินที่ได้มาง่าย ๆ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "あぶく銭を稼ごうとする開発業者たちよ。",
+        "en": "They're some developers who aim to make a fast buck!"
+      }
+    ],
+    "ex_th": [
+      "มีนักพัฒนาบางคนที่หวังจะทำเงินก้อนโตอย่างรวดเร็ว!"
+    ]
+  },
+  {
+    "bank_file": "term_bank_73.json",
+    "bank_index": 44,
+    "entry_key": "泡銭",
+    "term": "泡銭",
+    "reading": "あぶくぜに",
+    "seq": 1747810,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "easy money",
+        "context": {
+          "term": "泡銭",
+          "reading": "あぶくぜに"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "They're some developers who aim to make a fast buck!",
+        "context": {
+          "term": "泡銭",
+          "reading": "あぶくぜに",
+          "japanese_example": "あぶく銭を稼ごうとする開発業者たちよ。"
+        }
+      }
+    ],
+    "g": [
+      "easy money"
+    ],
+    "g_th": [
+      "เงินที่ได้มาง่าย ๆ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "あぶく銭を稼ごうとする開発業者たちよ。",
+        "en": "They're some developers who aim to make a fast buck!"
+      }
+    ],
+    "ex_th": [
+      "มีนักพัฒนาบางคนที่หวังจะทำเงินก้อนโตอย่างรวดเร็ว!"
+    ]
+  },
+  {
+    "bank_file": "term_bank_73.json",
+    "bank_index": 52,
+    "entry_key": "砲台",
+    "term": "砲台",
+    "reading": "ほうだい",
+    "seq": 1747840,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "fort",
+        "context": {
+          "term": "砲台",
+          "reading": "ほうだい"
+        }
+      }
+    ],
+    "g": [
+      "(gun) battery",
+      "fort"
+    ],
+    "g_th": [
+      "ป้อมปืนใหญ่",
+      "ป้อมปราการ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_73.json",
+    "bank_index": 559,
+    "entry_key": "青雲",
+    "term": "青雲",
+    "reading": "せいうん",
+    "seq": 1750300,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "azure sky",
+        "context": {
+          "term": "青雲",
+          "reading": "せいうん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "erudition",
+        "context": {
+          "term": "青雲",
+          "reading": "せいうん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "great learning",
+        "context": {
+          "term": "青雲",
+          "reading": "せいうん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "high rank",
+        "context": {
+          "term": "青雲",
+          "reading": "せいうん"
+        }
+      }
+    ],
+    "g": [
+      "blue sky",
+      "azure sky",
+      "erudition",
+      "great learning",
+      "high rank",
+      "detachment from the world"
+    ],
+    "g_th": [
+      "ท้องฟ้าสีคราม",
+      "ท้องฟ้าสีคราม",
+      "ความรู้ลึกซึ้ง",
+      "ความรู้กว้างขวาง",
+      "ตำแหน่งสูง",
+      "ความหลุดพ้นจากโลกิยะ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_73.json",
+    "bank_index": 1795,
+    "entry_key": "山間",
+    "term": "山間",
+    "reading": "やまあい",
+    "seq": 1755570,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "(in) the mountains",
+        "context": {
+          "term": "山間",
+          "reading": "やまあい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "(among) the mountains",
+        "context": {
+          "term": "山間",
+          "reading": "やまあい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "(through) the mountains",
+        "context": {
+          "term": "山間",
+          "reading": "やまあい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "(in a) mountain valley",
+        "context": {
+          "term": "山間",
+          "reading": "やまあい"
+        }
+      }
+    ],
+    "g": [
+      "(in) the mountains",
+      "(among) the mountains",
+      "(through) the mountains",
+      "(in a) mountain valley"
+    ],
+    "g_th": [
+      "(อยู่) ในภูเขา",
+      "(อยู่) ท่ามกลางภูเขา",
+      "(ผ่าน) ข้ามภูเขา",
+      "(ใน) หุบเขา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_73.json",
+    "bank_index": 1796,
+    "entry_key": "山あい",
+    "term": "山あい",
+    "reading": "やまあい",
+    "seq": 1755570,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "(in) the mountains",
+        "context": {
+          "term": "山あい",
+          "reading": "やまあい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "(among) the mountains",
+        "context": {
+          "term": "山あい",
+          "reading": "やまあい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "(through) the mountains",
+        "context": {
+          "term": "山あい",
+          "reading": "やまあい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "(in a) mountain valley",
+        "context": {
+          "term": "山あい",
+          "reading": "やまあい"
+        }
+      }
+    ],
+    "g": [
+      "(in) the mountains",
+      "(among) the mountains",
+      "(through) the mountains",
+      "(in a) mountain valley"
+    ],
+    "g_th": [
+      "(อยู่) ในภูเขา",
+      "(อยู่) ท่ามกลางภูเขา",
+      "(ผ่าน) ข้ามภูเขา",
+      "(ใน) หุบเขา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_73.json",
+    "bank_index": 1797,
+    "entry_key": "山合い",
+    "term": "山合い",
+    "reading": "やまあい",
+    "seq": 1755570,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "(in) the mountains",
+        "context": {
+          "term": "山合い",
+          "reading": "やまあい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "(among) the mountains",
+        "context": {
+          "term": "山合い",
+          "reading": "やまあい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "(through) the mountains",
+        "context": {
+          "term": "山合い",
+          "reading": "やまあい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "(in a) mountain valley",
+        "context": {
+          "term": "山合い",
+          "reading": "やまあい"
+        }
+      }
+    ],
+    "g": [
+      "(in) the mountains",
+      "(among) the mountains",
+      "(through) the mountains",
+      "(in a) mountain valley"
+    ],
+    "g_th": [
+      "(อยู่) ในภูเขา",
+      "(อยู่) ท่ามกลางภูเขา",
+      "(ผ่าน) ข้ามภูเขา",
+      "(ใน) หุบเขา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_74.json",
+    "bank_index": 1,
+    "entry_key": "基幹産業",
+    "term": "基幹産業",
+    "reading": "きかんさんぎょう",
+    "seq": 1756720,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "key industry",
+        "context": {
+          "term": "基幹産業",
+          "reading": "きかんさんぎょう"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "Steel is a key industry.",
+        "context": {
+          "term": "基幹産業",
+          "reading": "きかんさんぎょう",
+          "japanese_example": "鉄鋼は基幹産業である。"
+        }
+      }
+    ],
+    "g": [
+      "key industry"
+    ],
+    "g_th": [
+      "อุตสาหกรรมหลัก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "鉄鋼は基幹産業である。",
+        "en": "Steel is a key industry."
+      }
+    ],
+    "ex_th": [
+      "อุตสาหกรรมเหล็กเป็นอุตสาหกรรมหลัก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_74.json",
+    "bank_index": 3,
+    "entry_key": "基数",
+    "term": "基数",
+    "reading": "きすう",
+    "seq": 1756730,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "cardinal number",
+        "context": {
+          "term": "基数",
+          "reading": "きすう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "base",
+        "context": {
+          "term": "基数",
+          "reading": "きすう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "radix",
+        "context": {
+          "term": "基数",
+          "reading": "きすう"
+        }
+      }
+    ],
+    "g": [
+      "cardinal number",
+      "base",
+      "radix"
+    ],
+    "g_th": [
+      "จำนวนหลัก",
+      "ฐาน",
+      "ฐานเลข"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_74.json",
+    "bank_index": 5,
+    "entry_key": "基線",
+    "term": "基線",
+    "reading": "きせん",
+    "seq": 1756760,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "base line",
+        "context": {
+          "term": "基線",
+          "reading": "きせん"
+        }
+      }
+    ],
+    "g": [
+      "base line"
+    ],
+    "g_th": [
+      "เส้นฐาน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_74.json",
+    "bank_index": 11,
+    "entry_key": "基礎的",
+    "term": "基礎的",
+    "reading": "きそてき",
+    "seq": 1756790,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "fundamental",
+        "context": {
+          "term": "基礎的",
+          "reading": "きそてき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "basic",
+        "context": {
+          "term": "基礎的",
+          "reading": "きそてき"
+        }
+      }
+    ],
+    "g": [
+      "fundamental",
+      "basic"
+    ],
+    "g_th": [
+      "พื้นฐานสำคัญ",
+      "พื้นฐาน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "概して、真理が基礎的なものであればあるほど、その実用の可能性も大きくなる。",
+        "en": "As a rule, the more fundamental a new truth, the greater will be its practical possibilities."
+      }
+    ],
+    "ex_th": [
+      "โดยทั่วไปแล้ว ยิ่งความจริงเป็นสิ่งที่พื้นฐานมากเท่าใด โอกาสที่จะนำไปใช้ได้จริงก็จะยิ่งมากขึ้นเท่านั้น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_74.json",
+    "bank_index": 15,
+    "entry_key": "期首",
+    "term": "期首",
+    "reading": "きしゅ",
+    "seq": 1756830,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "beginning of a term",
+        "context": {
+          "term": "期首",
+          "reading": "きしゅ"
+        }
+      }
+    ],
+    "g": [
+      "beginning of a term"
+    ],
+    "g_th": [
+      "ต้นภาคเรียน/ต้นวาระ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_74.json",
+    "bank_index": 18,
+    "entry_key": "欺瞞的",
+    "term": "欺瞞的",
+    "reading": "ぎまんてき",
+    "seq": 1756860,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "deceptive",
+        "context": {
+          "term": "欺瞞的",
+          "reading": "ぎまんてき"
+        }
+      }
+    ],
+    "g": [
+      "deceptive",
+      "fraudulent"
+    ],
+    "g_th": [
+      "หลอกลวง",
+      "ที่ฉ้อฉล"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_74.json",
+    "bank_index": 20,
+    "entry_key": "欺瞞者",
+    "term": "欺瞞者",
+    "reading": "ぎまんしゃ",
+    "seq": 1756870,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "deceiver",
+        "context": {
+          "term": "欺瞞者",
+          "reading": "ぎまんしゃ"
+        }
+      }
+    ],
+    "g": [
+      "deceiver",
+      "a fraud"
+    ],
+    "g_th": [
+      "ผู้หลอกลวง",
+      "คนต้มตุ๋น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_74.json",
+    "bank_index": 22,
+    "entry_key": "碁打ち",
+    "term": "碁打ち",
+    "reading": "ごうち",
+    "seq": 1756880,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "go player",
+        "context": {
+          "term": "碁打ち",
+          "reading": "ごうち"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "playing go",
+        "context": {
+          "term": "碁打ち",
+          "reading": "ごうち"
+        }
+      }
+    ],
+    "g": [
+      "go player",
+      "playing go"
+    ],
+    "g_th": [
+      "ผู้เล่นโกะ",
+      "การเล่นโกะ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_74.json",
+    "bank_index": 24,
+    "entry_key": "旗日",
+    "term": "旗日",
+    "reading": "はたび",
+    "seq": 1756900,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "national holiday",
+        "context": {
+          "term": "旗日",
+          "reading": "はたび"
+        }
+      }
+    ],
+    "g": [
+      "national holiday"
+    ],
+    "g_th": [
+      "วันหยุดประจำชาติ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_74.json",
+    "bank_index": 25,
+    "entry_key": "旗本",
+    "term": "旗本",
+    "reading": "はたもと",
+    "seq": 1756910,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "shogunal vassal",
+        "context": {
+          "term": "旗本",
+          "reading": "はたもと"
+        }
+      }
+    ],
+    "g": [
+      "headquarters (on the battlefield)",
+      "direct retainer of a shogun (Edo period)",
+      "shogunal vassal",
+      "hatamoto"
+    ],
+    "g_th": [
+      "กองบัญชาการ (ในสนามรบ)",
+      "ข้ารับใช้โดยตรงของโชกุน (สมัยเอโดะ)",
+      "ข้ารับใช้ของโชกุน",
+      "ฮาตาโมโตะ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_74.json",
+    "bank_index": 27,
+    "entry_key": "旗亭",
+    "term": "旗亭",
+    "reading": "きてい",
+    "seq": 1756930,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "restaurant",
+        "context": {
+          "term": "旗亭",
+          "reading": "きてい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "inn",
+        "context": {
+          "term": "旗亭",
+          "reading": "きてい"
+        }
+      }
+    ],
+    "g": [
+      "restaurant",
+      "inn"
+    ],
+    "g_th": [
+      "ร้านอาหาร",
+      "โรงเตี๊ยม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  }
+]

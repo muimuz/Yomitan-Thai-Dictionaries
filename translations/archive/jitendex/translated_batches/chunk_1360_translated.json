@@ -1,0 +1,3575 @@
+[
+  {
+    "bank_file": "term_bank_46.json",
+    "bank_index": 12,
+    "entry_key": "不得策",
+    "term": "不得策",
+    "reading": "ふとくさく",
+    "seq": 1494350,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "inexpediency",
+        "context": {
+          "term": "不得策",
+          "reading": "ふとくさく"
+        }
+      }
+    ],
+    "g": [
+      "unwise plan",
+      "bad policy",
+      "inexpediency"
+    ],
+    "g_th": [
+      "แผนการที่ไม่ฉลาด",
+      "นโยบายที่ผิดพลาด",
+      "ความไม่เหมาะสม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_46.json",
+    "bank_index": 13,
+    "entry_key": "不得手",
+    "term": "不得手",
+    "reading": "ふえて",
+    "seq": 1494360,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "weak point",
+        "context": {
+          "term": "不得手",
+          "reading": "ふえて"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "unskillfulness",
+        "context": {
+          "term": "不得手",
+          "reading": "ふえて"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "Everyone has their own strong and weak points.",
+        "context": {
+          "term": "不得手",
+          "reading": "ふえて",
+          "japanese_example": "誰にでも得手不得手がある。"
+        }
+      }
+    ],
+    "g": [
+      "weak point",
+      "unskillfulness"
+    ],
+    "g_th": [
+      "จุดอ่อน",
+      "ความไม่ชำนาญ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "誰にでも得手不得手がある。",
+        "en": "Everyone has their own strong and weak points."
+      }
+    ],
+    "ex_th": [
+      "ทุกคนต่างก็มีทั้งจุดแข็งและจุดอ่อน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_46.json",
+    "bank_index": 14,
+    "entry_key": "不得要領",
+    "term": "不得要領",
+    "reading": "ふとくようりょう",
+    "seq": 1494370,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "vague",
+        "context": {
+          "term": "不得要領",
+          "reading": "ふとくようりょう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "ambiguous",
+        "context": {
+          "term": "不得要領",
+          "reading": "ふとくようりょう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "noncommittal",
+        "context": {
+          "term": "不得要領",
+          "reading": "ふとくようりょう"
+        }
+      }
+    ],
+    "g": [
+      "vague",
+      "ambiguous",
+      "noncommittal",
+      "off-point"
+    ],
+    "g_th": [
+      "คลุมเครือ",
+      "กำกวม",
+      "ไม่แสดงจุดยืนชัดเจน",
+      "จับใจความไม่ได้"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_46.json",
+    "bank_index": 15,
+    "entry_key": "不徳",
+    "term": "不徳",
+    "reading": "ふとく",
+    "seq": 1494380,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "immorality",
+        "context": {
+          "term": "不徳",
+          "reading": "ふとく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "vice",
+        "context": {
+          "term": "不徳",
+          "reading": "ふとく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "depravity",
+        "context": {
+          "term": "不徳",
+          "reading": "ふとく"
+        }
+      }
+    ],
+    "g": [
+      "lack of virtue",
+      "immorality",
+      "vice",
+      "depravity",
+      "unworthiness"
+    ],
+    "g_th": [
+      "การขาดคุณธรรม",
+      "การผิดศีลธรรม",
+      "ความชั่วร้าย",
+      "ความเสื่อมทราม",
+      "ความไม่คู่ควร"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_46.json",
+    "bank_index": 17,
+    "entry_key": "不徳漢",
+    "term": "不徳漢",
+    "reading": "ふとくかん",
+    "seq": 1494390,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "crook",
+        "context": {
+          "term": "不徳漢",
+          "reading": "ふとくかん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "swindler",
+        "context": {
+          "term": "不徳漢",
+          "reading": "ふとくかん"
+        }
+      }
+    ],
+    "g": [
+      "crook",
+      "swindler"
+    ],
+    "g_th": [
+      "คนโกง",
+      "นักต้มตุ๋น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_46.json",
+    "bank_index": 21,
+    "entry_key": "不特定",
+    "term": "不特定",
+    "reading": "ふとくてい",
+    "seq": 1494400,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "unspecified",
+        "context": {
+          "term": "不特定",
+          "reading": "ふとくてい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "random",
+        "context": {
+          "term": "不特定",
+          "reading": "ふとくてい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "indefinite",
+        "context": {
+          "term": "不特定",
+          "reading": "ふとくてい"
+        }
+      }
+    ],
+    "g": [
+      "unspecified",
+      "random",
+      "indefinite"
+    ],
+    "g_th": [
+      "ไม่ระบุ",
+      "สุ่ม",
+      "ไม่แน่นอน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_46.json",
+    "bank_index": 24,
+    "entry_key": "不届き",
+    "term": "不届き",
+    "reading": "ふとどき",
+    "seq": 1494420,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "outrageous",
+        "context": {
+          "term": "不届き",
+          "reading": "ふとどき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "reprehensible",
+        "context": {
+          "term": "不届き",
+          "reading": "ふとどき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "rude",
+        "context": {
+          "term": "不届き",
+          "reading": "ふとどき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "insolent",
+        "context": {
+          "term": "不届き",
+          "reading": "ふとどき"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "Let's have a gander at this insolent man.",
+        "context": {
+          "term": "不届き",
+          "reading": "ふとどき",
+          "japanese_example": "その不届きな野郎の顔を、拝ませてもらうか。"
+        }
+      }
+    ],
+    "g": [
+      "outrageous",
+      "reprehensible",
+      "rude",
+      "insolent",
+      "nefarious"
+    ],
+    "g_th": [
+      "อุกอาจ",
+      "น่าตำหนิ",
+      "หยาบคาย",
+      "อวดดี",
+      "ชั่วร้าย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "その不届きな野郎の顔を、拝ませてもらうか。",
+        "en": "Let's have a gander at this insolent man."
+      }
+    ],
+    "ex_th": [
+      "มาดูชายอวดดีคนนี้กันเถอะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_46.json",
+    "bank_index": 26,
+    "entry_key": "不二",
+    "term": "不二",
+    "reading": "ふじ",
+    "seq": 1494440,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "Very sincerely yours",
+        "context": {
+          "term": "不二",
+          "reading": "ふじ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "peerless",
+        "context": {
+          "term": "不二",
+          "reading": "ふじ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "unparalleled",
+        "context": {
+          "term": "不二",
+          "reading": "ふじ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "unparallelled",
+        "context": {
+          "term": "不二",
+          "reading": "ふじ"
+        }
+      }
+    ],
+    "g": [
+      "being two sides of the same coin",
+      "being the same (while appearing different)",
+      "Very sincerely yours",
+      "peerless",
+      "unparalleled",
+      "unparallelled"
+    ],
+    "g_th": [
+      "เป็นสิ่งเดียวกันแม้ดูต่างกัน",
+      "เป็นหนึ่งเดียวกันโดยเนื้อแท้",
+      "ด้วยความจริงใจอย่างยิ่ง",
+      "ไม่มีใครเทียบได้",
+      "ไม่มีใครเทียบได้",
+      "ไม่มีใครเทียบได้"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "orig. meaning"
+    ],
+    "n_th": [
+      "ความหมายดั้งเดิม"
+    ],
+    "xr": [
+      "① Very sincerely yours"
+    ],
+    "xr_th": [
+      "① ด้วยความเคารพอย่างสูง (คำลงท้ายจดหมาย)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_46.json",
+    "bank_index": 27,
+    "entry_key": "不入り",
+    "term": "不入り",
+    "reading": "ふいり",
+    "seq": 1494450,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "poor house",
+        "context": {
+          "term": "不入り",
+          "reading": "ふいり"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "large attendance; full house; capacity audience",
+        "context": {
+          "term": "不入り",
+          "reading": "ふいり"
+        }
+      }
+    ],
+    "g": [
+      "small attendance",
+      "poor house"
+    ],
+    "g_th": [
+      "คนดูน้อย",
+      "ผู้ชมบางตา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "large attendance; full house; capacity audience"
+    ],
+    "xr_th": [
+      "ผู้ชมจำนวนมาก; เต็มโรง; ผู้ชมเต็มความจุ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_46.json",
+    "bank_index": 29,
+    "entry_key": "不妊症",
+    "term": "不妊症",
+    "reading": "ふにんしょう",
+    "seq": 1494470,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "barrenness",
+        "context": {
+          "term": "不妊症",
+          "reading": "ふにんしょう"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "Female hormone imbalance is a major cause of infertility.",
+        "context": {
+          "term": "不妊症",
+          "reading": "ふにんしょう",
+          "japanese_example": "女性ホルモン分泌の乱れが不妊症の大きな原因です。"
+        }
+      }
+    ],
+    "g": [
+      "infertility",
+      "sterility",
+      "barrenness"
+    ],
+    "g_th": [
+      "ภาวะมีบุตรยาก",
+      "ความเป็นหมัน",
+      "ภาวะเป็นหมัน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "女性ホルモン分泌の乱れが不妊症の大きな原因です。",
+        "en": "Female hormone imbalance is a major cause of infertility."
+      }
+    ],
+    "ex_th": [
+      "ความไม่สมดุลของฮอร์โมนเพศหญิงเป็นสาเหตุสำคัญของภาวะมีบุตรยาก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_46.json",
+    "bank_index": 198,
+    "entry_key": "付き合い",
+    "term": "付き合い",
+    "reading": "つきあい",
+    "seq": 1495640,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "association",
+        "context": {
+          "term": "付き合い",
+          "reading": "つきあい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "socializing",
+        "context": {
+          "term": "付き合い",
+          "reading": "つきあい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "socialising",
+        "context": {
+          "term": "付き合い",
+          "reading": "つきあい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "fellowship",
+        "context": {
+          "term": "付き合い",
+          "reading": "つきあい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "obligation to accompany someone",
+        "context": {
+          "term": "付き合い",
+          "reading": "つきあい"
+        }
+      }
+    ],
+    "g": [
+      "association",
+      "socializing",
+      "socialising",
+      "fellowship",
+      "social obligation",
+      "obligation to accompany someone"
+    ],
+    "g_th": [
+      "ความสัมพันธ์",
+      "การพบปะสังสรรค์",
+      "การพบปะสังสรรค์",
+      "มิตรภาพ",
+      "พันธะทางสังคม",
+      "หน้าที่ที่ต้องไปเป็นเพื่อนใครบางคน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "彼とは仕事の上だけのつきあいだ。",
+        "en": "He's just a business associate."
+      }
+    ],
+    "ex_th": [
+      "กับเขาเป็นแค่ความสัมพันธ์ทางธุรกิจเท่านั้น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_46.json",
+    "bank_index": 199,
+    "entry_key": "つき合い",
+    "term": "つき合い",
+    "reading": "つきあい",
+    "seq": 1495640,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "association",
+        "context": {
+          "term": "つき合い",
+          "reading": "つきあい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "socializing",
+        "context": {
+          "term": "つき合い",
+          "reading": "つきあい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "socialising",
+        "context": {
+          "term": "つき合い",
+          "reading": "つきあい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "fellowship",
+        "context": {
+          "term": "つき合い",
+          "reading": "つきあい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "obligation to accompany someone",
+        "context": {
+          "term": "つき合い",
+          "reading": "つきあい"
+        }
+      }
+    ],
+    "g": [
+      "association",
+      "socializing",
+      "socialising",
+      "fellowship",
+      "social obligation",
+      "obligation to accompany someone"
+    ],
+    "g_th": [
+      "ความสัมพันธ์",
+      "การพบปะสังสรรค์",
+      "การพบปะสังสรรค์",
+      "มิตรภาพ",
+      "พันธะทางสังคม",
+      "หน้าที่ที่ต้องไปเป็นเพื่อนใครบางคน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "彼とは仕事の上だけのつきあいだ。",
+        "en": "He's just a business associate."
+      }
+    ],
+    "ex_th": [
+      "กับเขาเป็นแค่ความสัมพันธ์ทางธุรกิจเท่านั้น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_46.json",
+    "bank_index": 200,
+    "entry_key": "付合い",
+    "term": "付合い",
+    "reading": "つきあい",
+    "seq": 1495640,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "association",
+        "context": {
+          "term": "付合い",
+          "reading": "つきあい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "socializing",
+        "context": {
+          "term": "付合い",
+          "reading": "つきあい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "socialising",
+        "context": {
+          "term": "付合い",
+          "reading": "つきあい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "fellowship",
+        "context": {
+          "term": "付合い",
+          "reading": "つきあい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "obligation to accompany someone",
+        "context": {
+          "term": "付合い",
+          "reading": "つきあい"
+        }
+      }
+    ],
+    "g": [
+      "association",
+      "socializing",
+      "socialising",
+      "fellowship",
+      "social obligation",
+      "obligation to accompany someone"
+    ],
+    "g_th": [
+      "ความสัมพันธ์",
+      "การพบปะสังสรรค์",
+      "การพบปะสังสรรค์",
+      "มิตรภาพ",
+      "พันธะทางสังคม",
+      "หน้าที่ที่ต้องไปเป็นเพื่อนใครบางคน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "彼とは仕事の上だけのつきあいだ。",
+        "en": "He's just a business associate."
+      }
+    ],
+    "ex_th": [
+      "กับเขาเป็นแค่ความสัมพันธ์ทางธุรกิจเท่านั้น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_47.json",
+    "bank_index": 0,
+    "entry_key": "粉体",
+    "term": "粉体",
+    "reading": "ふんたい",
+    "seq": 1504840,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "powder",
+        "context": {
+          "term": "粉体",
+          "reading": "ふんたい"
+        }
+      }
+    ],
+    "g": [
+      "powder"
+    ],
+    "g_th": [
+      "ผง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_47.json",
+    "bank_index": 5,
+    "entry_key": "粉米",
+    "term": "粉米",
+    "reading": "こごめ",
+    "seq": 1504870,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "crushed rice",
+        "context": {
+          "term": "粉米",
+          "reading": "こごめ"
+        }
+      }
+    ],
+    "g": [
+      "crushed rice",
+      "tiny pieces of rice"
+    ],
+    "g_th": [
+      "ข้าวบด",
+      "เศษข้าวเม็ดเล็ก ๆ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_47.json",
+    "bank_index": 6,
+    "entry_key": "小米",
+    "term": "小米",
+    "reading": "こごめ",
+    "seq": 1504870,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "crushed rice",
+        "context": {
+          "term": "小米",
+          "reading": "こごめ"
+        }
+      }
+    ],
+    "g": [
+      "crushed rice",
+      "tiny pieces of rice"
+    ],
+    "g_th": [
+      "ข้าวบด",
+      "เศษข้าวเม็ดเล็ก ๆ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_47.json",
+    "bank_index": 7,
+    "entry_key": "粉末",
+    "term": "粉末",
+    "reading": "ふんまつ",
+    "seq": 1504880,
+    "needs": [
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "Powders of aluminium, magnesium, silicon, etc. explode.",
+        "context": {
+          "term": "粉末",
+          "reading": "ふんまつ",
+          "japanese_example": "アルミニウム、マグネシウム、シリコンなどの粉末が爆発する。"
+        }
+      }
+    ],
+    "g": [
+      "fine powder"
+    ],
+    "g_th": [
+      "ผงละเอียด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "アルミニウム、マグネシウム、シリコンなどの粉末が爆発する。",
+        "en": "Powders of aluminium, magnesium, silicon, etc. explode."
+      }
+    ],
+    "ex_th": [
+      "ผงอะลูมิเนียม แมกนีเซียม ซิลิคอน เป็นต้น ระเบิดได้"
+    ]
+  },
+  {
+    "bank_file": "term_bank_47.json",
+    "bank_index": 8,
+    "entry_key": "粉薬",
+    "term": "粉薬",
+    "reading": "こなぐすり",
+    "seq": 1504890,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "powder",
+        "context": {
+          "term": "粉薬",
+          "reading": "こなぐすり"
+        }
+      }
+    ],
+    "g": [
+      "powdered medicine",
+      "powder"
+    ],
+    "g_th": [
+      "ยาผง",
+      "ผง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "この粉薬は毎食後飲んでください。",
+        "en": "You have to take this powder after each meal."
+      }
+    ],
+    "ex_th": [
+      "กรุณารับประทานยาผงนี้หลังอาหารทุกมื้อ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_47.json",
+    "bank_index": 9,
+    "entry_key": "粉薬",
+    "term": "粉薬",
+    "reading": "こぐすり",
+    "seq": 1504890,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "powder",
+        "context": {
+          "term": "粉薬",
+          "reading": "こぐすり"
+        }
+      }
+    ],
+    "g": [
+      "powdered medicine",
+      "powder"
+    ],
+    "g_th": [
+      "ยาผง",
+      "ผง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "この粉薬は毎食後飲んでください。",
+        "en": "You have to take this powder after each meal."
+      }
+    ],
+    "ex_th": [
+      "กรุณารับประทานยาผงนี้หลังอาหารทุกมื้อ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_47.json",
+    "bank_index": 11,
+    "entry_key": "糞",
+    "term": "糞",
+    "reading": "くそ",
+    "seq": 1504900,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "damn",
+        "context": {
+          "term": "糞",
+          "reading": "くそ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "damn it",
+        "context": {
+          "term": "糞",
+          "reading": "くそ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "shit",
+        "context": {
+          "term": "糞",
+          "reading": "くそ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "crap",
+        "context": {
+          "term": "糞",
+          "reading": "くそ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "feces",
+        "context": {
+          "term": "糞",
+          "reading": "くそ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "excrement",
+        "context": {
+          "term": "糞",
+          "reading": "くそ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "dung",
+        "context": {
+          "term": "糞",
+          "reading": "くそ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "damn",
+        "context": {
+          "term": "糞",
+          "reading": "くそ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "damned",
+        "context": {
+          "term": "糞",
+          "reading": "くそ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "blasted",
+        "context": {
+          "term": "糞",
+          "reading": "くそ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "stupid",
+        "context": {
+          "term": "糞",
+          "reading": "くそ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 11,
+        "source": "very",
+        "context": {
+          "term": "糞",
+          "reading": "くそ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 12,
+        "source": "extremely",
+        "context": {
+          "term": "糞",
+          "reading": "くそ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 13,
+        "source": "really",
+        "context": {
+          "term": "糞",
+          "reading": "くそ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 14,
+        "source": "terrible",
+        "context": {
+          "term": "糞",
+          "reading": "くそ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 15,
+        "source": "awful",
+        "context": {
+          "term": "糞",
+          "reading": "くそ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 16,
+        "source": "shit",
+        "context": {
+          "term": "糞",
+          "reading": "くそ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 17,
+        "source": "crap",
+        "context": {
+          "term": "糞",
+          "reading": "くそ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 18,
+        "source": "a lot",
+        "context": {
+          "term": "糞",
+          "reading": "くそ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 19,
+        "source": "negligible",
+        "context": {
+          "term": "糞",
+          "reading": "くそ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 20,
+        "source": "insignificant",
+        "context": {
+          "term": "糞",
+          "reading": "くそ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 22,
+        "source": "counting for nothing",
+        "context": {
+          "term": "糞",
+          "reading": "くそ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 24,
+        "source": "out of the question",
+        "context": {
+          "term": "糞",
+          "reading": "くそ"
+        }
+      }
+    ],
+    "g": [
+      "damn",
+      "damn it",
+      "shit",
+      "crap",
+      "feces",
+      "excrement",
+      "dung",
+      "damn",
+      "damned",
+      "blasted",
+      "stupid",
+      "very",
+      "extremely",
+      "really",
+      "terrible",
+      "awful",
+      "shit",
+      "crap",
+      "a lot",
+      "negligible",
+      "insignificant",
+      "not mattering at all",
+      "counting for nothing",
+      "hardly worth consideration",
+      "out of the question"
+    ],
+    "g_th": [
+      "บ้าเอ๊ย",
+      "ให้ตายสิ",
+      "อึ",
+      "ขี้",
+      "อุจจาระ",
+      "สิ่งขับถ่าย",
+      "มูลสัตว์",
+      "บ้าเอ๊ย",
+      "บ้าชะมัด",
+      "เฮงซวย",
+      "โง่",
+      "มาก",
+      "อย่างยิ่ง",
+      "จริง ๆ",
+      "แย่มาก",
+      "เลวร้าย",
+      "อึ",
+      "ขี้",
+      "มากมาย",
+      "เล็กน้อยจนแทบไม่สำคัญ",
+      "ไม่มีความสำคัญ",
+      "ไม่สลักสำคัญอะไรเลย",
+      "ไม่นับว่าเป็นอะไรเลย",
+      "ไม่ควรค่าแก่การใส่ใจ",
+      "เป็นไปไม่ได้"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "as ...もくそもない or ...もくそもあるか"
+    ],
+    "n_th": [
+      "ใช้ในสำนวน 「...もくそもない」 หรือ 「...もくそもあるか」"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_47.json",
+    "bank_index": 12,
+    "entry_key": "屎",
+    "term": "屎",
+    "reading": "くそ",
+    "seq": 1504900,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "damn",
+        "context": {
+          "term": "屎",
+          "reading": "くそ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "damn it",
+        "context": {
+          "term": "屎",
+          "reading": "くそ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "shit",
+        "context": {
+          "term": "屎",
+          "reading": "くそ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "crap",
+        "context": {
+          "term": "屎",
+          "reading": "くそ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "feces",
+        "context": {
+          "term": "屎",
+          "reading": "くそ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "excrement",
+        "context": {
+          "term": "屎",
+          "reading": "くそ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "dung",
+        "context": {
+          "term": "屎",
+          "reading": "くそ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "damn",
+        "context": {
+          "term": "屎",
+          "reading": "くそ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "damned",
+        "context": {
+          "term": "屎",
+          "reading": "くそ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "blasted",
+        "context": {
+          "term": "屎",
+          "reading": "くそ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "stupid",
+        "context": {
+          "term": "屎",
+          "reading": "くそ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 11,
+        "source": "very",
+        "context": {
+          "term": "屎",
+          "reading": "くそ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 12,
+        "source": "extremely",
+        "context": {
+          "term": "屎",
+          "reading": "くそ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 13,
+        "source": "really",
+        "context": {
+          "term": "屎",
+          "reading": "くそ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 14,
+        "source": "terrible",
+        "context": {
+          "term": "屎",
+          "reading": "くそ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 15,
+        "source": "awful",
+        "context": {
+          "term": "屎",
+          "reading": "くそ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 16,
+        "source": "shit",
+        "context": {
+          "term": "屎",
+          "reading": "くそ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 17,
+        "source": "crap",
+        "context": {
+          "term": "屎",
+          "reading": "くそ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 18,
+        "source": "a lot",
+        "context": {
+          "term": "屎",
+          "reading": "くそ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 19,
+        "source": "negligible",
+        "context": {
+          "term": "屎",
+          "reading": "くそ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 20,
+        "source": "insignificant",
+        "context": {
+          "term": "屎",
+          "reading": "くそ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 22,
+        "source": "counting for nothing",
+        "context": {
+          "term": "屎",
+          "reading": "くそ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 24,
+        "source": "out of the question",
+        "context": {
+          "term": "屎",
+          "reading": "くそ"
+        }
+      }
+    ],
+    "g": [
+      "damn",
+      "damn it",
+      "shit",
+      "crap",
+      "feces",
+      "excrement",
+      "dung",
+      "damn",
+      "damned",
+      "blasted",
+      "stupid",
+      "very",
+      "extremely",
+      "really",
+      "terrible",
+      "awful",
+      "shit",
+      "crap",
+      "a lot",
+      "negligible",
+      "insignificant",
+      "not mattering at all",
+      "counting for nothing",
+      "hardly worth consideration",
+      "out of the question"
+    ],
+    "g_th": [
+      "บ้าเอ๊ย",
+      "ให้ตายสิ",
+      "อึ",
+      "ขี้",
+      "อุจจาระ",
+      "สิ่งขับถ่าย",
+      "มูลสัตว์",
+      "บ้าเอ๊ย",
+      "บ้าชะมัด",
+      "เฮงซวย",
+      "โง่",
+      "มาก",
+      "อย่างยิ่ง",
+      "จริง ๆ",
+      "แย่มาก",
+      "เลวร้าย",
+      "อึ",
+      "ขี้",
+      "มากมาย",
+      "เล็กน้อยจนแทบไม่สำคัญ",
+      "ไม่มีความสำคัญ",
+      "ไม่สลักสำคัญอะไรเลย",
+      "ไม่นับว่าเป็นอะไรเลย",
+      "ไม่ควรค่าแก่การใส่ใจ",
+      "เป็นไปไม่ได้"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "as ...もくそもない or ...もくそもあるか"
+    ],
+    "n_th": [
+      "ใช้ในสำนวน 「...もくそもない」 หรือ 「...もくそもあるか」"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_47.json",
+    "bank_index": 13,
+    "entry_key": "クソ",
+    "term": "クソ",
+    "reading": "クソ",
+    "seq": 1504900,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "damn",
+        "context": {
+          "term": "クソ",
+          "reading": "クソ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "damn it",
+        "context": {
+          "term": "クソ",
+          "reading": "クソ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "shit",
+        "context": {
+          "term": "クソ",
+          "reading": "クソ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "crap",
+        "context": {
+          "term": "クソ",
+          "reading": "クソ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "feces",
+        "context": {
+          "term": "クソ",
+          "reading": "クソ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "excrement",
+        "context": {
+          "term": "クソ",
+          "reading": "クソ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "dung",
+        "context": {
+          "term": "クソ",
+          "reading": "クソ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "damn",
+        "context": {
+          "term": "クソ",
+          "reading": "クソ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "damned",
+        "context": {
+          "term": "クソ",
+          "reading": "クソ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "blasted",
+        "context": {
+          "term": "クソ",
+          "reading": "クソ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "stupid",
+        "context": {
+          "term": "クソ",
+          "reading": "クソ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 11,
+        "source": "very",
+        "context": {
+          "term": "クソ",
+          "reading": "クソ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 12,
+        "source": "extremely",
+        "context": {
+          "term": "クソ",
+          "reading": "クソ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 13,
+        "source": "really",
+        "context": {
+          "term": "クソ",
+          "reading": "クソ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 14,
+        "source": "terrible",
+        "context": {
+          "term": "クソ",
+          "reading": "クソ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 15,
+        "source": "awful",
+        "context": {
+          "term": "クソ",
+          "reading": "クソ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 16,
+        "source": "shit",
+        "context": {
+          "term": "クソ",
+          "reading": "クソ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 17,
+        "source": "crap",
+        "context": {
+          "term": "クソ",
+          "reading": "クソ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 18,
+        "source": "a lot",
+        "context": {
+          "term": "クソ",
+          "reading": "クソ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 19,
+        "source": "negligible",
+        "context": {
+          "term": "クソ",
+          "reading": "クソ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 20,
+        "source": "insignificant",
+        "context": {
+          "term": "クソ",
+          "reading": "クソ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 22,
+        "source": "counting for nothing",
+        "context": {
+          "term": "クソ",
+          "reading": "クソ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 24,
+        "source": "out of the question",
+        "context": {
+          "term": "クソ",
+          "reading": "クソ"
+        }
+      }
+    ],
+    "g": [
+      "damn",
+      "damn it",
+      "shit",
+      "crap",
+      "feces",
+      "excrement",
+      "dung",
+      "damn",
+      "damned",
+      "blasted",
+      "stupid",
+      "very",
+      "extremely",
+      "really",
+      "terrible",
+      "awful",
+      "shit",
+      "crap",
+      "a lot",
+      "negligible",
+      "insignificant",
+      "not mattering at all",
+      "counting for nothing",
+      "hardly worth consideration",
+      "out of the question"
+    ],
+    "g_th": [
+      "บ้าเอ๊ย",
+      "ให้ตายสิ",
+      "อึ",
+      "ขี้",
+      "อุจจาระ",
+      "สิ่งขับถ่าย",
+      "มูลสัตว์",
+      "บ้าเอ๊ย",
+      "บ้าชะมัด",
+      "เฮงซวย",
+      "โง่",
+      "มาก",
+      "อย่างยิ่ง",
+      "จริง ๆ",
+      "แย่มาก",
+      "เลวร้าย",
+      "อึ",
+      "ขี้",
+      "มากมาย",
+      "เล็กน้อยจนแทบไม่สำคัญ",
+      "ไม่มีความสำคัญ",
+      "ไม่สลักสำคัญอะไรเลย",
+      "ไม่นับว่าเป็นอะไรเลย",
+      "ไม่ควรค่าแก่การใส่ใจ",
+      "เป็นไปไม่ได้"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "as ...もくそもない or ...もくそもあるか"
+    ],
+    "n_th": [
+      "ใช้ในสำนวน 「...もくそもない」 หรือ 「...もくそもあるか」"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_47.json",
+    "bank_index": 14,
+    "entry_key": "クソミソに言う",
+    "term": "クソミソに言う",
+    "reading": "クソミソにいう",
+    "seq": 1504920,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to run down",
+        "context": {
+          "term": "クソミソに言う",
+          "reading": "クソミソにいう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to criticize severely",
+        "context": {
+          "term": "クソミソに言う",
+          "reading": "クソミソにいう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to speak disparagingly of",
+        "context": {
+          "term": "クソミソに言う",
+          "reading": "クソミソにいう"
+        }
+      }
+    ],
+    "g": [
+      "to verbally attack",
+      "to run down",
+      "to criticize severely",
+      "to speak disparagingly of"
+    ],
+    "g_th": [
+      "ด่าทอสาดเสียเทเสีย",
+      "พูดให้เสียหาย",
+      "วิพากษ์วิจารณ์อย่างรุนแรง",
+      "พูดดูหมิ่น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_47.json",
+    "bank_index": 15,
+    "entry_key": "糞味噌に言う",
+    "term": "糞味噌に言う",
+    "reading": "くそみそにいう",
+    "seq": 1504920,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to run down",
+        "context": {
+          "term": "糞味噌に言う",
+          "reading": "くそみそにいう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to criticize severely",
+        "context": {
+          "term": "糞味噌に言う",
+          "reading": "くそみそにいう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to speak disparagingly of",
+        "context": {
+          "term": "糞味噌に言う",
+          "reading": "くそみそにいう"
+        }
+      }
+    ],
+    "g": [
+      "to verbally attack",
+      "to run down",
+      "to criticize severely",
+      "to speak disparagingly of"
+    ],
+    "g_th": [
+      "ด่าทอสาดเสียเทเสีย",
+      "พูดให้เสียหาย",
+      "วิพากษ์วิจารณ์อย่างรุนแรง",
+      "พูดดูหมิ่น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_47.json",
+    "bank_index": 18,
+    "entry_key": "クソ度胸",
+    "term": "クソ度胸",
+    "reading": "クソどきょう",
+    "seq": 1504930,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "foolhardiness",
+        "context": {
+          "term": "クソ度胸",
+          "reading": "クソどきょう"
+        }
+      }
+    ],
+    "g": [
+      "foolhardiness",
+      "daredevil courage"
+    ],
+    "g_th": [
+      "ความบ้าบิ่น",
+      "ความกล้าอย่างไม่กลัวตาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_47.json",
+    "bank_index": 19,
+    "entry_key": "くそ度胸",
+    "term": "くそ度胸",
+    "reading": "くそどきょう",
+    "seq": 1504930,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "foolhardiness",
+        "context": {
+          "term": "くそ度胸",
+          "reading": "くそどきょう"
+        }
+      }
+    ],
+    "g": [
+      "foolhardiness",
+      "daredevil courage"
+    ],
+    "g_th": [
+      "ความบ้าบิ่น",
+      "ความกล้าอย่างไม่กลัวตาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_47.json",
+    "bank_index": 20,
+    "entry_key": "糞度胸",
+    "term": "糞度胸",
+    "reading": "くそどきょう",
+    "seq": 1504930,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "foolhardiness",
+        "context": {
+          "term": "糞度胸",
+          "reading": "くそどきょう"
+        }
+      }
+    ],
+    "g": [
+      "foolhardiness",
+      "daredevil courage"
+    ],
+    "g_th": [
+      "ความบ้าบิ่น",
+      "ความกล้าอย่างไม่กลัวตาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_47.json",
+    "bank_index": 21,
+    "entry_key": "糞尿",
+    "term": "糞尿",
+    "reading": "ふんにょう",
+    "seq": 1504940,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "excreta",
+        "context": {
+          "term": "糞尿",
+          "reading": "ふんにょう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "human waste",
+        "context": {
+          "term": "糞尿",
+          "reading": "ふんにょう"
+        }
+      }
+    ],
+    "g": [
+      "feces and urine",
+      "excreta",
+      "human waste"
+    ],
+    "g_th": [
+      "อุจจาระและปัสสาวะ",
+      "สิ่งขับถ่าย",
+      "ของเสียจากร่างกายมนุษย์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_47.json",
+    "bank_index": 22,
+    "entry_key": "ふん尿",
+    "term": "ふん尿",
+    "reading": "ふんにょう",
+    "seq": 1504940,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "excreta",
+        "context": {
+          "term": "ふん尿",
+          "reading": "ふんにょう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "human waste",
+        "context": {
+          "term": "ふん尿",
+          "reading": "ふんにょう"
+        }
+      }
+    ],
+    "g": [
+      "feces and urine",
+      "excreta",
+      "human waste"
+    ],
+    "g_th": [
+      "อุจจาระและปัสสาวะ",
+      "สิ่งขับถ่าย",
+      "ของเสียจากร่างกายมนุษย์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_47.json",
+    "bank_index": 23,
+    "entry_key": "糞便",
+    "term": "糞便",
+    "reading": "ふんべん",
+    "seq": 1504950,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "feces",
+        "context": {
+          "term": "糞便",
+          "reading": "ふんべん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "faeces",
+        "context": {
+          "term": "糞便",
+          "reading": "ふんべん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "excrement",
+        "context": {
+          "term": "糞便",
+          "reading": "ふんべん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "stool",
+        "context": {
+          "term": "糞便",
+          "reading": "ふんべん"
+        }
+      }
+    ],
+    "g": [
+      "feces",
+      "faeces",
+      "excrement",
+      "stool"
+    ],
+    "g_th": [
+      "อุจจาระ",
+      "อุจจาระ",
+      "สิ่งขับถ่าย",
+      "อุจจาระ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_47.json",
+    "bank_index": 24,
+    "entry_key": "ふん便",
+    "term": "ふん便",
+    "reading": "ふんべん",
+    "seq": 1504950,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "feces",
+        "context": {
+          "term": "ふん便",
+          "reading": "ふんべん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "faeces",
+        "context": {
+          "term": "ふん便",
+          "reading": "ふんべん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "excrement",
+        "context": {
+          "term": "ふん便",
+          "reading": "ふんべん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "stool",
+        "context": {
+          "term": "ふん便",
+          "reading": "ふんべん"
+        }
+      }
+    ],
+    "g": [
+      "feces",
+      "faeces",
+      "excrement",
+      "stool"
+    ],
+    "g_th": [
+      "อุจจาระ",
+      "อุจจาระ",
+      "สิ่งขับถ่าย",
+      "อุจจาระ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_47.json",
+    "bank_index": 25,
+    "entry_key": "糞溜め",
+    "term": "糞溜め",
+    "reading": "くそだめ",
+    "seq": 1504960,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "tank for holding human waste (used for fertilizer); night-soil reservoir; cesspool; cesspit",
+        "context": {
+          "term": "糞溜め",
+          "reading": "くそだめ"
+        }
+      }
+    ],
+    "g": [
+      "tank for holding excreta (often used for fertilizer)",
+      "night soil vat",
+      "night soil reservoir"
+    ],
+    "g_th": [
+      "บ่อเก็บสิ่งปฏิกูล (มักใช้ทำปุ๋ย)",
+      "ถังเก็บอุจจาระ",
+      "บ่อเก็บปุ๋ยคอกจากสิ่งปฏิกูล"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "tank for holding human waste (used for fertilizer); night-soil reservoir; cesspool; cesspit"
+    ],
+    "xr_th": [
+      "บ่อเก็บสิ่งปฏิกูล (เพื่อนำไปทำปุ๋ย); บ่อเกรอะ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_47.json",
+    "bank_index": 26,
+    "entry_key": "糞溜",
+    "term": "糞溜",
+    "reading": "くそだめ",
+    "seq": 1504960,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "tank for holding human waste (used for fertilizer); night-soil reservoir; cesspool; cesspit",
+        "context": {
+          "term": "糞溜",
+          "reading": "くそだめ"
+        }
+      }
+    ],
+    "g": [
+      "tank for holding excreta (often used for fertilizer)",
+      "night soil vat",
+      "night soil reservoir"
+    ],
+    "g_th": [
+      "บ่อเก็บสิ่งปฏิกูล (มักใช้ทำปุ๋ย)",
+      "ถังเก็บอุจจาระ",
+      "บ่อเก็บปุ๋ยคอกจากสิ่งปฏิกูล"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "tank for holding human waste (used for fertilizer); night-soil reservoir; cesspool; cesspit"
+    ],
+    "xr_th": [
+      "บ่อเก็บสิ่งปฏิกูล (เพื่อนำไปทำปุ๋ย); บ่อเกรอะ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_47.json",
+    "bank_index": 27,
+    "entry_key": "クソ溜め",
+    "term": "クソ溜め",
+    "reading": "クソだめ",
+    "seq": 1504960,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "tank for holding human waste (used for fertilizer); night-soil reservoir; cesspool; cesspit",
+        "context": {
+          "term": "クソ溜め",
+          "reading": "クソだめ"
+        }
+      }
+    ],
+    "g": [
+      "tank for holding excreta (often used for fertilizer)",
+      "night soil vat",
+      "night soil reservoir"
+    ],
+    "g_th": [
+      "บ่อเก็บสิ่งปฏิกูล (มักใช้ทำปุ๋ย)",
+      "ถังเก็บอุจจาระ",
+      "บ่อเก็บปุ๋ยคอกจากสิ่งปฏิกูล"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "tank for holding human waste (used for fertilizer); night-soil reservoir; cesspool; cesspit"
+    ],
+    "xr_th": [
+      "บ่อเก็บสิ่งปฏิกูล (เพื่อนำไปทำปุ๋ย); บ่อเกรอะ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_47.json",
+    "bank_index": 29,
+    "entry_key": "肥溜め",
+    "term": "肥溜め",
+    "reading": "こえだめ",
+    "seq": 1504970,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "cesspool",
+        "context": {
+          "term": "肥溜め",
+          "reading": "こえだめ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "cesspit",
+        "context": {
+          "term": "肥溜め",
+          "reading": "こえだめ"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "He fell into the cesspool and got covered from head to toe.",
+        "context": {
+          "term": "肥溜め",
+          "reading": "こえだめ",
+          "japanese_example": "ころんでこえだめに落ち、頭からどっぷりと浸かってしまった。"
+        }
+      }
+    ],
+    "g": [
+      "tank for holding human waste (used for fertilizer)",
+      "night-soil reservoir",
+      "cesspool",
+      "cesspit"
+    ],
+    "g_th": [
+      "บ่อเก็บของเสียจากร่างกายมนุษย์ (ใช้ทำปุ๋ย)",
+      "บ่อเก็บสิ่งปฏิกูล",
+      "บ่อเกรอะ",
+      "ส้วมหลุม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "ころんでこえだめに落ち、頭からどっぷりと浸かってしまった。",
+        "en": "He fell into the cesspool and got covered from head to toe."
+      }
+    ],
+    "ex_th": [
+      "เขาตกลงไปในบ่อเกรอะจนเปื้อนตั้งแต่หัวจรดเท้า"
+    ]
+  },
+  {
+    "bank_file": "term_bank_47.json",
+    "bank_index": 30,
+    "entry_key": "肥溜",
+    "term": "肥溜",
+    "reading": "こえだめ",
+    "seq": 1504970,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "cesspool",
+        "context": {
+          "term": "肥溜",
+          "reading": "こえだめ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "cesspit",
+        "context": {
+          "term": "肥溜",
+          "reading": "こえだめ"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "He fell into the cesspool and got covered from head to toe.",
+        "context": {
+          "term": "肥溜",
+          "reading": "こえだめ",
+          "japanese_example": "ころんでこえだめに落ち、頭からどっぷりと浸かってしまった。"
+        }
+      }
+    ],
+    "g": [
+      "tank for holding human waste (used for fertilizer)",
+      "night-soil reservoir",
+      "cesspool",
+      "cesspit"
+    ],
+    "g_th": [
+      "บ่อเก็บของเสียจากร่างกายมนุษย์ (ใช้ทำปุ๋ย)",
+      "บ่อเก็บสิ่งปฏิกูล",
+      "บ่อเกรอะ",
+      "ส้วมหลุม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "ころんでこえだめに落ち、頭からどっぷりと浸かってしまった。",
+        "en": "He fell into the cesspool and got covered from head to toe."
+      }
+    ],
+    "ex_th": [
+      "เขาตกลงไปในบ่อเกรอะจนเปื้อนตั้งแต่หัวจรดเท้า"
+    ]
+  },
+  {
+    "bank_file": "term_bank_47.json",
+    "bank_index": 835,
+    "entry_key": "別に",
+    "term": "別に",
+    "reading": "べつに",
+    "seq": 1509480,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "(not) particularly",
+        "context": {
+          "term": "別に",
+          "reading": "べつに"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "(not) especially",
+        "context": {
+          "term": "別に",
+          "reading": "べつに"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "separately",
+        "context": {
+          "term": "別に",
+          "reading": "べつに"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "apart",
+        "context": {
+          "term": "別に",
+          "reading": "べつに"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "additionally",
+        "context": {
+          "term": "別に",
+          "reading": "べつに"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "extra",
+        "context": {
+          "term": "別に",
+          "reading": "べつに"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "not really",
+        "context": {
+          "term": "別に",
+          "reading": "べつに"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "nothing",
+        "context": {
+          "term": "別に",
+          "reading": "べつに"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "with neg. sentence",
+        "context": {
+          "term": "別に",
+          "reading": "べつに"
+        }
+      }
+    ],
+    "g": [
+      "(not) particularly",
+      "(not) especially",
+      "(not) specially",
+      "separately",
+      "apart",
+      "additionally",
+      "extra",
+      "not really",
+      "nothing in particular",
+      "nothing"
+    ],
+    "g_th": [
+      "(ไม่) เป็นพิเศษ",
+      "(ไม่) โดยเฉพาะ",
+      "(ไม่) เป็นพิเศษแต่อย่างใด",
+      "แยกกัน",
+      "แยกจากกัน",
+      "เพิ่มเติม",
+      "พิเศษ",
+      "ไม่ค่อย",
+      "ไม่มีอะไรเป็นพิเศษ",
+      "ไม่มีอะไร"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "with neg. sentence"
+    ],
+    "n_th": [
+      "ใช้ในประโยคปฏิเสธ"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_47.json",
+    "bank_index": 1294,
+    "entry_key": "片手",
+    "term": "片手",
+    "reading": "かたて",
+    "seq": 1511690,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "one hand",
+        "context": {
+          "term": "片手",
+          "reading": "かたて"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "five (units of money)",
+        "context": {
+          "term": "片手",
+          "reading": "かたて"
+        }
+      }
+    ],
+    "g": [
+      "one hand",
+      "five (units of money)"
+    ],
+    "g_th": [
+      "มือข้างหนึ่ง",
+      "ห้า (หน่วยเงิน)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "私はボールを片手で受けた。",
+        "en": "I caught the ball with one hand."
+      }
+    ],
+    "ex_th": [
+      "ฉันรับลูกบอลด้วยมือข้างเดียว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_47.json",
+    "bank_index": 1346,
+    "entry_key": "編纂",
+    "term": "編纂",
+    "reading": "へんさん",
+    "seq": 1511980,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "editing",
+        "context": {
+          "term": "編纂",
+          "reading": "へんさん"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① editing (a book, article, etc.); compilation; cutting (e.g. a video)",
+        "context": {
+          "term": "編纂",
+          "reading": "へんさん"
+        }
+      }
+    ],
+    "g": [
+      "compilation (esp. dictionary, history, law code)",
+      "editing"
+    ],
+    "g_th": [
+      "การรวบรวมเรียบเรียง (โดยเฉพาะพจนานุกรม ประวัติศาสตร์ ประมวลกฎหมาย)",
+      "การเรียบเรียง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① editing (a book, article, etc.); compilation; cutting (e.g. a video)"
+    ],
+    "xr_th": [
+      "① การเรียบเรียง (หนังสือ บทความ เป็นต้น); การรวบรวม; การตัดต่อ (เช่น วิดีโอ)"
+    ],
+    "ex": [
+      {
+        "ja": "辞書を編さんするには膨大な時間を要する。",
+        "en": "Compiling a dictionary demands an enormous amount of time."
+      }
+    ],
+    "ex_th": [
+      "การเรียบเรียงพจนานุกรมต้องใช้เวลามหาศาล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_47.json",
+    "bank_index": 1347,
+    "entry_key": "編さん",
+    "term": "編さん",
+    "reading": "へんさん",
+    "seq": 1511980,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "editing",
+        "context": {
+          "term": "編さん",
+          "reading": "へんさん"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① editing (a book, article, etc.); compilation; cutting (e.g. a video)",
+        "context": {
+          "term": "編さん",
+          "reading": "へんさん"
+        }
+      }
+    ],
+    "g": [
+      "compilation (esp. dictionary, history, law code)",
+      "editing"
+    ],
+    "g_th": [
+      "การรวบรวมเรียบเรียง (โดยเฉพาะพจนานุกรม ประวัติศาสตร์ ประมวลกฎหมาย)",
+      "การเรียบเรียง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① editing (a book, article, etc.); compilation; cutting (e.g. a video)"
+    ],
+    "xr_th": [
+      "① การเรียบเรียง (หนังสือ บทความ เป็นต้น); การรวบรวม; การตัดต่อ (เช่น วิดีโอ)"
+    ],
+    "ex": [
+      {
+        "ja": "辞書を編さんするには膨大な時間を要する。",
+        "en": "Compiling a dictionary demands an enormous amount of time."
+      }
+    ],
+    "ex_th": [
+      "การเรียบเรียงพจนานุกรมต้องใช้เวลามหาศาล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_47.json",
+    "bank_index": 1480,
+    "entry_key": "弁護",
+    "term": "弁護",
+    "reading": "べんご",
+    "seq": 1512830,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "advocacy",
+        "context": {
+          "term": "弁護",
+          "reading": "べんご"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "defense",
+        "context": {
+          "term": "弁護",
+          "reading": "べんご"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "justification",
+        "context": {
+          "term": "弁護",
+          "reading": "べんご"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "legal defense",
+        "context": {
+          "term": "弁護",
+          "reading": "べんご"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "pleading",
+        "context": {
+          "term": "弁護",
+          "reading": "べんご"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "representation",
+        "context": {
+          "term": "弁護",
+          "reading": "べんご"
+        }
+      }
+    ],
+    "g": [
+      "advocacy",
+      "defense",
+      "justification",
+      "legal defense",
+      "pleading",
+      "representation"
+    ],
+    "g_th": [
+      "การสนับสนุน",
+      "การปกป้อง",
+      "การให้เหตุผลสนับสนุน",
+      "การแก้ต่างคดี",
+      "การว่าความ",
+      "การเป็นตัวแทนทางกฎหมาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "まことにすみませんが、私のために弁護していただけませんか。",
+        "en": "Would you be kind enough to put in a word for me?"
+      }
+    ],
+    "ex_th": [
+      "ขอรบกวนจริงๆ นะครับ ช่วยพูดแก้ต่างให้ผมหน่อยได้ไหมครับ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_47.json",
+    "bank_index": 1481,
+    "entry_key": "辯護",
+    "term": "辯護",
+    "reading": "べんご",
+    "seq": 1512830,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "advocacy",
+        "context": {
+          "term": "辯護",
+          "reading": "べんご"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "defense",
+        "context": {
+          "term": "辯護",
+          "reading": "べんご"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "justification",
+        "context": {
+          "term": "辯護",
+          "reading": "べんご"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "legal defense",
+        "context": {
+          "term": "辯護",
+          "reading": "べんご"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "pleading",
+        "context": {
+          "term": "辯護",
+          "reading": "べんご"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "representation",
+        "context": {
+          "term": "辯護",
+          "reading": "べんご"
+        }
+      }
+    ],
+    "g": [
+      "advocacy",
+      "defense",
+      "justification",
+      "legal defense",
+      "pleading",
+      "representation"
+    ],
+    "g_th": [
+      "การสนับสนุน",
+      "การปกป้อง",
+      "การให้เหตุผลสนับสนุน",
+      "การแก้ต่างคดี",
+      "การว่าความ",
+      "การเป็นตัวแทนทางกฎหมาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "まことにすみませんが、私のために弁護していただけませんか。",
+        "en": "Would you be kind enough to put in a word for me?"
+      }
+    ],
+    "ex_th": [
+      "ขอรบกวนจริงๆ นะครับ ช่วยพูดแก้ต่างให้ผมหน่อยได้ไหมครับ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_47.json",
+    "bank_index": 1807,
+    "entry_key": "歩く",
+    "term": "歩く",
+    "reading": "あるく",
+    "seq": 1514320,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to walk",
+        "context": {
+          "term": "歩く",
+          "reading": "あるく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to go around",
+        "context": {
+          "term": "歩く",
+          "reading": "あるく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to travel around",
+        "context": {
+          "term": "歩く",
+          "reading": "あるく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to visit various places",
+        "context": {
+          "term": "歩く",
+          "reading": "あるく"
+        }
+      }
+    ],
+    "g": [
+      "to walk",
+      "to go around",
+      "to travel around",
+      "to visit various places"
+    ],
+    "g_th": [
+      "เดิน",
+      "เดินไปทั่ว",
+      "เดินทางไปตามที่ต่าง ๆ",
+      "แวะไปหลายสถานที่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "歩いて行きますか？それともバスで行きますか？",
+        "en": "Will you go on foot or by bus?"
+      }
+    ],
+    "ex_th": [
+      "จะเดินไปหรือว่านั่งรถบัสไปดีครับ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_48.json",
+    "bank_index": 1,
+    "entry_key": "包める",
+    "term": "包める",
+    "reading": "くるめる",
+    "seq": 1515430,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to lump together",
+        "context": {
+          "term": "包める",
+          "reading": "くるめる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to include",
+        "context": {
+          "term": "包める",
+          "reading": "くるめる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to sum up",
+        "context": {
+          "term": "包める",
+          "reading": "くるめる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to quibble",
+        "context": {
+          "term": "包める",
+          "reading": "くるめる"
+        }
+      }
+    ],
+    "g": [
+      "to lump together",
+      "to include",
+      "to sum up",
+      "to quibble"
+    ],
+    "g_th": [
+      "รวบรวมไว้ด้วยกัน",
+      "รวมเข้าไว้",
+      "สรุปรวม",
+      "จับผิดเรื่องเล็กน้อย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_48.json",
+    "bank_index": 2,
+    "entry_key": "包囲",
+    "term": "包囲",
+    "reading": "ほうい",
+    "seq": 1515440,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "siege",
+        "context": {
+          "term": "包囲",
+          "reading": "ほうい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "encirclement",
+        "context": {
+          "term": "包囲",
+          "reading": "ほうい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "envelopment",
+        "context": {
+          "term": "包囲",
+          "reading": "ほうい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "surrounding",
+        "context": {
+          "term": "包囲",
+          "reading": "ほうい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "besiegement",
+        "context": {
+          "term": "包囲",
+          "reading": "ほうい"
+        }
+      }
+    ],
+    "g": [
+      "siege",
+      "encirclement",
+      "envelopment",
+      "surrounding",
+      "besiegement"
+    ],
+    "g_th": [
+      "การปิดล้อม",
+      "การโอบล้อม",
+      "การล้อมรอบ",
+      "การแวดล้อม",
+      "การล้อมโจมตี"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "警察はその建物を包囲した。",
+        "en": "The police have surrounded the building."
+      }
+    ],
+    "ex_th": [
+      "ตำรวจปิดล้อมอาคารหลังนั้นไว้แล้ว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_48.json",
+    "bank_index": 4,
+    "entry_key": "包括",
+    "term": "包括",
+    "reading": "ほうかつ",
+    "seq": 1515450,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "inclusion",
+        "context": {
+          "term": "包括",
+          "reading": "ほうかつ"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "Japan guaranteed a 2 billion yen aid package to developing countries.",
+        "context": {
+          "term": "包括",
+          "reading": "ほうかつ",
+          "japanese_example": "日本は開発途上国に対し、２０億円の包括援助を保証しました。"
+        }
+      }
+    ],
+    "g": [
+      "inclusion",
+      "complete coverage",
+      "comprehensiveness"
+    ],
+    "g_th": [
+      "การรวมเข้าไว้",
+      "การครอบคลุมทั้งหมด",
+      "ความครอบคลุมรอบด้าน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "日本は開発途上国に対し、２０億円の包括援助を保証しました。",
+        "en": "Japan guaranteed a 2 billion yen aid package to developing countries."
+      }
+    ],
+    "ex_th": [
+      "ญี่ปุ่นรับประกันว่าจะมอบเงินช่วยเหลือมูลค่า 2 พันล้านเยนแก่ประเทศกำลังพัฒนา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_48.json",
+    "bank_index": 5,
+    "entry_key": "包括的",
+    "term": "包括的",
+    "reading": "ほうかつてき",
+    "seq": 1515460,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "comprehensive",
+        "context": {
+          "term": "包括的",
+          "reading": "ほうかつてき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "inclusive",
+        "context": {
+          "term": "包括的",
+          "reading": "ほうかつてき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "encompassing",
+        "context": {
+          "term": "包括的",
+          "reading": "ほうかつてき"
+        }
+      }
+    ],
+    "g": [
+      "comprehensive",
+      "inclusive",
+      "encompassing"
+    ],
+    "g_th": [
+      "ครอบคลุมทุกด้าน",
+      "ครอบคลุม",
+      "ครอบคลุมทั้งหมด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "inclusion; complete coverage; comprehensiveness"
+    ],
+    "xr_th": [
+      "การครอบคลุม; ความครบถ้วนสมบูรณ์; ความรอบด้าน"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_48.json",
+    "bank_index": 6,
+    "entry_key": "包含",
+    "term": "包含",
+    "reading": "ほうがん",
+    "seq": 1515470,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "inclusion",
+        "context": {
+          "term": "包含",
+          "reading": "ほうがん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "comprehension",
+        "context": {
+          "term": "包含",
+          "reading": "ほうがん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "implication",
+        "context": {
+          "term": "包含",
+          "reading": "ほうがん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "containing",
+        "context": {
+          "term": "包含",
+          "reading": "ほうがん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "covering",
+        "context": {
+          "term": "包含",
+          "reading": "ほうがん"
+        }
+      }
+    ],
+    "g": [
+      "inclusion",
+      "comprehension",
+      "implication",
+      "containing",
+      "covering"
+    ],
+    "g_th": [
+      "การรวมเข้าไว้",
+      "ความเข้าใจ",
+      "นัย",
+      "การบรรจุ",
+      "การครอบคลุม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "これらの要素をすべて包含するような最良の公式はこれまでのところ提案されていない。",
+        "en": "The optimal formula which would encompass all these factors has not been proposed."
+      }
+    ],
+    "ex_th": [
+      "จนถึงขณะนี้ยังไม่มีการเสนอสูตรที่ดีที่สุดซึ่งครอบคลุมองค์ประกอบเหล่านี้ได้ทั้งหมด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_48.json",
+    "bank_index": 7,
+    "entry_key": "包含的",
+    "term": "包含的",
+    "reading": "ほうがんてき",
+    "seq": 1515480,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "inclusive",
+        "context": {
+          "term": "包含的",
+          "reading": "ほうがんてき"
+        }
+      }
+    ],
+    "g": [
+      "inclusive"
+    ],
+    "g_th": [
+      "ครอบคลุม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_48.json",
+    "bank_index": 8,
+    "entry_key": "包茎",
+    "term": "包茎",
+    "reading": "ほうけい",
+    "seq": 1515490,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "phimosis",
+        "context": {
+          "term": "包茎",
+          "reading": "ほうけい"
+        }
+      }
+    ],
+    "g": [
+      "phimosis"
+    ],
+    "g_th": [
+      "ภาวะหนังหุ้มปลายองคชาตตีบ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  }
+]

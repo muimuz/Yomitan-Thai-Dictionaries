@@ -1,0 +1,2640 @@
+[
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1270,
+    "entry_key": "摑ます",
+    "term": "摑ます",
+    "reading": "つかます",
+    "seq": 2873424,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to pass off (e.g. an inferior article)",
+        "context": {
+          "term": "摑ます",
+          "reading": "つかます"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "to palm off",
+        "context": {
+          "term": "摑ます",
+          "reading": "つかます"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① to let someone hold; to make someone grasp",
+        "context": {
+          "term": "摑ます",
+          "reading": "つかます"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "② to bribe; to slip money to; to pay off",
+        "context": {
+          "term": "摑ます",
+          "reading": "つかます"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 2,
+        "source": "③ to pass off; to foist on; to palm off",
+        "context": {
+          "term": "摑ます",
+          "reading": "つかます"
+        }
+      }
+    ],
+    "g": [
+      "to let someone hold",
+      "to make someone grasp",
+      "to bribe",
+      "to slip money to",
+      "to pass off (e.g. an inferior article)",
+      "to foist on",
+      "to palm off"
+    ],
+    "g_th": [
+      "ให้ใครสักคนถือ",
+      "ทำให้ใครสักคนจับไว้",
+      "ติดสินบน",
+      "แอบยัดเงินให้",
+      "หลอกขาย (เช่น สินค้าคุณภาพต่ำ)",
+      "ยัดเยียดให้",
+      "ยัดเยียดขาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① to let someone hold; to make someone grasp",
+      "② to bribe; to slip money to; to pay off",
+      "③ to pass off; to foist on; to palm off"
+    ],
+    "xr_th": [
+      "① ให้ใครสักคนถือ; ทำให้ใครสักคนจับไว้",
+      "② ติดสินบน; แอบยัดเงินให้; จ่ายเงินปิดปาก",
+      "③ หลอกขาย; ยัดเยียดให้; ยัดเยียดขาย"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1271,
+    "entry_key": "鬱する",
+    "term": "鬱する",
+    "reading": "うっする",
+    "seq": 2873425,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to feel depressed",
+        "context": {
+          "term": "鬱する",
+          "reading": "うっする"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to be gloomy",
+        "context": {
+          "term": "鬱する",
+          "reading": "うっする"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to be in low spirits",
+        "context": {
+          "term": "鬱する",
+          "reading": "うっする"
+        }
+      }
+    ],
+    "g": [
+      "to feel depressed",
+      "to be gloomy",
+      "to be in low spirits"
+    ],
+    "g_th": [
+      "รู้สึกหดหู่",
+      "รู้สึกหม่นหมอง",
+      "รู้สึกจิตใจห่อเหี่ยว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1272,
+    "entry_key": "素っ気",
+    "term": "素っ気",
+    "reading": "そっけ",
+    "seq": 2873426,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "friendliness",
+        "context": {
+          "term": "素っ気",
+          "reading": "そっけ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "warmth",
+        "context": {
+          "term": "素っ気",
+          "reading": "そっけ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "affability",
+        "context": {
+          "term": "素っ気",
+          "reading": "そっけ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "interest",
+        "context": {
+          "term": "素っ気",
+          "reading": "そっけ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "charm",
+        "context": {
+          "term": "素っ気",
+          "reading": "そっけ"
+        }
+      }
+    ],
+    "g": [
+      "friendliness",
+      "warmth",
+      "affability",
+      "interest",
+      "charm"
+    ],
+    "g_th": [
+      "ความเป็นมิตร",
+      "ความอบอุ่น",
+      "ความเป็นกันเอง",
+      "ความสนใจ",
+      "เสน่ห์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "cold; short; curt; blunt"
+    ],
+    "xr_th": [
+      "เย็นชา; ห้วน; พูดห้วนไม่ไยดี; พูดจาขวานผ่าซาก"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1274,
+    "entry_key": "デカボラン",
+    "term": "デカボラン",
+    "reading": "デカボラン",
+    "seq": 2873427,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "decaborane",
+        "context": {
+          "term": "デカボラン",
+          "reading": "デカボラン"
+        }
+      }
+    ],
+    "g": [
+      "decaborane"
+    ],
+    "g_th": [
+      "เดคะโบเรน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1275,
+    "entry_key": "沈み",
+    "term": "沈み",
+    "reading": "しずみ",
+    "seq": 2873428,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "sinking",
+        "context": {
+          "term": "沈み",
+          "reading": "しずみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "going under",
+        "context": {
+          "term": "沈み",
+          "reading": "しずみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "depth (something has sunken to)",
+        "context": {
+          "term": "沈み",
+          "reading": "しずみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "sinker",
+        "context": {
+          "term": "沈み",
+          "reading": "しずみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "weight (on a fishing net or line)",
+        "context": {
+          "term": "沈み",
+          "reading": "しずみ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① to sink; to go under; to submerge",
+        "context": {
+          "term": "沈み",
+          "reading": "しずみ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "② sinker; weight",
+        "context": {
+          "term": "沈み",
+          "reading": "しずみ"
+        }
+      }
+    ],
+    "g": [
+      "sinking",
+      "going under",
+      "depth (something has sunken to)",
+      "sinker",
+      "weight (on a fishing net or line)"
+    ],
+    "g_th": [
+      "การจม",
+      "การจมลงใต้น้ำ",
+      "ความลึกที่จมลงไปถึง",
+      "ตะกั่วถ่วงสายเบ็ด",
+      "ตุ้มน้ำหนัก (บนอวนหรือสายเบ็ด)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① to sink; to go under; to submerge",
+      "② sinker; weight"
+    ],
+    "xr_th": [
+      "① จม; จมลงใต้น้ำ; จมอยู่ใต้น้ำ",
+      "② ตะกั่วถ่วง; ตุ้มน้ำหนัก"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1276,
+    "entry_key": "吹きこぼす",
+    "term": "吹きこぼす",
+    "reading": "ふきこぼす",
+    "seq": 2873429,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to let (a liquid) boil over",
+        "context": {
+          "term": "吹きこぼす",
+          "reading": "ふきこぼす"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "to boil over",
+        "context": {
+          "term": "吹きこぼす",
+          "reading": "ふきこぼす"
+        }
+      }
+    ],
+    "g": [
+      "to let (a liquid) boil over"
+    ],
+    "g_th": [
+      "ปล่อยให้ (ของเหลว) เดือดล้น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "to boil over"
+    ],
+    "xr_th": [
+      "เดือดล้น"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1277,
+    "entry_key": "噴きこぼす",
+    "term": "噴きこぼす",
+    "reading": "ふきこぼす",
+    "seq": 2873429,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to let (a liquid) boil over",
+        "context": {
+          "term": "噴きこぼす",
+          "reading": "ふきこぼす"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "to boil over",
+        "context": {
+          "term": "噴きこぼす",
+          "reading": "ふきこぼす"
+        }
+      }
+    ],
+    "g": [
+      "to let (a liquid) boil over"
+    ],
+    "g_th": [
+      "ปล่อยให้ (ของเหลว) เดือดล้น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "to boil over"
+    ],
+    "xr_th": [
+      "เดือดล้น"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1278,
+    "entry_key": "吹き零す",
+    "term": "吹き零す",
+    "reading": "ふきこぼす",
+    "seq": 2873429,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to let (a liquid) boil over",
+        "context": {
+          "term": "吹き零す",
+          "reading": "ふきこぼす"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "to boil over",
+        "context": {
+          "term": "吹き零す",
+          "reading": "ふきこぼす"
+        }
+      }
+    ],
+    "g": [
+      "to let (a liquid) boil over"
+    ],
+    "g_th": [
+      "ปล่อยให้ (ของเหลว) เดือดล้น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "to boil over"
+    ],
+    "xr_th": [
+      "เดือดล้น"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1279,
+    "entry_key": "噴き零す",
+    "term": "噴き零す",
+    "reading": "ふきこぼす",
+    "seq": 2873429,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to let (a liquid) boil over",
+        "context": {
+          "term": "噴き零す",
+          "reading": "ふきこぼす"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "to boil over",
+        "context": {
+          "term": "噴き零す",
+          "reading": "ふきこぼす"
+        }
+      }
+    ],
+    "g": [
+      "to let (a liquid) boil over"
+    ],
+    "g_th": [
+      "ปล่อยให้ (ของเหลว) เดือดล้น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "to boil over"
+    ],
+    "xr_th": [
+      "เดือดล้น"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1280,
+    "entry_key": "通わす",
+    "term": "通わす",
+    "reading": "かよわす",
+    "seq": 2873430,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to send (someone; e.g. to school)",
+        "context": {
+          "term": "通わす",
+          "reading": "かよわす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to have (someone) attend",
+        "context": {
+          "term": "通わす",
+          "reading": "かよわす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to communicate (feelings, thoughts, etc.)",
+        "context": {
+          "term": "通わす",
+          "reading": "かよわす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to get across",
+        "context": {
+          "term": "通わす",
+          "reading": "かよわす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to exchange",
+        "context": {
+          "term": "通わす",
+          "reading": "かよわす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "to let (air, blood, etc.) circulate",
+        "context": {
+          "term": "通わす",
+          "reading": "かよわす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "to let pass through",
+        "context": {
+          "term": "通わす",
+          "reading": "かよわす"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① to send (someone; e.g. to school); to have (someone) attend",
+        "context": {
+          "term": "通わす",
+          "reading": "かよわす"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "② to communicate (feelings, thoughts, etc.); to get across; to exchange",
+        "context": {
+          "term": "通わす",
+          "reading": "かよわす"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 2,
+        "source": "③ to let (air, blood, etc.) circulate; to let pass through",
+        "context": {
+          "term": "通わす",
+          "reading": "かよわす"
+        }
+      }
+    ],
+    "g": [
+      "to send (someone; e.g. to school)",
+      "to have (someone) attend",
+      "to communicate (feelings, thoughts, etc.)",
+      "to get across",
+      "to exchange",
+      "to let (air, blood, etc.) circulate",
+      "to let pass through"
+    ],
+    "g_th": [
+      "ส่ง (ใครบางคน เช่น ไปโรงเรียน)",
+      "ให้ (ใครบางคน) เข้าเรียน",
+      "สื่อสาร (ความรู้สึก ความคิด ฯลฯ)",
+      "ถ่ายทอดให้เข้าใจ",
+      "แลกเปลี่ยน",
+      "ทำให้ (อากาศ เลือด ฯลฯ) ไหลเวียน",
+      "ปล่อยให้ผ่าน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① to send (someone; e.g. to school); to have (someone) attend",
+      "② to communicate (feelings, thoughts, etc.); to get across; to exchange",
+      "③ to let (air, blood, etc.) circulate; to let pass through"
+    ],
+    "xr_th": [
+      "① ส่ง (ใครบางคน เช่น ไปโรงเรียน); ให้ (ใครบางคน) เข้าเรียน",
+      "② สื่อสาร (ความรู้สึก ความคิด ฯลฯ); ถ่ายทอดให้เข้าใจ; แลกเปลี่ยน",
+      "③ ทำให้ (อากาศ เลือด ฯลฯ) ไหลเวียน; ปล่อยให้ผ่าน"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1281,
+    "entry_key": "めかしい",
+    "term": "めかしい",
+    "reading": "めかしい",
+    "seq": 2873431,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "-like",
+        "context": {
+          "term": "めかしい",
+          "reading": "めかしい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "-looking",
+        "context": {
+          "term": "めかしい",
+          "reading": "めかしい"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "after a noun, or the stem of an i- or na-adjective",
+        "context": {
+          "term": "めかしい",
+          "reading": "めかしい"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "old-fashioned; ancient-looking; time-worn",
+        "context": {
+          "term": "めかしい",
+          "reading": "めかしい"
+        }
+      }
+    ],
+    "g": [
+      "-like",
+      "-looking",
+      "having the appearance of"
+    ],
+    "g_th": [
+      "คล้าย...",
+      "มีลักษณะ...",
+      "มีลักษณะที่ดูเหมือน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "after a noun, or the stem of an i- or na-adjective"
+    ],
+    "n_th": [
+      "ใช้หลังคำนาม หรือรากของคำคุณศัพท์ い หรือ な"
+    ],
+    "xr": [
+      "old-fashioned; ancient-looking; time-worn"
+    ],
+    "xr_th": [
+      "ดูโบราณ; ดูเก่าแก่; สึกหรอตามกาลเวลา"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1282,
+    "entry_key": "習い覚える",
+    "term": "習い覚える",
+    "reading": "ならいおぼえる",
+    "seq": 2873432,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to learn through practice",
+        "context": {
+          "term": "習い覚える",
+          "reading": "ならいおぼえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to acquire (a skill, knowledge, etc.) through repeated practice",
+        "context": {
+          "term": "習い覚える",
+          "reading": "ならいおぼえる"
+        }
+      }
+    ],
+    "g": [
+      "to learn through practice",
+      "to acquire (a skill, knowledge, etc.) through repeated practice"
+    ],
+    "g_th": [
+      "เรียนรู้จากการฝึกฝน",
+      "ได้มาซึ่ง (ทักษะ ความรู้ ฯลฯ) จากการฝึกฝนซ้ำ ๆ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1285,
+    "entry_key": "延ばし延ばし",
+    "term": "延ばし延ばし",
+    "reading": "のばしのばし",
+    "seq": 2873433,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "repeated postponement",
+        "context": {
+          "term": "延ばし延ばし",
+          "reading": "のばしのばし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "putting off again and again",
+        "context": {
+          "term": "延ばし延ばし",
+          "reading": "のばしのばし"
+        }
+      }
+    ],
+    "g": [
+      "repeated postponement",
+      "putting off again and again",
+      "procrastination"
+    ],
+    "g_th": [
+      "การเลื่อนซ้ำแล้วซ้ำเล่า",
+      "การผัดวันประกันพรุ่งซ้ำ ๆ",
+      "การผัดวันประกันพรุ่ง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1288,
+    "entry_key": "寝乱れる",
+    "term": "寝乱れる",
+    "reading": "ねみだれる",
+    "seq": 2873434,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to become dishevelled from sleep (of hair or clothing)",
+        "context": {
+          "term": "寝乱れる",
+          "reading": "ねみだれる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to become sleep-tousled",
+        "context": {
+          "term": "寝乱れる",
+          "reading": "ねみだれる"
+        }
+      }
+    ],
+    "g": [
+      "to become dishevelled from sleep (of hair or clothing)",
+      "to become sleep-tousled"
+    ],
+    "g_th": [
+      "ยุ่งเหยิงจากการนอน (ผมหรือเสื้อผ้า)",
+      "ยุ่งเหยิงเพราะนอน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1292,
+    "entry_key": "通わせる",
+    "term": "通わせる",
+    "reading": "かよわせる",
+    "seq": 2873435,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to send (someone; e.g. to school)",
+        "context": {
+          "term": "通わせる",
+          "reading": "かよわせる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to have (someone) attend",
+        "context": {
+          "term": "通わせる",
+          "reading": "かよわせる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to communicate (feelings, thoughts, etc.)",
+        "context": {
+          "term": "通わせる",
+          "reading": "かよわせる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to get across",
+        "context": {
+          "term": "通わせる",
+          "reading": "かよわせる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to exchange",
+        "context": {
+          "term": "通わせる",
+          "reading": "かよわせる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "to let (air, blood, etc.) circulate",
+        "context": {
+          "term": "通わせる",
+          "reading": "かよわせる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "to let pass through",
+        "context": {
+          "term": "通わせる",
+          "reading": "かよわせる"
+        }
+      }
+    ],
+    "g": [
+      "to send (someone; e.g. to school)",
+      "to have (someone) attend",
+      "to communicate (feelings, thoughts, etc.)",
+      "to get across",
+      "to exchange",
+      "to let (air, blood, etc.) circulate",
+      "to let pass through"
+    ],
+    "g_th": [
+      "ส่ง (ใครบางคน เช่น ไปโรงเรียน)",
+      "ให้ (ใครบางคน) เข้าเรียน",
+      "สื่อสาร (ความรู้สึก ความคิด ฯลฯ)",
+      "ถ่ายทอดให้เข้าใจ",
+      "แลกเปลี่ยน",
+      "ทำให้ (อากาศ เลือด ฯลฯ) ไหลเวียน",
+      "ปล่อยให้ผ่าน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1293,
+    "entry_key": "方言差別",
+    "term": "方言差別",
+    "reading": "ほうげんさべつ",
+    "seq": 2873437,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "linguistic discrimination",
+        "context": {
+          "term": "方言差別",
+          "reading": "ほうげんさべつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "glottophobia",
+        "context": {
+          "term": "方言差別",
+          "reading": "ほうげんさべつ"
+        }
+      }
+    ],
+    "g": [
+      "linguistic discrimination",
+      "glottophobia"
+    ],
+    "g_th": [
+      "การเลือกปฏิบัติทางภาษา",
+      "การรังเกียจหรือเลือกปฏิบัติต่อผู้พูดสำเนียงต่างถิ่น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1294,
+    "entry_key": "空城の計",
+    "term": "空城の計",
+    "reading": "くうじょうのけい",
+    "seq": 2873438,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "Empty Fort Strategy (32nd of the Thirty-Six Stratagems - making one's position appear defenseless)",
+        "context": {
+          "term": "空城の計",
+          "reading": "くうじょうのけい"
+        }
+      }
+    ],
+    "g": [
+      "Empty Fort Strategy (32nd of the Thirty-Six Stratagems - making one's position appear defenseless)"
+    ],
+    "g_th": [
+      "กลยุทธ์ป้อมว่าง (ข้อที่ 32 ในกลยุทธ์ 36 ประการ — ทำทีว่าตนไร้การป้องกัน)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "the 36 (ancient Chinese military) strategies (of which the last resort was said to be beating a retreat)"
+    ],
+    "xr_th": [
+      "กลยุทธ์ 36 ประการของจีนโบราณ (ซึ่งทางเลือกสุดท้ายคือการถอยทัพ)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1295,
+    "entry_key": "数打",
+    "term": "数打",
+    "reading": "かずうち",
+    "seq": 2873439,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "mass-produced, low-quality swords",
+        "context": {
+          "term": "数打",
+          "reading": "かずうち"
+        }
+      }
+    ],
+    "g": [
+      "mass-produced, low-quality swords"
+    ],
+    "g_th": [
+      "ดาบผลิตจำนวนมากคุณภาพต่ำ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1296,
+    "entry_key": "数打ち",
+    "term": "数打ち",
+    "reading": "かずうち",
+    "seq": 2873439,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "mass-produced, low-quality swords",
+        "context": {
+          "term": "数打ち",
+          "reading": "かずうち"
+        }
+      }
+    ],
+    "g": [
+      "mass-produced, low-quality swords"
+    ],
+    "g_th": [
+      "ดาบผลิตจำนวนมากคุณภาพต่ำ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1299,
+    "entry_key": "上顎洞炎",
+    "term": "上顎洞炎",
+    "reading": "じょうがくどうえん",
+    "seq": 2873440,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "maxillary sinusitis",
+        "context": {
+          "term": "上顎洞炎",
+          "reading": "じょうがくどうえん"
+        }
+      }
+    ],
+    "g": [
+      "maxillary sinusitis"
+    ],
+    "g_th": [
+      "ไซนัสอักเสบที่โพรงขากรรไกร"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1300,
+    "entry_key": "感覚過敏",
+    "term": "感覚過敏",
+    "reading": "かんかくかびん",
+    "seq": 2873441,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "hypersensitivity",
+        "context": {
+          "term": "感覚過敏",
+          "reading": "かんかくかびん"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "hyperesthesia; hypersensitivity",
+        "context": {
+          "term": "感覚過敏",
+          "reading": "かんかくかびん"
+        }
+      }
+    ],
+    "g": [
+      "hyperesthesia",
+      "hypersensitivity"
+    ],
+    "g_th": [
+      "ภาวะไวต่อความรู้สึกมากผิดปกติ",
+      "ภาวะไวเกิน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "hyperesthesia; hypersensitivity"
+    ],
+    "xr_th": [
+      "ภาวะรู้สึกไวเกิน; ภาวะไวเกิน"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1304,
+    "entry_key": "無印",
+    "term": "無印",
+    "reading": "むいん",
+    "seq": 2873443,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "without a seal (document)",
+        "context": {
+          "term": "無印",
+          "reading": "むいん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "lacking a seal",
+        "context": {
+          "term": "無印",
+          "reading": "むいん"
+        }
+      }
+    ],
+    "g": [
+      "without a seal (document)",
+      "lacking a seal"
+    ],
+    "g_th": [
+      "ไม่มีตราประทับ (เอกสาร)",
+      "ขาดตราประทับ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1305,
+    "entry_key": "笑わす",
+    "term": "笑わす",
+    "reading": "わらわす",
+    "seq": 2873445,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to make (someone) laugh",
+        "context": {
+          "term": "笑わす",
+          "reading": "わらわす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to invite ridicule",
+        "context": {
+          "term": "笑わす",
+          "reading": "わらわす"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① to make (someone) laugh; to set to laughing",
+        "context": {
+          "term": "笑わす",
+          "reading": "わらわす"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "② to invite ridicule; to be laughable",
+        "context": {
+          "term": "笑わす",
+          "reading": "わらわす"
+        }
+      }
+    ],
+    "g": [
+      "to make (someone) laugh",
+      "to invite ridicule",
+      "to be laughable"
+    ],
+    "g_th": [
+      "ทำให้ (ใครบางคน) หัวเราะ",
+      "ชวนให้ถูกเยาะเย้ย",
+      "น่าหัวเราะ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① to make (someone) laugh; to set to laughing",
+      "② to invite ridicule; to be laughable"
+    ],
+    "xr_th": [
+      "① ทำให้ (ใครบางคน) หัวเราะ; ทำให้หัวเราะ",
+      "② ชวนให้ถูกเยาะเย้ย; น่าหัวเราะ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1306,
+    "entry_key": "嗤わす",
+    "term": "嗤わす",
+    "reading": "わらわす",
+    "seq": 2873445,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to make (someone) laugh",
+        "context": {
+          "term": "嗤わす",
+          "reading": "わらわす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to invite ridicule",
+        "context": {
+          "term": "嗤わす",
+          "reading": "わらわす"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① to make (someone) laugh; to set to laughing",
+        "context": {
+          "term": "嗤わす",
+          "reading": "わらわす"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "② to invite ridicule; to be laughable",
+        "context": {
+          "term": "嗤わす",
+          "reading": "わらわす"
+        }
+      }
+    ],
+    "g": [
+      "to make (someone) laugh",
+      "to invite ridicule",
+      "to be laughable"
+    ],
+    "g_th": [
+      "ทำให้ (ใครบางคน) หัวเราะ",
+      "ชวนให้ถูกเยาะเย้ย",
+      "น่าหัวเราะ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① to make (someone) laugh; to set to laughing",
+      "② to invite ridicule; to be laughable"
+    ],
+    "xr_th": [
+      "① ทำให้ (ใครบางคน) หัวเราะ; ทำให้หัวเราะ",
+      "② ชวนให้ถูกเยาะเย้ย; น่าหัวเราะ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1307,
+    "entry_key": "突き当てる",
+    "term": "突き当てる",
+    "reading": "つきあてる",
+    "seq": 2873446,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to strike against",
+        "context": {
+          "term": "突き当てる",
+          "reading": "つきあてる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to track down (a location)",
+        "context": {
+          "term": "突き当てる",
+          "reading": "つきあてる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to find (a place such as a hideout)",
+        "context": {
+          "term": "突き当てる",
+          "reading": "つきあてる"
+        }
+      }
+    ],
+    "g": [
+      "to strike against",
+      "to bump against",
+      "to track down (a location)",
+      "to find (a place such as a hideout)"
+    ],
+    "g_th": [
+      "ชนเข้ากับ",
+      "กระแทกเข้ากับ",
+      "สืบหา (สถานที่)",
+      "หาพบ (สถานที่ เช่น ที่ซ่อนตัว)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1317,
+    "entry_key": "眼球炎",
+    "term": "眼球炎",
+    "reading": "がんきゅうえん",
+    "seq": 2873449,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "ophthalmitis",
+        "context": {
+          "term": "眼球炎",
+          "reading": "がんきゅうえん"
+        }
+      }
+    ],
+    "g": [
+      "ophthalmitis"
+    ],
+    "g_th": [
+      "ลูกตาอักเสบ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1318,
+    "entry_key": "踏ん切る",
+    "term": "踏ん切る",
+    "reading": "ふんぎる",
+    "seq": 2873450,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to make a decision",
+        "context": {
+          "term": "踏ん切る",
+          "reading": "ふんぎる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to determine",
+        "context": {
+          "term": "踏ん切る",
+          "reading": "ふんぎる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to take the plunge",
+        "context": {
+          "term": "踏ん切る",
+          "reading": "ふんぎる"
+        }
+      }
+    ],
+    "g": [
+      "to make a decision",
+      "to determine",
+      "to take the plunge"
+    ],
+    "g_th": [
+      "ตัดสินใจ",
+      "กำหนดใจ",
+      "ตัดสินใจลงมือทำ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1319,
+    "entry_key": "潜まる",
+    "term": "潜まる",
+    "reading": "ひそまる",
+    "seq": 2873451,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to become hidden",
+        "context": {
+          "term": "潜まる",
+          "reading": "ひそまる"
+        }
+      }
+    ],
+    "g": [
+      "to become quiet",
+      "to fall silent",
+      "to become hidden",
+      "to be concealed"
+    ],
+    "g_th": [
+      "เงียบลง",
+      "เงียบลง",
+      "ซ่อนตัว",
+      "แฝงตัวอยู่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1321,
+    "entry_key": "初太刀",
+    "term": "初太刀",
+    "reading": "しょだち",
+    "seq": 2873452,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "first stroke of a sword",
+        "context": {
+          "term": "初太刀",
+          "reading": "しょだち"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "initial sword blow",
+        "context": {
+          "term": "初太刀",
+          "reading": "しょだち"
+        }
+      }
+    ],
+    "g": [
+      "first stroke of a sword",
+      "initial sword blow"
+    ],
+    "g_th": [
+      "การฟันดาบครั้งแรก",
+      "การฟันดาบเปิดฉาก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1322,
+    "entry_key": "水切れ",
+    "term": "水切れ",
+    "reading": "みずぎれ",
+    "seq": 2873453,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "running out of water",
+        "context": {
+          "term": "水切れ",
+          "reading": "みずぎれ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "drying up (of water sources such as wells)",
+        "context": {
+          "term": "水切れ",
+          "reading": "みずぎれ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "draining of water (from objects such as sponges)",
+        "context": {
+          "term": "水切れ",
+          "reading": "みずぎれ"
+        }
+      }
+    ],
+    "g": [
+      "running out of water",
+      "drying up (of water sources such as wells)",
+      "draining of water (from objects such as sponges)"
+    ],
+    "g_th": [
+      "น้ำหมด",
+      "แห้งขอด (แหล่งน้ำ เช่น บ่อน้ำ)",
+      "การระบายน้ำออก (จากสิ่งของ เช่น ฟองน้ำ)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1323,
+    "entry_key": "水切",
+    "term": "水切",
+    "reading": "みずぎれ",
+    "seq": 2873453,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "running out of water",
+        "context": {
+          "term": "水切",
+          "reading": "みずぎれ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "drying up (of water sources such as wells)",
+        "context": {
+          "term": "水切",
+          "reading": "みずぎれ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "draining of water (from objects such as sponges)",
+        "context": {
+          "term": "水切",
+          "reading": "みずぎれ"
+        }
+      }
+    ],
+    "g": [
+      "running out of water",
+      "drying up (of water sources such as wells)",
+      "draining of water (from objects such as sponges)"
+    ],
+    "g_th": [
+      "น้ำหมด",
+      "แห้งขอด (แหล่งน้ำ เช่น บ่อน้ำ)",
+      "การระบายน้ำออก (จากสิ่งของ เช่น ฟองน้ำ)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1324,
+    "entry_key": "お湿り",
+    "term": "お湿り",
+    "reading": "おしめり",
+    "seq": 2873454,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "welcome rain (esp. after a dry spell)",
+        "context": {
+          "term": "お湿り",
+          "reading": "おしめり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "gentle rain",
+        "context": {
+          "term": "お湿り",
+          "reading": "おしめり"
+        }
+      }
+    ],
+    "g": [
+      "welcome rain (esp. after a dry spell)",
+      "gentle rain"
+    ],
+    "g_th": [
+      "ฝนที่ชุ่มฉ่ำ (โดยเฉพาะหลังช่วงแล้ง)",
+      "ฝนปรอย ๆ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1325,
+    "entry_key": "御湿り",
+    "term": "御湿り",
+    "reading": "おしめり",
+    "seq": 2873454,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "welcome rain (esp. after a dry spell)",
+        "context": {
+          "term": "御湿り",
+          "reading": "おしめり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "gentle rain",
+        "context": {
+          "term": "御湿り",
+          "reading": "おしめり"
+        }
+      }
+    ],
+    "g": [
+      "welcome rain (esp. after a dry spell)",
+      "gentle rain"
+    ],
+    "g_th": [
+      "ฝนที่ชุ่มฉ่ำ (โดยเฉพาะหลังช่วงแล้ง)",
+      "ฝนปรอย ๆ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1330,
+    "entry_key": "不貞腐る",
+    "term": "不貞腐る",
+    "reading": "ふてくさる",
+    "seq": 2873455,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to become defiant or careless out of resentment",
+        "context": {
+          "term": "不貞腐る",
+          "reading": "ふてくさる"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "to become sulky; to become irresponsible (due to disgruntlement)",
+        "context": {
+          "term": "不貞腐る",
+          "reading": "ふてくさる"
+        }
+      }
+    ],
+    "g": [
+      "to become sulky",
+      "to become defiant or careless out of resentment"
+    ],
+    "g_th": [
+      "งอนกระฟัดกระเฟียด",
+      "แสดงท่าทีต่อต้านหรือทำอะไรส่ง ๆ เพราะความขุ่นเคือง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "to become sulky; to become irresponsible (due to disgruntlement)"
+    ],
+    "xr_th": [
+      "งอนบึ้งตึง; ทำตัวไม่รับผิดชอบ (เพราะไม่พอใจ)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1331,
+    "entry_key": "深酔い",
+    "term": "深酔い",
+    "reading": "ふかよい",
+    "seq": 2873456,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "getting very drunk",
+        "context": {
+          "term": "深酔い",
+          "reading": "ふかよい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "heavy intoxication",
+        "context": {
+          "term": "深酔い",
+          "reading": "ふかよい"
+        }
+      }
+    ],
+    "g": [
+      "getting very drunk",
+      "heavy intoxication"
+    ],
+    "g_th": [
+      "การเมาหนัก",
+      "อาการมึนเมาอย่างหนัก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1333,
+    "entry_key": "寝そびれる",
+    "term": "寝そびれる",
+    "reading": "ねそびれる",
+    "seq": 2873457,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to be unable to get to sleep (e.g. after missing the right time to go to bed)",
+        "context": {
+          "term": "寝そびれる",
+          "reading": "ねそびれる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to lie in bed sleepless",
+        "context": {
+          "term": "寝そびれる",
+          "reading": "ねそびれる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to lie awake",
+        "context": {
+          "term": "寝そびれる",
+          "reading": "ねそびれる"
+        }
+      }
+    ],
+    "g": [
+      "to be unable to get to sleep (e.g. after missing the right time to go to bed)",
+      "to lie in bed sleepless",
+      "to lie awake"
+    ],
+    "g_th": [
+      "นอนไม่หลับ (เช่น พลาดเวลาที่ควรเข้านอน)",
+      "นอนอยู่บนเตียงแต่ไม่หลับ",
+      "นอนตาค้าง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1335,
+    "entry_key": "枕上",
+    "term": "枕上",
+    "reading": "ちんじょう",
+    "seq": 2873458,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "bedside",
+        "context": {
+          "term": "枕上",
+          "reading": "ちんじょう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "area around one's pillow",
+        "context": {
+          "term": "枕上",
+          "reading": "ちんじょう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "being in bed",
+        "context": {
+          "term": "枕上",
+          "reading": "ちんじょう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "lying in bed",
+        "context": {
+          "term": "枕上",
+          "reading": "ちんじょう"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "bedside; near one's pillow",
+        "context": {
+          "term": "枕上",
+          "reading": "ちんじょう"
+        }
+      }
+    ],
+    "g": [
+      "bedside",
+      "area around one's pillow",
+      "being in bed",
+      "lying in bed"
+    ],
+    "g_th": [
+      "ข้างเตียง",
+      "บริเวณรอบหมอนของตน",
+      "การอยู่บนเตียง",
+      "การนอนอยู่บนเตียง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "bedside; near one's pillow"
+    ],
+    "xr_th": [
+      "ข้างเตียง; ใกล้หมอน"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1336,
+    "entry_key": "枕上",
+    "term": "枕上",
+    "reading": "まくらがみ",
+    "seq": 2873458,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "bedside",
+        "context": {
+          "term": "枕上",
+          "reading": "まくらがみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "area around one's pillow",
+        "context": {
+          "term": "枕上",
+          "reading": "まくらがみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "being in bed",
+        "context": {
+          "term": "枕上",
+          "reading": "まくらがみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "lying in bed",
+        "context": {
+          "term": "枕上",
+          "reading": "まくらがみ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "bedside; near one's pillow",
+        "context": {
+          "term": "枕上",
+          "reading": "まくらがみ"
+        }
+      }
+    ],
+    "g": [
+      "bedside",
+      "area around one's pillow",
+      "being in bed",
+      "lying in bed"
+    ],
+    "g_th": [
+      "ข้างเตียง",
+      "บริเวณรอบหมอนของตน",
+      "การอยู่บนเตียง",
+      "การนอนอยู่บนเตียง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "bedside; near one's pillow"
+    ],
+    "xr_th": [
+      "ข้างเตียง; ใกล้หมอน"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1337,
+    "entry_key": "手になる",
+    "term": "手になる",
+    "reading": "てになる",
+    "seq": 2873459,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to be produced by someone",
+        "context": {
+          "term": "手になる",
+          "reading": "てになる"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "usu. ...の〜",
+        "context": {
+          "term": "手になる",
+          "reading": "てになる"
+        }
+      }
+    ],
+    "g": [
+      "to be the work of",
+      "to be produced by someone"
+    ],
+    "g_th": [
+      "เป็นผลงานของ",
+      "เป็นผลงานที่สร้างโดยใครบางคน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "usu. ...の〜"
+    ],
+    "n_th": [
+      "มักใช้ในรูป ...の〜"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1339,
+    "entry_key": "吃吃",
+    "term": "吃吃",
+    "reading": "きつきつ",
+    "seq": 2873460,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "audibly (laughing)",
+        "context": {
+          "term": "吃吃",
+          "reading": "きつきつ"
+        }
+      }
+    ],
+    "g": [
+      "audibly (laughing)"
+    ],
+    "g_th": [
+      "หัวเราะออกเสียง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1340,
+    "entry_key": "吃々",
+    "term": "吃々",
+    "reading": "きつきつ",
+    "seq": 2873460,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "audibly (laughing)",
+        "context": {
+          "term": "吃々",
+          "reading": "きつきつ"
+        }
+      }
+    ],
+    "g": [
+      "audibly (laughing)"
+    ],
+    "g_th": [
+      "หัวเราะออกเสียง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1341,
+    "entry_key": "海",
+    "term": "海",
+    "reading": "わた",
+    "seq": 2873461,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "sea",
+        "context": {
+          "term": "海",
+          "reading": "わた"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "ocean",
+        "context": {
+          "term": "海",
+          "reading": "わた"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① sea; ocean; waters",
+        "context": {
+          "term": "海",
+          "reading": "わた"
+        }
+      }
+    ],
+    "g": [
+      "sea",
+      "ocean",
+      "waters"
+    ],
+    "g_th": [
+      "ทะเล",
+      "มหาสมุทร",
+      "น่านน้ำ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① sea; ocean; waters"
+    ],
+    "xr_th": [
+      "① ทะเล; มหาสมุทร; น่านน้ำ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1342,
+    "entry_key": "海",
+    "term": "海",
+    "reading": "わだ",
+    "seq": 2873461,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "sea",
+        "context": {
+          "term": "海",
+          "reading": "わだ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "ocean",
+        "context": {
+          "term": "海",
+          "reading": "わだ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① sea; ocean; waters",
+        "context": {
+          "term": "海",
+          "reading": "わだ"
+        }
+      }
+    ],
+    "g": [
+      "sea",
+      "ocean",
+      "waters"
+    ],
+    "g_th": [
+      "ทะเล",
+      "มหาสมุทร",
+      "น่านน้ำ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① sea; ocean; waters"
+    ],
+    "xr_th": [
+      "① ทะเล; มหาสมุทร; น่านน้ำ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1344,
+    "entry_key": "海の原",
+    "term": "海の原",
+    "reading": "わたのはら",
+    "seq": 2873462,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "ocean",
+        "context": {
+          "term": "海の原",
+          "reading": "わたのはら"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "sea",
+        "context": {
+          "term": "海の原",
+          "reading": "わたのはら"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "ocean; sea; the deep",
+        "context": {
+          "term": "海の原",
+          "reading": "わたのはら"
+        }
+      }
+    ],
+    "g": [
+      "ocean",
+      "sea",
+      "the deep"
+    ],
+    "g_th": [
+      "มหาสมุทร",
+      "ทะเล",
+      "ห้วงทะเลลึก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "ocean; sea; the deep"
+    ],
+    "xr_th": [
+      "มหาสมุทร; ทะเล; ห้วงทะเลลึก"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1346,
+    "entry_key": "リーマン予想",
+    "term": "リーマン予想",
+    "reading": "リーマンよそう",
+    "seq": 2873463,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "Riemann hypothesis",
+        "context": {
+          "term": "リーマン予想",
+          "reading": "リーマンよそう"
+        }
+      }
+    ],
+    "g": [
+      "Riemann hypothesis"
+    ],
+    "g_th": [
+      "สมมติฐานรีมันน์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1348,
+    "entry_key": "リーマン仮説",
+    "term": "リーマン仮説",
+    "reading": "リーマンかせつ",
+    "seq": 2873464,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "Riemann hypothesis",
+        "context": {
+          "term": "リーマン仮説",
+          "reading": "リーマンかせつ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "Riemann hypothesis",
+        "context": {
+          "term": "リーマン仮説",
+          "reading": "リーマンかせつ"
+        }
+      }
+    ],
+    "g": [
+      "Riemann hypothesis"
+    ],
+    "g_th": [
+      "สมมติฐานรีมันน์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "Riemann hypothesis"
+    ],
+    "xr_th": [
+      "สมมติฐานรีมันน์"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1352,
+    "entry_key": "擬似事実",
+    "term": "擬似事実",
+    "reading": "ぎじじじつ",
+    "seq": 2873466,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "factoid",
+        "context": {
+          "term": "擬似事実",
+          "reading": "ぎじじじつ"
+        }
+      }
+    ],
+    "g": [
+      "factoid"
+    ],
+    "g_th": [
+      "ข้อมูลที่ดูเหมือนข้อเท็จจริง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1354,
+    "entry_key": "将器",
+    "term": "将器",
+    "reading": "しょうき",
+    "seq": 2873467,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "the makings of a general",
+        "context": {
+          "term": "将器",
+          "reading": "しょうき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "top officer material",
+        "context": {
+          "term": "将器",
+          "reading": "しょうき"
+        }
+      }
+    ],
+    "g": [
+      "the makings of a general",
+      "top officer material"
+    ],
+    "g_th": [
+      "มีแววเป็นนายพล",
+      "มีคุณสมบัติเป็นนายทหารระดับสูง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1358,
+    "entry_key": "軍事国家",
+    "term": "軍事国家",
+    "reading": "ぐんじこっか",
+    "seq": 2873468,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "military state",
+        "context": {
+          "term": "軍事国家",
+          "reading": "ぐんじこっか"
+        }
+      }
+    ],
+    "g": [
+      "military state"
+    ],
+    "g_th": [
+      "รัฐทหาร"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1360,
+    "entry_key": "ワブルベース",
+    "term": "ワブルベース",
+    "reading": "ワブルベース",
+    "seq": 2873469,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "wobble bass",
+        "context": {
+          "term": "ワブルベース",
+          "reading": "ワブルベース"
+        }
+      }
+    ],
+    "g": [
+      "wobble bass"
+    ],
+    "g_th": [
+      "เสียงเบสวอบเบิล"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  }
+]

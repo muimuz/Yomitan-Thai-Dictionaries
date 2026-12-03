@@ -1,0 +1,2759 @@
+[
+  {
+    "bank_file": "term_bank_138.json",
+    "bank_index": 1580,
+    "entry_key": "マイナスイオン",
+    "term": "マイナスイオン",
+    "reading": "マイナスイオン",
+    "seq": 2451660,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "(atmospheric) negative ions (purported to have positive health effects)",
+        "context": {
+          "term": "マイナスイオン",
+          "reading": "マイナスイオン"
+        }
+      }
+    ],
+    "g": [
+      "(atmospheric) negative ions (purported to have positive health effects)"
+    ],
+    "g_th": [
+      "ไอออนลบในอากาศ (ซึ่งอ้างว่ามีผลดีต่อสุขภาพ)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_138.json",
+    "bank_index": 1581,
+    "entry_key": "マイナス・イオン",
+    "term": "マイナス・イオン",
+    "reading": "マイナス・イオン",
+    "seq": 2451660,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "(atmospheric) negative ions (purported to have positive health effects)",
+        "context": {
+          "term": "マイナス・イオン",
+          "reading": "マイナス・イオン"
+        }
+      }
+    ],
+    "g": [
+      "(atmospheric) negative ions (purported to have positive health effects)"
+    ],
+    "g_th": [
+      "ไอออนลบในอากาศ (ซึ่งอ้างว่ามีผลดีต่อสุขภาพ)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 3,
+    "entry_key": "放射状",
+    "term": "放射状",
+    "reading": "ほうしゃじょう",
+    "seq": 2453690,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "radial",
+        "context": {
+          "term": "放射状",
+          "reading": "ほうしゃじょう"
+        }
+      }
+    ],
+    "g": [
+      "radial",
+      "radiating"
+    ],
+    "g_th": [
+      "แผ่จากจุดศูนย์กลาง; แนวรัศมี",
+      "แผ่รังสี"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 6,
+    "entry_key": "坊ち",
+    "term": "坊ち",
+    "reading": "ぼんち",
+    "seq": 2453710,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "young gentleman",
+        "context": {
+          "term": "坊ち",
+          "reading": "ぼんち"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "boy",
+        "context": {
+          "term": "坊ち",
+          "reading": "ぼんち"
+        }
+      }
+    ],
+    "g": [
+      "young gentleman",
+      "boy"
+    ],
+    "g_th": [
+      "สุภาพบุรุษหนุ่ม",
+      "เด็กผู้ชาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "⑤ green young man from a well-to-do family"
+    ],
+    "xr_th": [
+      "⑤ ชายหนุ่มไร้เดียงสาจากครอบครัวฐานะดี"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 10,
+    "entry_key": "暖",
+    "term": "暖",
+    "reading": "だん",
+    "seq": 2453740,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "warming",
+        "context": {
+          "term": "暖",
+          "reading": "だん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "warmth",
+        "context": {
+          "term": "暖",
+          "reading": "だん"
+        }
+      }
+    ],
+    "g": [
+      "warming",
+      "warmth"
+    ],
+    "g_th": [
+      "การให้ความอบอุ่น",
+      "ความอบอุ่น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 11,
+    "entry_key": "煖",
+    "term": "煖",
+    "reading": "だん",
+    "seq": 2453740,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "warming",
+        "context": {
+          "term": "煖",
+          "reading": "だん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "warmth",
+        "context": {
+          "term": "煖",
+          "reading": "だん"
+        }
+      }
+    ],
+    "g": [
+      "warming",
+      "warmth"
+    ],
+    "g_th": [
+      "การให้ความอบอุ่น",
+      "ความอบอุ่น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 13,
+    "entry_key": "寒",
+    "term": "寒",
+    "reading": "さむ",
+    "seq": 2453760,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "cold",
+        "context": {
+          "term": "寒",
+          "reading": "さむ"
+        }
+      }
+    ],
+    "g": [
+      "cold"
+    ],
+    "g_th": [
+      "ความหนาวเย็น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 14,
+    "entry_key": "寒",
+    "term": "寒",
+    "reading": "さぶ",
+    "seq": 2453760,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "cold",
+        "context": {
+          "term": "寒",
+          "reading": "さぶ"
+        }
+      }
+    ],
+    "g": [
+      "cold"
+    ],
+    "g_th": [
+      "ความหนาวเย็น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 15,
+    "entry_key": "かさ高い",
+    "term": "かさ高い",
+    "reading": "かさだかい",
+    "seq": 2453770,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "bulky",
+        "context": {
+          "term": "かさ高い",
+          "reading": "かさだかい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "unwieldy",
+        "context": {
+          "term": "かさ高い",
+          "reading": "かさだかい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "haughty",
+        "context": {
+          "term": "かさ高い",
+          "reading": "かさだかい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "high-handed",
+        "context": {
+          "term": "かさ高い",
+          "reading": "かさだかい"
+        }
+      }
+    ],
+    "g": [
+      "bulky",
+      "unwieldy",
+      "haughty",
+      "high-handed"
+    ],
+    "g_th": [
+      "เทอะทะ",
+      "เกะกะ; ใช้งานไม่สะดวก",
+      "หยิ่งยโส",
+      "วางอำนาจ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 16,
+    "entry_key": "嵩高い",
+    "term": "嵩高い",
+    "reading": "かさだかい",
+    "seq": 2453770,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "bulky",
+        "context": {
+          "term": "嵩高い",
+          "reading": "かさだかい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "unwieldy",
+        "context": {
+          "term": "嵩高い",
+          "reading": "かさだかい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "haughty",
+        "context": {
+          "term": "嵩高い",
+          "reading": "かさだかい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "high-handed",
+        "context": {
+          "term": "嵩高い",
+          "reading": "かさだかい"
+        }
+      }
+    ],
+    "g": [
+      "bulky",
+      "unwieldy",
+      "haughty",
+      "high-handed"
+    ],
+    "g_th": [
+      "เทอะทะ",
+      "เกะกะ; ใช้งานไม่สะดวก",
+      "หยิ่งยโส",
+      "วางอำนาจ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 20,
+    "entry_key": "がちゃつく",
+    "term": "がちゃつく",
+    "reading": "がちゃつく",
+    "seq": 2453790,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to clatter",
+        "context": {
+          "term": "がちゃつく",
+          "reading": "がちゃつく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to rattle",
+        "context": {
+          "term": "がちゃつく",
+          "reading": "がちゃつく"
+        }
+      }
+    ],
+    "g": [
+      "to clatter",
+      "to rattle",
+      "to turn into a ruckus"
+    ],
+    "g_th": [
+      "ส่งเสียงกระทบกันดังกรุ๊งกริ๊ง",
+      "ส่งเสียงกรุ๊งกริ๊ง",
+      "กลายเป็นความโกลาหล"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 21,
+    "entry_key": "がらっぱち",
+    "term": "がらっぱち",
+    "reading": "がらっぱち",
+    "seq": 2453800,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "rudeness",
+        "context": {
+          "term": "がらっぱち",
+          "reading": "がらっぱち"
+        }
+      }
+    ],
+    "g": [
+      "rudeness",
+      "rude person"
+    ],
+    "g_th": [
+      "ความหยาบคาย",
+      "คนหยาบคาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 22,
+    "entry_key": "軋り",
+    "term": "軋り",
+    "reading": "きしり",
+    "seq": 2453810,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "creaking",
+        "context": {
+          "term": "軋り",
+          "reading": "きしり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "squeaking",
+        "context": {
+          "term": "軋り",
+          "reading": "きしり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "grating",
+        "context": {
+          "term": "軋り",
+          "reading": "きしり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "grinding",
+        "context": {
+          "term": "軋り",
+          "reading": "きしり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "rasping",
+        "context": {
+          "term": "軋り",
+          "reading": "きしり"
+        }
+      }
+    ],
+    "g": [
+      "creaking",
+      "squeaking",
+      "grating",
+      "grinding",
+      "rasping",
+      "friction (between people)"
+    ],
+    "g_th": [
+      "เสียงเอี๊ยดอ๊าด",
+      "เสียงแหลมเอี๊ยด",
+      "เสียงครูด",
+      "เสียงบดขยี้",
+      "เสียงครูดคราด",
+      "ความขัดแย้ง (ระหว่างคน)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 23,
+    "entry_key": "きしり",
+    "term": "きしり",
+    "reading": "きしり",
+    "seq": 2453820,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "creak",
+        "context": {
+          "term": "きしり",
+          "reading": "きしり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "squeak",
+        "context": {
+          "term": "きしり",
+          "reading": "きしり"
+        }
+      }
+    ],
+    "g": [
+      "creak",
+      "squeak"
+    ],
+    "g_th": [
+      "เสียงเอี๊ยดอ๊าด",
+      "เสียงเอี๊ยดแหลม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 24,
+    "entry_key": "きちんきちん",
+    "term": "きちんきちん",
+    "reading": "きちんきちん",
+    "seq": 2453830,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "properly",
+        "context": {
+          "term": "きちんきちん",
+          "reading": "きちんきちん"
+        }
+      }
+    ],
+    "g": [
+      "correctly",
+      "properly",
+      "accurately"
+    ],
+    "g_th": [
+      "อย่างถูกต้อง",
+      "อย่างถูกต้อง",
+      "อย่างแม่นยำ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 29,
+    "entry_key": "ギチギチ",
+    "term": "ギチギチ",
+    "reading": "ギチギチ",
+    "seq": 2453860,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "crammed",
+        "context": {
+          "term": "ギチギチ",
+          "reading": "ギチギチ"
+        }
+      }
+    ],
+    "g": [
+      "creakily",
+      "with a grating sound",
+      "packed full",
+      "crammed",
+      "with no room to spare"
+    ],
+    "g_th": [
+      "อย่างเอี๊ยดอ๊าด",
+      "เสียงเสียดสีครูด",
+      "อัดแน่นเต็มที่",
+      "อัดแน่น",
+      "แน่นจนไม่มีที่เหลือ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 30,
+    "entry_key": "ぎちぎち",
+    "term": "ぎちぎち",
+    "reading": "ぎちぎち",
+    "seq": 2453860,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "crammed",
+        "context": {
+          "term": "ぎちぎち",
+          "reading": "ぎちぎち"
+        }
+      }
+    ],
+    "g": [
+      "creakily",
+      "with a grating sound",
+      "packed full",
+      "crammed",
+      "with no room to spare"
+    ],
+    "g_th": [
+      "อย่างเอี๊ยดอ๊าด",
+      "เสียงเสียดสีครูด",
+      "อัดแน่นเต็มที่",
+      "อัดแน่น",
+      "แน่นจนไม่มีที่เหลือ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 33,
+    "entry_key": "屑物",
+    "term": "屑物",
+    "reading": "くずもの",
+    "seq": 2453880,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "trash",
+        "context": {
+          "term": "屑物",
+          "reading": "くずもの"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "junk",
+        "context": {
+          "term": "屑物",
+          "reading": "くずもの"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "garbage",
+        "context": {
+          "term": "屑物",
+          "reading": "くずもの"
+        }
+      }
+    ],
+    "g": [
+      "trash",
+      "junk",
+      "garbage",
+      "worthless product"
+    ],
+    "g_th": [
+      "ขยะ",
+      "ของไร้ค่า",
+      "ขยะ",
+      "สินค้าที่ไร้ค่า"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 35,
+    "entry_key": "ぐじゃぐじゃ",
+    "term": "ぐじゃぐじゃ",
+    "reading": "ぐじゃぐじゃ",
+    "seq": 2453890,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "soggy",
+        "context": {
+          "term": "ぐじゃぐじゃ",
+          "reading": "ぐじゃぐじゃ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "soaking",
+        "context": {
+          "term": "ぐじゃぐじゃ",
+          "reading": "ぐじゃぐじゃ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "drenched",
+        "context": {
+          "term": "ぐじゃぐじゃ",
+          "reading": "ぐじゃぐじゃ"
+        }
+      }
+    ],
+    "g": [
+      "soggy",
+      "soaking",
+      "drenched",
+      "incessantly (complaining)"
+    ],
+    "g_th": [
+      "เปียกแฉะ",
+      "เปียกโชก",
+      "เปียกชุ่ม",
+      "บ่นไม่หยุด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 36,
+    "entry_key": "擦り",
+    "term": "擦り",
+    "reading": "こすり",
+    "seq": 2453900,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "rubbing",
+        "context": {
+          "term": "擦り",
+          "reading": "こすり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "scraping",
+        "context": {
+          "term": "擦り",
+          "reading": "こすり"
+        }
+      }
+    ],
+    "g": [
+      "rubbing",
+      "scrubbing",
+      "scraping"
+    ],
+    "g_th": [
+      "การถู",
+      "การขัดถู",
+      "การขูด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 37,
+    "entry_key": "錯",
+    "term": "錯",
+    "reading": "こすり",
+    "seq": 2453900,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "rubbing",
+        "context": {
+          "term": "錯",
+          "reading": "こすり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "scraping",
+        "context": {
+          "term": "錯",
+          "reading": "こすり"
+        }
+      }
+    ],
+    "g": [
+      "rubbing",
+      "scrubbing",
+      "scraping"
+    ],
+    "g_th": [
+      "การถู",
+      "การขัดถู",
+      "การขูด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 38,
+    "entry_key": "こちんこちん",
+    "term": "こちんこちん",
+    "reading": "こちんこちん",
+    "seq": 2453910,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "tense",
+        "context": {
+          "term": "こちんこちん",
+          "reading": "こちんこちん"
+        }
+      }
+    ],
+    "g": [
+      "hard (due to freezing, drying, etc.)",
+      "wound up",
+      "tense"
+    ],
+    "g_th": [
+      "แข็งจากการแช่แข็งหรือทำให้แห้ง",
+      "ตึงเครียด",
+      "ตึงเครียด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 39,
+    "entry_key": "この後",
+    "term": "この後",
+    "reading": "このあと",
+    "seq": 2453920,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "henceforth",
+        "context": {
+          "term": "この後",
+          "reading": "このあと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "from now on",
+        "context": {
+          "term": "この後",
+          "reading": "このあと"
+        }
+      }
+    ],
+    "g": [
+      "after this",
+      "henceforth",
+      "henceforward",
+      "from now on"
+    ],
+    "g_th": [
+      "หลังจากนี้",
+      "นับแต่นี้เป็นต้นไป",
+      "นับจากนี้เป็นต้นไป",
+      "นับจากนี้ไป"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "このご is more formal"
+    ],
+    "n_th": [
+      "このご เป็นรูปแบบที่เป็นทางการกว่า"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 40,
+    "entry_key": "此の後",
+    "term": "此の後",
+    "reading": "このあと",
+    "seq": 2453920,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "henceforth",
+        "context": {
+          "term": "此の後",
+          "reading": "このあと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "from now on",
+        "context": {
+          "term": "此の後",
+          "reading": "このあと"
+        }
+      }
+    ],
+    "g": [
+      "after this",
+      "henceforth",
+      "henceforward",
+      "from now on"
+    ],
+    "g_th": [
+      "หลังจากนี้",
+      "นับแต่นี้เป็นต้นไป",
+      "นับจากนี้เป็นต้นไป",
+      "นับจากนี้ไป"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "このご is more formal"
+    ],
+    "n_th": [
+      "このご เป็นรูปแบบที่เป็นทางการกว่า"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 41,
+    "entry_key": "この後",
+    "term": "この後",
+    "reading": "このご",
+    "seq": 2453920,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "henceforth",
+        "context": {
+          "term": "この後",
+          "reading": "このご"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "from now on",
+        "context": {
+          "term": "この後",
+          "reading": "このご"
+        }
+      }
+    ],
+    "g": [
+      "after this",
+      "henceforth",
+      "henceforward",
+      "from now on"
+    ],
+    "g_th": [
+      "หลังจากนี้",
+      "นับแต่นี้เป็นต้นไป",
+      "นับจากนี้เป็นต้นไป",
+      "นับจากนี้ไป"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "このご is more formal"
+    ],
+    "n_th": [
+      "このご เป็นรูปแบบที่เป็นทางการกว่า"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 42,
+    "entry_key": "此の後",
+    "term": "此の後",
+    "reading": "このご",
+    "seq": 2453920,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "henceforth",
+        "context": {
+          "term": "此の後",
+          "reading": "このご"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "from now on",
+        "context": {
+          "term": "此の後",
+          "reading": "このご"
+        }
+      }
+    ],
+    "g": [
+      "after this",
+      "henceforth",
+      "henceforward",
+      "from now on"
+    ],
+    "g_th": [
+      "หลังจากนี้",
+      "นับแต่นี้เป็นต้นไป",
+      "นับจากนี้เป็นต้นไป",
+      "นับจากนี้ไป"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "このご is more formal"
+    ],
+    "n_th": [
+      "このご เป็นรูปแบบที่เป็นทางการกว่า"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 43,
+    "entry_key": "この後",
+    "term": "この後",
+    "reading": "こののち",
+    "seq": 2453920,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "henceforth",
+        "context": {
+          "term": "この後",
+          "reading": "こののち"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "from now on",
+        "context": {
+          "term": "この後",
+          "reading": "こののち"
+        }
+      }
+    ],
+    "g": [
+      "after this",
+      "henceforth",
+      "henceforward",
+      "from now on"
+    ],
+    "g_th": [
+      "หลังจากนี้",
+      "นับแต่นี้เป็นต้นไป",
+      "นับจากนี้เป็นต้นไป",
+      "นับจากนี้ไป"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "このご is more formal"
+    ],
+    "n_th": [
+      "このご เป็นรูปแบบที่เป็นทางการกว่า"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 44,
+    "entry_key": "此の後",
+    "term": "此の後",
+    "reading": "こののち",
+    "seq": 2453920,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "henceforth",
+        "context": {
+          "term": "此の後",
+          "reading": "こののち"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "from now on",
+        "context": {
+          "term": "此の後",
+          "reading": "こののち"
+        }
+      }
+    ],
+    "g": [
+      "after this",
+      "henceforth",
+      "henceforward",
+      "from now on"
+    ],
+    "g_th": [
+      "หลังจากนี้",
+      "นับแต่นี้เป็นต้นไป",
+      "นับจากนี้เป็นต้นไป",
+      "นับจากนี้ไป"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "このご is more formal"
+    ],
+    "n_th": [
+      "このご เป็นรูปแบบที่เป็นทางการกว่า"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 45,
+    "entry_key": "ごしゃごしゃ",
+    "term": "ごしゃごしゃ",
+    "reading": "ごしゃごしゃ",
+    "seq": 2453930,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "jumbled",
+        "context": {
+          "term": "ごしゃごしゃ",
+          "reading": "ごしゃごしゃ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "disarrayed",
+        "context": {
+          "term": "ごしゃごしゃ",
+          "reading": "ごしゃごしゃ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "messy",
+        "context": {
+          "term": "ごしゃごしゃ",
+          "reading": "ごしゃごしゃ"
+        }
+      }
+    ],
+    "g": [
+      "jumbled",
+      "disarrayed",
+      "messy"
+    ],
+    "g_th": [
+      "ปะปนยุ่งเหยิง",
+      "ไม่เป็นระเบียบ",
+      "ยุ่งเหยิง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 46,
+    "entry_key": "ゴリゴリ",
+    "term": "ゴリゴリ",
+    "reading": "ゴリゴリ",
+    "seq": 2453940,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "with force",
+        "context": {
+          "term": "ゴリゴリ",
+          "reading": "ゴリゴリ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "hard",
+        "context": {
+          "term": "ゴリゴリ",
+          "reading": "ゴリゴリ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "vigorously",
+        "context": {
+          "term": "ゴリゴリ",
+          "reading": "ゴリゴリ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "forcefully",
+        "context": {
+          "term": "ゴリゴリ",
+          "reading": "ゴリゴリ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 11,
+        "source": "inflexible",
+        "context": {
+          "term": "ゴリゴリ",
+          "reading": "ゴリゴリ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 12,
+        "source": "uncompromising",
+        "context": {
+          "term": "ゴリゴリ",
+          "reading": "ゴリゴリ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 13,
+        "source": "dyed-in-the-wool",
+        "context": {
+          "term": "ゴリゴリ",
+          "reading": "ゴリゴリ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 14,
+        "source": "hardcore",
+        "context": {
+          "term": "ゴリゴリ",
+          "reading": "ゴリゴリ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 15,
+        "source": "serious",
+        "context": {
+          "term": "ゴリゴリ",
+          "reading": "ゴリゴリ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 16,
+        "source": "genuine",
+        "context": {
+          "term": "ゴリゴリ",
+          "reading": "ゴリゴリ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 18,
+        "source": "true",
+        "context": {
+          "term": "ゴリゴリ",
+          "reading": "ゴリゴリ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 19,
+        "source": "real",
+        "context": {
+          "term": "ゴリゴリ",
+          "reading": "ゴリゴリ"
+        }
+      }
+    ],
+    "g": [
+      "with a scraping sound",
+      "with a grating sound",
+      "with a scratching sound",
+      "with force",
+      "hard",
+      "vigorously",
+      "forcibly (carry out)",
+      "forcefully",
+      "in a pushy manner",
+      "hard (e.g. food)",
+      "stiff (e.g. clothing)",
+      "inflexible",
+      "uncompromising",
+      "dyed-in-the-wool",
+      "hardcore",
+      "serious",
+      "genuine",
+      "bona fide",
+      "true",
+      "real"
+    ],
+    "g_th": [
+      "พร้อมเสียงขูด",
+      "เสียงเสียดสีครูด",
+      "พร้อมเสียงข่วน",
+      "อย่างแรง",
+      "อย่างหนัก",
+      "อย่างแข็งขัน",
+      "ดำเนินการโดยบังคับ",
+      "อย่างรุนแรง",
+      "อย่างก้าวร้าวกดดัน",
+      "แข็ง เช่น อาหาร",
+      "แข็งกระด้าง เช่น เสื้อผ้า",
+      "ไม่ยืดหยุ่น",
+      "ไม่ยอมประนีประนอม",
+      "ยึดมั่นอย่างฝังลึก",
+      "สุดขั้ว",
+      "จริงจัง",
+      "แท้จริง",
+      "แท้จริง",
+      "จริง",
+      "ของจริง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 47,
+    "entry_key": "ごりごり",
+    "term": "ごりごり",
+    "reading": "ごりごり",
+    "seq": 2453940,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "with force",
+        "context": {
+          "term": "ごりごり",
+          "reading": "ごりごり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "hard",
+        "context": {
+          "term": "ごりごり",
+          "reading": "ごりごり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "vigorously",
+        "context": {
+          "term": "ごりごり",
+          "reading": "ごりごり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "forcefully",
+        "context": {
+          "term": "ごりごり",
+          "reading": "ごりごり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 11,
+        "source": "inflexible",
+        "context": {
+          "term": "ごりごり",
+          "reading": "ごりごり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 12,
+        "source": "uncompromising",
+        "context": {
+          "term": "ごりごり",
+          "reading": "ごりごり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 13,
+        "source": "dyed-in-the-wool",
+        "context": {
+          "term": "ごりごり",
+          "reading": "ごりごり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 14,
+        "source": "hardcore",
+        "context": {
+          "term": "ごりごり",
+          "reading": "ごりごり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 15,
+        "source": "serious",
+        "context": {
+          "term": "ごりごり",
+          "reading": "ごりごり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 16,
+        "source": "genuine",
+        "context": {
+          "term": "ごりごり",
+          "reading": "ごりごり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 18,
+        "source": "true",
+        "context": {
+          "term": "ごりごり",
+          "reading": "ごりごり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 19,
+        "source": "real",
+        "context": {
+          "term": "ごりごり",
+          "reading": "ごりごり"
+        }
+      }
+    ],
+    "g": [
+      "with a scraping sound",
+      "with a grating sound",
+      "with a scratching sound",
+      "with force",
+      "hard",
+      "vigorously",
+      "forcibly (carry out)",
+      "forcefully",
+      "in a pushy manner",
+      "hard (e.g. food)",
+      "stiff (e.g. clothing)",
+      "inflexible",
+      "uncompromising",
+      "dyed-in-the-wool",
+      "hardcore",
+      "serious",
+      "genuine",
+      "bona fide",
+      "true",
+      "real"
+    ],
+    "g_th": [
+      "พร้อมเสียงขูด",
+      "เสียงเสียดสีครูด",
+      "พร้อมเสียงข่วน",
+      "อย่างแรง",
+      "อย่างหนัก",
+      "อย่างแข็งขัน",
+      "ดำเนินการโดยบังคับ",
+      "อย่างรุนแรง",
+      "อย่างก้าวร้าวกดดัน",
+      "แข็ง เช่น อาหาร",
+      "แข็งกระด้าง เช่น เสื้อผ้า",
+      "ไม่ยืดหยุ่น",
+      "ไม่ยอมประนีประนอม",
+      "ยึดมั่นอย่างฝังลึก",
+      "สุดขั้ว",
+      "จริงจัง",
+      "แท้จริง",
+      "แท้จริง",
+      "จริง",
+      "ของจริง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 48,
+    "entry_key": "ご一緒",
+    "term": "ご一緒",
+    "reading": "ごいっしょ",
+    "seq": 2453950,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "(doing) together",
+        "context": {
+          "term": "ご一緒",
+          "reading": "ごいっしょ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① (doing) together",
+        "context": {
+          "term": "ご一緒",
+          "reading": "ごいっしょ"
+        }
+      }
+    ],
+    "g": [
+      "(doing) together"
+    ],
+    "g_th": [
+      "(ทำ) ร่วมกัน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① (doing) together"
+    ],
+    "xr_th": [
+      "① (ทำ) ร่วมกัน"
+    ],
+    "ex": [
+      {
+        "ja": "病気なのでご一緒できません。",
+        "en": "As I am ill, I will not join you."
+      }
+    ],
+    "ex_th": [
+      "เพราะฉันป่วย ฉันจึงไม่ไปร่วมกับคุณ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 52,
+    "entry_key": "頓的",
+    "term": "頓的",
+    "reading": "とんてき",
+    "seq": 2453960,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "thoughtlessness",
+        "context": {
+          "term": "頓的",
+          "reading": "とんてき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "thoughtless person",
+        "context": {
+          "term": "頓的",
+          "reading": "とんてき"
+        }
+      }
+    ],
+    "g": [
+      "thoughtlessness",
+      "thoughtless person"
+    ],
+    "g_th": [
+      "ความไม่ยั้งคิด",
+      "คนไม่ยั้งคิด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 53,
+    "entry_key": "頓敵",
+    "term": "頓敵",
+    "reading": "とんてき",
+    "seq": 2453960,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "thoughtlessness",
+        "context": {
+          "term": "頓敵",
+          "reading": "とんてき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "thoughtless person",
+        "context": {
+          "term": "頓敵",
+          "reading": "とんてき"
+        }
+      }
+    ],
+    "g": [
+      "thoughtlessness",
+      "thoughtless person"
+    ],
+    "g_th": [
+      "ความไม่ยั้งคิด",
+      "คนไม่ยั้งคิด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 54,
+    "entry_key": "強的",
+    "term": "強的",
+    "reading": "ごうてき",
+    "seq": 2453970,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "great",
+        "context": {
+          "term": "強的",
+          "reading": "ごうてき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "grand",
+        "context": {
+          "term": "強的",
+          "reading": "ごうてき"
+        }
+      }
+    ],
+    "g": [
+      "great",
+      "grand"
+    ],
+    "g_th": [
+      "ยอดเยี่ยม",
+      "ยิ่งใหญ่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 55,
+    "entry_key": "豪的",
+    "term": "豪的",
+    "reading": "ごうてき",
+    "seq": 2453970,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "great",
+        "context": {
+          "term": "豪的",
+          "reading": "ごうてき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "grand",
+        "context": {
+          "term": "豪的",
+          "reading": "ごうてき"
+        }
+      }
+    ],
+    "g": [
+      "great",
+      "grand"
+    ],
+    "g_th": [
+      "ยอดเยี่ยม",
+      "ยิ่งใหญ่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 58,
+    "entry_key": "さざめき",
+    "term": "さざめき",
+    "reading": "さざめき",
+    "seq": 2454000,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "din",
+        "context": {
+          "term": "さざめき",
+          "reading": "さざめき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "noise",
+        "context": {
+          "term": "さざめき",
+          "reading": "さざめき"
+        }
+      }
+    ],
+    "g": [
+      "hubbub",
+      "din",
+      "noise"
+    ],
+    "g_th": [
+      "เสียงเอะอะอึกทึก",
+      "เสียงอึกทึก",
+      "เสียงรบกวน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 59,
+    "entry_key": "さてこそ",
+    "term": "さてこそ",
+    "reading": "さてこそ",
+    "seq": 2454010,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "as expected",
+        "context": {
+          "term": "さてこそ",
+          "reading": "さてこそ"
+        }
+      }
+    ],
+    "g": [
+      "just as I thought",
+      "as expected",
+      "that's why"
+    ],
+    "g_th": [
+      "เป็นอย่างที่คิดไว้",
+      "อย่างที่คาดไว้",
+      "เพราะอย่างนั้น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 62,
+    "entry_key": "頻りと",
+    "term": "頻りと",
+    "reading": "しきりと",
+    "seq": 2454030,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "frequently",
+        "context": {
+          "term": "頻りと",
+          "reading": "しきりと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "repeatedly",
+        "context": {
+          "term": "頻りと",
+          "reading": "しきりと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "often",
+        "context": {
+          "term": "頻りと",
+          "reading": "しきりと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "incessantly",
+        "context": {
+          "term": "頻りと",
+          "reading": "しきりと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "constantly",
+        "context": {
+          "term": "頻りと",
+          "reading": "しきりと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "eagerly",
+        "context": {
+          "term": "頻りと",
+          "reading": "しきりと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "keenly",
+        "context": {
+          "term": "頻りと",
+          "reading": "しきりと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "strongly",
+        "context": {
+          "term": "頻りと",
+          "reading": "しきりと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "intently",
+        "context": {
+          "term": "頻りと",
+          "reading": "しきりと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "hard",
+        "context": {
+          "term": "頻りと",
+          "reading": "しきりと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "terribly",
+        "context": {
+          "term": "頻りと",
+          "reading": "しきりと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 11,
+        "source": "extremely",
+        "context": {
+          "term": "頻りと",
+          "reading": "しきりと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 12,
+        "source": "severely",
+        "context": {
+          "term": "頻りと",
+          "reading": "しきりと"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① frequently; repeatedly; often; incessantly; constantly",
+        "context": {
+          "term": "頻りと",
+          "reading": "しきりと"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 2,
+        "source": "③ hard; terribly; extremely; severely",
+        "context": {
+          "term": "頻りと",
+          "reading": "しきりと"
+        }
+      }
+    ],
+    "g": [
+      "frequently",
+      "repeatedly",
+      "often",
+      "incessantly",
+      "constantly",
+      "eagerly",
+      "keenly",
+      "strongly",
+      "intently",
+      "hard",
+      "terribly",
+      "extremely",
+      "severely"
+    ],
+    "g_th": [
+      "บ่อยครั้ง",
+      "ซ้ำๆ",
+      "บ่อยๆ",
+      "อย่างไม่หยุดหย่อน",
+      "ตลอดเวลา",
+      "อย่างกระตือรือร้น",
+      "อย่างแรงกล้า",
+      "อย่างหนักแน่น",
+      "อย่างตั้งอกตั้งใจ",
+      "อย่างหนัก",
+      "อย่างมาก",
+      "อย่างยิ่ง",
+      "อย่างรุนแรง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① frequently; repeatedly; often; incessantly; constantly",
+      "② eagerly; keenly; strongly; intently",
+      "③ hard; terribly; extremely; severely"
+    ],
+    "xr_th": [
+      "① บ่อยครั้ง; ซ้ำๆ; บ่อยๆ; อย่างไม่หยุดหย่อน; ตลอดเวลา",
+      "② อย่างกระตือรือร้น; อย่างมุ่งมั่น; อย่างแรงกล้า",
+      "③ อย่างหนัก; อย่างมาก; อย่างยิ่ง; อย่างรุนแรง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 64,
+    "entry_key": "しくじり",
+    "term": "しくじり",
+    "reading": "しくじり",
+    "seq": 2454040,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "failure",
+        "context": {
+          "term": "しくじり",
+          "reading": "しくじり"
+        }
+      }
+    ],
+    "g": [
+      "failure"
+    ],
+    "g_th": [
+      "ความล้มเหลว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 65,
+    "entry_key": "しどけない",
+    "term": "しどけない",
+    "reading": "しどけない",
+    "seq": 2454050,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "slovenly",
+        "context": {
+          "term": "しどけない",
+          "reading": "しどけない"
+        }
+      }
+    ],
+    "g": [
+      "slovenly"
+    ],
+    "g_th": [
+      "สะเพร่า; ไม่เรียบร้อย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 66,
+    "entry_key": "ジャカスカ",
+    "term": "ジャカスカ",
+    "reading": "ジャカスカ",
+    "seq": 2454070,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "freely",
+        "context": {
+          "term": "ジャカスカ",
+          "reading": "ジャカスカ"
+        }
+      }
+    ],
+    "g": [
+      "with gusto",
+      "freely",
+      "without any restraint",
+      "without giving a second thought"
+    ],
+    "g_th": [
+      "อย่างกระตือรือร้น",
+      "อย่างอิสระ",
+      "อย่างไม่มีการยับยั้งชั่งใจ",
+      "โดยไม่คิดให้รอบคอบ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 67,
+    "entry_key": "じゃかすか",
+    "term": "じゃかすか",
+    "reading": "じゃかすか",
+    "seq": 2454070,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "freely",
+        "context": {
+          "term": "じゃかすか",
+          "reading": "じゃかすか"
+        }
+      }
+    ],
+    "g": [
+      "with gusto",
+      "freely",
+      "without any restraint",
+      "without giving a second thought"
+    ],
+    "g_th": [
+      "อย่างกระตือรือร้น",
+      "อย่างอิสระ",
+      "อย่างไม่มีการยับยั้งชั่งใจ",
+      "โดยไม่คิดให้รอบคอบ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 70,
+    "entry_key": "じゃら付く",
+    "term": "じゃら付く",
+    "reading": "じゃらつく",
+    "seq": 2454090,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to jingle",
+        "context": {
+          "term": "じゃら付く",
+          "reading": "じゃらつく"
+        }
+      }
+    ],
+    "g": [
+      "to jingle",
+      "to jangle",
+      "to clink",
+      "to chink",
+      "to act lasciviously",
+      "to act coquettishly"
+    ],
+    "g_th": [
+      "ส่งเสียงกรุ๊งกริ๊ง",
+      "ส่งเสียงกระทบกันกรุ๊งกริ๊ง",
+      "กระทบกันดังกรุ๊งกริ๊ง",
+      "กระทบกันดังกรุ๊งกริ๊ง",
+      "ประพฤติตัวลามก",
+      "ทำตัวออดอ้อนยั่วยวน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 71,
+    "entry_key": "戯つく",
+    "term": "戯つく",
+    "reading": "じゃらつく",
+    "seq": 2454090,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to jingle",
+        "context": {
+          "term": "戯つく",
+          "reading": "じゃらつく"
+        }
+      }
+    ],
+    "g": [
+      "to jingle",
+      "to jangle",
+      "to clink",
+      "to chink",
+      "to act lasciviously",
+      "to act coquettishly"
+    ],
+    "g_th": [
+      "ส่งเสียงกรุ๊งกริ๊ง",
+      "ส่งเสียงกระทบกันกรุ๊งกริ๊ง",
+      "กระทบกันดังกรุ๊งกริ๊ง",
+      "กระทบกันดังกรุ๊งกริ๊ง",
+      "ประพฤติตัวลามก",
+      "ทำตัวออดอ้อนยั่วยวน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 74,
+    "entry_key": "すっすっ",
+    "term": "すっすっ",
+    "reading": "すっすっ",
+    "seq": 2454110,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "smoothly",
+        "context": {
+          "term": "すっすっ",
+          "reading": "すっすっ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "easily",
+        "context": {
+          "term": "すっすっ",
+          "reading": "すっすっ"
+        }
+      }
+    ],
+    "g": [
+      "smoothly",
+      "frictionlessly",
+      "easily"
+    ],
+    "g_th": [
+      "อย่างราบรื่น",
+      "อย่างไร้แรงเสียดทาน",
+      "อย่างง่ายดาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 75,
+    "entry_key": "スッスッ",
+    "term": "スッスッ",
+    "reading": "スッスッ",
+    "seq": 2454110,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "smoothly",
+        "context": {
+          "term": "スッスッ",
+          "reading": "スッスッ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "easily",
+        "context": {
+          "term": "スッスッ",
+          "reading": "スッスッ"
+        }
+      }
+    ],
+    "g": [
+      "smoothly",
+      "frictionlessly",
+      "easily"
+    ],
+    "g_th": [
+      "อย่างราบรื่น",
+      "อย่างไร้แรงเสียดทาน",
+      "อย่างง่ายดาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 76,
+    "entry_key": "ずんと",
+    "term": "ずんと",
+    "reading": "ずんと",
+    "seq": 2454120,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "much",
+        "context": {
+          "term": "ずんと",
+          "reading": "ずんと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "remarkably",
+        "context": {
+          "term": "ずんと",
+          "reading": "ずんと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "noticeably",
+        "context": {
+          "term": "ずんと",
+          "reading": "ずんと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "not at all (with neg. verb)",
+        "context": {
+          "term": "ずんと",
+          "reading": "ずんと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "unhesitatingly",
+        "context": {
+          "term": "ずんと",
+          "reading": "ずんと"
+        }
+      }
+    ],
+    "g": [
+      "much",
+      "remarkably",
+      "noticeably",
+      "not at all (with neg. verb)",
+      "quickly and vigorously",
+      "unhesitatingly"
+    ],
+    "g_th": [
+      "มาก",
+      "อย่างน่าทึ่ง",
+      "อย่างเห็นได้ชัด",
+      "ไม่...เลย (ใช้กับกริยาปฏิเสธ)",
+      "อย่างรวดเร็วและแข็งขัน",
+      "อย่างไม่ลังเล"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 77,
+    "entry_key": "づんと",
+    "term": "づんと",
+    "reading": "づんと",
+    "seq": 2454120,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "much",
+        "context": {
+          "term": "づんと",
+          "reading": "づんと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "remarkably",
+        "context": {
+          "term": "づんと",
+          "reading": "づんと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "noticeably",
+        "context": {
+          "term": "づんと",
+          "reading": "づんと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "not at all (with neg. verb)",
+        "context": {
+          "term": "づんと",
+          "reading": "づんと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "unhesitatingly",
+        "context": {
+          "term": "づんと",
+          "reading": "づんと"
+        }
+      }
+    ],
+    "g": [
+      "much",
+      "remarkably",
+      "noticeably",
+      "not at all (with neg. verb)",
+      "quickly and vigorously",
+      "unhesitatingly"
+    ],
+    "g_th": [
+      "มาก",
+      "อย่างน่าทึ่ง",
+      "อย่างเห็นได้ชัด",
+      "ไม่...เลย (ใช้กับกริยาปฏิเสธ)",
+      "อย่างรวดเร็วและแข็งขัน",
+      "อย่างไม่ลังเล"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_139.json",
+    "bank_index": 84,
+    "entry_key": "その折",
+    "term": "その折",
+    "reading": "そのおり",
+    "seq": 2454150,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "on that occasion",
+        "context": {
+          "term": "その折",
+          "reading": "そのおり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "at that time",
+        "context": {
+          "term": "その折",
+          "reading": "そのおり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "then",
+        "context": {
+          "term": "その折",
+          "reading": "そのおり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "in that case",
+        "context": {
+          "term": "その折",
+          "reading": "そのおり"
+        }
+      }
+    ],
+    "g": [
+      "on that occasion",
+      "at that time",
+      "then",
+      "in that case"
+    ],
+    "g_th": [
+      "ในโอกาสนั้น",
+      "ในเวลานั้น",
+      "ตอนนั้น",
+      "ในกรณีนั้น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  }
+]

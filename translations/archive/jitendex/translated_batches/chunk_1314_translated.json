@@ -1,0 +1,2647 @@
+[
+  {
+    "bank_file": "term_bank_201.json",
+    "bank_index": 651,
+    "entry_key": "触腕",
+    "term": "触腕",
+    "reading": "しょくわん",
+    "seq": 2854428,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "tentacle",
+        "context": {
+          "term": "触腕",
+          "reading": "しょくわん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "feeler",
+        "context": {
+          "term": "触腕",
+          "reading": "しょくわん"
+        }
+      }
+    ],
+    "g": [
+      "tentacle",
+      "feeler"
+    ],
+    "g_th": [
+      "หนวด",
+      "อวัยวะรับสัมผัส"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_202.json",
+    "bank_index": 15,
+    "entry_key": "ボギー",
+    "term": "ボギー",
+    "reading": "ボギー",
+    "seq": 2855158,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "bogie",
+        "context": {
+          "term": "ボギー",
+          "reading": "ボギー"
+        }
+      }
+    ],
+    "g": [
+      "bogie"
+    ],
+    "g_th": [
+      "ชุดล้อรถไฟ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_202.json",
+    "bank_index": 16,
+    "entry_key": "対抗戦",
+    "term": "対抗戦",
+    "reading": "たいこうせん",
+    "seq": 2855159,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "match",
+        "context": {
+          "term": "対抗戦",
+          "reading": "たいこうせん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "game",
+        "context": {
+          "term": "対抗戦",
+          "reading": "たいこうせん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "competition",
+        "context": {
+          "term": "対抗戦",
+          "reading": "たいこうせん"
+        }
+      }
+    ],
+    "g": [
+      "match",
+      "game",
+      "competition"
+    ],
+    "g_th": [
+      "การแข่งขัน",
+      "เกม",
+      "การแข่งขัน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_202.json",
+    "bank_index": 20,
+    "entry_key": "血縁者",
+    "term": "血縁者",
+    "reading": "けつえんしゃ",
+    "seq": 2855160,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "blood relative",
+        "context": {
+          "term": "血縁者",
+          "reading": "けつえんしゃ"
+        }
+      }
+    ],
+    "g": [
+      "blood relative"
+    ],
+    "g_th": [
+      "ญาติทางสายเลือด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_202.json",
+    "bank_index": 28,
+    "entry_key": "馬栗",
+    "term": "馬栗",
+    "reading": "うまぐり",
+    "seq": 2855164,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "horse chestnut (Aesculus hippocastanum)",
+        "context": {
+          "term": "馬栗",
+          "reading": "うまぐり"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "horse chestnut (Aesculus hippocastanum); conker tree",
+        "context": {
+          "term": "馬栗",
+          "reading": "うまぐり"
+        }
+      }
+    ],
+    "g": [
+      "horse chestnut (Aesculus hippocastanum)"
+    ],
+    "g_th": [
+      "เกาลัดม้า (Aesculus hippocastanum)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "horse chestnut (Aesculus hippocastanum); conker tree"
+    ],
+    "xr_th": [
+      "เกาลัดม้า (Aesculus hippocastanum); ต้นคองเกอร์"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_202.json",
+    "bank_index": 29,
+    "entry_key": "ウマグリ",
+    "term": "ウマグリ",
+    "reading": "ウマグリ",
+    "seq": 2855164,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "horse chestnut (Aesculus hippocastanum)",
+        "context": {
+          "term": "ウマグリ",
+          "reading": "ウマグリ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "horse chestnut (Aesculus hippocastanum); conker tree",
+        "context": {
+          "term": "ウマグリ",
+          "reading": "ウマグリ"
+        }
+      }
+    ],
+    "g": [
+      "horse chestnut (Aesculus hippocastanum)"
+    ],
+    "g_th": [
+      "เกาลัดม้า (Aesculus hippocastanum)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "horse chestnut (Aesculus hippocastanum); conker tree"
+    ],
+    "xr_th": [
+      "เกาลัดม้า (Aesculus hippocastanum); ต้นคองเกอร์"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_202.json",
+    "bank_index": 30,
+    "entry_key": "離れ",
+    "term": "離れ",
+    "reading": "ばなれ",
+    "seq": 2855165,
+    "needs": [
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "The fact that nowadays fewer men smoke is a headache for the Japanese tobacco industry.",
+        "context": {
+          "term": "離れ",
+          "reading": "ばなれ",
+          "japanese_example": "いま、日本のたばこ産業界は、大人の男たちのたばこ離れに頭をいためている。"
+        }
+      }
+    ],
+    "g": [
+      "turning away from",
+      "shift away from",
+      "loss of interest in",
+      "alienation from",
+      "being far removed from",
+      "being very different from",
+      "being (completely) unlike",
+      "becoming independent of"
+    ],
+    "g_th": [
+      "การหันเหออกจาก",
+      "การเปลี่ยนออกจาก",
+      "การหมดความสนใจใน",
+      "ความห่างเหินจาก",
+      "การห่างไกลจาก",
+      "การแตกต่างอย่างมากจาก",
+      "การแตกต่างกัน (อย่างสิ้นเชิง)",
+      "การเป็นอิสระจาก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "decline in television viewing; loss of interest in television",
+      "an amateur as good as a professional",
+      "independence from parents"
+    ],
+    "xr_th": [
+      "การรับชมโทรทัศน์ลดลง; ความสนใจโทรทัศน์ลดลง",
+      "มือสมัครเล่นที่เก่งเทียบเท่ามืออาชีพ",
+      "การเป็นอิสระจากพ่อแม่"
+    ],
+    "ex": [
+      {
+        "ja": "いま、日本のたばこ産業界は、大人の男たちのたばこ離れに頭をいためている。",
+        "en": "The fact that nowadays fewer men smoke is a headache for the Japanese tobacco industry."
+      }
+    ],
+    "ex_th": [
+      "การที่ปัจจุบันผู้ชายสูบบุหรี่น้อยลงเป็นเรื่องน่าปวดหัวสำหรับอุตสาหกรรมยาสูบของญี่ปุ่น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_202.json",
+    "bank_index": 32,
+    "entry_key": "天にも昇る気持ち",
+    "term": "天にも昇る気持ち",
+    "reading": "てんにものぼるきもち",
+    "seq": 2855167,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "euphoria",
+        "context": {
+          "term": "天にも昇る気持ち",
+          "reading": "てんにものぼるきもち"
+        }
+      }
+    ],
+    "g": [
+      "extreme happiness",
+      "euphoria",
+      "(being in) seventh heaven"
+    ],
+    "g_th": [
+      "ความสุขอย่างล้นเหลือ",
+      "ความปลาบปลื้มยินดี",
+      "(อยู่ใน) สวรรค์ชั้นเจ็ด; มีความสุขล้นเหลือ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_202.json",
+    "bank_index": 44,
+    "entry_key": "補習授業",
+    "term": "補習授業",
+    "reading": "ほしゅうじゅぎょう",
+    "seq": 2855174,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "supplementary lessons",
+        "context": {
+          "term": "補習授業",
+          "reading": "ほしゅうじゅぎょう"
+        }
+      }
+    ],
+    "g": [
+      "supplementary lessons"
+    ],
+    "g_th": [
+      "บทเรียนเสริม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_202.json",
+    "bank_index": 62,
+    "entry_key": "資金援助",
+    "term": "資金援助",
+    "reading": "しきんえんじょ",
+    "seq": 2855185,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "financial support",
+        "context": {
+          "term": "資金援助",
+          "reading": "しきんえんじょ"
+        }
+      }
+    ],
+    "g": [
+      "financial assistance",
+      "financial support"
+    ],
+    "g_th": [
+      "ความช่วยเหลือทางการเงิน",
+      "การสนับสนุนทางการเงิน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_202.json",
+    "bank_index": 85,
+    "entry_key": "警察小説",
+    "term": "警察小説",
+    "reading": "けいさつしょうせつ",
+    "seq": 2855194,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "detective story",
+        "context": {
+          "term": "警察小説",
+          "reading": "けいさつしょうせつ"
+        }
+      }
+    ],
+    "g": [
+      "detective story",
+      "police novel"
+    ],
+    "g_th": [
+      "เรื่องสืบสวน",
+      "นิยายตำรวจ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_202.json",
+    "bank_index": 87,
+    "entry_key": "ホース",
+    "term": "ホース",
+    "reading": "ホース",
+    "seq": 2855195,
+    "needs": [
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "usu. in compounds",
+        "context": {
+          "term": "ホース",
+          "reading": "ホース"
+        }
+      }
+    ],
+    "g": [
+      "horse"
+    ],
+    "g_th": [
+      "ม้า"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "usu. in compounds"
+    ],
+    "n_th": [
+      "มักใช้เป็นคำประสม"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_202.json",
+    "bank_index": 90,
+    "entry_key": "市町村税",
+    "term": "市町村税",
+    "reading": "しちょうそんぜい",
+    "seq": 2855197,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "municipal tax",
+        "context": {
+          "term": "市町村税",
+          "reading": "しちょうそんぜい"
+        }
+      }
+    ],
+    "g": [
+      "municipal tax"
+    ],
+    "g_th": [
+      "ภาษีเทศบาล"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_202.json",
+    "bank_index": 97,
+    "entry_key": "無体財産権",
+    "term": "無体財産権",
+    "reading": "むたいざいさんけん",
+    "seq": 2855200,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "intellectual property rights",
+        "context": {
+          "term": "無体財産権",
+          "reading": "むたいざいさんけん"
+        }
+      }
+    ],
+    "g": [
+      "incorporeal rights",
+      "intellectual property rights",
+      "right to intangible property"
+    ],
+    "g_th": [
+      "สิทธิในทรัพย์สินที่ไม่มีรูปร่าง",
+      "สิทธิในทรัพย์สินทางปัญญา",
+      "สิทธิในทรัพย์สินไม่มีรูปร่าง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_202.json",
+    "bank_index": 105,
+    "entry_key": "碁器",
+    "term": "碁器",
+    "reading": "ごき",
+    "seq": 2855201,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "goke",
+        "context": {
+          "term": "碁器",
+          "reading": "ごき"
+        }
+      },
+      {
+        "field": "ig_th",
+        "index": 0,
+        "source": "bowl for go-stones",
+        "context": {
+          "term": "碁器",
+          "reading": "ごき"
+        }
+      }
+    ],
+    "g": [
+      "goke"
+    ],
+    "g_th": [
+      "โกเกะ (ภาชนะใส่หมากโกะ)"
+    ],
+    "ig": [
+      "bowl for go-stones"
+    ],
+    "ig_th": [
+      "ภาชนะใส่หมากโกะ"
+    ],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "goke"
+    ],
+    "xr_th": [
+      "โกะเกะ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_202.json",
+    "bank_index": 107,
+    "entry_key": "男女共用",
+    "term": "男女共用",
+    "reading": "だんじょきょうよう",
+    "seq": 2855202,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "unisex",
+        "context": {
+          "term": "男女共用",
+          "reading": "だんじょきょうよう"
+        }
+      }
+    ],
+    "g": [
+      "unisex",
+      "usable by both sexes",
+      "suitable for both sexes",
+      "coed"
+    ],
+    "g_th": [
+      "ใช้ได้ทั้งชายและหญิง",
+      "ใช้ได้ทั้งสองเพศ",
+      "เหมาะสำหรับทั้งสองเพศ",
+      "นักเรียนชายหญิงร่วมชั้น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_202.json",
+    "bank_index": 112,
+    "entry_key": "爛柯",
+    "term": "爛柯",
+    "reading": "らんか",
+    "seq": 2855204,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "go (board game)",
+        "context": {
+          "term": "爛柯",
+          "reading": "らんか"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "go (board game)",
+        "context": {
+          "term": "爛柯",
+          "reading": "らんか"
+        }
+      }
+    ],
+    "g": [
+      "go (board game)",
+      "being so engrossed in go that one loses track of time",
+      "being so engrossed in an activity that one loses track of time"
+    ],
+    "g_th": [
+      "โกะ (เกมกระดาน)",
+      "การหมกมุ่นกับเกมโกะจนลืมเวลา",
+      "การหมกมุ่นกับกิจกรรมจนลืมเวลา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "from a Chinese legend about a man who watches a game of go for so long that the handle of his axe rots away"
+    ],
+    "n_th": [
+      "จากตำนานจีนเรื่องชายผู้ดูเกมโกะนานจนด้ามขวานผุพัง"
+    ],
+    "xr": [
+      "go (board game)"
+    ],
+    "xr_th": [
+      "โกะ (เกมกระดาน)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_202.json",
+    "bank_index": 118,
+    "entry_key": "サン",
+    "term": "サン",
+    "reading": "サン",
+    "seq": 2855210,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "son",
+        "context": {
+          "term": "サン",
+          "reading": "サン"
+        }
+      }
+    ],
+    "g": [
+      "son"
+    ],
+    "g_th": [
+      "ลูกชาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① son"
+    ],
+    "xr_th": [
+      "① ลูกชาย"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_202.json",
+    "bank_index": 572,
+    "entry_key": "乙女",
+    "term": "乙女",
+    "reading": "おとめ",
+    "seq": 2855480,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "(young) girl",
+        "context": {
+          "term": "乙女",
+          "reading": "おとめ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "maiden",
+        "context": {
+          "term": "乙女",
+          "reading": "おとめ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "young lady",
+        "context": {
+          "term": "乙女",
+          "reading": "おとめ"
+        }
+      }
+    ],
+    "g": [
+      "(young) girl",
+      "maiden",
+      "young lady"
+    ],
+    "g_th": [
+      "เด็กผู้หญิง",
+      "หญิงสาว",
+      "หญิงสาว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_202.json",
+    "bank_index": 573,
+    "entry_key": "少女",
+    "term": "少女",
+    "reading": "おとめ",
+    "seq": 2855480,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "(young) girl",
+        "context": {
+          "term": "少女",
+          "reading": "おとめ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "maiden",
+        "context": {
+          "term": "少女",
+          "reading": "おとめ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "young lady",
+        "context": {
+          "term": "少女",
+          "reading": "おとめ"
+        }
+      }
+    ],
+    "g": [
+      "(young) girl",
+      "maiden",
+      "young lady"
+    ],
+    "g_th": [
+      "เด็กผู้หญิง",
+      "หญิงสาว",
+      "หญิงสาว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_202.json",
+    "bank_index": 705,
+    "entry_key": "ぼうと",
+    "term": "ぼうと",
+    "reading": "ぼうと",
+    "seq": 2855543,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "in a daze",
+        "context": {
+          "term": "ぼうと",
+          "reading": "ぼうと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "absent-mindedly",
+        "context": {
+          "term": "ぼうと",
+          "reading": "ぼうと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "vacantly",
+        "context": {
+          "term": "ぼうと",
+          "reading": "ぼうと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "abstractedly",
+        "context": {
+          "term": "ぼうと",
+          "reading": "ぼうと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "blankly",
+        "context": {
+          "term": "ぼうと",
+          "reading": "ぼうと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "idly",
+        "context": {
+          "term": "ぼうと",
+          "reading": "ぼうと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "dimly",
+        "context": {
+          "term": "ぼうと",
+          "reading": "ぼうと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "hazily",
+        "context": {
+          "term": "ぼうと",
+          "reading": "ぼうと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "faintly",
+        "context": {
+          "term": "ぼうと",
+          "reading": "ぼうと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "vaguely",
+        "context": {
+          "term": "ぼうと",
+          "reading": "ぼうと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "indistinctly",
+        "context": {
+          "term": "ぼうと",
+          "reading": "ぼうと"
+        }
+      }
+    ],
+    "g": [
+      "in a daze",
+      "absent-mindedly",
+      "vacantly",
+      "abstractedly",
+      "blankly",
+      "idly",
+      "dimly",
+      "hazily",
+      "faintly",
+      "vaguely",
+      "indistinctly"
+    ],
+    "g_th": [
+      "อยู่ในอาการเหม่อลอย",
+      "อย่างใจลอย",
+      "อย่างเหม่อลอย",
+      "อย่างใจลอย",
+      "อย่างว่างเปล่า",
+      "อย่างไร้จุดหมาย",
+      "อย่างเลือนราง",
+      "อย่างพร่ามัว",
+      "อย่างแผ่วเบา",
+      "อย่างคลุมเครือ",
+      "อย่างไม่ชัดเจน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① in a daze; absent-mindedly; vacantly; abstractedly; blankly; idly",
+      "② dimly; hazily; faintly; vaguely; indistinctly"
+    ],
+    "xr_th": [
+      "อย่างเหม่อลอย",
+      "อย่างเลือนราง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_202.json",
+    "bank_index": 706,
+    "entry_key": "茫と",
+    "term": "茫と",
+    "reading": "ぼうと",
+    "seq": 2855543,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "in a daze",
+        "context": {
+          "term": "茫と",
+          "reading": "ぼうと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "absent-mindedly",
+        "context": {
+          "term": "茫と",
+          "reading": "ぼうと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "vacantly",
+        "context": {
+          "term": "茫と",
+          "reading": "ぼうと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "abstractedly",
+        "context": {
+          "term": "茫と",
+          "reading": "ぼうと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "blankly",
+        "context": {
+          "term": "茫と",
+          "reading": "ぼうと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "idly",
+        "context": {
+          "term": "茫と",
+          "reading": "ぼうと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "dimly",
+        "context": {
+          "term": "茫と",
+          "reading": "ぼうと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "hazily",
+        "context": {
+          "term": "茫と",
+          "reading": "ぼうと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "faintly",
+        "context": {
+          "term": "茫と",
+          "reading": "ぼうと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "vaguely",
+        "context": {
+          "term": "茫と",
+          "reading": "ぼうと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "indistinctly",
+        "context": {
+          "term": "茫と",
+          "reading": "ぼうと"
+        }
+      }
+    ],
+    "g": [
+      "in a daze",
+      "absent-mindedly",
+      "vacantly",
+      "abstractedly",
+      "blankly",
+      "idly",
+      "dimly",
+      "hazily",
+      "faintly",
+      "vaguely",
+      "indistinctly"
+    ],
+    "g_th": [
+      "อยู่ในอาการเหม่อลอย",
+      "อย่างใจลอย",
+      "อย่างเหม่อลอย",
+      "อย่างใจลอย",
+      "อย่างว่างเปล่า",
+      "อย่างไร้จุดหมาย",
+      "อย่างเลือนราง",
+      "อย่างพร่ามัว",
+      "อย่างแผ่วเบา",
+      "อย่างคลุมเครือ",
+      "อย่างไม่ชัดเจน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① in a daze; absent-mindedly; vacantly; abstractedly; blankly; idly",
+      "② dimly; hazily; faintly; vaguely; indistinctly"
+    ],
+    "xr_th": [
+      "อย่างเหม่อลอย",
+      "อย่างเลือนราง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_202.json",
+    "bank_index": 707,
+    "entry_key": "ぼーと",
+    "term": "ぼーと",
+    "reading": "ぼーと",
+    "seq": 2855543,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "in a daze",
+        "context": {
+          "term": "ぼーと",
+          "reading": "ぼーと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "absent-mindedly",
+        "context": {
+          "term": "ぼーと",
+          "reading": "ぼーと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "vacantly",
+        "context": {
+          "term": "ぼーと",
+          "reading": "ぼーと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "abstractedly",
+        "context": {
+          "term": "ぼーと",
+          "reading": "ぼーと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "blankly",
+        "context": {
+          "term": "ぼーと",
+          "reading": "ぼーと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "idly",
+        "context": {
+          "term": "ぼーと",
+          "reading": "ぼーと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "dimly",
+        "context": {
+          "term": "ぼーと",
+          "reading": "ぼーと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "hazily",
+        "context": {
+          "term": "ぼーと",
+          "reading": "ぼーと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "faintly",
+        "context": {
+          "term": "ぼーと",
+          "reading": "ぼーと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "vaguely",
+        "context": {
+          "term": "ぼーと",
+          "reading": "ぼーと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "indistinctly",
+        "context": {
+          "term": "ぼーと",
+          "reading": "ぼーと"
+        }
+      }
+    ],
+    "g": [
+      "in a daze",
+      "absent-mindedly",
+      "vacantly",
+      "abstractedly",
+      "blankly",
+      "idly",
+      "dimly",
+      "hazily",
+      "faintly",
+      "vaguely",
+      "indistinctly"
+    ],
+    "g_th": [
+      "อยู่ในอาการเหม่อลอย",
+      "อย่างใจลอย",
+      "อย่างเหม่อลอย",
+      "อย่างใจลอย",
+      "อย่างว่างเปล่า",
+      "อย่างไร้จุดหมาย",
+      "อย่างเลือนราง",
+      "อย่างพร่ามัว",
+      "อย่างแผ่วเบา",
+      "อย่างคลุมเครือ",
+      "อย่างไม่ชัดเจน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① in a daze; absent-mindedly; vacantly; abstractedly; blankly; idly",
+      "② dimly; hazily; faintly; vaguely; indistinctly"
+    ],
+    "xr_th": [
+      "อย่างเหม่อลอย",
+      "อย่างเลือนราง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_202.json",
+    "bank_index": 708,
+    "entry_key": "ボーと",
+    "term": "ボーと",
+    "reading": "ボーと",
+    "seq": 2855543,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "in a daze",
+        "context": {
+          "term": "ボーと",
+          "reading": "ボーと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "absent-mindedly",
+        "context": {
+          "term": "ボーと",
+          "reading": "ボーと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "vacantly",
+        "context": {
+          "term": "ボーと",
+          "reading": "ボーと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "abstractedly",
+        "context": {
+          "term": "ボーと",
+          "reading": "ボーと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "blankly",
+        "context": {
+          "term": "ボーと",
+          "reading": "ボーと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "idly",
+        "context": {
+          "term": "ボーと",
+          "reading": "ボーと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "dimly",
+        "context": {
+          "term": "ボーと",
+          "reading": "ボーと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "hazily",
+        "context": {
+          "term": "ボーと",
+          "reading": "ボーと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "faintly",
+        "context": {
+          "term": "ボーと",
+          "reading": "ボーと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "vaguely",
+        "context": {
+          "term": "ボーと",
+          "reading": "ボーと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "indistinctly",
+        "context": {
+          "term": "ボーと",
+          "reading": "ボーと"
+        }
+      }
+    ],
+    "g": [
+      "in a daze",
+      "absent-mindedly",
+      "vacantly",
+      "abstractedly",
+      "blankly",
+      "idly",
+      "dimly",
+      "hazily",
+      "faintly",
+      "vaguely",
+      "indistinctly"
+    ],
+    "g_th": [
+      "อยู่ในอาการเหม่อลอย",
+      "อย่างใจลอย",
+      "อย่างเหม่อลอย",
+      "อย่างใจลอย",
+      "อย่างว่างเปล่า",
+      "อย่างไร้จุดหมาย",
+      "อย่างเลือนราง",
+      "อย่างพร่ามัว",
+      "อย่างแผ่วเบา",
+      "อย่างคลุมเครือ",
+      "อย่างไม่ชัดเจน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① in a daze; absent-mindedly; vacantly; abstractedly; blankly; idly",
+      "② dimly; hazily; faintly; vaguely; indistinctly"
+    ],
+    "xr_th": [
+      "อย่างเหม่อลอย",
+      "อย่างเลือนราง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_202.json",
+    "bank_index": 1322,
+    "entry_key": "五弦琴",
+    "term": "五弦琴",
+    "reading": "ごげんきん",
+    "seq": 2855883,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "ancient Chinese five-stringed qin",
+        "context": {
+          "term": "五弦琴",
+          "reading": "ごげんきん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "five-stringed guqin",
+        "context": {
+          "term": "五弦琴",
+          "reading": "ごげんきん"
+        }
+      }
+    ],
+    "g": [
+      "ancient Chinese five-stringed qin",
+      "five-stringed guqin"
+    ],
+    "g_th": [
+      "ฉินห้าสายในจีนโบราณ",
+      "กู่ฉินห้าสาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "qin (7-stringed Chinese zither); guqin"
+    ],
+    "xr_th": [
+      "ฉิน; พิณจีนเจ็ดสาย"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_202.json",
+    "bank_index": 1323,
+    "entry_key": "五絃琴",
+    "term": "五絃琴",
+    "reading": "ごげんきん",
+    "seq": 2855883,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "ancient Chinese five-stringed qin",
+        "context": {
+          "term": "五絃琴",
+          "reading": "ごげんきん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "five-stringed guqin",
+        "context": {
+          "term": "五絃琴",
+          "reading": "ごげんきん"
+        }
+      }
+    ],
+    "g": [
+      "ancient Chinese five-stringed qin",
+      "five-stringed guqin"
+    ],
+    "g_th": [
+      "ฉินห้าสายในจีนโบราณ",
+      "กู่ฉินห้าสาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "qin (7-stringed Chinese zither); guqin"
+    ],
+    "xr_th": [
+      "ฉิน; พิณจีนเจ็ดสาย"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_203.json",
+    "bank_index": 7,
+    "entry_key": "お悔やみ",
+    "term": "お悔やみ",
+    "reading": "おくやみ",
+    "seq": 2856283,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "condolences",
+        "context": {
+          "term": "お悔やみ",
+          "reading": "おくやみ"
+        }
+      }
+    ],
+    "g": [
+      "condolences"
+    ],
+    "g_th": [
+      "คำแสดงความเสียใจ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_203.json",
+    "bank_index": 8,
+    "entry_key": "お悔み",
+    "term": "お悔み",
+    "reading": "おくやみ",
+    "seq": 2856283,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "condolences",
+        "context": {
+          "term": "お悔み",
+          "reading": "おくやみ"
+        }
+      }
+    ],
+    "g": [
+      "condolences"
+    ],
+    "g_th": [
+      "คำแสดงความเสียใจ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_203.json",
+    "bank_index": 31,
+    "entry_key": "五割",
+    "term": "五割",
+    "reading": "ごわり",
+    "seq": 2856293,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "half",
+        "context": {
+          "term": "五割",
+          "reading": "ごわり"
+        }
+      }
+    ],
+    "g": [
+      "fifty percent",
+      "half"
+    ],
+    "g_th": [
+      "ห้าสิบเปอร์เซ็นต์",
+      "ครึ่งหนึ่ง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_203.json",
+    "bank_index": 32,
+    "entry_key": "５割",
+    "term": "５割",
+    "reading": "ごわり",
+    "seq": 2856293,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "half",
+        "context": {
+          "term": "５割",
+          "reading": "ごわり"
+        }
+      }
+    ],
+    "g": [
+      "fifty percent",
+      "half"
+    ],
+    "g_th": [
+      "ห้าสิบเปอร์เซ็นต์",
+      "ครึ่งหนึ่ง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_203.json",
+    "bank_index": 41,
+    "entry_key": "十割",
+    "term": "十割",
+    "reading": "じゅうわり",
+    "seq": 2856298,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "everything",
+        "context": {
+          "term": "十割",
+          "reading": "じゅうわり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "all",
+        "context": {
+          "term": "十割",
+          "reading": "じゅうわり"
+        }
+      }
+    ],
+    "g": [
+      "one hundred percent",
+      "everything",
+      "all"
+    ],
+    "g_th": [
+      "หนึ่งร้อยเปอร์เซ็นต์",
+      "ทุกสิ่ง",
+      "ทั้งหมด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_203.json",
+    "bank_index": 42,
+    "entry_key": "１０割",
+    "term": "１０割",
+    "reading": "じゅうわり",
+    "seq": 2856298,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "everything",
+        "context": {
+          "term": "１０割",
+          "reading": "じゅうわり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "all",
+        "context": {
+          "term": "１０割",
+          "reading": "じゅうわり"
+        }
+      }
+    ],
+    "g": [
+      "one hundred percent",
+      "everything",
+      "all"
+    ],
+    "g_th": [
+      "หนึ่งร้อยเปอร์เซ็นต์",
+      "ทุกสิ่ง",
+      "ทั้งหมด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_203.json",
+    "bank_index": 47,
+    "entry_key": "気音",
+    "term": "気音",
+    "reading": "きおん",
+    "seq": 2856302,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "aspirate",
+        "context": {
+          "term": "気音",
+          "reading": "きおん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "aspiration",
+        "context": {
+          "term": "気音",
+          "reading": "きおん"
+        }
+      }
+    ],
+    "g": [
+      "aspirate",
+      "aspiration"
+    ],
+    "g_th": [
+      "เสียงพ่นลม",
+      "การพ่นลม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_203.json",
+    "bank_index": 62,
+    "entry_key": "捉え方",
+    "term": "捉え方",
+    "reading": "とらえかた",
+    "seq": 2856312,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "interpretation",
+        "context": {
+          "term": "捉え方",
+          "reading": "とらえかた"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "perception",
+        "context": {
+          "term": "捉え方",
+          "reading": "とらえかた"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "understanding",
+        "context": {
+          "term": "捉え方",
+          "reading": "とらえかた"
+        }
+      }
+    ],
+    "g": [
+      "interpretation",
+      "perception",
+      "understanding"
+    ],
+    "g_th": [
+      "การตีความ",
+      "การรับรู้",
+      "ความเข้าใจ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_203.json",
+    "bank_index": 63,
+    "entry_key": "とらえ方",
+    "term": "とらえ方",
+    "reading": "とらえかた",
+    "seq": 2856312,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "interpretation",
+        "context": {
+          "term": "とらえ方",
+          "reading": "とらえかた"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "perception",
+        "context": {
+          "term": "とらえ方",
+          "reading": "とらえかた"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "understanding",
+        "context": {
+          "term": "とらえ方",
+          "reading": "とらえかた"
+        }
+      }
+    ],
+    "g": [
+      "interpretation",
+      "perception",
+      "understanding"
+    ],
+    "g_th": [
+      "การตีความ",
+      "การรับรู้",
+      "ความเข้าใจ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_203.json",
+    "bank_index": 68,
+    "entry_key": "気象局",
+    "term": "気象局",
+    "reading": "きしょうきょく",
+    "seq": 2856316,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "weather bureau",
+        "context": {
+          "term": "気象局",
+          "reading": "きしょうきょく"
+        }
+      }
+    ],
+    "g": [
+      "meteorological office",
+      "weather bureau"
+    ],
+    "g_th": [
+      "สำนักงานอุตุนิยมวิทยา",
+      "กรมอุตุนิยมวิทยา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_203.json",
+    "bank_index": 72,
+    "entry_key": "治す",
+    "term": "治す",
+    "reading": "なおす",
+    "seq": 2856318,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to cure",
+        "context": {
+          "term": "治す",
+          "reading": "なおす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to heal",
+        "context": {
+          "term": "治す",
+          "reading": "なおす"
+        }
+      }
+    ],
+    "g": [
+      "to cure",
+      "to heal"
+    ],
+    "g_th": [
+      "รักษาให้หาย",
+      "เยียวยา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "あの医者は彼のがんを治してくれるかもしれない。",
+        "en": "That doctor may cure him of his cancer."
+      }
+    ],
+    "ex_th": [
+      "หมอคนนั้นอาจจะรักษาโรคมะเร็งของเขาให้หายได้"
+    ]
+  },
+  {
+    "bank_file": "term_bank_203.json",
+    "bank_index": 74,
+    "entry_key": "警戒水準",
+    "term": "警戒水準",
+    "reading": "けいかいすいじゅん",
+    "seq": 2856320,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "warning level",
+        "context": {
+          "term": "警戒水準",
+          "reading": "けいかいすいじゅん"
+        }
+      }
+    ],
+    "g": [
+      "alert level",
+      "warning level"
+    ],
+    "g_th": [
+      "ระดับการแจ้งเตือน",
+      "ระดับการเตือนภัย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_203.json",
+    "bank_index": 75,
+    "entry_key": "まどろっこい",
+    "term": "まどろっこい",
+    "reading": "まどろっこい",
+    "seq": 2856321,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "tedious",
+        "context": {
+          "term": "まどろっこい",
+          "reading": "まどろっこい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "sluggish",
+        "context": {
+          "term": "まどろっこい",
+          "reading": "まどろっこい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "roundabout (e.g. explanation)",
+        "context": {
+          "term": "まどろっこい",
+          "reading": "まどろっこい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "exasperating",
+        "context": {
+          "term": "まどろっこい",
+          "reading": "まどろっこい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "irritating",
+        "context": {
+          "term": "まどろっこい",
+          "reading": "まどろっこい"
+        }
+      }
+    ],
+    "g": [
+      "(frustratingly) slow",
+      "tedious",
+      "sluggish",
+      "roundabout (e.g. explanation)",
+      "exasperating",
+      "irritating"
+    ],
+    "g_th": [
+      "ช้าอย่างน่าหงุดหงิด",
+      "น่าเบื่อ",
+      "เชื่องช้า",
+      "วกวน (เช่น คำอธิบาย)",
+      "น่าหงุดหงิด",
+      "ชวนให้รำคาญ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "(frustratingly) slow; tedious; sluggish; roundabout (e.g. explanation); exasperating; irritating"
+    ],
+    "xr_th": [
+      "ชักช้า; น่าเบื่อ; อืดอาด; อ้อมค้อม เช่น คำอธิบาย; น่าหงุดหงิด"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_203.json",
+    "bank_index": 76,
+    "entry_key": "まどろこい",
+    "term": "まどろこい",
+    "reading": "まどろこい",
+    "seq": 2856321,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "tedious",
+        "context": {
+          "term": "まどろこい",
+          "reading": "まどろこい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "sluggish",
+        "context": {
+          "term": "まどろこい",
+          "reading": "まどろこい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "roundabout (e.g. explanation)",
+        "context": {
+          "term": "まどろこい",
+          "reading": "まどろこい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "exasperating",
+        "context": {
+          "term": "まどろこい",
+          "reading": "まどろこい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "irritating",
+        "context": {
+          "term": "まどろこい",
+          "reading": "まどろこい"
+        }
+      }
+    ],
+    "g": [
+      "(frustratingly) slow",
+      "tedious",
+      "sluggish",
+      "roundabout (e.g. explanation)",
+      "exasperating",
+      "irritating"
+    ],
+    "g_th": [
+      "ช้าอย่างน่าหงุดหงิด",
+      "น่าเบื่อ",
+      "เชื่องช้า",
+      "วกวน (เช่น คำอธิบาย)",
+      "น่าหงุดหงิด",
+      "ชวนให้รำคาญ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "(frustratingly) slow; tedious; sluggish; roundabout (e.g. explanation); exasperating; irritating"
+    ],
+    "xr_th": [
+      "ชักช้า; น่าเบื่อ; อืดอาด; อ้อมค้อม เช่น คำอธิบาย; น่าหงุดหงิด"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_203.json",
+    "bank_index": 79,
+    "entry_key": "ショウダウン",
+    "term": "ショウダウン",
+    "reading": "ショウダウン",
+    "seq": 2856324,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "showdown",
+        "context": {
+          "term": "ショウダウン",
+          "reading": "ショウダウン"
+        }
+      }
+    ],
+    "g": [
+      "showdown"
+    ],
+    "g_th": [
+      "การเผชิญหน้าตัดสินแพ้ชนะ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_203.json",
+    "bank_index": 80,
+    "entry_key": "ショーダウン",
+    "term": "ショーダウン",
+    "reading": "ショーダウン",
+    "seq": 2856324,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "showdown",
+        "context": {
+          "term": "ショーダウン",
+          "reading": "ショーダウン"
+        }
+      }
+    ],
+    "g": [
+      "showdown"
+    ],
+    "g_th": [
+      "การเผชิญหน้าตัดสินแพ้ชนะ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_203.json",
+    "bank_index": 108,
+    "entry_key": "エンタイトルメント",
+    "term": "エンタイトルメント",
+    "reading": "エンタイトルメント",
+    "seq": 2856337,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "entitlement",
+        "context": {
+          "term": "エンタイトルメント",
+          "reading": "エンタイトルメント"
+        }
+      }
+    ],
+    "g": [
+      "entitlement"
+    ],
+    "g_th": [
+      "สิทธิที่พึงได้รับ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_203.json",
+    "bank_index": 109,
+    "entry_key": "潤ける",
+    "term": "潤ける",
+    "reading": "うるける",
+    "seq": 2856338,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to become soft",
+        "context": {
+          "term": "潤ける",
+          "reading": "うるける"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to become soggy",
+        "context": {
+          "term": "潤ける",
+          "reading": "うるける"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to become sodden",
+        "context": {
+          "term": "潤ける",
+          "reading": "うるける"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to macerate",
+        "context": {
+          "term": "潤ける",
+          "reading": "うるける"
+        }
+      }
+    ],
+    "g": [
+      "to swell up (by soaking in water)",
+      "to become soft",
+      "to become soggy",
+      "to become sodden",
+      "to macerate"
+    ],
+    "g_th": [
+      "พองตัวเมื่อแช่น้ำ",
+      "นิ่มลง",
+      "เปียกชุ่มจนนิ่ม",
+      "เปียกชุ่ม",
+      "แช่จนนิ่มเละ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① to swell up (by soaking in or absorbing a liquid); to become soft; to become soggy; to become sodden; to macerate"
+    ],
+    "xr_th": [
+      "① พองตัวเมื่อแช่หรือดูดซับของเหลว; นิ่มลง; เปียกแฉะ; ชุ่มน้ำจนเปียกโชก; แช่ให้นิ่มหรือยุ่ย"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_203.json",
+    "bank_index": 110,
+    "entry_key": "みしり",
+    "term": "みしり",
+    "reading": "みしり",
+    "seq": 2856339,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "with a creak",
+        "context": {
+          "term": "みしり",
+          "reading": "みしり"
+        }
+      }
+    ],
+    "g": [
+      "with a creak",
+      "creakily"
+    ],
+    "g_th": [
+      "พร้อมเสียงเอี๊ยด",
+      "อย่างเอี๊ยดอ๊าด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "with a creak; creakily"
+    ],
+    "xr_th": [
+      "เสียงเอี๊ยดอ๊าด; อย่างมีเสียงเอี๊ยดอ๊าด"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_203.json",
+    "bank_index": 111,
+    "entry_key": "ミシリ",
+    "term": "ミシリ",
+    "reading": "ミシリ",
+    "seq": 2856339,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "with a creak",
+        "context": {
+          "term": "ミシリ",
+          "reading": "ミシリ"
+        }
+      }
+    ],
+    "g": [
+      "with a creak",
+      "creakily"
+    ],
+    "g_th": [
+      "พร้อมเสียงเอี๊ยด",
+      "อย่างเอี๊ยดอ๊าด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "with a creak; creakily"
+    ],
+    "xr_th": [
+      "เสียงเอี๊ยดอ๊าด; อย่างมีเสียงเอี๊ยดอ๊าด"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_203.json",
+    "bank_index": 112,
+    "entry_key": "みしりみしり",
+    "term": "みしりみしり",
+    "reading": "みしりみしり",
+    "seq": 2856339,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "with a creak",
+        "context": {
+          "term": "みしりみしり",
+          "reading": "みしりみしり"
+        }
+      }
+    ],
+    "g": [
+      "with a creak",
+      "creakily"
+    ],
+    "g_th": [
+      "พร้อมเสียงเอี๊ยด",
+      "อย่างเอี๊ยดอ๊าด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "with a creak; creakily"
+    ],
+    "xr_th": [
+      "เสียงเอี๊ยดอ๊าด; อย่างมีเสียงเอี๊ยดอ๊าด"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_203.json",
+    "bank_index": 113,
+    "entry_key": "ミシリミシリ",
+    "term": "ミシリミシリ",
+    "reading": "ミシリミシリ",
+    "seq": 2856339,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "with a creak",
+        "context": {
+          "term": "ミシリミシリ",
+          "reading": "ミシリミシリ"
+        }
+      }
+    ],
+    "g": [
+      "with a creak",
+      "creakily"
+    ],
+    "g_th": [
+      "พร้อมเสียงเอี๊ยด",
+      "อย่างเอี๊ยดอ๊าด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "with a creak; creakily"
+    ],
+    "xr_th": [
+      "เสียงเอี๊ยดอ๊าด; อย่างมีเสียงเอี๊ยดอ๊าด"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_203.json",
+    "bank_index": 1684,
+    "entry_key": "ツイ",
+    "term": "ツイ",
+    "reading": "ツイ",
+    "seq": 2857184,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "tweet",
+        "context": {
+          "term": "ツイ",
+          "reading": "ツイ"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "usu. in compounds",
+        "context": {
+          "term": "ツイ",
+          "reading": "ツイ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "tweet; Twitter post",
+        "context": {
+          "term": "ツイ",
+          "reading": "ツイ"
+        }
+      }
+    ],
+    "g": [
+      "Twitter",
+      "tweet"
+    ],
+    "g_th": [
+      "ทวิตเตอร์",
+      "ทวีต"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "usu. in compounds"
+    ],
+    "n_th": [
+      "มักใช้เป็นคำประสม"
+    ],
+    "xr": [
+      "Twitter",
+      "tweet; Twitter post"
+    ],
+    "xr_th": [
+      "ทวิตเตอร์",
+      "ทวีต; โพสต์บนทวิตเตอร์"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_204.json",
+    "bank_index": 1,
+    "entry_key": "朝",
+    "term": "朝",
+    "reading": "あした",
+    "seq": 2857350,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "morning",
+        "context": {
+          "term": "朝",
+          "reading": "あした"
+        }
+      }
+    ],
+    "g": [
+      "morning"
+    ],
+    "g_th": [
+      "ตอนเช้า"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① morning"
+    ],
+    "xr_th": [
+      "① ตอนเช้า"
+    ],
+    "ex": [],
+    "ex_th": []
+  }
+]

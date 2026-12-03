@@ -1,0 +1,1885 @@
+[
+  {
+    "bank_file": "term_bank_191.json",
+    "bank_index": 116,
+    "entry_key": "大害",
+    "term": "大害",
+    "reading": "だいがい",
+    "seq": 2843494,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "heavy damage",
+        "context": {
+          "term": "大害",
+          "reading": "だいがい"
+        }
+      }
+    ],
+    "g": [
+      "heavy damage",
+      "great harm"
+    ],
+    "g_th": [
+      "ความเสียหายอย่างหนัก",
+      "ความเสียหายอย่างใหญ่หลวง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_191.json",
+    "bank_index": 117,
+    "entry_key": "熱",
+    "term": "熱",
+    "reading": "ねち",
+    "seq": 2843495,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "fever",
+        "context": {
+          "term": "熱",
+          "reading": "ねち"
+        }
+      }
+    ],
+    "g": [
+      "fever"
+    ],
+    "g_th": [
+      "ไข้"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_191.json",
+    "bank_index": 399,
+    "entry_key": "雨景色",
+    "term": "雨景色",
+    "reading": "あまげしき",
+    "seq": 2843646,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "signs of rain",
+        "context": {
+          "term": "雨景色",
+          "reading": "あまげしき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "threat of rain",
+        "context": {
+          "term": "雨景色",
+          "reading": "あまげしき"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① signs of rain; threat of rain",
+        "context": {
+          "term": "雨景色",
+          "reading": "あまげしき"
+        }
+      }
+    ],
+    "g": [
+      "rain scene",
+      "rainy landscape",
+      "signs of rain",
+      "threat of rain"
+    ],
+    "g_th": [
+      "ฉากฝนตก",
+      "ทิวทัศน์ยามฝนตก",
+      "เค้าฝน",
+      "ทำท่าว่าฝนจะตก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① signs of rain; threat of rain",
+      "signs of rain; threatening to rain"
+    ],
+    "xr_th": [
+      "① เค้าฝน; ทำท่าว่าฝนจะตก",
+      "เค้าฝน; ทำท่าว่าฝนจะตก"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 10,
+    "entry_key": "実験論",
+    "term": "実験論",
+    "reading": "じっけんろん",
+    "seq": 2844540,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "positivism",
+        "context": {
+          "term": "実験論",
+          "reading": "じっけんろん"
+        }
+      }
+    ],
+    "g": [
+      "positivism",
+      "experimentalism"
+    ],
+    "g_th": [
+      "ปรัชญาปฏิฐานนิยม",
+      "ทดลองนิยม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "positivism",
+      "experimentalism; experientialism"
+    ],
+    "xr_th": [
+      "ปรัชญาปฏิฐานนิยม",
+      "ทดลองนิยม; ประสบการณ์นิยม"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 14,
+    "entry_key": "新写実主義",
+    "term": "新写実主義",
+    "reading": "しんしゃじつしゅぎ",
+    "seq": 2844541,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "neorealism",
+        "context": {
+          "term": "新写実主義",
+          "reading": "しんしゃじつしゅぎ"
+        }
+      }
+    ],
+    "g": [
+      "neorealism"
+    ],
+    "g_th": [
+      "นีโอเรียลิสม์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "neorealism"
+    ],
+    "xr_th": [
+      "นีโอเรียลิสม์"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 22,
+    "entry_key": "スリーアウト",
+    "term": "スリーアウト",
+    "reading": "スリーアウト",
+    "seq": 2844543,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "three outs",
+        "context": {
+          "term": "スリーアウト",
+          "reading": "スリーアウト"
+        }
+      }
+    ],
+    "g": [
+      "three outs"
+    ],
+    "g_th": [
+      "สามเอาต์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 23,
+    "entry_key": "スリー・アウト",
+    "term": "スリー・アウト",
+    "reading": "スリー・アウト",
+    "seq": 2844543,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "three outs",
+        "context": {
+          "term": "スリー・アウト",
+          "reading": "スリー・アウト"
+        }
+      }
+    ],
+    "g": [
+      "three outs"
+    ],
+    "g_th": [
+      "สามเอาต์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 26,
+    "entry_key": "サイン",
+    "term": "サイン",
+    "reading": "サイン",
+    "seq": 2844545,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "sine",
+        "context": {
+          "term": "サイン",
+          "reading": "サイン"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "\"Eh? Is the tangent cosine divided by sine?\" \"Other way round!\"",
+        "context": {
+          "term": "サイン",
+          "reading": "サイン",
+          "japanese_example": "「あれ、タンジェントってサインでコサインを割るんだっけ？」「逆、逆」"
+        }
+      }
+    ],
+    "g": [
+      "sine"
+    ],
+    "g_th": [
+      "ไซน์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "「あれ、タンジェントってサインでコサインを割るんだっけ？」「逆、逆」",
+        "en": "\"Eh? Is the tangent cosine divided by sine?\" \"Other way round!\""
+      }
+    ],
+    "ex_th": [
+      "“เอ๊ะ? แทนเจนต์คือโคไซน์หารด้วยไซน์หรือเปล่า?” “กลับกันต่างหาก!”"
+    ]
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 28,
+    "entry_key": "一等陸曹",
+    "term": "一等陸曹",
+    "reading": "いっとうりくそう",
+    "seq": 2844547,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "master sergeant (JGSDF)",
+        "context": {
+          "term": "一等陸曹",
+          "reading": "いっとうりくそう"
+        }
+      }
+    ],
+    "g": [
+      "master sergeant (JGSDF)"
+    ],
+    "g_th": [
+      "จ่าสิบเอก (กองกำลังป้องกันตนเองภาคพื้นดินญี่ปุ่น)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 29,
+    "entry_key": "１等陸曹",
+    "term": "１等陸曹",
+    "reading": "いっとうりくそう",
+    "seq": 2844547,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "master sergeant (JGSDF)",
+        "context": {
+          "term": "１等陸曹",
+          "reading": "いっとうりくそう"
+        }
+      }
+    ],
+    "g": [
+      "master sergeant (JGSDF)"
+    ],
+    "g_th": [
+      "จ่าสิบเอก (กองกำลังป้องกันตนเองภาคพื้นดินญี่ปุ่น)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 42,
+    "entry_key": "点描主義",
+    "term": "点描主義",
+    "reading": "てんびょうしゅぎ",
+    "seq": 2844554,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "pointillism",
+        "context": {
+          "term": "点描主義",
+          "reading": "てんびょうしゅぎ"
+        }
+      }
+    ],
+    "g": [
+      "pointillism"
+    ],
+    "g_th": [
+      "ลัทธิจุดสี"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "neo-impressionism"
+    ],
+    "xr_th": [
+      "นีโออิมเพรสชันนิสม์"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 44,
+    "entry_key": "エゴチスム",
+    "term": "エゴチスム",
+    "reading": "エゴチスム",
+    "seq": 2844555,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "egotism",
+        "context": {
+          "term": "エゴチスム",
+          "reading": "エゴチスム"
+        }
+      }
+    ],
+    "g": [
+      "egotism"
+    ],
+    "g_th": [
+      "ความหลงตนเอง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "egotism"
+    ],
+    "xr_th": [
+      "ความหลงตนเอง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 45,
+    "entry_key": "エゴティスム",
+    "term": "エゴティスム",
+    "reading": "エゴティスム",
+    "seq": 2844555,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "egotism",
+        "context": {
+          "term": "エゴティスム",
+          "reading": "エゴティスム"
+        }
+      }
+    ],
+    "g": [
+      "egotism"
+    ],
+    "g_th": [
+      "ความหลงตนเอง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "egotism"
+    ],
+    "xr_th": [
+      "ความหลงตนเอง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 46,
+    "entry_key": "シニスム",
+    "term": "シニスム",
+    "reading": "シニスム",
+    "seq": 2844556,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "cynicism",
+        "context": {
+          "term": "シニスム",
+          "reading": "シニスム"
+        }
+      }
+    ],
+    "g": [
+      "cynicism"
+    ],
+    "g_th": [
+      "ความเย้ยหยัน; การมองโลกในแง่ร้าย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "cynicism"
+    ],
+    "xr_th": [
+      "ความเย้ยหยัน; ความมองโลกในแง่ร้าย"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 49,
+    "entry_key": "ロマンティスム",
+    "term": "ロマンティスム",
+    "reading": "ロマンティスム",
+    "seq": 2844559,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "romanticism",
+        "context": {
+          "term": "ロマンティスム",
+          "reading": "ロマンティスム"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "romanticism",
+        "context": {
+          "term": "ロマンティスム",
+          "reading": "ロマンティスム"
+        }
+      }
+    ],
+    "g": [
+      "romanticism"
+    ],
+    "g_th": [
+      "ลัทธิโรแมนติก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "romanticism"
+    ],
+    "xr_th": [
+      "ลัทธิโรแมนติก"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 50,
+    "entry_key": "ロマンチスム",
+    "term": "ロマンチスム",
+    "reading": "ロマンチスム",
+    "seq": 2844559,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "romanticism",
+        "context": {
+          "term": "ロマンチスム",
+          "reading": "ロマンチスム"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "romanticism",
+        "context": {
+          "term": "ロマンチスム",
+          "reading": "ロマンチスム"
+        }
+      }
+    ],
+    "g": [
+      "romanticism"
+    ],
+    "g_th": [
+      "ลัทธิโรแมนติก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "romanticism"
+    ],
+    "xr_th": [
+      "ลัทธิโรแมนติก"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 55,
+    "entry_key": "ネオレアリスム",
+    "term": "ネオレアリスム",
+    "reading": "ネオレアリスム",
+    "seq": 2844563,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "neorealism",
+        "context": {
+          "term": "ネオレアリスム",
+          "reading": "ネオレアリスム"
+        }
+      }
+    ],
+    "g": [
+      "neorealism"
+    ],
+    "g_th": [
+      "นีโอเรียลิสม์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "neorealism"
+    ],
+    "xr_th": [
+      "นีโอเรียลิสม์"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 56,
+    "entry_key": "ネオ・レアリスム",
+    "term": "ネオ・レアリスム",
+    "reading": "ネオ・レアリスム",
+    "seq": 2844563,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "neorealism",
+        "context": {
+          "term": "ネオ・レアリスム",
+          "reading": "ネオ・レアリスム"
+        }
+      }
+    ],
+    "g": [
+      "neorealism"
+    ],
+    "g_th": [
+      "นีโอเรียลิสม์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "neorealism"
+    ],
+    "xr_th": [
+      "นีโอเรียลิสม์"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 58,
+    "entry_key": "ポリセイズム",
+    "term": "ポリセイズム",
+    "reading": "ポリセイズム",
+    "seq": 2844565,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "polytheism",
+        "context": {
+          "term": "ポリセイズム",
+          "reading": "ポリセイズム"
+        }
+      }
+    ],
+    "g": [
+      "polytheism"
+    ],
+    "g_th": [
+      "พหุเทวนิยม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "polytheism"
+    ],
+    "xr_th": [
+      "พหุเทวนิยม"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 59,
+    "entry_key": "モノセイズム",
+    "term": "モノセイズム",
+    "reading": "モノセイズム",
+    "seq": 2844566,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "monotheism",
+        "context": {
+          "term": "モノセイズム",
+          "reading": "モノセイズム"
+        }
+      }
+    ],
+    "g": [
+      "monotheism"
+    ],
+    "g_th": [
+      "เอกเทวนิยม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "monotheism"
+    ],
+    "xr_th": [
+      "เอกเทวนิยม"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 61,
+    "entry_key": "三等陸佐",
+    "term": "三等陸佐",
+    "reading": "さんとうりくさ",
+    "seq": 2844568,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "major (JGSDF)",
+        "context": {
+          "term": "三等陸佐",
+          "reading": "さんとうりくさ"
+        }
+      }
+    ],
+    "g": [
+      "major (JGSDF)"
+    ],
+    "g_th": [
+      "พันตรี (กองกำลังป้องกันตนเองภาคพื้นดินญี่ปุ่น)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 62,
+    "entry_key": "３等陸佐",
+    "term": "３等陸佐",
+    "reading": "さんとうりくさ",
+    "seq": 2844568,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "major (JGSDF)",
+        "context": {
+          "term": "３等陸佐",
+          "reading": "さんとうりくさ"
+        }
+      }
+    ],
+    "g": [
+      "major (JGSDF)"
+    ],
+    "g_th": [
+      "พันตรี (กองกำลังป้องกันตนเองภาคพื้นดินญี่ปุ่น)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 63,
+    "entry_key": "三等陸尉",
+    "term": "三等陸尉",
+    "reading": "さんとうりくい",
+    "seq": 2844569,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "second lieutenant (JGSDF)",
+        "context": {
+          "term": "三等陸尉",
+          "reading": "さんとうりくい"
+        }
+      }
+    ],
+    "g": [
+      "second lieutenant (JGSDF)"
+    ],
+    "g_th": [
+      "ร้อยตรี (กองกำลังป้องกันตนเองภาคพื้นดินญี่ปุ่น)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 64,
+    "entry_key": "３等陸尉",
+    "term": "３等陸尉",
+    "reading": "さんとうりくい",
+    "seq": 2844569,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "second lieutenant (JGSDF)",
+        "context": {
+          "term": "３等陸尉",
+          "reading": "さんとうりくい"
+        }
+      }
+    ],
+    "g": [
+      "second lieutenant (JGSDF)"
+    ],
+    "g_th": [
+      "ร้อยตรี (กองกำลังป้องกันตนเองภาคพื้นดินญี่ปุ่น)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 65,
+    "entry_key": "三等陸曹",
+    "term": "三等陸曹",
+    "reading": "さんとうりくそう",
+    "seq": 2844570,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "sergeant (JGSDF)",
+        "context": {
+          "term": "三等陸曹",
+          "reading": "さんとうりくそう"
+        }
+      }
+    ],
+    "g": [
+      "sergeant (JGSDF)",
+      "sergeant second class"
+    ],
+    "g_th": [
+      "จ่าสิบตรี (กองกำลังป้องกันตนเองภาคพื้นดินญี่ปุ่น)",
+      "จ่าสิบตรี"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 66,
+    "entry_key": "３等陸曹",
+    "term": "３等陸曹",
+    "reading": "さんとうりくそう",
+    "seq": 2844570,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "sergeant (JGSDF)",
+        "context": {
+          "term": "３等陸曹",
+          "reading": "さんとうりくそう"
+        }
+      }
+    ],
+    "g": [
+      "sergeant (JGSDF)",
+      "sergeant second class"
+    ],
+    "g_th": [
+      "จ่าสิบตรี (กองกำลังป้องกันตนเองภาคพื้นดินญี่ปุ่น)",
+      "จ่าสิบตรี"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 67,
+    "entry_key": "本金",
+    "term": "本金",
+    "reading": "ほんきん",
+    "seq": 2844571,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "capital stock",
+        "context": {
+          "term": "本金",
+          "reading": "ほんきん"
+        }
+      }
+    ],
+    "g": [
+      "pure gold",
+      "capital stock",
+      "liquid gold (used for applying gold to ceramics, etc.)"
+    ],
+    "g_th": [
+      "ทองคำบริสุทธิ์",
+      "ทุนเรือนหุ้น",
+      "ทองคำเหลว (ใช้ลงทองบนเครื่องปั้นดินเผา เป็นต้น)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "pure gold; solid gold; fine gold",
+      "capital stock",
+      "① liquid gold (used for applying gold to ceramics, etc.)"
+    ],
+    "xr_th": [
+      "ทองคำบริสุทธิ์",
+      "ทุนเรือนหุ้น",
+      "① ทองคำเหลว (ใช้ลงทองบนเครื่องปั้นดินเผา ฯลฯ)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 79,
+    "entry_key": "矯正歯科",
+    "term": "矯正歯科",
+    "reading": "きょうせいしか",
+    "seq": 2844579,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "orthodontics",
+        "context": {
+          "term": "矯正歯科",
+          "reading": "きょうせいしか"
+        }
+      }
+    ],
+    "g": [
+      "orthodontics"
+    ],
+    "g_th": [
+      "ทันตกรรมจัดฟัน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 82,
+    "entry_key": "二等陸佐",
+    "term": "二等陸佐",
+    "reading": "にとうりくさ",
+    "seq": 2844581,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "lieutenant colonel (JGSDF)",
+        "context": {
+          "term": "二等陸佐",
+          "reading": "にとうりくさ"
+        }
+      }
+    ],
+    "g": [
+      "lieutenant colonel (JGSDF)"
+    ],
+    "g_th": [
+      "พันโท (กองกำลังป้องกันตนเองภาคพื้นดินญี่ปุ่น)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 83,
+    "entry_key": "２等陸佐",
+    "term": "２等陸佐",
+    "reading": "にとうりくさ",
+    "seq": 2844581,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "lieutenant colonel (JGSDF)",
+        "context": {
+          "term": "２等陸佐",
+          "reading": "にとうりくさ"
+        }
+      }
+    ],
+    "g": [
+      "lieutenant colonel (JGSDF)"
+    ],
+    "g_th": [
+      "พันโท (กองกำลังป้องกันตนเองภาคพื้นดินญี่ปุ่น)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 84,
+    "entry_key": "二等陸士",
+    "term": "二等陸士",
+    "reading": "にとうりくし",
+    "seq": 2844582,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "private (JGSDF)",
+        "context": {
+          "term": "二等陸士",
+          "reading": "にとうりくし"
+        }
+      }
+    ],
+    "g": [
+      "private (JGSDF)",
+      "private second class"
+    ],
+    "g_th": [
+      "พลทหาร (กองกำลังป้องกันตนเองภาคพื้นดินญี่ปุ่น)",
+      "พลทหารชั้นสอง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 85,
+    "entry_key": "２等陸士",
+    "term": "２等陸士",
+    "reading": "にとうりくし",
+    "seq": 2844582,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "private (JGSDF)",
+        "context": {
+          "term": "２等陸士",
+          "reading": "にとうりくし"
+        }
+      }
+    ],
+    "g": [
+      "private (JGSDF)",
+      "private second class"
+    ],
+    "g_th": [
+      "พลทหาร (กองกำลังป้องกันตนเองภาคพื้นดินญี่ปุ่น)",
+      "พลทหารชั้นสอง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 86,
+    "entry_key": "二等陸尉",
+    "term": "二等陸尉",
+    "reading": "にとうりくい",
+    "seq": 2844583,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "first lieutenant (JGSDF)",
+        "context": {
+          "term": "二等陸尉",
+          "reading": "にとうりくい"
+        }
+      }
+    ],
+    "g": [
+      "first lieutenant (JGSDF)"
+    ],
+    "g_th": [
+      "ร้อยโท (กองกำลังป้องกันตนเองภาคพื้นดินญี่ปุ่น)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 87,
+    "entry_key": "２等陸尉",
+    "term": "２等陸尉",
+    "reading": "にとうりくい",
+    "seq": 2844583,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "first lieutenant (JGSDF)",
+        "context": {
+          "term": "２等陸尉",
+          "reading": "にとうりくい"
+        }
+      }
+    ],
+    "g": [
+      "first lieutenant (JGSDF)"
+    ],
+    "g_th": [
+      "ร้อยโท (กองกำลังป้องกันตนเองภาคพื้นดินญี่ปุ่น)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 88,
+    "entry_key": "二等陸曹",
+    "term": "二等陸曹",
+    "reading": "にとうりくそう",
+    "seq": 2844584,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "sergeant first class (JGSDF)",
+        "context": {
+          "term": "二等陸曹",
+          "reading": "にとうりくそう"
+        }
+      }
+    ],
+    "g": [
+      "sergeant first class (JGSDF)"
+    ],
+    "g_th": [
+      "จ่าสิบโท (กองกำลังป้องกันตนเองภาคพื้นดินญี่ปุ่น)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 89,
+    "entry_key": "２等陸曹",
+    "term": "２等陸曹",
+    "reading": "にとうりくそう",
+    "seq": 2844584,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "sergeant first class (JGSDF)",
+        "context": {
+          "term": "２等陸曹",
+          "reading": "にとうりくそう"
+        }
+      }
+    ],
+    "g": [
+      "sergeant first class (JGSDF)"
+    ],
+    "g_th": [
+      "จ่าสิบโท (กองกำลังป้องกันตนเองภาคพื้นดินญี่ปุ่น)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 90,
+    "entry_key": "ガラポン",
+    "term": "ガラポン",
+    "reading": "ガラポン",
+    "seq": 2844585,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "lottery wheel",
+        "context": {
+          "term": "ガラポン",
+          "reading": "ガラポン"
+        }
+      }
+    ],
+    "g": [
+      "lottery wheel"
+    ],
+    "g_th": [
+      "วงล้อจับสลาก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "② lottery wheel"
+    ],
+    "xr_th": [
+      "② วงล้อจับสลาก"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 91,
+    "entry_key": "がらぽん",
+    "term": "がらぽん",
+    "reading": "がらぽん",
+    "seq": 2844585,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "lottery wheel",
+        "context": {
+          "term": "がらぽん",
+          "reading": "がらぽん"
+        }
+      }
+    ],
+    "g": [
+      "lottery wheel"
+    ],
+    "g_th": [
+      "วงล้อจับสลาก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "② lottery wheel"
+    ],
+    "xr_th": [
+      "② วงล้อจับสลาก"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 92,
+    "entry_key": "溢るる",
+    "term": "溢るる",
+    "reading": "あふるる",
+    "seq": 2844586,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "overflowing",
+        "context": {
+          "term": "溢るる",
+          "reading": "あふるる"
+        }
+      }
+    ],
+    "g": [
+      "overflowing",
+      "brimming over",
+      "abounding"
+    ],
+    "g_th": [
+      "ล้นทะลัก",
+      "เอ่อล้น",
+      "มีอยู่อย่างอุดมสมบูรณ์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "to flood; to overflow; to brim over"
+    ],
+    "xr_th": [
+      "ท่วม; เอ่อล้น; ล้นปรี่"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 98,
+    "entry_key": "典具帖",
+    "term": "典具帖",
+    "reading": "てんぐじょう",
+    "seq": 2844590,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "washi; Japanese paper",
+        "context": {
+          "term": "典具帖",
+          "reading": "てんぐじょう"
+        }
+      }
+    ],
+    "g": [
+      "tengujo (thin washi)",
+      "tengucho"
+    ],
+    "g_th": [
+      "กระดาษเท็นงุโจ (กระดาษญี่ปุ่นเนื้อบาง)",
+      "กระดาษเท็นงุโจ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "washi; Japanese paper"
+    ],
+    "xr_th": [
+      "กระดาษวาชิ; กระดาษญี่ปุ่น"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 99,
+    "entry_key": "天具帖",
+    "term": "天具帖",
+    "reading": "てんぐじょう",
+    "seq": 2844590,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "washi; Japanese paper",
+        "context": {
+          "term": "天具帖",
+          "reading": "てんぐじょう"
+        }
+      }
+    ],
+    "g": [
+      "tengujo (thin washi)",
+      "tengucho"
+    ],
+    "g_th": [
+      "กระดาษเท็นงุโจ (กระดาษญี่ปุ่นเนื้อบาง)",
+      "กระดาษเท็นงุโจ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "washi; Japanese paper"
+    ],
+    "xr_th": [
+      "กระดาษวาชิ; กระดาษญี่ปุ่น"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 100,
+    "entry_key": "典具帖",
+    "term": "典具帖",
+    "reading": "てんぐちょう",
+    "seq": 2844590,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "washi; Japanese paper",
+        "context": {
+          "term": "典具帖",
+          "reading": "てんぐちょう"
+        }
+      }
+    ],
+    "g": [
+      "tengujo (thin washi)",
+      "tengucho"
+    ],
+    "g_th": [
+      "กระดาษเท็นงุโจ (กระดาษญี่ปุ่นเนื้อบาง)",
+      "กระดาษเท็นงุโจ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "washi; Japanese paper"
+    ],
+    "xr_th": [
+      "กระดาษวาชิ; กระดาษญี่ปุ่น"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 101,
+    "entry_key": "天具帖",
+    "term": "天具帖",
+    "reading": "てんぐちょう",
+    "seq": 2844590,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "washi; Japanese paper",
+        "context": {
+          "term": "天具帖",
+          "reading": "てんぐちょう"
+        }
+      }
+    ],
+    "g": [
+      "tengujo (thin washi)",
+      "tengucho"
+    ],
+    "g_th": [
+      "กระดาษเท็นงุโจ (กระดาษญี่ปุ่นเนื้อบาง)",
+      "กระดาษเท็นงุโจ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "washi; Japanese paper"
+    ],
+    "xr_th": [
+      "กระดาษวาชิ; กระดาษญี่ปุ่น"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 105,
+    "entry_key": "民芸紙",
+    "term": "民芸紙",
+    "reading": "みんげいし",
+    "seq": 2844593,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "washi; Japanese paper",
+        "context": {
+          "term": "民芸紙",
+          "reading": "みんげいし"
+        }
+      }
+    ],
+    "g": [
+      "mingeishi (type of washi)"
+    ],
+    "g_th": [
+      "กระดาษมิงเกชิ (กระดาษญี่ปุ่นชนิดหนึ่ง)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "washi; Japanese paper"
+    ],
+    "xr_th": [
+      "กระดาษวาชิ; กระดาษญี่ปุ่น"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 112,
+    "entry_key": "毒魳",
+    "term": "毒魳",
+    "reading": "どくかます",
+    "seq": 2844595,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "great barracuda (Sphyraena barracuda)",
+        "context": {
+          "term": "毒魳",
+          "reading": "どくかます"
+        }
+      }
+    ],
+    "g": [
+      "great barracuda (Sphyraena barracuda)"
+    ],
+    "g_th": [
+      "ปลาสากใหญ่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "great barracuda (Sphyraena barracuda)"
+    ],
+    "xr_th": [
+      "ปลาสากใหญ่ (Sphyraena barracuda)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 113,
+    "entry_key": "ドクカマス",
+    "term": "ドクカマス",
+    "reading": "ドクカマス",
+    "seq": 2844595,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "great barracuda (Sphyraena barracuda)",
+        "context": {
+          "term": "ドクカマス",
+          "reading": "ドクカマス"
+        }
+      }
+    ],
+    "g": [
+      "great barracuda (Sphyraena barracuda)"
+    ],
+    "g_th": [
+      "ปลาสากใหญ่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "great barracuda (Sphyraena barracuda)"
+    ],
+    "xr_th": [
+      "ปลาสากใหญ่ (Sphyraena barracuda)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 117,
+    "entry_key": "回りまわって",
+    "term": "回りまわって",
+    "reading": "まわりまわって",
+    "seq": 2844599,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "eventually",
+        "context": {
+          "term": "回りまわって",
+          "reading": "まわりまわって"
+        }
+      }
+    ],
+    "g": [
+      "after making the rounds",
+      "after having passed through many hands",
+      "after going through many places",
+      "eventually"
+    ],
+    "g_th": [
+      "หลังจากวนไปครบหลายแห่ง",
+      "หลังจากผ่านมือคนมาหลายทอด",
+      "หลังจากผ่านมาหลายแห่ง",
+      "ในที่สุด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 118,
+    "entry_key": "回り回って",
+    "term": "回り回って",
+    "reading": "まわりまわって",
+    "seq": 2844599,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "eventually",
+        "context": {
+          "term": "回り回って",
+          "reading": "まわりまわって"
+        }
+      }
+    ],
+    "g": [
+      "after making the rounds",
+      "after having passed through many hands",
+      "after going through many places",
+      "eventually"
+    ],
+    "g_th": [
+      "หลังจากวนไปครบหลายแห่ง",
+      "หลังจากผ่านมือคนมาหลายทอด",
+      "หลังจากผ่านมาหลายแห่ง",
+      "ในที่สุด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 1838,
+    "entry_key": "べーだ",
+    "term": "べーだ",
+    "reading": "べーだ",
+    "seq": 2845577,
+    "needs": [
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "said when taunting someone by sticking out one's tongue",
+        "context": {
+          "term": "べーだ",
+          "reading": "べーだ"
+        }
+      }
+    ],
+    "g": [
+      "bleh"
+    ],
+    "g_th": [
+      "แหวะ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "said when taunting someone by sticking out one's tongue"
+    ],
+    "n_th": [
+      "คำพูดเยาะเย้ยขณะแลบลิ้นใส่ผู้อื่น"
+    ],
+    "xr": [
+      "bleh"
+    ],
+    "xr_th": [
+      "แหวะ"
+    ],
+    "ex": [
+      {
+        "ja": "ベェーだっ！乙女のことを嗤った罰よ！",
+        "en": "Pfft! That's what you get for laughing at a girl!"
+      }
+    ],
+    "ex_th": [
+      "ฮึ! สมน้ำหน้าที่หัวเราะเยาะผู้หญิง!"
+    ]
+  },
+  {
+    "bank_file": "term_bank_192.json",
+    "bank_index": 1839,
+    "entry_key": "べえだ",
+    "term": "べえだ",
+    "reading": "べえだ",
+    "seq": 2845577,
+    "needs": [
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "said when taunting someone by sticking out one's tongue",
+        "context": {
+          "term": "べえだ",
+          "reading": "べえだ"
+        }
+      }
+    ],
+    "g": [
+      "bleh"
+    ],
+    "g_th": [
+      "แหวะ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "said when taunting someone by sticking out one's tongue"
+    ],
+    "n_th": [
+      "คำพูดเยาะเย้ยขณะแลบลิ้นใส่ผู้อื่น"
+    ],
+    "xr": [
+      "bleh"
+    ],
+    "xr_th": [
+      "แหวะ"
+    ],
+    "ex": [
+      {
+        "ja": "ベェーだっ！乙女のことを嗤った罰よ！",
+        "en": "Pfft! That's what you get for laughing at a girl!"
+      }
+    ],
+    "ex_th": [
+      "ฮึ! สมน้ำหน้าที่หัวเราะเยาะผู้หญิง!"
+    ]
+  }
+]

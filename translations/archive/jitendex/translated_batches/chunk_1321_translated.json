@@ -1,0 +1,1875 @@
+[
+  {
+    "bank_file": "term_bank_141.json",
+    "bank_index": 87,
+    "entry_key": "アナボリズム",
+    "term": "アナボリズム",
+    "reading": "アナボリズム",
+    "seq": 2477960,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "anabolism",
+        "context": {
+          "term": "アナボリズム",
+          "reading": "アナボリズム"
+        }
+      }
+    ],
+    "g": [
+      "anabolism"
+    ],
+    "g_th": [
+      "แอนาโบลิซึม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_141.json",
+    "bank_index": 89,
+    "entry_key": "アナムネーシス",
+    "term": "アナムネーシス",
+    "reading": "アナムネーシス",
+    "seq": 2477980,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "anamnesis",
+        "context": {
+          "term": "アナムネーシス",
+          "reading": "アナムネーシス"
+        }
+      }
+    ],
+    "g": [
+      "anamnesis"
+    ],
+    "g_th": [
+      "การระลึกย้อน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_141.json",
+    "bank_index": 90,
+    "entry_key": "アネモメーター",
+    "term": "アネモメーター",
+    "reading": "アネモメーター",
+    "seq": 2477990,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "wind gauge",
+        "context": {
+          "term": "アネモメーター",
+          "reading": "アネモメーター"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "anemometer; wind gauge",
+        "context": {
+          "term": "アネモメーター",
+          "reading": "アネモメーター"
+        }
+      }
+    ],
+    "g": [
+      "anemometer",
+      "wind gauge"
+    ],
+    "g_th": [
+      "เครื่องวัดความเร็วลม",
+      "เครื่องวัดความเร็วลม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "anemometer; wind gauge"
+    ],
+    "xr_th": [
+      "เครื่องวัดความเร็วลม"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_142.json",
+    "bank_index": 6,
+    "entry_key": "パラドキシカル",
+    "term": "パラドキシカル",
+    "reading": "パラドキシカル",
+    "seq": 2491640,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "paradoxical",
+        "context": {
+          "term": "パラドキシカル",
+          "reading": "パラドキシカル"
+        }
+      }
+    ],
+    "g": [
+      "paradoxical"
+    ],
+    "g_th": [
+      "ขัดแย้งในตัวเอง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "paradoxical"
+    ],
+    "xr_th": [
+      "ย้อนแย้ง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_142.json",
+    "bank_index": 7,
+    "entry_key": "パラドクシカル",
+    "term": "パラドクシカル",
+    "reading": "パラドクシカル",
+    "seq": 2491640,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "paradoxical",
+        "context": {
+          "term": "パラドクシカル",
+          "reading": "パラドクシカル"
+        }
+      }
+    ],
+    "g": [
+      "paradoxical"
+    ],
+    "g_th": [
+      "ขัดแย้งในตัวเอง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "paradoxical"
+    ],
+    "xr_th": [
+      "ย้อนแย้ง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_142.json",
+    "bank_index": 18,
+    "entry_key": "パラノ",
+    "term": "パラノ",
+    "reading": "パラノ",
+    "seq": 2491710,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "paranoia",
+        "context": {
+          "term": "パラノ",
+          "reading": "パラノ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "paranoia",
+        "context": {
+          "term": "パラノ",
+          "reading": "パラノ"
+        }
+      }
+    ],
+    "g": [
+      "paranoia"
+    ],
+    "g_th": [
+      "ความหวาดระแวง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "paranoia"
+    ],
+    "xr_th": [
+      "ความหวาดระแวง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_142.json",
+    "bank_index": 19,
+    "entry_key": "パラペット",
+    "term": "パラペット",
+    "reading": "パラペット",
+    "seq": 2491720,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "parapet",
+        "context": {
+          "term": "パラペット",
+          "reading": "パラペット"
+        }
+      }
+    ],
+    "g": [
+      "parapet"
+    ],
+    "g_th": [
+      "เชิงเทิน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_142.json",
+    "bank_index": 25,
+    "entry_key": "パーティクルボード",
+    "term": "パーティクルボード",
+    "reading": "パーティクルボード",
+    "seq": 2491760,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "particle board",
+        "context": {
+          "term": "パーティクルボード",
+          "reading": "パーティクルボード"
+        }
+      }
+    ],
+    "g": [
+      "particle board"
+    ],
+    "g_th": [
+      "แผ่นปาร์ติเคิลบอร์ด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_142.json",
+    "bank_index": 26,
+    "entry_key": "パーティクル・ボード",
+    "term": "パーティクル・ボード",
+    "reading": "パーティクル・ボード",
+    "seq": 2491760,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "particle board",
+        "context": {
+          "term": "パーティクル・ボード",
+          "reading": "パーティクル・ボード"
+        }
+      }
+    ],
+    "g": [
+      "particle board"
+    ],
+    "g_th": [
+      "แผ่นปาร์ติเคิลบอร์ด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_142.json",
+    "bank_index": 31,
+    "entry_key": "パッセージ",
+    "term": "パッセージ",
+    "reading": "パッセージ",
+    "seq": 2491800,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "passage",
+        "context": {
+          "term": "パッセージ",
+          "reading": "パッセージ"
+        }
+      }
+    ],
+    "g": [
+      "passage"
+    ],
+    "g_th": [
+      "ข้อความตอนหนึ่ง; ทางผ่าน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_142.json",
+    "bank_index": 44,
+    "entry_key": "パターナリズム",
+    "term": "パターナリズム",
+    "reading": "パターナリズム",
+    "seq": 2491890,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "paternalism",
+        "context": {
+          "term": "パターナリズム",
+          "reading": "パターナリズム"
+        }
+      }
+    ],
+    "g": [
+      "paternalism"
+    ],
+    "g_th": [
+      "ระบบอุปถัมภ์แบบพ่อปกครองลูก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_142.json",
+    "bank_index": 47,
+    "entry_key": "パトリアルク",
+    "term": "パトリアルク",
+    "reading": "パトリアルク",
+    "seq": 2491920,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "patriarch",
+        "context": {
+          "term": "パトリアルク",
+          "reading": "パトリアルク"
+        }
+      }
+    ],
+    "g": [
+      "patriarch"
+    ],
+    "g_th": [
+      "ผู้นำตระกูล"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_142.json",
+    "bank_index": 70,
+    "entry_key": "パーセプション",
+    "term": "パーセプション",
+    "reading": "パーセプション",
+    "seq": 2492060,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "perception",
+        "context": {
+          "term": "パーセプション",
+          "reading": "パーセプション"
+        }
+      }
+    ],
+    "g": [
+      "perception"
+    ],
+    "g_th": [
+      "การรับรู้"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_142.json",
+    "bank_index": 71,
+    "entry_key": "パーフォレーション",
+    "term": "パーフォレーション",
+    "reading": "パーフォレーション",
+    "seq": 2492070,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "perforation",
+        "context": {
+          "term": "パーフォレーション",
+          "reading": "パーフォレーション"
+        }
+      }
+    ],
+    "g": [
+      "perforation"
+    ],
+    "g_th": [
+      "รูเจาะ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_142.json",
+    "bank_index": 72,
+    "entry_key": "パフォーマー",
+    "term": "パフォーマー",
+    "reading": "パフォーマー",
+    "seq": 2492080,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "performer",
+        "context": {
+          "term": "パフォーマー",
+          "reading": "パフォーマー"
+        }
+      }
+    ],
+    "g": [
+      "performer"
+    ],
+    "g_th": [
+      "นักแสดง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_142.json",
+    "bank_index": 76,
+    "entry_key": "パーソン",
+    "term": "パーソン",
+    "reading": "パーソン",
+    "seq": 2492120,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "person",
+        "context": {
+          "term": "パーソン",
+          "reading": "パーソン"
+        }
+      }
+    ],
+    "g": [
+      "person"
+    ],
+    "g_th": [
+      "บุคคล"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_142.json",
+    "bank_index": 84,
+    "entry_key": "ペトロダラー",
+    "term": "ペトロダラー",
+    "reading": "ペトロダラー",
+    "seq": 2492150,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "petrodollar",
+        "context": {
+          "term": "ペトロダラー",
+          "reading": "ペトロダラー"
+        }
+      }
+    ],
+    "g": [
+      "petrodollar"
+    ],
+    "g_th": [
+      "เปโตรดอลลาร์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_142.json",
+    "bank_index": 91,
+    "entry_key": "フィロロジー",
+    "term": "フィロロジー",
+    "reading": "フィロロジー",
+    "seq": 2492210,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "philology",
+        "context": {
+          "term": "フィロロジー",
+          "reading": "フィロロジー"
+        }
+      }
+    ],
+    "g": [
+      "philology"
+    ],
+    "g_th": [
+      "ภาษาศาสตร์เชิงประวัติ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_142.json",
+    "bank_index": 95,
+    "entry_key": "フォーン",
+    "term": "フォーン",
+    "reading": "フォーン",
+    "seq": 2492250,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "phone",
+        "context": {
+          "term": "フォーン",
+          "reading": "フォーン"
+        }
+      }
+    ],
+    "g": [
+      "phone",
+      "telephone"
+    ],
+    "g_th": [
+      "โทรศัพท์",
+      "โทรศัพท์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_142.json",
+    "bank_index": 96,
+    "entry_key": "フォン",
+    "term": "フォン",
+    "reading": "フォン",
+    "seq": 2492250,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "phone",
+        "context": {
+          "term": "フォン",
+          "reading": "フォン"
+        }
+      }
+    ],
+    "g": [
+      "phone",
+      "telephone"
+    ],
+    "g_th": [
+      "โทรศัพท์",
+      "โทรศัพท์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_142.json",
+    "bank_index": 97,
+    "entry_key": "ホーン",
+    "term": "ホーン",
+    "reading": "ホーン",
+    "seq": 2492250,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "phone",
+        "context": {
+          "term": "ホーン",
+          "reading": "ホーン"
+        }
+      }
+    ],
+    "g": [
+      "phone",
+      "telephone"
+    ],
+    "g_th": [
+      "โทรศัพท์",
+      "โทรศัพท์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_142.json",
+    "bank_index": 880,
+    "entry_key": "ストリームライン",
+    "term": "ストリームライン",
+    "reading": "ストリームライン",
+    "seq": 2497870,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① streamline",
+        "context": {
+          "term": "ストリームライン",
+          "reading": "ストリームライン"
+        }
+      }
+    ],
+    "g": [
+      "streamline",
+      "streamlined shape"
+    ],
+    "g_th": [
+      "ทำให้มีประสิทธิภาพ",
+      "รูปทรงเพรียวลม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① streamline",
+      "streamlined shape; aerodynamic shape"
+    ],
+    "xr_th": [
+      "① ปรับให้คล่องตัว; ทำให้มีประสิทธิภาพ",
+      "รูปทรงเพรียวลม; รูปทรงอากาศพลศาสตร์"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_143.json",
+    "bank_index": 0,
+    "entry_key": "グランド・ツーリング・カー",
+    "term": "グランド・ツーリング・カー",
+    "reading": "グランド・ツーリング・カー",
+    "seq": 2505310,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "GT",
+        "context": {
+          "term": "グランド・ツーリング・カー",
+          "reading": "グランド・ツーリング・カー"
+        }
+      }
+    ],
+    "g": [
+      "grand touring car",
+      "grand tourer",
+      "GT"
+    ],
+    "g_th": [
+      "รถยนต์แกรนด์ทัวริ่ง",
+      "รถแกรนด์ทัวริ่ง",
+      "GT"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_143.json",
+    "bank_index": 31,
+    "entry_key": "ランニングマシン",
+    "term": "ランニングマシン",
+    "reading": "ランニングマシン",
+    "seq": 2505450,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "treadmill",
+        "context": {
+          "term": "ランニングマシン",
+          "reading": "ランニングマシン"
+        }
+      }
+    ],
+    "g": [
+      "treadmill"
+    ],
+    "g_th": [
+      "ลู่วิ่งออกกำลังกาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_143.json",
+    "bank_index": 32,
+    "entry_key": "ランニングマシーン",
+    "term": "ランニングマシーン",
+    "reading": "ランニングマシーン",
+    "seq": 2505450,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "treadmill",
+        "context": {
+          "term": "ランニングマシーン",
+          "reading": "ランニングマシーン"
+        }
+      }
+    ],
+    "g": [
+      "treadmill"
+    ],
+    "g_th": [
+      "ลู่วิ่งออกกำลังกาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_143.json",
+    "bank_index": 33,
+    "entry_key": "ランニング・マシン",
+    "term": "ランニング・マシン",
+    "reading": "ランニング・マシン",
+    "seq": 2505450,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "treadmill",
+        "context": {
+          "term": "ランニング・マシン",
+          "reading": "ランニング・マシン"
+        }
+      }
+    ],
+    "g": [
+      "treadmill"
+    ],
+    "g_th": [
+      "ลู่วิ่งออกกำลังกาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_143.json",
+    "bank_index": 34,
+    "entry_key": "ランニング・マシーン",
+    "term": "ランニング・マシーン",
+    "reading": "ランニング・マシーン",
+    "seq": 2505450,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "treadmill",
+        "context": {
+          "term": "ランニング・マシーン",
+          "reading": "ランニング・マシーン"
+        }
+      }
+    ],
+    "g": [
+      "treadmill"
+    ],
+    "g_th": [
+      "ลู่วิ่งออกกำลังกาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_143.json",
+    "bank_index": 44,
+    "entry_key": "ゴーイングコンサーン",
+    "term": "ゴーイングコンサーン",
+    "reading": "ゴーイングコンサーン",
+    "seq": 2505510,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "going concern",
+        "context": {
+          "term": "ゴーイングコンサーン",
+          "reading": "ゴーイングコンサーン"
+        }
+      }
+    ],
+    "g": [
+      "going concern"
+    ],
+    "g_th": [
+      "กิจการที่ดำเนินงานต่อเนื่อง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_143.json",
+    "bank_index": 45,
+    "entry_key": "ゴーイング・コンサーン",
+    "term": "ゴーイング・コンサーン",
+    "reading": "ゴーイング・コンサーン",
+    "seq": 2505510,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "going concern",
+        "context": {
+          "term": "ゴーイング・コンサーン",
+          "reading": "ゴーイング・コンサーン"
+        }
+      }
+    ],
+    "g": [
+      "going concern"
+    ],
+    "g_th": [
+      "กิจการที่ดำเนินงานต่อเนื่อง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_143.json",
+    "bank_index": 48,
+    "entry_key": "リダンダンシー",
+    "term": "リダンダンシー",
+    "reading": "リダンダンシー",
+    "seq": 2505530,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "redundancy",
+        "context": {
+          "term": "リダンダンシー",
+          "reading": "リダンダンシー"
+        }
+      }
+    ],
+    "g": [
+      "redundancy"
+    ],
+    "g_th": [
+      "ความซ้ำซ้อน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_143.json",
+    "bank_index": 52,
+    "entry_key": "ペンマンシップ",
+    "term": "ペンマンシップ",
+    "reading": "ペンマンシップ",
+    "seq": 2505560,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "penmanship",
+        "context": {
+          "term": "ペンマンシップ",
+          "reading": "ペンマンシップ"
+        }
+      }
+    ],
+    "g": [
+      "penmanship"
+    ],
+    "g_th": [
+      "ลายมือ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_143.json",
+    "bank_index": 53,
+    "entry_key": "コンプリヘンシブレイアウト",
+    "term": "コンプリヘンシブレイアウト",
+    "reading": "コンプリヘンシブレイアウト",
+    "seq": 2505570,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "comprehensive layout",
+        "context": {
+          "term": "コンプリヘンシブレイアウト",
+          "reading": "コンプリヘンシブレイアウト"
+        }
+      }
+    ],
+    "g": [
+      "comprehensive layout"
+    ],
+    "g_th": [
+      "แบบร่างการจัดหน้าอย่างสมบูรณ์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_143.json",
+    "bank_index": 54,
+    "entry_key": "コンプリヘンシブ・レイアウト",
+    "term": "コンプリヘンシブ・レイアウト",
+    "reading": "コンプリヘンシブ・レイアウト",
+    "seq": 2505570,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "comprehensive layout",
+        "context": {
+          "term": "コンプリヘンシブ・レイアウト",
+          "reading": "コンプリヘンシブ・レイアウト"
+        }
+      }
+    ],
+    "g": [
+      "comprehensive layout"
+    ],
+    "g_th": [
+      "แบบร่างการจัดหน้าอย่างสมบูรณ์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_143.json",
+    "bank_index": 57,
+    "entry_key": "コンフィデンシャル",
+    "term": "コンフィデンシャル",
+    "reading": "コンフィデンシャル",
+    "seq": 2505590,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "confidential",
+        "context": {
+          "term": "コンフィデンシャル",
+          "reading": "コンフィデンシャル"
+        }
+      }
+    ],
+    "g": [
+      "confidential"
+    ],
+    "g_th": [
+      "เป็นความลับ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_143.json",
+    "bank_index": 58,
+    "entry_key": "コンベンショナリズム",
+    "term": "コンベンショナリズム",
+    "reading": "コンベンショナリズム",
+    "seq": 2505610,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "conventionalism",
+        "context": {
+          "term": "コンベンショナリズム",
+          "reading": "コンベンショナリズム"
+        }
+      }
+    ],
+    "g": [
+      "conventionalism"
+    ],
+    "g_th": [
+      "จารีตนิยม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_143.json",
+    "bank_index": 63,
+    "entry_key": "コンティンジェンシー",
+    "term": "コンティンジェンシー",
+    "reading": "コンティンジェンシー",
+    "seq": 2505640,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "contingency",
+        "context": {
+          "term": "コンティンジェンシー",
+          "reading": "コンティンジェンシー"
+        }
+      }
+    ],
+    "g": [
+      "contingency"
+    ],
+    "g_th": [
+      "เหตุไม่คาดฝัน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_143.json",
+    "bank_index": 82,
+    "entry_key": "イントレランス",
+    "term": "イントレランス",
+    "reading": "イントレランス",
+    "seq": 2505740,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "intolerance",
+        "context": {
+          "term": "イントレランス",
+          "reading": "イントレランス"
+        }
+      }
+    ],
+    "g": [
+      "intolerance"
+    ],
+    "g_th": [
+      "การไม่ยอมรับความเห็นต่าง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_143.json",
+    "bank_index": 83,
+    "entry_key": "センテンス",
+    "term": "センテンス",
+    "reading": "センテンス",
+    "seq": 2505750,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "sentence",
+        "context": {
+          "term": "センテンス",
+          "reading": "センテンス"
+        }
+      }
+    ],
+    "g": [
+      "sentence"
+    ],
+    "g_th": [
+      "ประโยค"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_143.json",
+    "bank_index": 90,
+    "entry_key": "ワンスモア",
+    "term": "ワンスモア",
+    "reading": "ワンスモア",
+    "seq": 2505790,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "once more",
+        "context": {
+          "term": "ワンスモア",
+          "reading": "ワンスモア"
+        }
+      }
+    ],
+    "g": [
+      "once more"
+    ],
+    "g_th": [
+      "อีกครั้ง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_143.json",
+    "bank_index": 91,
+    "entry_key": "ワンス・モア",
+    "term": "ワンス・モア",
+    "reading": "ワンス・モア",
+    "seq": 2505790,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "once more",
+        "context": {
+          "term": "ワンス・モア",
+          "reading": "ワンス・モア"
+        }
+      }
+    ],
+    "g": [
+      "once more"
+    ],
+    "g_th": [
+      "อีกครั้ง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_143.json",
+    "bank_index": 92,
+    "entry_key": "カレンズ",
+    "term": "カレンズ",
+    "reading": "カレンズ",
+    "seq": 2505800,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "currants",
+        "context": {
+          "term": "カレンズ",
+          "reading": "カレンズ"
+        }
+      }
+    ],
+    "g": [
+      "currants"
+    ],
+    "g_th": [
+      "ลูกเกดเล็ก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_143.json",
+    "bank_index": 93,
+    "entry_key": "カレンツ",
+    "term": "カレンツ",
+    "reading": "カレンツ",
+    "seq": 2505800,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "currants",
+        "context": {
+          "term": "カレンツ",
+          "reading": "カレンツ"
+        }
+      }
+    ],
+    "g": [
+      "currants"
+    ],
+    "g_th": [
+      "ลูกเกดเล็ก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_143.json",
+    "bank_index": 94,
+    "entry_key": "カランツ",
+    "term": "カランツ",
+    "reading": "カランツ",
+    "seq": 2505800,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "currants",
+        "context": {
+          "term": "カランツ",
+          "reading": "カランツ"
+        }
+      }
+    ],
+    "g": [
+      "currants"
+    ],
+    "g_th": [
+      "ลูกเกดเล็ก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_143.json",
+    "bank_index": 95,
+    "entry_key": "フィッシュアイレンズ",
+    "term": "フィッシュアイレンズ",
+    "reading": "フィッシュアイレンズ",
+    "seq": 2505810,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "fisheye lens",
+        "context": {
+          "term": "フィッシュアイレンズ",
+          "reading": "フィッシュアイレンズ"
+        }
+      }
+    ],
+    "g": [
+      "fisheye lens"
+    ],
+    "g_th": [
+      "เลนส์ตาปลา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "fisheye lens"
+    ],
+    "xr_th": [
+      "เลนส์ตาปลา"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_143.json",
+    "bank_index": 96,
+    "entry_key": "フィッシュアイ・レンズ",
+    "term": "フィッシュアイ・レンズ",
+    "reading": "フィッシュアイ・レンズ",
+    "seq": 2505810,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "fisheye lens",
+        "context": {
+          "term": "フィッシュアイ・レンズ",
+          "reading": "フィッシュアイ・レンズ"
+        }
+      }
+    ],
+    "g": [
+      "fisheye lens"
+    ],
+    "g_th": [
+      "เลนส์ตาปลา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "fisheye lens"
+    ],
+    "xr_th": [
+      "เลนส์ตาปลา"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_143.json",
+    "bank_index": 960,
+    "entry_key": "ＳＳ",
+    "term": "ＳＳ",
+    "reading": "エス・エス",
+    "seq": 2510600,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "service station",
+        "context": {
+          "term": "ＳＳ",
+          "reading": "エス・エス"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "gas station",
+        "context": {
+          "term": "ＳＳ",
+          "reading": "エス・エス"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "shortstop",
+        "context": {
+          "term": "ＳＳ",
+          "reading": "エス・エス"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "Secret Service (US)",
+        "context": {
+          "term": "ＳＳ",
+          "reading": "エス・エス"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "Schutzstaffel",
+        "context": {
+          "term": "ＳＳ",
+          "reading": "エス・エス"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "gas station; petrol station; filling station",
+        "context": {
+          "term": "ＳＳ",
+          "reading": "エス・エス"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "shortstop; short",
+        "context": {
+          "term": "ＳＳ",
+          "reading": "エス・エス"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 4,
+        "source": "suspended matter; suspended substance; suspended particles",
+        "context": {
+          "term": "ＳＳ",
+          "reading": "エス・エス"
+        }
+      }
+    ],
+    "g": [
+      "service station",
+      "gas station",
+      "shortstop",
+      "sporty sedan",
+      "steamship",
+      "SS",
+      "Secret Service (US)",
+      "suspended solids",
+      "SS",
+      "Schutzstaffel",
+      "SS",
+      "SS rank (esp. in video games)",
+      "short story"
+    ],
+    "g_th": [
+      "สถานีบริการน้ำมัน",
+      "ปั๊มน้ำมัน",
+      "ผู้เล่นตำแหน่งชอร์ตสต็อป",
+      "รถเก๋งซีดานสไตล์สปอร์ต",
+      "เรือกลไฟ",
+      "หน่วยเอสเอส",
+      "หน่วยสืบราชการลับสหรัฐฯ",
+      "ของแข็งแขวนลอย",
+      "หน่วยเอสเอส",
+      "หน่วยเอสเอส (กองกำลังนาซี)",
+      "หน่วยเอสเอส",
+      "ยศเอสเอส (โดยเฉพาะในเกม)",
+      "เรื่องสั้น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "also read ダブルエス"
+    ],
+    "n_th": [
+      "อ่านอีกแบบว่า ดับเบิลเอส"
+    ],
+    "xr": [
+      "gas station; petrol station; filling station",
+      "shortstop; short",
+      "② Secret Service (US)",
+      "suspended solids",
+      "suspended matter; suspended substance; suspended particles",
+      "⑩ S rank (top rank on a SABCDEF scale); S grade; best class"
+    ],
+    "xr_th": [
+      "ปั๊มน้ำมัน; สถานีบริการน้ำมัน; จุดเติมน้ำมัน",
+      "ผู้เล่นตำแหน่งชอร์ตสต็อป",
+      "② หน่วยสืบราชการลับสหรัฐฯ",
+      "ของแข็งแขวนลอย",
+      "สารแขวนลอย; สารแขวนลอย; อนุภาคแขวนลอย",
+      "⑩ ระดับเอส (อันดับสูงสุดในมาตราส่วนเอสถึงเอฟ); เกรดเอส; ชั้นยอด"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_143.json",
+    "bank_index": 1005,
+    "entry_key": "新約全書",
+    "term": "新約全書",
+    "reading": "しんやくぜんしょ",
+    "seq": 2510790,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "New Testament",
+        "context": {
+          "term": "新約全書",
+          "reading": "しんやくぜんしょ"
+        }
+      }
+    ],
+    "g": [
+      "New Testament"
+    ],
+    "g_th": [
+      "พันธสัญญาใหม่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "New Testament"
+    ],
+    "xr_th": [
+      "พันธสัญญาใหม่"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_143.json",
+    "bank_index": 1326,
+    "entry_key": "用うる",
+    "term": "用うる",
+    "reading": "もちうる",
+    "seq": 2512490,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to use",
+        "context": {
+          "term": "用うる",
+          "reading": "もちうる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to make use of",
+        "context": {
+          "term": "用うる",
+          "reading": "もちうる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to utilize",
+        "context": {
+          "term": "用うる",
+          "reading": "もちうる"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① to use; to make use of; to utilize; to utilise",
+        "context": {
+          "term": "用うる",
+          "reading": "もちうる"
+        }
+      }
+    ],
+    "g": [
+      "to use",
+      "to make use of",
+      "to utilize"
+    ],
+    "g_th": [
+      "ใช้",
+      "นำมาใช้",
+      "ใช้ประโยชน์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "lit. form of 用いる"
+    ],
+    "n_th": [
+      "รูปภาษาเขียนของคำว่า “ใช้”"
+    ],
+    "xr": [
+      "① to use; to make use of; to utilize; to utilise"
+    ],
+    "xr_th": [
+      "① ใช้; นำมาใช้; ใช้ประโยชน์"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_144.json",
+    "bank_index": 1,
+    "entry_key": "統辞論",
+    "term": "統辞論",
+    "reading": "とうじろん",
+    "seq": 2516120,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "syntax",
+        "context": {
+          "term": "統辞論",
+          "reading": "とうじろん"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "syntax",
+        "context": {
+          "term": "統辞論",
+          "reading": "とうじろん"
+        }
+      }
+    ],
+    "g": [
+      "syntax"
+    ],
+    "g_th": [
+      "วากยสัมพันธ์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "syntax"
+    ],
+    "xr_th": [
+      "วากยสัมพันธ์"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_144.json",
+    "bank_index": 3,
+    "entry_key": "語彙論",
+    "term": "語彙論",
+    "reading": "ごいろん",
+    "seq": 2516130,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "lexicology",
+        "context": {
+          "term": "語彙論",
+          "reading": "ごいろん"
+        }
+      }
+    ],
+    "g": [
+      "lexicology"
+    ],
+    "g_th": [
+      "ศัพทวิทยา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  }
+]

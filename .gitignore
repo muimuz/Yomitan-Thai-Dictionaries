@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+/.pytest_cache/
+/.local/
+
+# Large SQLite cache (>1.2 GB, exceeds GitHub 100 MB file limit)
+data/*.db*
+
+# Local working files; curated translation archives live under translations/archive/
+/scratch/
+/translations/work/

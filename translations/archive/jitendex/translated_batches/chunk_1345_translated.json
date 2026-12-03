@@ -1,0 +1,2058 @@
+[
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 735,
+    "entry_key": "パワーチャージ",
+    "term": "パワーチャージ",
+    "reading": "パワーチャージ",
+    "seq": 2873116,
+    "needs": [
+      {
+        "field": "ig_th",
+        "index": 0,
+        "source": "recharging one's batteries (e.g. with a trip)",
+        "context": {
+          "term": "パワーチャージ",
+          "reading": "パワーチャージ"
+        }
+      }
+    ],
+    "g": [
+      "replenishing (one's energy)"
+    ],
+    "g_th": [
+      "การเติมพลัง (ทางกายหรือใจ)"
+    ],
+    "ig": [
+      "recharging one's batteries (e.g. with a trip)"
+    ],
+    "ig_th": [
+      "เติมพลังให้ตัวเอง (เช่น ด้วยการเดินทางท่องเที่ยว)"
+    ],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 736,
+    "entry_key": "パワー・チャージ",
+    "term": "パワー・チャージ",
+    "reading": "パワー・チャージ",
+    "seq": 2873116,
+    "needs": [
+      {
+        "field": "ig_th",
+        "index": 0,
+        "source": "recharging one's batteries (e.g. with a trip)",
+        "context": {
+          "term": "パワー・チャージ",
+          "reading": "パワー・チャージ"
+        }
+      }
+    ],
+    "g": [
+      "replenishing (one's energy)"
+    ],
+    "g_th": [
+      "การเติมพลัง (ทางกายหรือใจ)"
+    ],
+    "ig": [
+      "recharging one's batteries (e.g. with a trip)"
+    ],
+    "ig_th": [
+      "เติมพลังให้ตัวเอง (เช่น ด้วยการเดินทางท่องเที่ยว)"
+    ],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 738,
+    "entry_key": "シャントリ",
+    "term": "シャントリ",
+    "reading": "シャントリ",
+    "seq": 2873118,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "shampoo and treatment set (e.g. in a hotel)",
+        "context": {
+          "term": "シャントリ",
+          "reading": "シャントリ"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "from シャンプー and トリートメント",
+        "context": {
+          "term": "シャントリ",
+          "reading": "シャントリ"
+        }
+      }
+    ],
+    "g": [
+      "shampoo and treatment set (e.g. in a hotel)"
+    ],
+    "g_th": [
+      "ชุดแชมพูและครีมนวดผม (เช่น ในโรงแรม)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "from シャンプー and トリートメント"
+    ],
+    "n_th": [
+      "ย่อมาจาก シャンプー (แชมพู) และ トリートメント (ครีมนวดผม)"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 739,
+    "entry_key": "駐輪機",
+    "term": "駐輪機",
+    "reading": "ちゅうりんき",
+    "seq": 2873119,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "lockable bicycle rack",
+        "context": {
+          "term": "駐輪機",
+          "reading": "ちゅうりんき"
+        }
+      }
+    ],
+    "g": [
+      "lockable bicycle rack"
+    ],
+    "g_th": [
+      "ที่จอดจักรยานแบบล็อกได้"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 740,
+    "entry_key": "笛声",
+    "term": "笛声",
+    "reading": "てきせい",
+    "seq": 2873120,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "sound of a flute",
+        "context": {
+          "term": "笛声",
+          "reading": "てきせい"
+        }
+      }
+    ],
+    "g": [
+      "sound of a flute"
+    ],
+    "g_th": [
+      "เสียงขลุ่ย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 742,
+    "entry_key": "サンタ",
+    "term": "サンタ",
+    "reading": "サンタ",
+    "seq": 2873121,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "saint",
+        "context": {
+          "term": "サンタ",
+          "reading": "サンタ"
+        }
+      }
+    ],
+    "g": [
+      "saint"
+    ],
+    "g_th": [
+      "นักบุญ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "usu. in place names"
+    ],
+    "n_th": [
+      "มักใช้ในชื่อสถานที่"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 744,
+    "entry_key": "挟み紙",
+    "term": "挟み紙",
+    "reading": "はさみがみ",
+    "seq": 2873123,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "paper bookmark",
+        "context": {
+          "term": "挟み紙",
+          "reading": "はさみがみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "protective paper between items",
+        "context": {
+          "term": "挟み紙",
+          "reading": "はさみがみ"
+        }
+      }
+    ],
+    "g": [
+      "paper bookmark",
+      "protective paper between items"
+    ],
+    "g_th": [
+      "ที่คั่นหนังสือ",
+      "กระดาษรองป้องกันระหว่างสิ่งของ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① bookmark"
+    ],
+    "xr_th": [
+      "① ที่คั่นหนังสือ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 748,
+    "entry_key": "ループエンジニアリング",
+    "term": "ループエンジニアリング",
+    "reading": "ループエンジニアリング",
+    "seq": 2873124,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "loop engineering (of AI agents)",
+        "context": {
+          "term": "ループエンジニアリング",
+          "reading": "ループエンジニアリング"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "prompt engineering (designing and optimizing prompts for generative AI models)",
+        "context": {
+          "term": "ループエンジニアリング",
+          "reading": "ループエンジニアリング"
+        }
+      }
+    ],
+    "g": [
+      "loop engineering (of AI agents)"
+    ],
+    "g_th": [
+      "วิศวกรรมลูป (ของเอเจนต์ AI)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "prompt engineering (designing and optimizing prompts for generative AI models)"
+    ],
+    "xr_th": [
+      "วิศวกรรมพรอมป์ต์ (การออกแบบและปรับปรุงพรอมป์ต์สำหรับโมเดล AI สร้างเนื้อหา)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 749,
+    "entry_key": "ループ・エンジニアリング",
+    "term": "ループ・エンジニアリング",
+    "reading": "ループ・エンジニアリング",
+    "seq": 2873124,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "loop engineering (of AI agents)",
+        "context": {
+          "term": "ループ・エンジニアリング",
+          "reading": "ループ・エンジニアリング"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "prompt engineering (designing and optimizing prompts for generative AI models)",
+        "context": {
+          "term": "ループ・エンジニアリング",
+          "reading": "ループ・エンジニアリング"
+        }
+      }
+    ],
+    "g": [
+      "loop engineering (of AI agents)"
+    ],
+    "g_th": [
+      "วิศวกรรมลูป (ของเอเจนต์ AI)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "prompt engineering (designing and optimizing prompts for generative AI models)"
+    ],
+    "xr_th": [
+      "วิศวกรรมพรอมป์ต์ (การออกแบบและปรับปรุงพรอมป์ต์สำหรับโมเดล AI สร้างเนื้อหา)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 750,
+    "entry_key": "肺ペスト",
+    "term": "肺ペスト",
+    "reading": "はいペスト",
+    "seq": 2873125,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "pneumonic plague",
+        "context": {
+          "term": "肺ペスト",
+          "reading": "はいペスト"
+        }
+      }
+    ],
+    "g": [
+      "pneumonic plague"
+    ],
+    "g_th": [
+      "กาฬโรคปอด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 751,
+    "entry_key": "ヌードストッキング",
+    "term": "ヌードストッキング",
+    "reading": "ヌードストッキング",
+    "seq": 2873126,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "skin-colored stockings",
+        "context": {
+          "term": "ヌードストッキング",
+          "reading": "ヌードストッキング"
+        }
+      }
+    ],
+    "g": [
+      "skin-colored stockings"
+    ],
+    "g_th": [
+      "ถุงน่องสีเนื้อ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 752,
+    "entry_key": "ヌード・ストッキング",
+    "term": "ヌード・ストッキング",
+    "reading": "ヌード・ストッキング",
+    "seq": 2873126,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "skin-colored stockings",
+        "context": {
+          "term": "ヌード・ストッキング",
+          "reading": "ヌード・ストッキング"
+        }
+      }
+    ],
+    "g": [
+      "skin-colored stockings"
+    ],
+    "g_th": [
+      "ถุงน่องสีเนื้อ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 753,
+    "entry_key": "派生物",
+    "term": "派生物",
+    "reading": "はせいぶつ",
+    "seq": 2873127,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "derivative",
+        "context": {
+          "term": "派生物",
+          "reading": "はせいぶつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "offshoot",
+        "context": {
+          "term": "派生物",
+          "reading": "はせいぶつ"
+        }
+      }
+    ],
+    "g": [
+      "derivative",
+      "outgrowth",
+      "offshoot"
+    ],
+    "g_th": [
+      "อนุพันธ์",
+      "ผลที่งอกเงยตามมา",
+      "สิ่งที่แตกแขนงออกมา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 754,
+    "entry_key": "火浣布",
+    "term": "火浣布",
+    "reading": "かかんぷ",
+    "seq": 2873128,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "fireproof cloth",
+        "context": {
+          "term": "火浣布",
+          "reading": "かかんぷ"
+        }
+      }
+    ],
+    "g": [
+      "fireproof cloth"
+    ],
+    "g_th": [
+      "ผ้าทนไฟ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 755,
+    "entry_key": "エゾフクロウ",
+    "term": "エゾフクロウ",
+    "reading": "エゾフクロウ",
+    "seq": 2873129,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "Yezo Ural owl (Strix uralensis japonica)",
+        "context": {
+          "term": "エゾフクロウ",
+          "reading": "エゾフクロウ"
+        }
+      }
+    ],
+    "g": [
+      "Yezo Ural owl (Strix uralensis japonica)"
+    ],
+    "g_th": [
+      "นกเค้าแมวอูราลเอโซะ (Strix uralensis japonica)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 756,
+    "entry_key": "蝦夷梟",
+    "term": "蝦夷梟",
+    "reading": "えぞふくろう",
+    "seq": 2873129,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "Yezo Ural owl (Strix uralensis japonica)",
+        "context": {
+          "term": "蝦夷梟",
+          "reading": "えぞふくろう"
+        }
+      }
+    ],
+    "g": [
+      "Yezo Ural owl (Strix uralensis japonica)"
+    ],
+    "g_th": [
+      "นกเค้าแมวอูราลเอโซะ (Strix uralensis japonica)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 759,
+    "entry_key": "カホクザンショウ",
+    "term": "カホクザンショウ",
+    "reading": "カホクザンショウ",
+    "seq": 2873130,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "Sichuan pepper (Zanthoxylum bungeanum)",
+        "context": {
+          "term": "カホクザンショウ",
+          "reading": "カホクザンショウ"
+        }
+      }
+    ],
+    "g": [
+      "Sichuan pepper (Zanthoxylum bungeanum)"
+    ],
+    "g_th": [
+      "พริกไทยเสฉวน (Zanthoxylum bungeanum)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 760,
+    "entry_key": "華北山椒",
+    "term": "華北山椒",
+    "reading": "かほくざんしょう",
+    "seq": 2873130,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "Sichuan pepper (Zanthoxylum bungeanum)",
+        "context": {
+          "term": "華北山椒",
+          "reading": "かほくざんしょう"
+        }
+      }
+    ],
+    "g": [
+      "Sichuan pepper (Zanthoxylum bungeanum)"
+    ],
+    "g_th": [
+      "พริกไทยเสฉวน (Zanthoxylum bungeanum)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 761,
+    "entry_key": "見守りカメラ",
+    "term": "見守りカメラ",
+    "reading": "みまもりカメラ",
+    "seq": 2873131,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "monitoring camera (e.g., nanny cam, pet camera)",
+        "context": {
+          "term": "見守りカメラ",
+          "reading": "みまもりカメラ"
+        }
+      }
+    ],
+    "g": [
+      "monitoring camera (e.g., nanny cam, pet camera)"
+    ],
+    "g_th": [
+      "กล้องเฝ้าดู (เช่น กล้องดูพี่เลี้ยงเด็กหรือสัตว์เลี้ยง)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 762,
+    "entry_key": "貝虫",
+    "term": "貝虫",
+    "reading": "かいむし",
+    "seq": 2873132,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "mussel shrimp",
+        "context": {
+          "term": "貝虫",
+          "reading": "かいむし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "ostracod",
+        "context": {
+          "term": "貝虫",
+          "reading": "かいむし"
+        }
+      }
+    ],
+    "g": [
+      "mussel shrimp",
+      "ostracod"
+    ],
+    "g_th": [
+      "กุ้งหอย",
+      "ออสตราคอด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 763,
+    "entry_key": "カイムシ",
+    "term": "カイムシ",
+    "reading": "カイムシ",
+    "seq": 2873132,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "mussel shrimp",
+        "context": {
+          "term": "カイムシ",
+          "reading": "カイムシ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "ostracod",
+        "context": {
+          "term": "カイムシ",
+          "reading": "カイムシ"
+        }
+      }
+    ],
+    "g": [
+      "mussel shrimp",
+      "ostracod"
+    ],
+    "g_th": [
+      "กุ้งหอย",
+      "ออสตราคอด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 765,
+    "entry_key": "ホモビデオ",
+    "term": "ホモビデオ",
+    "reading": "ホモビデオ",
+    "seq": 2873133,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "gay porn video",
+        "context": {
+          "term": "ホモビデオ",
+          "reading": "ホモビデオ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "gay pornographic video",
+        "context": {
+          "term": "ホモビデオ",
+          "reading": "ホモビデオ"
+        }
+      }
+    ],
+    "g": [
+      "gay porn video",
+      "gay pornographic video"
+    ],
+    "g_th": [
+      "วิดีโอลามกชายรักชาย",
+      "วิดีโอลามกอนาจารชายรักชาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 766,
+    "entry_key": "ホモ・ビデオ",
+    "term": "ホモ・ビデオ",
+    "reading": "ホモ・ビデオ",
+    "seq": 2873133,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "gay porn video",
+        "context": {
+          "term": "ホモ・ビデオ",
+          "reading": "ホモ・ビデオ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "gay pornographic video",
+        "context": {
+          "term": "ホモ・ビデオ",
+          "reading": "ホモ・ビデオ"
+        }
+      }
+    ],
+    "g": [
+      "gay porn video",
+      "gay pornographic video"
+    ],
+    "g_th": [
+      "วิดีโอลามกชายรักชาย",
+      "วิดีโอลามกอนาจารชายรักชาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 767,
+    "entry_key": "ホモビ",
+    "term": "ホモビ",
+    "reading": "ホモビ",
+    "seq": 2873134,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "gay porn video",
+        "context": {
+          "term": "ホモビ",
+          "reading": "ホモビ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "gay pornographic video",
+        "context": {
+          "term": "ホモビ",
+          "reading": "ホモビ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "gay porn video; gay pornographic video",
+        "context": {
+          "term": "ホモビ",
+          "reading": "ホモビ"
+        }
+      }
+    ],
+    "g": [
+      "gay porn video",
+      "gay pornographic video"
+    ],
+    "g_th": [
+      "วิดีโอลามกชายรักชาย",
+      "วิดีโอลามกอนาจารชายรักชาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "gay porn video; gay pornographic video"
+    ],
+    "xr_th": [
+      "วิดีโอลามกชายรักชาย; วิดีโอลามกอนาจารชายรักชาย"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 768,
+    "entry_key": "後付け設定変更",
+    "term": "後付け設定変更",
+    "reading": "あとづけせっていへんこう",
+    "seq": 2873135,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "retroactive continuity (literary device)",
+        "context": {
+          "term": "後付け設定変更",
+          "reading": "あとづけせっていへんこう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "retcon",
+        "context": {
+          "term": "後付け設定変更",
+          "reading": "あとづけせっていへんこう"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "retroactive continuity (literary device); retcon",
+        "context": {
+          "term": "後付け設定変更",
+          "reading": "あとづけせっていへんこう"
+        }
+      }
+    ],
+    "g": [
+      "retroactive continuity (literary device)",
+      "retcon"
+    ],
+    "g_th": [
+      "การเปลี่ยนแปลงข้อมูลย้อนหลังในเรื่องแต่ง",
+      "รีคอน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "retroactive continuity (literary device); retcon"
+    ],
+    "xr_th": [
+      "การเปลี่ยนแปลงข้อมูลย้อนหลังในเรื่องแต่ง; รีคอน"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 770,
+    "entry_key": "相反性神経支配",
+    "term": "相反性神経支配",
+    "reading": "そうはんせいしんけいしはい",
+    "seq": 2873136,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "reciprocal innervation",
+        "context": {
+          "term": "相反性神経支配",
+          "reading": "そうはんせいしんけいしはい"
+        }
+      }
+    ],
+    "g": [
+      "reciprocal innervation"
+    ],
+    "g_th": [
+      "การควบคุมกล้ามเนื้อแบบสลับกันด้วยเส้นประสาท"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 774,
+    "entry_key": "重力学",
+    "term": "重力学",
+    "reading": "じゅうりょくがく",
+    "seq": 2873137,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "barodynamics",
+        "context": {
+          "term": "重力学",
+          "reading": "じゅうりょくがく"
+        }
+      }
+    ],
+    "g": [
+      "barodynamics"
+    ],
+    "g_th": [
+      "พลศาสตร์ความดัน (บาโรไดนามิกส์)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 776,
+    "entry_key": "メガイラ",
+    "term": "メガイラ",
+    "reading": "メガイラ",
+    "seq": 2873138,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "Megaera",
+        "context": {
+          "term": "メガイラ",
+          "reading": "メガイラ"
+        }
+      }
+    ],
+    "g": [
+      "Megaera"
+    ],
+    "g_th": [
+      "เมไกเอรา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 777,
+    "entry_key": "チン騎士",
+    "term": "チン騎士",
+    "reading": "チンきし",
+    "seq": 2873139,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "man who defends women online in hopes of sexual rewards",
+        "context": {
+          "term": "チン騎士",
+          "reading": "チンきし"
+        }
+      }
+    ],
+    "g": [
+      "man who defends women online in hopes of sexual rewards",
+      "white knight"
+    ],
+    "g_th": [
+      "ผู้ชายที่ปกป้องผู้หญิงทางออนไลน์โดยหวังผลตอบแทนทางเพศ",
+      "อัศวินขี่ม้าขาว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 778,
+    "entry_key": "アスカリ",
+    "term": "アスカリ",
+    "reading": "アスカリ",
+    "seq": 2873140,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "askari (local soldiers serving in colonial African armies)",
+        "context": {
+          "term": "アスカリ",
+          "reading": "アスカリ"
+        }
+      }
+    ],
+    "g": [
+      "askari (local soldiers serving in colonial African armies)"
+    ],
+    "g_th": [
+      "อัสการี (ทหารท้องถิ่นในกองทัพอาณานิคมแอฟริกา)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 779,
+    "entry_key": "レンドリース",
+    "term": "レンドリース",
+    "reading": "レンドリース",
+    "seq": 2873141,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "Lend-Lease (US aid program for the Allies during WWII)",
+        "context": {
+          "term": "レンドリース",
+          "reading": "レンドリース"
+        }
+      }
+    ],
+    "g": [
+      "Lend-Lease (US aid program for the Allies during WWII)"
+    ],
+    "g_th": [
+      "โครงการให้ยืม-ให้เช่า (โครงการช่วยเหลือพันธมิตรของสหรัฐฯ ในสงครามโลกครั้งที่สอง)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 780,
+    "entry_key": "レンド・リース",
+    "term": "レンド・リース",
+    "reading": "レンド・リース",
+    "seq": 2873141,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "Lend-Lease (US aid program for the Allies during WWII)",
+        "context": {
+          "term": "レンド・リース",
+          "reading": "レンド・リース"
+        }
+      }
+    ],
+    "g": [
+      "Lend-Lease (US aid program for the Allies during WWII)"
+    ],
+    "g_th": [
+      "โครงการให้ยืม-ให้เช่า (โครงการช่วยเหลือพันธมิตรของสหรัฐฯ ในสงครามโลกครั้งที่สอง)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 781,
+    "entry_key": "泛藍連盟",
+    "term": "泛藍連盟",
+    "reading": "はんらんれんめい",
+    "seq": 2873142,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "Pan-Blue Coalition (Taiwan political bloc)",
+        "context": {
+          "term": "泛藍連盟",
+          "reading": "はんらんれんめい"
+        }
+      }
+    ],
+    "g": [
+      "Pan-Blue Coalition (Taiwan political bloc)"
+    ],
+    "g_th": [
+      "กลุ่มพันธมิตรแพนบลู (ขั้วการเมืองไต้หวัน)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 783,
+    "entry_key": "泛緑連盟",
+    "term": "泛緑連盟",
+    "reading": "はんりょくれんめい",
+    "seq": 2873143,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "Pan-Green Coalition (Taiwan political bloc)",
+        "context": {
+          "term": "泛緑連盟",
+          "reading": "はんりょくれんめい"
+        }
+      }
+    ],
+    "g": [
+      "Pan-Green Coalition (Taiwan political bloc)"
+    ],
+    "g_th": [
+      "กลุ่มพันธมิตรแพนกรีน (ขั้วการเมืองไต้หวัน)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 787,
+    "entry_key": "笛声音",
+    "term": "笛声音",
+    "reading": "てきせいおん",
+    "seq": 2873144,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "whistling rale",
+        "context": {
+          "term": "笛声音",
+          "reading": "てきせいおん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "piping rale",
+        "context": {
+          "term": "笛声音",
+          "reading": "てきせいおん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "whistling chest sound",
+        "context": {
+          "term": "笛声音",
+          "reading": "てきせいおん"
+        }
+      }
+    ],
+    "g": [
+      "whistling rale",
+      "piping rale",
+      "whistling chest sound"
+    ],
+    "g_th": [
+      "เสียงหวีดในปอด",
+      "เสียงหวีดแหลมในปอด",
+      "เสียงหวีดจากทรวงอก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 789,
+    "entry_key": "満族",
+    "term": "満族",
+    "reading": "まんぞく",
+    "seq": 2873145,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "Manchu (people)",
+        "context": {
+          "term": "満族",
+          "reading": "まんぞく"
+        }
+      }
+    ],
+    "g": [
+      "Manchu (people)"
+    ],
+    "g_th": [
+      "ชาวแมนจู"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "Manchu (people)"
+    ],
+    "xr_th": [
+      "ชาวแมนจู"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 791,
+    "entry_key": "棚出し",
+    "term": "棚出し",
+    "reading": "たなだし",
+    "seq": 2873146,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "shelf-stocking",
+        "context": {
+          "term": "棚出し",
+          "reading": "たなだし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "putting merchandise out on shelves",
+        "context": {
+          "term": "棚出し",
+          "reading": "たなだし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "restocking shelves",
+        "context": {
+          "term": "棚出し",
+          "reading": "たなだし"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① stocking shelves",
+        "context": {
+          "term": "棚出し",
+          "reading": "たなだし"
+        }
+      }
+    ],
+    "g": [
+      "shelf-stocking",
+      "putting merchandise out on shelves",
+      "restocking shelves"
+    ],
+    "g_th": [
+      "การจัดสินค้าเติมบนชั้น",
+      "การนำสินค้าไปวางบนชั้น",
+      "การเติมสินค้าบนชั้นอีกครั้ง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① stocking shelves"
+    ],
+    "xr_th": [
+      "① การเติมสินค้าบนชั้น"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 792,
+    "entry_key": "棚だし",
+    "term": "棚だし",
+    "reading": "たなだし",
+    "seq": 2873146,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "shelf-stocking",
+        "context": {
+          "term": "棚だし",
+          "reading": "たなだし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "putting merchandise out on shelves",
+        "context": {
+          "term": "棚だし",
+          "reading": "たなだし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "restocking shelves",
+        "context": {
+          "term": "棚だし",
+          "reading": "たなだし"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① stocking shelves",
+        "context": {
+          "term": "棚だし",
+          "reading": "たなだし"
+        }
+      }
+    ],
+    "g": [
+      "shelf-stocking",
+      "putting merchandise out on shelves",
+      "restocking shelves"
+    ],
+    "g_th": [
+      "การจัดสินค้าเติมบนชั้น",
+      "การนำสินค้าไปวางบนชั้น",
+      "การเติมสินค้าบนชั้นอีกครั้ง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① stocking shelves"
+    ],
+    "xr_th": [
+      "① การเติมสินค้าบนชั้น"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 793,
+    "entry_key": "号線",
+    "term": "号線",
+    "reading": "ごうせん",
+    "seq": 2873147,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "(numbered) route",
+        "context": {
+          "term": "号線",
+          "reading": "ごうせん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "line (e.g. train line)",
+        "context": {
+          "term": "号線",
+          "reading": "ごうせん"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "④ line (e.g. of a railroad); track; route; lane",
+        "context": {
+          "term": "号線",
+          "reading": "ごうせん"
+        }
+      }
+    ],
+    "g": [
+      "(numbered) route",
+      "line (e.g. train line)"
+    ],
+    "g_th": [
+      "เส้นทาง (ที่มีหมายเลข)",
+      "สาย (เช่น สายรถไฟ)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① number; edition; make; model; issue; part of that group",
+      "④ line (e.g. of a railroad); track; route; lane"
+    ],
+    "xr_th": [
+      "① หมายเลข; ฉบับ; ยี่ห้อ; รุ่น; ฉบับที่; หน่วยหนึ่งในกลุ่มนั้น",
+      "④ สาย (เช่น ทางรถไฟ); ราง; เส้นทาง; ช่องทาง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 795,
+    "entry_key": "副査",
+    "term": "副査",
+    "reading": "ふくさ",
+    "seq": 2873148,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "assistant examiner",
+        "context": {
+          "term": "副査",
+          "reading": "ふくさ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "second reader",
+        "context": {
+          "term": "副査",
+          "reading": "ふくさ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "chief examiner; chief investigator; first reader",
+        "context": {
+          "term": "副査",
+          "reading": "ふくさ"
+        }
+      }
+    ],
+    "g": [
+      "assistant examiner",
+      "second reader"
+    ],
+    "g_th": [
+      "ผู้ช่วยผู้ตรวจ",
+      "ผู้อ่านตรวจคนที่สอง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "chief examiner; chief investigator; first reader"
+    ],
+    "xr_th": [
+      "หัวหน้าผู้ตรวจ; หัวหน้าผู้สอบสวน; ผู้อ่านตรวจคนแรก"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 796,
+    "entry_key": "デキサメタゾン",
+    "term": "デキサメタゾン",
+    "reading": "デキサメタゾン",
+    "seq": 2873149,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "dexamethasone",
+        "context": {
+          "term": "デキサメタゾン",
+          "reading": "デキサメタゾン"
+        }
+      }
+    ],
+    "g": [
+      "dexamethasone"
+    ],
+    "g_th": [
+      "เดกซาเมทาโซน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 797,
+    "entry_key": "マスタースケジュール",
+    "term": "マスタースケジュール",
+    "reading": "マスタースケジュール",
+    "seq": 2873150,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "master schedule",
+        "context": {
+          "term": "マスタースケジュール",
+          "reading": "マスタースケジュール"
+        }
+      }
+    ],
+    "g": [
+      "master schedule"
+    ],
+    "g_th": [
+      "กำหนดการหลัก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 798,
+    "entry_key": "マスター・スケジュール",
+    "term": "マスター・スケジュール",
+    "reading": "マスター・スケジュール",
+    "seq": 2873150,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "master schedule",
+        "context": {
+          "term": "マスター・スケジュール",
+          "reading": "マスター・スケジュール"
+        }
+      }
+    ],
+    "g": [
+      "master schedule"
+    ],
+    "g_th": [
+      "กำหนดการหลัก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 799,
+    "entry_key": "マスケ",
+    "term": "マスケ",
+    "reading": "マスケ",
+    "seq": 2873151,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "master schedule",
+        "context": {
+          "term": "マスケ",
+          "reading": "マスケ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "master schedule",
+        "context": {
+          "term": "マスケ",
+          "reading": "マスケ"
+        }
+      }
+    ],
+    "g": [
+      "master schedule"
+    ],
+    "g_th": [
+      "กำหนดการหลัก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "master schedule"
+    ],
+    "xr_th": [
+      "กำหนดการหลัก"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 800,
+    "entry_key": "主位",
+    "term": "主位",
+    "reading": "しゅい",
+    "seq": 2873152,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "central position (e.g. in an organization)",
+        "context": {
+          "term": "主位",
+          "reading": "しゅい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "position of leadership",
+        "context": {
+          "term": "主位",
+          "reading": "しゅい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "important location",
+        "context": {
+          "term": "主位",
+          "reading": "しゅい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "central spot",
+        "context": {
+          "term": "主位",
+          "reading": "しゅい"
+        }
+      }
+    ],
+    "g": [
+      "central position (e.g. in an organization)",
+      "position of leadership",
+      "important location",
+      "central spot"
+    ],
+    "g_th": [
+      "ตำแหน่งศูนย์กลาง (เช่น ในองค์กร)",
+      "ตำแหน่งผู้นำ",
+      "ตำแหน่งสำคัญ",
+      "จุดศูนย์กลาง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 801,
+    "entry_key": "ホビーショップ",
+    "term": "ホビーショップ",
+    "reading": "ホビーショップ",
+    "seq": 2873153,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "hobby shop",
+        "context": {
+          "term": "ホビーショップ",
+          "reading": "ホビーショップ"
+        }
+      }
+    ],
+    "g": [
+      "hobby shop"
+    ],
+    "g_th": [
+      "ร้านขายสินค้าอดิเรก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 802,
+    "entry_key": "ホビー・ショップ",
+    "term": "ホビー・ショップ",
+    "reading": "ホビー・ショップ",
+    "seq": 2873153,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "hobby shop",
+        "context": {
+          "term": "ホビー・ショップ",
+          "reading": "ホビー・ショップ"
+        }
+      }
+    ],
+    "g": [
+      "hobby shop"
+    ],
+    "g_th": [
+      "ร้านขายสินค้าอดิเรก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 803,
+    "entry_key": "ウジョウジョ",
+    "term": "ウジョウジョ",
+    "reading": "ウジョウジョ",
+    "seq": 2873154,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "in swarms",
+        "context": {
+          "term": "ウジョウジョ",
+          "reading": "ウジョウジョ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① in swarms; in clusters",
+        "context": {
+          "term": "ウジョウジョ",
+          "reading": "ウジョウジョ"
+        }
+      }
+    ],
+    "g": [
+      "in swarms",
+      "in clusters"
+    ],
+    "g_th": [
+      "เป็นฝูง",
+      "เบียดเสียดกันหนาแน่น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① in swarms; in clusters"
+    ],
+    "xr_th": [
+      "① เป็นฝูง; รวมกันเป็นกลุ่ม"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 804,
+    "entry_key": "うじょうじょ",
+    "term": "うじょうじょ",
+    "reading": "うじょうじょ",
+    "seq": 2873154,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "in swarms",
+        "context": {
+          "term": "うじょうじょ",
+          "reading": "うじょうじょ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① in swarms; in clusters",
+        "context": {
+          "term": "うじょうじょ",
+          "reading": "うじょうじょ"
+        }
+      }
+    ],
+    "g": [
+      "in swarms",
+      "in clusters"
+    ],
+    "g_th": [
+      "เป็นฝูง",
+      "เบียดเสียดกันหนาแน่น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① in swarms; in clusters"
+    ],
+    "xr_th": [
+      "① เป็นฝูง; รวมกันเป็นกลุ่ม"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 805,
+    "entry_key": "エンゲージメントベイト",
+    "term": "エンゲージメントベイト",
+    "reading": "エンゲージメントベイト",
+    "seq": 2873155,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "engagement bait (on social media)",
+        "context": {
+          "term": "エンゲージメントベイト",
+          "reading": "エンゲージメントベイト"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "content designed to get users to interact with it",
+        "context": {
+          "term": "エンゲージメントベイト",
+          "reading": "エンゲージメントベイト"
+        }
+      }
+    ],
+    "g": [
+      "engagement bait (on social media)",
+      "content designed to get users to interact with it"
+    ],
+    "g_th": [
+      "เหยื่อล่อให้ผู้ใช้มีส่วนร่วม (บนโซเชียลมีเดีย)",
+      "เนื้อหาที่ออกแบบมาเพื่อกระตุ้นให้ผู้ใช้โต้ตอบ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  }
+]

@@ -1,0 +1,2821 @@
+[
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 1,
+    "entry_key": "火",
+    "term": "火",
+    "reading": "か",
+    "seq": 2248560,
+    "g": [
+      "Tuesday",
+      "fire (second of the five elements)"
+    ],
+    "g_th": [
+      "วันอังคาร",
+      "ธาตุไฟ ธาตุลำดับที่สองในธาตุทั้งห้า"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "Tuesday",
+      "① the five elements (in Chinese philosophy: wood, fire, earth, metal and water); the five phases; wu xing"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "① the five elements (in Chinese philosophy: wood, fire, earth, metal and water); the five phases; wu xing",
+        "context": {
+          "term": "火",
+          "reading": "か"
+        }
+      }
+    ],
+    "xr_th": [
+      "วันอังคาร",
+      "① ธาตุทั้งห้าในปรัชญาจีน (ไม้ ไฟ ดิน ทอง และน้ำ); วัฏธาตุทั้งห้า; อู่สิง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 2,
+    "entry_key": "木",
+    "term": "木",
+    "reading": "もく",
+    "seq": 2248570,
+    "g": [
+      "Thursday",
+      "wood (first of the five elements)"
+    ],
+    "g_th": [
+      "วันพฤหัสบดี",
+      "ธาตุไม้ ธาตุลำดับแรกในธาตุทั้งห้า"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "Thursday",
+      "① the five elements (in Chinese philosophy: wood, fire, earth, metal and water); the five phases; wu xing"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "① the five elements (in Chinese philosophy: wood, fire, earth, metal and water); the five phases; wu xing",
+        "context": {
+          "term": "木",
+          "reading": "もく"
+        }
+      }
+    ],
+    "xr_th": [
+      "วันพฤหัสบดี",
+      "① ธาตุทั้งห้าในปรัชญาจีน (ไม้ ไฟ ดิน ทอง และน้ำ); วัฏธาตุทั้งห้า; อู่สิง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 3,
+    "entry_key": "土",
+    "term": "土",
+    "reading": "ど",
+    "seq": 2248580,
+    "g": [
+      "Saturday",
+      "earth",
+      "dirt",
+      "soil",
+      "land",
+      "lands",
+      "ground",
+      "earth (third of the five elements)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "earth",
+        "context": {
+          "term": "土",
+          "reading": "ど"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "dirt",
+        "context": {
+          "term": "土",
+          "reading": "ど"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "soil",
+        "context": {
+          "term": "土",
+          "reading": "ど"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "land",
+        "context": {
+          "term": "土",
+          "reading": "ど"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "ground",
+        "context": {
+          "term": "土",
+          "reading": "ど"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "① the five elements (in Chinese philosophy: wood, fire, earth, metal and water); the five phases; wu xing",
+        "context": {
+          "term": "土",
+          "reading": "ど"
+        }
+      }
+    ],
+    "g_th": [
+      "วันเสาร์",
+      "ดิน",
+      "ดิน",
+      "ดิน",
+      "แผ่นดิน",
+      "ผืนดิน",
+      "พื้นดิน",
+      "ธาตุดิน ธาตุลำดับที่สามในธาตุทั้งห้า"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "orig. meaning"
+    ],
+    "n_th": [
+      "ความหมายดั้งเดิม"
+    ],
+    "xr": [
+      "Saturday",
+      "① the five elements (in Chinese philosophy: wood, fire, earth, metal and water); the five phases; wu xing"
+    ],
+    "xr_th": [
+      "วันเสาร์",
+      "① ธาตุทั้งห้าในปรัชญาจีน (ไม้ ไฟ ดิน ทอง และน้ำ); วัฏธาตุทั้งห้า; อู่สิง"
+    ],
+    "ex": [
+      {
+        "ja": "土日月の午前１０時半から午後４時まで開館。",
+        "en": "Open from 10:30am to 4pm on Sat, Sun, and Mon."
+      }
+    ],
+    "ex_th": [
+      "เปิดวันเสาร์ อาทิตย์ และจันทร์ เวลา 10:30 ถึง 16:00 น."
+    ]
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 4,
+    "entry_key": "修飾語句",
+    "term": "修飾語句",
+    "reading": "しゅうしょくごく",
+    "seq": 2248590,
+    "g": [
+      "modifier",
+      "qualifier"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "modifier",
+        "context": {
+          "term": "修飾語句",
+          "reading": "しゅうしょくごく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "qualifier",
+        "context": {
+          "term": "修飾語句",
+          "reading": "しゅうしょくごく"
+        }
+      }
+    ],
+    "g_th": [
+      "คำขยาย",
+      "คำจำกัดความ; คำขยาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "modifier; qualifier"
+    ],
+    "xr_th": [
+      "คำขยาย"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 5,
+    "entry_key": "わかし",
+    "term": "わかし",
+    "reading": "わかし",
+    "seq": 2248600,
+    "g": [
+      "young Japanese amberjack"
+    ],
+    "g_th": [
+      "ปลาแอมเบอร์แจ็กญี่ปุ่นวัยอ่อน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "Japanese amberjack (species of yellowtail, Seriola quinqueradiata)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "Japanese amberjack (species of yellowtail, Seriola quinqueradiata)",
+        "context": {
+          "term": "わかし",
+          "reading": "わかし"
+        }
+      }
+    ],
+    "xr_th": [
+      "ปลาหางเหลืองญี่ปุ่น (Seriola quinqueradiata)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 6,
+    "entry_key": "ワカシ",
+    "term": "ワカシ",
+    "reading": "ワカシ",
+    "seq": 2248600,
+    "g": [
+      "young Japanese amberjack"
+    ],
+    "g_th": [
+      "ปลาแอมเบอร์แจ็กญี่ปุ่นวัยอ่อน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "Japanese amberjack (species of yellowtail, Seriola quinqueradiata)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "Japanese amberjack (species of yellowtail, Seriola quinqueradiata)",
+        "context": {
+          "term": "ワカシ",
+          "reading": "ワカシ"
+        }
+      }
+    ],
+    "xr_th": [
+      "ปลาหางเหลืองญี่ปุ่น (Seriola quinqueradiata)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 7,
+    "entry_key": "つばす",
+    "term": "つばす",
+    "reading": "つばす",
+    "seq": 2248610,
+    "g": [
+      "young Japanese amberjack (Seriola quinqueradiata)"
+    ],
+    "g_th": [
+      "ปลาหางเหลืองญี่ปุ่นวัยอ่อน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "Japanese amberjack (species of yellowtail, Seriola quinqueradiata)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "Japanese amberjack (species of yellowtail, Seriola quinqueradiata)",
+        "context": {
+          "term": "つばす",
+          "reading": "つばす"
+        }
+      }
+    ],
+    "xr_th": [
+      "ปลาหางเหลืองญี่ปุ่น (Seriola quinqueradiata)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 8,
+    "entry_key": "ツバス",
+    "term": "ツバス",
+    "reading": "ツバス",
+    "seq": 2248610,
+    "g": [
+      "young Japanese amberjack (Seriola quinqueradiata)"
+    ],
+    "g_th": [
+      "ปลาหางเหลืองญี่ปุ่นวัยอ่อน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "Japanese amberjack (species of yellowtail, Seriola quinqueradiata)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "Japanese amberjack (species of yellowtail, Seriola quinqueradiata)",
+        "context": {
+          "term": "ツバス",
+          "reading": "ツバス"
+        }
+      }
+    ],
+    "xr_th": [
+      "ปลาหางเหลืองญี่ปุ่น (Seriola quinqueradiata)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 9,
+    "entry_key": "ジャムる",
+    "term": "ジャムる",
+    "reading": "ジャムる",
+    "seq": 2248620,
+    "g": [
+      "to become jammed (of a printer, gun, etc.)",
+      "to jam",
+      "to hold a jam session"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to jam",
+        "context": {
+          "term": "ジャムる",
+          "reading": "ジャムる"
+        }
+      }
+    ],
+    "g_th": [
+      "ติดขัด เช่น เครื่องพิมพ์หรือปืน",
+      "ติดขัด; รบกวนสัญญาณ",
+      "ร่วมเล่นดนตรีสดแบบด้นสด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 12,
+    "entry_key": "然して",
+    "term": "然して",
+    "reading": "さして",
+    "seq": 2248640,
+    "g": [
+      "(not) particularly",
+      "(not) especially",
+      "(not) very",
+      "(not) much"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "(not) particularly",
+        "context": {
+          "term": "然して",
+          "reading": "さして"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "(not) especially",
+        "context": {
+          "term": "然して",
+          "reading": "さして"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "(not) very",
+        "context": {
+          "term": "然して",
+          "reading": "さして"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "(not) much",
+        "context": {
+          "term": "然して",
+          "reading": "さして"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "with neg. sentence",
+        "context": {
+          "term": "然して",
+          "reading": "さして"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "The resignations would have little or no effect on upcoming indications.",
+        "context": {
+          "term": "然して",
+          "reading": "さして",
+          "japanese_example": "辞任劇は来るべき徴兵事務にはさして影響はないであろう。"
+        }
+      }
+    ],
+    "g_th": [
+      "(ไม่) โดยเฉพาะ",
+      "(ไม่) เป็นพิเศษ",
+      "(ไม่) มาก",
+      "(ไม่) มากนัก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "with neg. sentence"
+    ],
+    "n_th": [
+      "ใช้ในประโยคปฏิเสธ"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "辞任劇は来るべき徴兵事務にはさして影響はないであろう。",
+        "en": "The resignations would have little or no effect on upcoming indications."
+      }
+    ],
+    "ex_th": [
+      "การลาออกเหล่านี้แทบจะไม่มีผลต่อสัญญาณหรือแนวโน้มที่จะประกาศในเร็วๆ นี้"
+    ]
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 13,
+    "entry_key": "大宰府",
+    "term": "大宰府",
+    "reading": "だざいふ",
+    "seq": 2248650,
+    "g": [
+      "dazaifu (under the ritsuryō system, governmental office with jurisdiction over Kyushu, Iki and Tsushima)"
+    ],
+    "g_th": [
+      "ดาไซฟุ หน่วยงานปกครองคิวชู อิกิ และสึชิมะในระบบริสึเรียว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "ritsuryō system"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "ritsuryō system",
+        "context": {
+          "term": "大宰府",
+          "reading": "だざいふ"
+        }
+      }
+    ],
+    "xr_th": [
+      "ระบบกฎหมายและการปกครองริทสึเรียวของญี่ปุ่นโบราณ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 14,
+    "entry_key": "結局のところ",
+    "term": "結局のところ",
+    "reading": "けっきょくのところ",
+    "seq": 2248660,
+    "g": [
+      "in the end",
+      "at the end of the day"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "in the end",
+        "context": {
+          "term": "結局のところ",
+          "reading": "けっきょくのところ"
+        }
+      }
+    ],
+    "g_th": [
+      "ท้ายที่สุด",
+      "ท้ายที่สุด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "結局のところ、物価は上がるものだ。",
+        "en": "In the long run, prices will rise."
+      }
+    ],
+    "ex_th": [
+      "ในระยะยาว ราคาจะสูงขึ้น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 15,
+    "entry_key": "結局の所",
+    "term": "結局の所",
+    "reading": "けっきょくのところ",
+    "seq": 2248660,
+    "g": [
+      "in the end",
+      "at the end of the day"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "in the end",
+        "context": {
+          "term": "結局の所",
+          "reading": "けっきょくのところ"
+        }
+      }
+    ],
+    "g_th": [
+      "ท้ายที่สุด",
+      "ท้ายที่สุด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "結局のところ、物価は上がるものだ。",
+        "en": "In the long run, prices will rise."
+      }
+    ],
+    "ex_th": [
+      "ในระยะยาว ราคาจะสูงขึ้น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 16,
+    "entry_key": "基語",
+    "term": "基語",
+    "reading": "きご",
+    "seq": 2248670,
+    "g": [
+      "protolanguage",
+      "parent language",
+      "root word",
+      "word in the parent language"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "protolanguage",
+        "context": {
+          "term": "基語",
+          "reading": "きご"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "parent language",
+        "context": {
+          "term": "基語",
+          "reading": "きご"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "root word",
+        "context": {
+          "term": "基語",
+          "reading": "きご"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "protolanguage; parent language",
+        "context": {
+          "term": "基語",
+          "reading": "きご"
+        }
+      }
+    ],
+    "g_th": [
+      "ภาษาบรรพบุรุษ",
+      "ภาษาต้นตระกูล",
+      "คำราก",
+      "คำในภาษาบรรพบุรุษ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "protolanguage; parent language",
+      "derivative (word)"
+    ],
+    "xr_th": [
+      "ภาษาบรรพบุรุษ; ภาษาต้นตระกูล",
+      "คำอนุพันธ์"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 17,
+    "entry_key": "共通基語",
+    "term": "共通基語",
+    "reading": "きょうつうきご",
+    "seq": 2248680,
+    "g": [
+      "protolanguage"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "protolanguage",
+        "context": {
+          "term": "共通基語",
+          "reading": "きょうつうきご"
+        }
+      }
+    ],
+    "g_th": [
+      "ภาษาบรรพบุรุษ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 23,
+    "entry_key": "真人",
+    "term": "真人",
+    "reading": "まひと",
+    "seq": 2248710,
+    "g": [
+      "Mahito (highest of the eight hereditary titles)",
+      "you"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "you",
+        "context": {
+          "term": "真人",
+          "reading": "まひと"
+        }
+      }
+    ],
+    "g_th": [
+      "มาฮิโตะ ตำแหน่งสูงสุดในบรรดาบรรดาศักดิ์สืบตระกูลแปดชั้น",
+      "คุณ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "referring to someone of lower status"
+    ],
+    "n_th": [
+      "ใช้เรียกผู้มีสถานะต่ำกว่า"
+    ],
+    "xr": [
+      "eight hereditary titles (designated by Emperor Tenmu in 684 CE: Mahito, Ason, Sukune, Imiki, Michinoshi, Omi, Muraji, Inagi)"
+    ],
+    "xr_th": [
+      "บรรดาศักดิ์สืบตระกูลแปดระดับ ซึ่งจักรพรรดิเท็มมุกำหนดในปี 684 ได้แก่ มาฮิโตะ อะซง ซุคุเนะ อิมิกิ มิชิโนชิ โอมิ มุราชิ และอินางิ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 24,
+    "entry_key": "真人",
+    "term": "真人",
+    "reading": "まうと",
+    "seq": 2248710,
+    "g": [
+      "Mahito (highest of the eight hereditary titles)",
+      "you"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "you",
+        "context": {
+          "term": "真人",
+          "reading": "まうと"
+        }
+      }
+    ],
+    "g_th": [
+      "มาฮิโตะ ตำแหน่งสูงสุดในบรรดาบรรดาศักดิ์สืบตระกูลแปดชั้น",
+      "คุณ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "referring to someone of lower status"
+    ],
+    "n_th": [
+      "ใช้เรียกผู้มีสถานะต่ำกว่า"
+    ],
+    "xr": [
+      "eight hereditary titles (designated by Emperor Tenmu in 684 CE: Mahito, Ason, Sukune, Imiki, Michinoshi, Omi, Muraji, Inagi)"
+    ],
+    "xr_th": [
+      "บรรดาศักดิ์สืบตระกูลแปดระดับ ซึ่งจักรพรรดิเท็มมุกำหนดในปี 684 ได้แก่ มาฮิโตะ อะซง ซุคุเนะ อิมิกิ มิชิโนชิ โอมิ มุราชิ และอินางิ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 25,
+    "entry_key": "真人",
+    "term": "真人",
+    "reading": "もうと",
+    "seq": 2248710,
+    "g": [
+      "Mahito (highest of the eight hereditary titles)",
+      "you"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "you",
+        "context": {
+          "term": "真人",
+          "reading": "もうと"
+        }
+      }
+    ],
+    "g_th": [
+      "มาฮิโตะ ตำแหน่งสูงสุดในบรรดาบรรดาศักดิ์สืบตระกูลแปดชั้น",
+      "คุณ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "referring to someone of lower status"
+    ],
+    "n_th": [
+      "ใช้เรียกผู้มีสถานะต่ำกว่า"
+    ],
+    "xr": [
+      "eight hereditary titles (designated by Emperor Tenmu in 684 CE: Mahito, Ason, Sukune, Imiki, Michinoshi, Omi, Muraji, Inagi)"
+    ],
+    "xr_th": [
+      "บรรดาศักดิ์สืบตระกูลแปดระดับ ซึ่งจักรพรรดิเท็มมุกำหนดในปี 684 ได้แก่ มาฮิโตะ อะซง ซุคุเนะ อิมิกิ มิชิโนชิ โอมิ มุราชิ และอินางิ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 70,
+    "entry_key": "続",
+    "term": "続",
+    "reading": "ぞく",
+    "seq": 2248890,
+    "g": [
+      "sequel",
+      "second series"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "sequel",
+        "context": {
+          "term": "続",
+          "reading": "ぞく"
+        }
+      }
+    ],
+    "g_th": [
+      "ภาคต่อ",
+      "ชุดที่สอง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "oft. used in book titles"
+    ],
+    "n_th": [
+      "มักใช้ในชื่อหนังสือ"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 71,
+    "entry_key": "続",
+    "term": "続",
+    "reading": "しょく",
+    "seq": 2248890,
+    "g": [
+      "sequel",
+      "second series"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "sequel",
+        "context": {
+          "term": "続",
+          "reading": "しょく"
+        }
+      }
+    ],
+    "g_th": [
+      "ภาคต่อ",
+      "ชุดที่สอง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "oft. used in book titles"
+    ],
+    "n_th": [
+      "มักใช้ในชื่อหนังสือ"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 73,
+    "entry_key": "官司",
+    "term": "官司",
+    "reading": "かんし",
+    "seq": 2248900,
+    "g": [
+      "government office",
+      "public office",
+      "government official"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "government office",
+        "context": {
+          "term": "官司",
+          "reading": "かんし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "public office",
+        "context": {
+          "term": "官司",
+          "reading": "かんし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "government official",
+        "context": {
+          "term": "官司",
+          "reading": "かんし"
+        }
+      }
+    ],
+    "g_th": [
+      "หน่วยงานราชการ",
+      "สำนักงานของรัฐ",
+      "ข้าราชการ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 77,
+    "entry_key": "梏桎",
+    "term": "梏桎",
+    "reading": "こくしつ",
+    "seq": 2248950,
+    "g": [
+      "fetters",
+      "bonds"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "fetters",
+        "context": {
+          "term": "梏桎",
+          "reading": "こくしつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "bonds",
+        "context": {
+          "term": "梏桎",
+          "reading": "こくしつ"
+        }
+      }
+    ],
+    "g_th": [
+      "เครื่องพันธนาการ",
+      "โซ่ตรวน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "bonds; fetters"
+    ],
+    "xr_th": [
+      "พันธนาการ; โซ่ตรวน"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 79,
+    "entry_key": "常盤桜",
+    "term": "常盤桜",
+    "reading": "ときわざくら",
+    "seq": 2248970,
+    "g": [
+      "round leaved primula (Primula obconica)",
+      "primrose",
+      "poison primrose"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "primrose",
+        "context": {
+          "term": "常盤桜",
+          "reading": "ときわざくら"
+        }
+      }
+    ],
+    "g_th": [
+      "พริมูลาใบกลม (พริมูลา ออบโคนิกา)",
+      "ดอกพริมโรส",
+      "พริมโรสพิษ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 82,
+    "entry_key": "大辟",
+    "term": "大辟",
+    "reading": "たいへき",
+    "seq": 2248990,
+    "g": [
+      "severe punishment",
+      "death penalty"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "severe punishment",
+        "context": {
+          "term": "大辟",
+          "reading": "たいへき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "death penalty",
+        "context": {
+          "term": "大辟",
+          "reading": "たいへき"
+        }
+      }
+    ],
+    "g_th": [
+      "การลงโทษอย่างหนัก",
+      "โทษประหารชีวิต"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 83,
+    "entry_key": "五刑",
+    "term": "五刑",
+    "reading": "ごけい",
+    "seq": 2249000,
+    "g": [
+      "five punishments (of ancient China: tattooing, cutting off the nose, cutting off a leg, castration or confinement, death)",
+      "five punishments (of the ritsuryō system: light caning, severe caning, imprisonment, exile, death)"
+    ],
+    "g_th": [
+      "โทษห้าประการของจีนโบราณ: สักหน้า ตัดจมูก ตัดขา ตอนหรือกักขัง และประหาร",
+      "โทษห้าประการในระบบริสึเรียว: เฆี่ยนเบา เฆี่ยนหนัก จำคุก เนรเทศ และประหาร"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "ritsuryō system"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "ritsuryō system",
+        "context": {
+          "term": "五刑",
+          "reading": "ごけい"
+        }
+      }
+    ],
+    "xr_th": [
+      "ระบบกฎหมายและการปกครองริทสึเรียวของญี่ปุ่นโบราณ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 84,
+    "entry_key": "徒",
+    "term": "徒",
+    "reading": "ず",
+    "seq": 2249010,
+    "g": [
+      "imprisonment (for 1-3 years; third most severe of the five ritsuryō punishments)"
+    ],
+    "g_th": [
+      "โทษจำคุกหนึ่งถึงสามปี ซึ่งหนักเป็นอันดับสามในห้าโทษตามระบบริตสึเรียว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "② five punishments (of the ritsuryō system: light caning, severe caning, imprisonment, exile, death)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "② five punishments (of the ritsuryō system: light caning, severe caning, imprisonment, exile, death)",
+        "context": {
+          "term": "徒",
+          "reading": "ず"
+        }
+      }
+    ],
+    "xr_th": [
+      "② โทษห้าประการในระบบริทสึเรียว (เฆี่ยนเบา เฆี่ยนหนัก จำคุก เนรเทศ และประหารชีวิต)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 85,
+    "entry_key": "流",
+    "term": "流",
+    "reading": "る",
+    "seq": 2249020,
+    "g": [
+      "exile (second most severe of the five ritsuryō punishments)"
+    ],
+    "g_th": [
+      "การเนรเทศ (โทษรุนแรงอันดับสองในห้าประการของระบบริสึเรียว)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "② five punishments (of the ritsuryō system: light caning, severe caning, imprisonment, exile, death)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "② five punishments (of the ritsuryō system: light caning, severe caning, imprisonment, exile, death)",
+        "context": {
+          "term": "流",
+          "reading": "る"
+        }
+      }
+    ],
+    "xr_th": [
+      "② โทษห้าประการในระบบริทสึเรียว (เฆี่ยนเบา เฆี่ยนหนัก จำคุก เนรเทศ และประหารชีวิต)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 86,
+    "entry_key": "斬",
+    "term": "斬",
+    "reading": "ざん",
+    "seq": 2249030,
+    "g": [
+      "beheading",
+      "decapitation"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "beheading",
+        "context": {
+          "term": "斬",
+          "reading": "ざん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "decapitation",
+        "context": {
+          "term": "斬",
+          "reading": "ざん"
+        }
+      }
+    ],
+    "g_th": [
+      "การตัดศีรษะ",
+      "การตัดศีรษะ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 87,
+    "entry_key": "杖",
+    "term": "杖",
+    "reading": "じょう",
+    "seq": 2249040,
+    "g": [
+      "public caning (60-100 strokes; second least severe of the five ritsuryō punishments)"
+    ],
+    "g_th": [
+      "การเฆี่ยนในที่สาธารณะ 60–100 ครั้ง (โทษเบารองสุดในระบบริสึเรียว)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "② five punishments (of the ritsuryō system: light caning, severe caning, imprisonment, exile, death)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "② five punishments (of the ritsuryō system: light caning, severe caning, imprisonment, exile, death)",
+        "context": {
+          "term": "杖",
+          "reading": "じょう"
+        }
+      }
+    ],
+    "xr_th": [
+      "② โทษห้าประการในระบบริทสึเรียว (เฆี่ยนเบา เฆี่ยนหนัก จำคุก เนรเทศ และประหารชีวิต)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 88,
+    "entry_key": "笞",
+    "term": "笞",
+    "reading": "ち",
+    "seq": 2249050,
+    "g": [
+      "caning (10-50 strokes; least severe of the five ritsuryō punishments)"
+    ],
+    "g_th": [
+      "การลงโทษด้วยการเฆี่ยน 10–50 ครั้ง (เบาที่สุดในโทษห้าประการของระบบริสึเรียว)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "② five punishments (of the ritsuryō system: light caning, severe caning, imprisonment, exile, death)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "② five punishments (of the ritsuryō system: light caning, severe caning, imprisonment, exile, death)",
+        "context": {
+          "term": "笞",
+          "reading": "ち"
+        }
+      }
+    ],
+    "xr_th": [
+      "② โทษห้าประการในระบบริทสึเรียว (เฆี่ยนเบา เฆี่ยนหนัก จำคุก เนรเทศ และประหารชีวิต)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 89,
+    "entry_key": "笞",
+    "term": "笞",
+    "reading": "しもと",
+    "seq": 2249060,
+    "g": [
+      "scourge",
+      "whip",
+      "switch"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "scourge",
+        "context": {
+          "term": "笞",
+          "reading": "しもと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "switch",
+        "context": {
+          "term": "笞",
+          "reading": "しもと"
+        }
+      }
+    ],
+    "g_th": [
+      "แส้",
+      "แส้",
+      "ไม้เรียว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 90,
+    "entry_key": "楚",
+    "term": "楚",
+    "reading": "しもと",
+    "seq": 2249060,
+    "g": [
+      "scourge",
+      "whip",
+      "switch"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "scourge",
+        "context": {
+          "term": "楚",
+          "reading": "しもと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "switch",
+        "context": {
+          "term": "楚",
+          "reading": "しもと"
+        }
+      }
+    ],
+    "g_th": [
+      "แส้",
+      "แส้",
+      "ไม้เรียว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 91,
+    "entry_key": "葼",
+    "term": "葼",
+    "reading": "しもと",
+    "seq": 2249070,
+    "g": [
+      "slender shoot",
+      "scion",
+      "switch"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "scion",
+        "context": {
+          "term": "葼",
+          "reading": "しもと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "switch",
+        "context": {
+          "term": "葼",
+          "reading": "しもと"
+        }
+      }
+    ],
+    "g_th": [
+      "หน่อเรียว",
+      "หน่อ; กิ่งอ่อน",
+      "ไม้เรียว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 92,
+    "entry_key": "楉",
+    "term": "楉",
+    "reading": "しもと",
+    "seq": 2249070,
+    "g": [
+      "slender shoot",
+      "scion",
+      "switch"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "scion",
+        "context": {
+          "term": "楉",
+          "reading": "しもと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "switch",
+        "context": {
+          "term": "楉",
+          "reading": "しもと"
+        }
+      }
+    ],
+    "g_th": [
+      "หน่อเรียว",
+      "หน่อ; กิ่งอ่อน",
+      "ไม้เรียว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 93,
+    "entry_key": "細枝",
+    "term": "細枝",
+    "reading": "しもと",
+    "seq": 2249070,
+    "g": [
+      "slender shoot",
+      "scion",
+      "switch"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "scion",
+        "context": {
+          "term": "細枝",
+          "reading": "しもと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "switch",
+        "context": {
+          "term": "細枝",
+          "reading": "しもと"
+        }
+      }
+    ],
+    "g_th": [
+      "หน่อเรียว",
+      "หน่อ; กิ่งอ่อน",
+      "ไม้เรียว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 94,
+    "entry_key": "五罪",
+    "term": "五罪",
+    "reading": "ござい",
+    "seq": 2249080,
+    "g": [
+      "five punishments (of the ritsuryō system: light caning, severe caning, imprisonment, exile, death)",
+      "five punishments (of ancient China: tattooing, cutting off the nose, cutting off a leg, castration or confinement, death)"
+    ],
+    "g_th": [
+      "โทษห้าประการในระบบริสึเรียว: เฆี่ยนเบา เฆี่ยนหนัก จำคุก เนรเทศ และประหาร",
+      "โทษห้าประการของจีนโบราณ: สักหน้า ตัดจมูก ตัดขา ตอนหรือกักขัง และประหาร"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "② five punishments (of the ritsuryō system: light caning, severe caning, imprisonment, exile, death)",
+      "① five punishments (of ancient China: tattooing, cutting off the nose, cutting off a leg, castration or confinement, death)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "② five punishments (of the ritsuryō system: light caning, severe caning, imprisonment, exile, death)",
+        "context": {
+          "term": "五罪",
+          "reading": "ござい"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "① five punishments (of ancient China: tattooing, cutting off the nose, cutting off a leg, castration or confinement, death)",
+        "context": {
+          "term": "五罪",
+          "reading": "ござい"
+        }
+      }
+    ],
+    "xr_th": [
+      "② โทษห้าประการในระบบริทสึเรียว (เฆี่ยนเบา เฆี่ยนหนัก จำคุก เนรเทศ และประหารชีวิต)",
+      "① โทษห้าประการในจีนโบราณ (สักหน้า ตัดจมูก ตัดเท้า ตอนหรือจำคุก และประหารชีวิต)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 96,
+    "entry_key": "エコ",
+    "term": "エコ",
+    "reading": "エコ",
+    "seq": 2249100,
+    "g": [
+      "ecological",
+      "eco-"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "ecological",
+        "context": {
+          "term": "エコ",
+          "reading": "エコ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "eco-",
+        "context": {
+          "term": "エコ",
+          "reading": "エコ"
+        }
+      }
+    ],
+    "g_th": [
+      "เกี่ยวกับระบบนิเวศ",
+      "เชิงนิเวศ; อีโค-"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "ecological"
+    ],
+    "xr_th": [
+      "เชิงนิเวศน์หรือรักษ์สิ่งแวดล้อม"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 97,
+    "entry_key": "ホモニム",
+    "term": "ホモニム",
+    "reading": "ホモニム",
+    "seq": 2249110,
+    "g": [
+      "homonym"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "homonym",
+        "context": {
+          "term": "ホモニム",
+          "reading": "ホモニム"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "homophone; homonym",
+        "context": {
+          "term": "ホモニム",
+          "reading": "ホモニム"
+        }
+      }
+    ],
+    "g_th": [
+      "คำพ้องรูป"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "homophone; homonym"
+    ],
+    "xr_th": [
+      "คำพ้องเสียง; คำพ้องรูป"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 935,
+    "entry_key": "御座ります",
+    "term": "御座ります",
+    "reading": "ござります",
+    "seq": 2253030,
+    "g": [
+      "to be",
+      "to exist",
+      "to come",
+      "to go",
+      "to be (somewhere)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to be",
+        "context": {
+          "term": "御座ります",
+          "reading": "ござります"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to exist",
+        "context": {
+          "term": "御座ります",
+          "reading": "ござります"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to come",
+        "context": {
+          "term": "御座ります",
+          "reading": "ござります"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to go",
+        "context": {
+          "term": "御座ります",
+          "reading": "ござります"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to be (somewhere)",
+        "context": {
+          "term": "御座ります",
+          "reading": "ござります"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① to be; to exist",
+        "context": {
+          "term": "御座ります",
+          "reading": "ござります"
+        }
+      }
+    ],
+    "g_th": [
+      "เป็น",
+      "มีอยู่",
+      "มา",
+      "ไป",
+      "อยู่ (ที่ใดที่หนึ่ง)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① to be; to exist"
+    ],
+    "xr_th": [
+      "① เป็น; มีอยู่"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 936,
+    "entry_key": "厶ります",
+    "term": "厶ります",
+    "reading": "ござります",
+    "seq": 2253030,
+    "g": [
+      "to be",
+      "to exist",
+      "to come",
+      "to go",
+      "to be (somewhere)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to be",
+        "context": {
+          "term": "厶ります",
+          "reading": "ござります"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to exist",
+        "context": {
+          "term": "厶ります",
+          "reading": "ござります"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to come",
+        "context": {
+          "term": "厶ります",
+          "reading": "ござります"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to go",
+        "context": {
+          "term": "厶ります",
+          "reading": "ござります"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to be (somewhere)",
+        "context": {
+          "term": "厶ります",
+          "reading": "ござります"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① to be; to exist",
+        "context": {
+          "term": "厶ります",
+          "reading": "ござります"
+        }
+      }
+    ],
+    "g_th": [
+      "เป็น",
+      "มีอยู่",
+      "มา",
+      "ไป",
+      "อยู่ (ที่ใดที่หนึ่ง)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① to be; to exist"
+    ],
+    "xr_th": [
+      "① เป็น; มีอยู่"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 939,
+    "entry_key": "ごんす",
+    "term": "ごんす",
+    "reading": "ごんす",
+    "seq": 2253060,
+    "g": [
+      "to be",
+      "to exist",
+      "to come",
+      "to be (somewhere)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to be",
+        "context": {
+          "term": "ごんす",
+          "reading": "ごんす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to exist",
+        "context": {
+          "term": "ごんす",
+          "reading": "ごんす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to come",
+        "context": {
+          "term": "ごんす",
+          "reading": "ごんす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to be (somewhere)",
+        "context": {
+          "term": "ごんす",
+          "reading": "ごんす"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① to be; to exist",
+        "context": {
+          "term": "ごんす",
+          "reading": "ごんす"
+        }
+      }
+    ],
+    "g_th": [
+      "เป็น",
+      "มีอยู่",
+      "มา",
+      "อยู่ (ที่ใดที่หนึ่ง)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① to be; to exist"
+    ],
+    "xr_th": [
+      "① เป็น; มีอยู่"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 944,
+    "entry_key": "御座有る",
+    "term": "御座有る",
+    "reading": "ござある",
+    "seq": 2253100,
+    "g": [
+      "to be",
+      "to exist",
+      "to come",
+      "to go",
+      "to be (doing)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to be",
+        "context": {
+          "term": "御座有る",
+          "reading": "ござある"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to exist",
+        "context": {
+          "term": "御座有る",
+          "reading": "ござある"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to come",
+        "context": {
+          "term": "御座有る",
+          "reading": "ござある"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to go",
+        "context": {
+          "term": "御座有る",
+          "reading": "ござある"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to be (doing)",
+        "context": {
+          "term": "御座有る",
+          "reading": "ござある"
+        }
+      }
+    ],
+    "g_th": [
+      "เป็น",
+      "มีอยู่",
+      "มา",
+      "ไป",
+      "กำลังทำอยู่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "after the ～て form of a verb or the particle で"
+    ],
+    "n_th": [
+      "ตามหลังรูป ～て ของคำกริยาหรือคำช่วย で"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 945,
+    "entry_key": "御座在る",
+    "term": "御座在る",
+    "reading": "ござある",
+    "seq": 2253100,
+    "g": [
+      "to be",
+      "to exist",
+      "to come",
+      "to go",
+      "to be (doing)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to be",
+        "context": {
+          "term": "御座在る",
+          "reading": "ござある"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to exist",
+        "context": {
+          "term": "御座在る",
+          "reading": "ござある"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to come",
+        "context": {
+          "term": "御座在る",
+          "reading": "ござある"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to go",
+        "context": {
+          "term": "御座在る",
+          "reading": "ござある"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to be (doing)",
+        "context": {
+          "term": "御座在る",
+          "reading": "ござある"
+        }
+      }
+    ],
+    "g_th": [
+      "เป็น",
+      "มีอยู่",
+      "มา",
+      "ไป",
+      "กำลังทำอยู่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "after the ～て form of a verb or the particle で"
+    ],
+    "n_th": [
+      "ตามหลังรูป ～て ของคำกริยาหรือคำช่วย で"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 1290,
+    "entry_key": "辺",
+    "term": "辺",
+    "reading": "へ",
+    "seq": 2254960,
+    "g": [
+      "surrounding area",
+      "vicinity",
+      "seashore",
+      "seaside",
+      "coast",
+      "suffix used as a rough indicator of location, direction, time, etc."
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "surrounding area",
+        "context": {
+          "term": "辺",
+          "reading": "へ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "vicinity",
+        "context": {
+          "term": "辺",
+          "reading": "へ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "seashore",
+        "context": {
+          "term": "辺",
+          "reading": "へ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "seaside",
+        "context": {
+          "term": "辺",
+          "reading": "へ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "coast",
+        "context": {
+          "term": "辺",
+          "reading": "へ"
+        }
+      }
+    ],
+    "g_th": [
+      "บริเวณโดยรอบ",
+      "บริเวณใกล้เคียง",
+      "ชายทะเล",
+      "ริมทะเล",
+      "ชายฝั่ง",
+      "คำต่อท้ายที่ใช้บอกตำแหน่ง ทิศทาง เวลา ฯลฯ โดยคร่าว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "usu. べ or pronounced as え"
+    ],
+    "n_th": [
+      "มักใช้ べ หรือออกเสียงเป็น え"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 1291,
+    "entry_key": "方",
+    "term": "方",
+    "reading": "へ",
+    "seq": 2254960,
+    "g": [
+      "surrounding area",
+      "vicinity",
+      "seashore",
+      "seaside",
+      "coast",
+      "suffix used as a rough indicator of location, direction, time, etc."
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "surrounding area",
+        "context": {
+          "term": "方",
+          "reading": "へ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "vicinity",
+        "context": {
+          "term": "方",
+          "reading": "へ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "seashore",
+        "context": {
+          "term": "方",
+          "reading": "へ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "seaside",
+        "context": {
+          "term": "方",
+          "reading": "へ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "coast",
+        "context": {
+          "term": "方",
+          "reading": "へ"
+        }
+      }
+    ],
+    "g_th": [
+      "บริเวณโดยรอบ",
+      "บริเวณใกล้เคียง",
+      "ชายทะเล",
+      "ริมทะเล",
+      "ชายฝั่ง",
+      "คำต่อท้ายที่ใช้บอกตำแหน่ง ทิศทาง เวลา ฯลฯ โดยคร่าว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "usu. べ or pronounced as え"
+    ],
+    "n_th": [
+      "มักใช้ べ หรือออกเสียงเป็น え"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 1608,
+    "entry_key": "ばかし",
+    "term": "ばかし",
+    "reading": "ばかし",
+    "seq": 2256550,
+    "g": [
+      "approximately",
+      "about",
+      "only",
+      "nothing but",
+      "just (finished, etc.)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "approximately",
+        "context": {
+          "term": "ばかし",
+          "reading": "ばかし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "about",
+        "context": {
+          "term": "ばかし",
+          "reading": "ばかし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "only",
+        "context": {
+          "term": "ばかし",
+          "reading": "ばかし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "nothing but",
+        "context": {
+          "term": "ばかし",
+          "reading": "ばかし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "just (finished, etc.)",
+        "context": {
+          "term": "ばかし",
+          "reading": "ばかし"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "after the -ta form of a verb",
+        "context": {
+          "term": "ばかし",
+          "reading": "ばかし"
+        }
+      }
+    ],
+    "g_th": [
+      "ประมาณ",
+      "ประมาณ",
+      "เท่านั้น",
+      "มีแต่; ไม่มีอะไรนอกจาก",
+      "เพิ่ง (ทำเสร็จ เป็นต้น)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "after the -ta form of a verb"
+    ],
+    "n_th": [
+      "ตามหลังกริยารูป -た"
+    ],
+    "xr": [
+      "② approximately; about",
+      "① only; merely; nothing but; no more than",
+      "③ just (finished, etc.)"
+    ],
+    "xr_th": [
+      "② ประมาณ; ราวๆ",
+      "① เพียง; แค่; เท่านั้น",
+      "③ เพิ่ง (ทำเสร็จ เป็นต้น)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 1609,
+    "entry_key": "許し",
+    "term": "許し",
+    "reading": "ばかし",
+    "seq": 2256550,
+    "g": [
+      "approximately",
+      "about",
+      "only",
+      "nothing but",
+      "just (finished, etc.)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "approximately",
+        "context": {
+          "term": "許し",
+          "reading": "ばかし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "about",
+        "context": {
+          "term": "許し",
+          "reading": "ばかし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "only",
+        "context": {
+          "term": "許し",
+          "reading": "ばかし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "nothing but",
+        "context": {
+          "term": "許し",
+          "reading": "ばかし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "just (finished, etc.)",
+        "context": {
+          "term": "許し",
+          "reading": "ばかし"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "after the -ta form of a verb",
+        "context": {
+          "term": "許し",
+          "reading": "ばかし"
+        }
+      }
+    ],
+    "g_th": [
+      "ประมาณ",
+      "ประมาณ",
+      "เท่านั้น",
+      "มีแต่; ไม่มีอะไรนอกจาก",
+      "เพิ่ง (ทำเสร็จ เป็นต้น)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "after the -ta form of a verb"
+    ],
+    "n_th": [
+      "ตามหลังกริยารูป -た"
+    ],
+    "xr": [
+      "② approximately; about",
+      "① only; merely; nothing but; no more than",
+      "③ just (finished, etc.)"
+    ],
+    "xr_th": [
+      "② ประมาณ; ราวๆ",
+      "① เพียง; แค่; เท่านั้น",
+      "③ เพิ่ง (ทำเสร็จ เป็นต้น)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 1610,
+    "entry_key": "許",
+    "term": "許",
+    "reading": "ばかし",
+    "seq": 2256550,
+    "g": [
+      "approximately",
+      "about",
+      "only",
+      "nothing but",
+      "just (finished, etc.)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "approximately",
+        "context": {
+          "term": "許",
+          "reading": "ばかし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "about",
+        "context": {
+          "term": "許",
+          "reading": "ばかし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "only",
+        "context": {
+          "term": "許",
+          "reading": "ばかし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "nothing but",
+        "context": {
+          "term": "許",
+          "reading": "ばかし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "just (finished, etc.)",
+        "context": {
+          "term": "許",
+          "reading": "ばかし"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "after the -ta form of a verb",
+        "context": {
+          "term": "許",
+          "reading": "ばかし"
+        }
+      }
+    ],
+    "g_th": [
+      "ประมาณ",
+      "ประมาณ",
+      "เท่านั้น",
+      "มีแต่; ไม่มีอะไรนอกจาก",
+      "เพิ่ง (ทำเสร็จ เป็นต้น)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "after the -ta form of a verb"
+    ],
+    "n_th": [
+      "ตามหลังกริยารูป -た"
+    ],
+    "xr": [
+      "② approximately; about",
+      "① only; merely; nothing but; no more than",
+      "③ just (finished, etc.)"
+    ],
+    "xr_th": [
+      "② ประมาณ; ราวๆ",
+      "① เพียง; แค่; เท่านั้น",
+      "③ เพิ่ง (ทำเสร็จ เป็นต้น)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 1611,
+    "entry_key": "ばっかし",
+    "term": "ばっかし",
+    "reading": "ばっかし",
+    "seq": 2256550,
+    "g": [
+      "approximately",
+      "about",
+      "only",
+      "nothing but",
+      "just (finished, etc.)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "approximately",
+        "context": {
+          "term": "ばっかし",
+          "reading": "ばっかし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "about",
+        "context": {
+          "term": "ばっかし",
+          "reading": "ばっかし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "only",
+        "context": {
+          "term": "ばっかし",
+          "reading": "ばっかし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "nothing but",
+        "context": {
+          "term": "ばっかし",
+          "reading": "ばっかし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "just (finished, etc.)",
+        "context": {
+          "term": "ばっかし",
+          "reading": "ばっかし"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "after the -ta form of a verb",
+        "context": {
+          "term": "ばっかし",
+          "reading": "ばっかし"
+        }
+      }
+    ],
+    "g_th": [
+      "ประมาณ",
+      "ประมาณ",
+      "เท่านั้น",
+      "มีแต่; ไม่มีอะไรนอกจาก",
+      "เพิ่ง (ทำเสร็จ เป็นต้น)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "after the -ta form of a verb"
+    ],
+    "n_th": [
+      "ตามหลังกริยารูป -た"
+    ],
+    "xr": [
+      "② approximately; about",
+      "① only; merely; nothing but; no more than",
+      "③ just (finished, etc.)"
+    ],
+    "xr_th": [
+      "② ประมาณ; ราวๆ",
+      "① เพียง; แค่; เท่านั้น",
+      "③ เพิ่ง (ทำเสร็จ เป็นต้น)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 1612,
+    "entry_key": "許し",
+    "term": "許し",
+    "reading": "ばっかし",
+    "seq": 2256550,
+    "g": [
+      "approximately",
+      "about",
+      "only",
+      "nothing but",
+      "just (finished, etc.)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "approximately",
+        "context": {
+          "term": "許し",
+          "reading": "ばっかし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "about",
+        "context": {
+          "term": "許し",
+          "reading": "ばっかし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "only",
+        "context": {
+          "term": "許し",
+          "reading": "ばっかし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "nothing but",
+        "context": {
+          "term": "許し",
+          "reading": "ばっかし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "just (finished, etc.)",
+        "context": {
+          "term": "許し",
+          "reading": "ばっかし"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "after the -ta form of a verb",
+        "context": {
+          "term": "許し",
+          "reading": "ばっかし"
+        }
+      }
+    ],
+    "g_th": [
+      "ประมาณ",
+      "ประมาณ",
+      "เท่านั้น",
+      "มีแต่; ไม่มีอะไรนอกจาก",
+      "เพิ่ง (ทำเสร็จ เป็นต้น)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "after the -ta form of a verb"
+    ],
+    "n_th": [
+      "ตามหลังกริยารูป -た"
+    ],
+    "xr": [
+      "② approximately; about",
+      "① only; merely; nothing but; no more than",
+      "③ just (finished, etc.)"
+    ],
+    "xr_th": [
+      "② ประมาณ; ราวๆ",
+      "① เพียง; แค่; เท่านั้น",
+      "③ เพิ่ง (ทำเสร็จ เป็นต้น)"
+    ],
+    "ex": [],
+    "ex_th": []
+  }
+]

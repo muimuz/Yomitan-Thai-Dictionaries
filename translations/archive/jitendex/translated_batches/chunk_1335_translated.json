@@ -1,0 +1,2843 @@
+[
+  {
+    "bank_file": "term_bank_214.json",
+    "bank_index": 4,
+    "entry_key": "グーテン・ターク",
+    "term": "グーテン・ターク",
+    "reading": "グーテン・ターク",
+    "seq": 2867777,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "hello",
+        "context": {
+          "term": "グーテン・ターク",
+          "reading": "グーテン・ターク"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "good day",
+        "context": {
+          "term": "グーテン・ターク",
+          "reading": "グーテン・ターク"
+        }
+      }
+    ],
+    "g": [
+      "hello",
+      "good day"
+    ],
+    "g_th": [
+      "สวัสดี",
+      "สวัสดี"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_214.json",
+    "bank_index": 8,
+    "entry_key": "手を緩める",
+    "term": "手を緩める",
+    "reading": "てをゆるめる",
+    "seq": 2867780,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to ease off",
+        "context": {
+          "term": "手を緩める",
+          "reading": "てをゆるめる"
+        }
+      }
+    ],
+    "g": [
+      "to let up",
+      "to ease off",
+      "to relent"
+    ],
+    "g_th": [
+      "ผ่อนคลายลง",
+      "ผ่อนแรง; เบามือลง",
+      "ยอมอ่อนข้อ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_214.json",
+    "bank_index": 9,
+    "entry_key": "空き店",
+    "term": "空き店",
+    "reading": "あきみせ",
+    "seq": 2867781,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "vacant store",
+        "context": {
+          "term": "空き店",
+          "reading": "あきみせ"
+        }
+      }
+    ],
+    "g": [
+      "empty store",
+      "vacant store"
+    ],
+    "g_th": [
+      "ร้านค้าว่าง",
+      "ร้านที่ว่างอยู่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_214.json",
+    "bank_index": 10,
+    "entry_key": "明き店",
+    "term": "明き店",
+    "reading": "あきみせ",
+    "seq": 2867781,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "vacant store",
+        "context": {
+          "term": "明き店",
+          "reading": "あきみせ"
+        }
+      }
+    ],
+    "g": [
+      "empty store",
+      "vacant store"
+    ],
+    "g_th": [
+      "ร้านค้าว่าง",
+      "ร้านที่ว่างอยู่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_214.json",
+    "bank_index": 15,
+    "entry_key": "ダサダサ",
+    "term": "ダサダサ",
+    "reading": "ダサダサ",
+    "seq": 2867783,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "lame",
+        "context": {
+          "term": "ダサダサ",
+          "reading": "ダサダサ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "uncool",
+        "context": {
+          "term": "ダサダサ",
+          "reading": "ダサダサ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "unstylish",
+        "context": {
+          "term": "ダサダサ",
+          "reading": "ダサダサ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "uncool; lame; unfashionable; unstylish; tacky; tasteless; ugly; corny; pathetic (behaviour); sad",
+        "context": {
+          "term": "ダサダサ",
+          "reading": "ダサダサ"
+        }
+      }
+    ],
+    "g": [
+      "lame",
+      "uncool",
+      "unstylish"
+    ],
+    "g_th": [
+      "เชย; ไม่เท่",
+      "ไม่เท่; เชย",
+      "ไม่ทันสมัย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "uncool; lame; unfashionable; unstylish; tacky; tasteless; ugly; corny; pathetic (behaviour); sad"
+    ],
+    "xr_th": [
+      "ไม่เท่; เชย; ไม่ทันสมัย; แต่งตัวไม่เป็น; ฉูดฉาดไร้รสนิยม; ไม่มีรสนิยม; น่าเกลียด; ฝืด; น่าสมเพช (พฤติกรรม); น่าเศร้า"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_214.json",
+    "bank_index": 16,
+    "entry_key": "ださださ",
+    "term": "ださださ",
+    "reading": "ださださ",
+    "seq": 2867783,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "lame",
+        "context": {
+          "term": "ださださ",
+          "reading": "ださださ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "uncool",
+        "context": {
+          "term": "ださださ",
+          "reading": "ださださ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "unstylish",
+        "context": {
+          "term": "ださださ",
+          "reading": "ださださ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "uncool; lame; unfashionable; unstylish; tacky; tasteless; ugly; corny; pathetic (behaviour); sad",
+        "context": {
+          "term": "ださださ",
+          "reading": "ださださ"
+        }
+      }
+    ],
+    "g": [
+      "lame",
+      "uncool",
+      "unstylish"
+    ],
+    "g_th": [
+      "เชย; ไม่เท่",
+      "ไม่เท่; เชย",
+      "ไม่ทันสมัย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "uncool; lame; unfashionable; unstylish; tacky; tasteless; ugly; corny; pathetic (behaviour); sad"
+    ],
+    "xr_th": [
+      "ไม่เท่; เชย; ไม่ทันสมัย; แต่งตัวไม่เป็น; ฉูดฉาดไร้รสนิยม; ไม่มีรสนิยม; น่าเกลียด; ฝืด; น่าสมเพช (พฤติกรรม); น่าเศร้า"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_214.json",
+    "bank_index": 21,
+    "entry_key": "最高情報責任者",
+    "term": "最高情報責任者",
+    "reading": "さいこうじょうほうせきにんしゃ",
+    "seq": 2867788,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "CIO",
+        "context": {
+          "term": "最高情報責任者",
+          "reading": "さいこうじょうほうせきにんしゃ"
+        }
+      }
+    ],
+    "g": [
+      "chief information officer",
+      "CIO"
+    ],
+    "g_th": [
+      "ประธานเจ้าหน้าที่ฝ่ายสารสนเทศ",
+      "ประธานเจ้าหน้าที่ฝ่ายสารสนเทศ (CIO)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_214.json",
+    "bank_index": 23,
+    "entry_key": "最高投資責任者",
+    "term": "最高投資責任者",
+    "reading": "さいこうとうしせきにんしゃ",
+    "seq": 2867789,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "CIO",
+        "context": {
+          "term": "最高投資責任者",
+          "reading": "さいこうとうしせきにんしゃ"
+        }
+      }
+    ],
+    "g": [
+      "chief investment officer",
+      "CIO"
+    ],
+    "g_th": [
+      "ประธานเจ้าหน้าที่ฝ่ายการลงทุน",
+      "ประธานเจ้าหน้าที่ฝ่ายสารสนเทศ (CIO)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_214.json",
+    "bank_index": 25,
+    "entry_key": "ＣＩＯ",
+    "term": "ＣＩＯ",
+    "reading": "シー・アイ・オー",
+    "seq": 2867790,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "CIO",
+        "context": {
+          "term": "ＣＩＯ",
+          "reading": "シー・アイ・オー"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "CIO",
+        "context": {
+          "term": "ＣＩＯ",
+          "reading": "シー・アイ・オー"
+        }
+      }
+    ],
+    "g": [
+      "chief information officer",
+      "CIO",
+      "chief investment officer",
+      "CIO"
+    ],
+    "g_th": [
+      "ประธานเจ้าหน้าที่ฝ่ายสารสนเทศ",
+      "ประธานเจ้าหน้าที่ฝ่ายสารสนเทศ (CIO)",
+      "ประธานเจ้าหน้าที่ฝ่ายการลงทุน",
+      "ประธานเจ้าหน้าที่ฝ่ายสารสนเทศ (CIO)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "chief information officer; CIO",
+      "chief investment officer; CIO"
+    ],
+    "xr_th": [
+      "ประธานเจ้าหน้าที่ฝ่ายสารสนเทศ; ซีไอโอ",
+      "ประธานเจ้าหน้าที่ฝ่ายการลงทุน; ซีไอโอ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_214.json",
+    "bank_index": 46,
+    "entry_key": "ジャックフルーツ",
+    "term": "ジャックフルーツ",
+    "reading": "ジャックフルーツ",
+    "seq": 2867799,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "jackfruit (Artocarpus heterophyllus)",
+        "context": {
+          "term": "ジャックフルーツ",
+          "reading": "ジャックフルーツ"
+        }
+      }
+    ],
+    "g": [
+      "jackfruit (Artocarpus heterophyllus)"
+    ],
+    "g_th": [
+      "ขนุน (Artocarpus heterophyllus)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_214.json",
+    "bank_index": 50,
+    "entry_key": "榕樹",
+    "term": "榕樹",
+    "reading": "ようじゅ",
+    "seq": 2867801,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "Chinese banyan (Ficus microcarpa)",
+        "context": {
+          "term": "榕樹",
+          "reading": "ようじゅ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "Malayan banyan",
+        "context": {
+          "term": "榕樹",
+          "reading": "ようじゅ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "Indian laurel",
+        "context": {
+          "term": "榕樹",
+          "reading": "ようじゅ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "curtain fig",
+        "context": {
+          "term": "榕樹",
+          "reading": "ようじゅ"
+        }
+      }
+    ],
+    "g": [
+      "Chinese banyan (Ficus microcarpa)",
+      "Malayan banyan",
+      "Indian laurel",
+      "curtain fig"
+    ],
+    "g_th": [
+      "ไทรจีน (Ficus microcarpa)",
+      "ไทรมลายู",
+      "ไทรอินเดีย",
+      "ไทรม่าน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "Chinese banyan (Ficus microcarpa); Malayan banyan; Indian laurel; curtain fig"
+    ],
+    "xr_th": [
+      "ไทรจีน; ไทรมลายู; ไทรอินเดีย; ไทรม่าน"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_214.json",
+    "bank_index": 62,
+    "entry_key": "受容性",
+    "term": "受容性",
+    "reading": "じゅようせい",
+    "seq": 2867807,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "receptivity",
+        "context": {
+          "term": "受容性",
+          "reading": "じゅようせい"
+        }
+      }
+    ],
+    "g": [
+      "receptivity",
+      "receptiveness"
+    ],
+    "g_th": [
+      "ความเปิดรับ",
+      "ความเปิดรับ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_214.json",
+    "bank_index": 63,
+    "entry_key": "受容力",
+    "term": "受容力",
+    "reading": "じゅようりょく",
+    "seq": 2867808,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "receptivity",
+        "context": {
+          "term": "受容力",
+          "reading": "じゅようりょく"
+        }
+      }
+    ],
+    "g": [
+      "receptive capacity",
+      "receptiveness",
+      "receptivity"
+    ],
+    "g_th": [
+      "ความสามารถในการรับรู้หรือตอบสนอง",
+      "ความเปิดรับ",
+      "ความเปิดรับ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_214.json",
+    "bank_index": 74,
+    "entry_key": "擦傷",
+    "term": "擦傷",
+    "reading": "さっしょう",
+    "seq": 2867815,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "abrasion",
+        "context": {
+          "term": "擦傷",
+          "reading": "さっしょう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "graze",
+        "context": {
+          "term": "擦傷",
+          "reading": "さっしょう"
+        }
+      }
+    ],
+    "g": [
+      "abrasion",
+      "chafe",
+      "graze"
+    ],
+    "g_th": [
+      "รอยถลอก",
+      "เสียดสีจนระคายเคือง",
+      "แผลถลอก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_214.json",
+    "bank_index": 75,
+    "entry_key": "独占販売権",
+    "term": "独占販売権",
+    "reading": "どくせんはんばいけん",
+    "seq": 2867816,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "exclusive sales rights",
+        "context": {
+          "term": "独占販売権",
+          "reading": "どくせんはんばいけん"
+        }
+      }
+    ],
+    "g": [
+      "exclusive distribution rights",
+      "exclusive sales rights",
+      "exclusive marketing rights"
+    ],
+    "g_th": [
+      "สิทธิในการจัดจำหน่ายแต่เพียงผู้เดียว",
+      "สิทธิในการจำหน่ายแต่เพียงผู้เดียว",
+      "สิทธิในการทำตลาดแต่เพียงผู้เดียว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_214.json",
+    "bank_index": 87,
+    "entry_key": "マネジメントバイアウト",
+    "term": "マネジメントバイアウト",
+    "reading": "マネジメントバイアウト",
+    "seq": 2867819,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "MBO",
+        "context": {
+          "term": "マネジメントバイアウト",
+          "reading": "マネジメントバイアウト"
+        }
+      }
+    ],
+    "g": [
+      "management buyout",
+      "MBO"
+    ],
+    "g_th": [
+      "การซื้อกิจการโดยทีมผู้บริหาร",
+      "การซื้อกิจการโดยฝ่ายบริหาร (MBO)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_214.json",
+    "bank_index": 88,
+    "entry_key": "マネジメント・バイアウト",
+    "term": "マネジメント・バイアウト",
+    "reading": "マネジメント・バイアウト",
+    "seq": 2867819,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "MBO",
+        "context": {
+          "term": "マネジメント・バイアウト",
+          "reading": "マネジメント・バイアウト"
+        }
+      }
+    ],
+    "g": [
+      "management buyout",
+      "MBO"
+    ],
+    "g_th": [
+      "การซื้อกิจการโดยทีมผู้บริหาร",
+      "การซื้อกิจการโดยฝ่ายบริหาร (MBO)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_214.json",
+    "bank_index": 90,
+    "entry_key": "ＭＢＯ",
+    "term": "ＭＢＯ",
+    "reading": "エム・ビー・オー",
+    "seq": 2867820,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "management by objectives",
+        "context": {
+          "term": "ＭＢＯ",
+          "reading": "エム・ビー・オー"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "MBO",
+        "context": {
+          "term": "ＭＢＯ",
+          "reading": "エム・ビー・オー"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "MBO",
+        "context": {
+          "term": "ＭＢＯ",
+          "reading": "エム・ビー・オー"
+        }
+      }
+    ],
+    "g": [
+      "management by objectives",
+      "MBO",
+      "management buyout",
+      "MBO"
+    ],
+    "g_th": [
+      "การบริหารโดยยึดวัตถุประสงค์",
+      "การซื้อกิจการโดยฝ่ายบริหาร (MBO)",
+      "การซื้อกิจการโดยทีมผู้บริหาร",
+      "การซื้อกิจการโดยฝ่ายบริหาร (MBO)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "management by objectives; MBO",
+      "management buyout; MBO"
+    ],
+    "xr_th": [
+      "การบริหารโดยยึดวัตถุประสงค์; เอ็มบีโอ",
+      "การซื้อกิจการโดยทีมผู้บริหาร; เอ็มบีโอ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_214.json",
+    "bank_index": 98,
+    "entry_key": "串刺し検索",
+    "term": "串刺し検索",
+    "reading": "くしざしけんさく",
+    "seq": 2867823,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "federated search",
+        "context": {
+          "term": "串刺し検索",
+          "reading": "くしざしけんさく"
+        }
+      }
+    ],
+    "g": [
+      "federated search",
+      "cross-database search",
+      "multi-database search",
+      "searching multiple databases at once with a single query"
+    ],
+    "g_th": [
+      "การค้นหาแบบรวมจากหลายแหล่ง",
+      "การค้นหาข้ามฐานข้อมูล",
+      "การค้นหาจากหลายฐานข้อมูล",
+      "การค้นหาหลายฐานข้อมูลพร้อมกันด้วยคำค้นเดียว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "federated search; cross-database search; multi-database search; searching multiple databases at once with a single query"
+    ],
+    "xr_th": [
+      "การค้นหาแบบรวมศูนย์ข้ามฐานข้อมูล โดยใช้คำค้นเดียวค้นหลายฐานพร้อมกัน"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_214.json",
+    "bank_index": 102,
+    "entry_key": "目標による管理",
+    "term": "目標による管理",
+    "reading": "もくひょうによるかんり",
+    "seq": 2867824,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "management by objectives",
+        "context": {
+          "term": "目標による管理",
+          "reading": "もくひょうによるかんり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "MBO",
+        "context": {
+          "term": "目標による管理",
+          "reading": "もくひょうによるかんり"
+        }
+      }
+    ],
+    "g": [
+      "management by objectives",
+      "MBO"
+    ],
+    "g_th": [
+      "การบริหารโดยยึดวัตถุประสงค์",
+      "การซื้อกิจการโดยฝ่ายบริหาร (MBO)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "management by objectives; MBO"
+    ],
+    "xr_th": [
+      "การบริหารโดยยึดวัตถุประสงค์; เอ็มบีโอ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_214.json",
+    "bank_index": 104,
+    "entry_key": "血が引く",
+    "term": "血が引く",
+    "reading": "ちがひく",
+    "seq": 2867826,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to turn white",
+        "context": {
+          "term": "血が引く",
+          "reading": "ちがひく"
+        }
+      }
+    ],
+    "g": [
+      "to go pale (with fear, etc.)",
+      "to turn white"
+    ],
+    "g_th": [
+      "หน้าซีด (ด้วยความกลัว เป็นต้น)",
+      "ซีดเผือด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "to go pale; to grow pale; to lose color; to turn white"
+    ],
+    "xr_th": [
+      "หน้าซีด; สีหน้าขาวซีด"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_214.json",
+    "bank_index": 934,
+    "entry_key": "肉穴",
+    "term": "肉穴",
+    "reading": "にくあな",
+    "seq": 2868295,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "vagina",
+        "context": {
+          "term": "肉穴",
+          "reading": "にくあな"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "anus",
+        "context": {
+          "term": "肉穴",
+          "reading": "にくあな"
+        }
+      }
+    ],
+    "g": [
+      "vagina",
+      "anus"
+    ],
+    "g_th": [
+      "ช่องคลอด",
+      "ทวารหนัก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_214.json",
+    "bank_index": 1248,
+    "entry_key": "うにうに",
+    "term": "うにうに",
+    "reading": "うにうに",
+    "seq": 2868464,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "irritatedly",
+        "context": {
+          "term": "うにうに",
+          "reading": "うにうに"
+        }
+      }
+    ],
+    "g": [
+      "aimlessly (e.g. spend one's time)",
+      "(be) in a disorderly state",
+      "(do) in a messy fashion",
+      "fumblingly",
+      "idling away",
+      "in disarray",
+      "with a hazy feeling",
+      "in a muddled state of mind",
+      "unsettledly",
+      "irritatedly"
+    ],
+    "g_th": [
+      "อย่างไร้จุดหมาย (เช่น ใช้เวลาไปเรื่อยเปื่อย)",
+      "(อยู่ใน) สภาพไม่เป็นระเบียบ",
+      "(ทำ) อย่างยุ่งเหยิง",
+      "อย่างเงอะงะ",
+      "ปล่อยเวลาให้สูญเปล่า",
+      "กระจัดกระจายไม่เป็นระเบียบ",
+      "ด้วยความรู้สึกพร่ามัว",
+      "ในสภาพจิตใจสับสน",
+      "อย่างกระสับกระส่าย",
+      "อย่างหงุดหงิด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_214.json",
+    "bank_index": 1249,
+    "entry_key": "ウニウニ",
+    "term": "ウニウニ",
+    "reading": "ウニウニ",
+    "seq": 2868464,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "irritatedly",
+        "context": {
+          "term": "ウニウニ",
+          "reading": "ウニウニ"
+        }
+      }
+    ],
+    "g": [
+      "aimlessly (e.g. spend one's time)",
+      "(be) in a disorderly state",
+      "(do) in a messy fashion",
+      "fumblingly",
+      "idling away",
+      "in disarray",
+      "with a hazy feeling",
+      "in a muddled state of mind",
+      "unsettledly",
+      "irritatedly"
+    ],
+    "g_th": [
+      "อย่างไร้จุดหมาย (เช่น ใช้เวลาไปเรื่อยเปื่อย)",
+      "(อยู่ใน) สภาพไม่เป็นระเบียบ",
+      "(ทำ) อย่างยุ่งเหยิง",
+      "อย่างเงอะงะ",
+      "ปล่อยเวลาให้สูญเปล่า",
+      "กระจัดกระจายไม่เป็นระเบียบ",
+      "ด้วยความรู้สึกพร่ามัว",
+      "ในสภาพจิตใจสับสน",
+      "อย่างกระสับกระส่าย",
+      "อย่างหงุดหงิด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_214.json",
+    "bank_index": 1392,
+    "entry_key": "こさえる",
+    "term": "こさえる",
+    "reading": "こさえる",
+    "seq": 2868537,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to make",
+        "context": {
+          "term": "こさえる",
+          "reading": "こさえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to manufacture",
+        "context": {
+          "term": "こさえる",
+          "reading": "こさえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to fabricate",
+        "context": {
+          "term": "こさえる",
+          "reading": "こさえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to build",
+        "context": {
+          "term": "こさえる",
+          "reading": "こさえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to construct",
+        "context": {
+          "term": "こさえる",
+          "reading": "こさえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "to prepare",
+        "context": {
+          "term": "こさえる",
+          "reading": "こさえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "to get ready",
+        "context": {
+          "term": "こさえる",
+          "reading": "こさえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "to make (in advance)",
+        "context": {
+          "term": "こさえる",
+          "reading": "こさえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "to dress (oneself in)",
+        "context": {
+          "term": "こさえる",
+          "reading": "こさえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "to dress up (in)",
+        "context": {
+          "term": "こさえる",
+          "reading": "こさえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "to put on (one's makeup, a dress, etc.)",
+        "context": {
+          "term": "こさえる",
+          "reading": "こさえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 11,
+        "source": "to adorn (oneself in)",
+        "context": {
+          "term": "こさえる",
+          "reading": "こさえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 12,
+        "source": "to raise money (for)",
+        "context": {
+          "term": "こさえる",
+          "reading": "こさえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 14,
+        "source": "to save up",
+        "context": {
+          "term": "こさえる",
+          "reading": "こさえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 16,
+        "source": "to have (a child, partner, lover, etc.)",
+        "context": {
+          "term": "こさえる",
+          "reading": "こさえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 17,
+        "source": "to make (a friend)",
+        "context": {
+          "term": "こさえる",
+          "reading": "こさえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 18,
+        "source": "to start (an affair)",
+        "context": {
+          "term": "こさえる",
+          "reading": "こさえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 19,
+        "source": "to make up (e.g. an excuse)",
+        "context": {
+          "term": "こさえる",
+          "reading": "こさえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 20,
+        "source": "to fabricate (a story)",
+        "context": {
+          "term": "こさえる",
+          "reading": "こさえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 21,
+        "source": "to invent",
+        "context": {
+          "term": "こさえる",
+          "reading": "こさえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 22,
+        "source": "to concoct",
+        "context": {
+          "term": "こさえる",
+          "reading": "こさえる"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "His long sickness ran him into debt.",
+        "context": {
+          "term": "こさえる",
+          "reading": "こさえる",
+          "japanese_example": "長いわずらいで彼は借金をこさえた。"
+        }
+      }
+    ],
+    "g": [
+      "to make",
+      "to manufacture",
+      "to fabricate",
+      "to build",
+      "to construct",
+      "to prepare",
+      "to get ready",
+      "to make (in advance)",
+      "to dress (oneself in)",
+      "to dress up (in)",
+      "to put on (one's makeup, a dress, etc.)",
+      "to adorn (oneself in)",
+      "to raise money (for)",
+      "to gather (money)",
+      "to save up",
+      "to incur (a debt)",
+      "to have (a child, partner, lover, etc.)",
+      "to make (a friend)",
+      "to start (an affair)",
+      "to make up (e.g. an excuse)",
+      "to fabricate (a story)",
+      "to invent",
+      "to concoct"
+    ],
+    "g_th": [
+      "ทำ",
+      "ผลิต",
+      "ประดิษฐ์; กุเรื่อง",
+      "สร้าง",
+      "ก่อสร้าง",
+      "เตรียม",
+      "เตรียมพร้อม",
+      "ทำเตรียมไว้ล่วงหน้า",
+      "แต่งตัวด้วย",
+      "แต่งตัวด้วยชุด...",
+      "แต่งหน้า; สวมชุด เป็นต้น",
+      "ประดับตกแต่งตนเองด้วย",
+      "ระดมเงินทุน (สำหรับ)",
+      "รวบรวม (เงิน)",
+      "เก็บออม",
+      "ก่อหนี้",
+      "มี (ลูก คู่ครอง คนรัก เป็นต้น)",
+      "หา (เพื่อน)",
+      "เริ่มมีความสัมพันธ์ชู้สาว",
+      "แต่งขึ้น (เช่น ข้อแก้ตัว)",
+      "กุเรื่องขึ้น",
+      "คิดค้น",
+      "ปรุงแต่ง; กุขึ้น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① to make; to manufacture; to fabricate",
+      "② to build; to construct",
+      "③ to prepare; to get ready; to make (in advance)",
+      "④ to dress (oneself in); to dress up (in); to put on (one's makeup, a dress, etc.); to adorn (oneself in)",
+      "⑤ to raise money (for); to gather (a sum); to save up; to incur (a debt)",
+      "⑥ to have (a child, partner, lover, etc.); to make (a friend); to start (an affair)",
+      "⑦ to make up (e.g. an excuse); to fabricate (a story); to invent; to concoct"
+    ],
+    "xr_th": [
+      "① ทำ; ผลิต; สร้างขึ้น",
+      "② สร้าง; ก่อสร้าง",
+      "③ เตรียม; เตรียมพร้อม; ทำไว้ล่วงหน้า",
+      "④ แต่งตัวด้วย; สวมใส่; แต่งหน้า; ประดับตนด้วย",
+      "⑤ ระดมเงิน; รวบรวมเงิน; เก็บออม; ก่อหนี้",
+      "⑥ มีลูก คู่ครอง หรือคนรัก; หาเพื่อน; เริ่มความสัมพันธ์",
+      "⑦ แต่งขึ้น (เช่น ข้อแก้ตัว เรื่องราว); คิดขึ้น"
+    ],
+    "ex": [
+      {
+        "ja": "長いわずらいで彼は借金をこさえた。",
+        "en": "His long sickness ran him into debt."
+      }
+    ],
+    "ex_th": [
+      "อาการป่วยเรื้อรังทำให้เขาเป็นหนี้"
+    ]
+  },
+  {
+    "bank_file": "term_bank_214.json",
+    "bank_index": 1393,
+    "entry_key": "拵える",
+    "term": "拵える",
+    "reading": "こさえる",
+    "seq": 2868537,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to make",
+        "context": {
+          "term": "拵える",
+          "reading": "こさえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to manufacture",
+        "context": {
+          "term": "拵える",
+          "reading": "こさえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to fabricate",
+        "context": {
+          "term": "拵える",
+          "reading": "こさえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to build",
+        "context": {
+          "term": "拵える",
+          "reading": "こさえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to construct",
+        "context": {
+          "term": "拵える",
+          "reading": "こさえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "to prepare",
+        "context": {
+          "term": "拵える",
+          "reading": "こさえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "to get ready",
+        "context": {
+          "term": "拵える",
+          "reading": "こさえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "to make (in advance)",
+        "context": {
+          "term": "拵える",
+          "reading": "こさえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "to dress (oneself in)",
+        "context": {
+          "term": "拵える",
+          "reading": "こさえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "to dress up (in)",
+        "context": {
+          "term": "拵える",
+          "reading": "こさえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "to put on (one's makeup, a dress, etc.)",
+        "context": {
+          "term": "拵える",
+          "reading": "こさえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 11,
+        "source": "to adorn (oneself in)",
+        "context": {
+          "term": "拵える",
+          "reading": "こさえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 12,
+        "source": "to raise money (for)",
+        "context": {
+          "term": "拵える",
+          "reading": "こさえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 14,
+        "source": "to save up",
+        "context": {
+          "term": "拵える",
+          "reading": "こさえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 16,
+        "source": "to have (a child, partner, lover, etc.)",
+        "context": {
+          "term": "拵える",
+          "reading": "こさえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 17,
+        "source": "to make (a friend)",
+        "context": {
+          "term": "拵える",
+          "reading": "こさえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 18,
+        "source": "to start (an affair)",
+        "context": {
+          "term": "拵える",
+          "reading": "こさえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 19,
+        "source": "to make up (e.g. an excuse)",
+        "context": {
+          "term": "拵える",
+          "reading": "こさえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 20,
+        "source": "to fabricate (a story)",
+        "context": {
+          "term": "拵える",
+          "reading": "こさえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 21,
+        "source": "to invent",
+        "context": {
+          "term": "拵える",
+          "reading": "こさえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 22,
+        "source": "to concoct",
+        "context": {
+          "term": "拵える",
+          "reading": "こさえる"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "His long sickness ran him into debt.",
+        "context": {
+          "term": "拵える",
+          "reading": "こさえる",
+          "japanese_example": "長いわずらいで彼は借金をこさえた。"
+        }
+      }
+    ],
+    "g": [
+      "to make",
+      "to manufacture",
+      "to fabricate",
+      "to build",
+      "to construct",
+      "to prepare",
+      "to get ready",
+      "to make (in advance)",
+      "to dress (oneself in)",
+      "to dress up (in)",
+      "to put on (one's makeup, a dress, etc.)",
+      "to adorn (oneself in)",
+      "to raise money (for)",
+      "to gather (money)",
+      "to save up",
+      "to incur (a debt)",
+      "to have (a child, partner, lover, etc.)",
+      "to make (a friend)",
+      "to start (an affair)",
+      "to make up (e.g. an excuse)",
+      "to fabricate (a story)",
+      "to invent",
+      "to concoct"
+    ],
+    "g_th": [
+      "ทำ",
+      "ผลิต",
+      "ประดิษฐ์; กุเรื่อง",
+      "สร้าง",
+      "ก่อสร้าง",
+      "เตรียม",
+      "เตรียมพร้อม",
+      "ทำเตรียมไว้ล่วงหน้า",
+      "แต่งตัวด้วย",
+      "แต่งตัวด้วยชุด...",
+      "แต่งหน้า; สวมชุด เป็นต้น",
+      "ประดับตกแต่งตนเองด้วย",
+      "ระดมเงินทุน (สำหรับ)",
+      "รวบรวม (เงิน)",
+      "เก็บออม",
+      "ก่อหนี้",
+      "มี (ลูก คู่ครอง คนรัก เป็นต้น)",
+      "หา (เพื่อน)",
+      "เริ่มมีความสัมพันธ์ชู้สาว",
+      "แต่งขึ้น (เช่น ข้อแก้ตัว)",
+      "กุเรื่องขึ้น",
+      "คิดค้น",
+      "ปรุงแต่ง; กุขึ้น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① to make; to manufacture; to fabricate",
+      "② to build; to construct",
+      "③ to prepare; to get ready; to make (in advance)",
+      "④ to dress (oneself in); to dress up (in); to put on (one's makeup, a dress, etc.); to adorn (oneself in)",
+      "⑤ to raise money (for); to gather (a sum); to save up; to incur (a debt)",
+      "⑥ to have (a child, partner, lover, etc.); to make (a friend); to start (an affair)",
+      "⑦ to make up (e.g. an excuse); to fabricate (a story); to invent; to concoct"
+    ],
+    "xr_th": [
+      "① ทำ; ผลิต; สร้างขึ้น",
+      "② สร้าง; ก่อสร้าง",
+      "③ เตรียม; เตรียมพร้อม; ทำไว้ล่วงหน้า",
+      "④ แต่งตัวด้วย; สวมใส่; แต่งหน้า; ประดับตนด้วย",
+      "⑤ ระดมเงิน; รวบรวมเงิน; เก็บออม; ก่อหนี้",
+      "⑥ มีลูก คู่ครอง หรือคนรัก; หาเพื่อน; เริ่มความสัมพันธ์",
+      "⑦ แต่งขึ้น (เช่น ข้อแก้ตัว เรื่องราว); คิดขึ้น"
+    ],
+    "ex": [
+      {
+        "ja": "長いわずらいで彼は借金をこさえた。",
+        "en": "His long sickness ran him into debt."
+      }
+    ],
+    "ex_th": [
+      "อาการป่วยเรื้อรังทำให้เขาเป็นหนี้"
+    ]
+  },
+  {
+    "bank_file": "term_bank_214.json",
+    "bank_index": 1885,
+    "entry_key": "うちら",
+    "term": "うちら",
+    "reading": "うちら",
+    "seq": 2868804,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "we",
+        "context": {
+          "term": "うちら",
+          "reading": "うちら"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "us",
+        "context": {
+          "term": "うちら",
+          "reading": "うちら"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "I",
+        "context": {
+          "term": "うちら",
+          "reading": "うちら"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "me",
+        "context": {
+          "term": "うちら",
+          "reading": "うちら"
+        }
+      }
+    ],
+    "g": [
+      "we",
+      "us",
+      "I",
+      "me"
+    ],
+    "g_th": [
+      "พวกเรา",
+      "พวกเรา",
+      "ฉัน",
+      "ฉัน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_214.json",
+    "bank_index": 1886,
+    "entry_key": "内等",
+    "term": "内等",
+    "reading": "うちら",
+    "seq": 2868804,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "we",
+        "context": {
+          "term": "内等",
+          "reading": "うちら"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "us",
+        "context": {
+          "term": "内等",
+          "reading": "うちら"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "I",
+        "context": {
+          "term": "内等",
+          "reading": "うちら"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "me",
+        "context": {
+          "term": "内等",
+          "reading": "うちら"
+        }
+      }
+    ],
+    "g": [
+      "we",
+      "us",
+      "I",
+      "me"
+    ],
+    "g_th": [
+      "พวกเรา",
+      "พวกเรา",
+      "ฉัน",
+      "ฉัน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_214.json",
+    "bank_index": 1887,
+    "entry_key": "ウチら",
+    "term": "ウチら",
+    "reading": "ウチら",
+    "seq": 2868804,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "we",
+        "context": {
+          "term": "ウチら",
+          "reading": "ウチら"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "us",
+        "context": {
+          "term": "ウチら",
+          "reading": "ウチら"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "I",
+        "context": {
+          "term": "ウチら",
+          "reading": "ウチら"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "me",
+        "context": {
+          "term": "ウチら",
+          "reading": "ウチら"
+        }
+      }
+    ],
+    "g": [
+      "we",
+      "us",
+      "I",
+      "me"
+    ],
+    "g_th": [
+      "พวกเรา",
+      "พวกเรา",
+      "ฉัน",
+      "ฉัน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_215.json",
+    "bank_index": 0,
+    "entry_key": "嘴を容れる",
+    "term": "嘴を容れる",
+    "reading": "くちばしをいれる",
+    "seq": 2868862,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to butt in",
+        "context": {
+          "term": "嘴を容れる",
+          "reading": "くちばしをいれる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to interfere",
+        "context": {
+          "term": "嘴を容れる",
+          "reading": "くちばしをいれる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to interrupt",
+        "context": {
+          "term": "嘴を容れる",
+          "reading": "くちばしをいれる"
+        }
+      }
+    ],
+    "g": [
+      "to meddle (e.g. in a conversation)",
+      "to butt in",
+      "to interfere",
+      "to interrupt"
+    ],
+    "g_th": [
+      "เข้าไปยุ่ง (เช่น ในบทสนทนา)",
+      "สอดแทรก",
+      "เข้าไปก้าวก่าย",
+      "ขัดจังหวะ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_215.json",
+    "bank_index": 15,
+    "entry_key": "オム",
+    "term": "オム",
+    "reading": "オム",
+    "seq": 2868872,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "man",
+        "context": {
+          "term": "オム",
+          "reading": "オム"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "menswear",
+        "context": {
+          "term": "オム",
+          "reading": "オム"
+        }
+      }
+    ],
+    "g": [
+      "man",
+      "menswear",
+      "clothing for men"
+    ],
+    "g_th": [
+      "ผู้ชาย",
+      "เสื้อผ้าผู้ชาย",
+      "เครื่องแต่งกายสำหรับผู้ชาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_215.json",
+    "bank_index": 21,
+    "entry_key": "多原子価",
+    "term": "多原子価",
+    "reading": "たげんしか",
+    "seq": 2868875,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "multivalence",
+        "context": {
+          "term": "多原子価",
+          "reading": "たげんしか"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "polyvalence",
+        "context": {
+          "term": "多原子価",
+          "reading": "たげんしか"
+        }
+      }
+    ],
+    "g": [
+      "multivalence",
+      "polyvalence"
+    ],
+    "g_th": [
+      "การมีหลายวาเลนซ์",
+      "การมีหลายวาเลนซ์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_215.json",
+    "bank_index": 23,
+    "entry_key": "歯根膜炎",
+    "term": "歯根膜炎",
+    "reading": "しこんまくえん",
+    "seq": 2868876,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "periodontitis",
+        "context": {
+          "term": "歯根膜炎",
+          "reading": "しこんまくえん"
+        }
+      }
+    ],
+    "g": [
+      "periodontitis"
+    ],
+    "g_th": [
+      "โรคปริทันต์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_215.json",
+    "bank_index": 27,
+    "entry_key": "区別立て",
+    "term": "区別立て",
+    "reading": "くべつだて",
+    "seq": 2868879,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "differentiation",
+        "context": {
+          "term": "区別立て",
+          "reading": "くべつだて"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "discrimination",
+        "context": {
+          "term": "区別立て",
+          "reading": "くべつだて"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "distinction",
+        "context": {
+          "term": "区別立て",
+          "reading": "くべつだて"
+        }
+      }
+    ],
+    "g": [
+      "differentiation",
+      "discrimination",
+      "distinction"
+    ],
+    "g_th": [
+      "การแยกความแตกต่าง",
+      "การจำแนกแยกแยะ",
+      "ความแตกต่าง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_215.json",
+    "bank_index": 31,
+    "entry_key": "くり抜き",
+    "term": "くり抜き",
+    "reading": "くりぬき",
+    "seq": 2868885,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "hollowing out",
+        "context": {
+          "term": "くり抜き",
+          "reading": "くりぬき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "drilling",
+        "context": {
+          "term": "くり抜き",
+          "reading": "くりぬき"
+        }
+      }
+    ],
+    "g": [
+      "hollowing out",
+      "scooping out",
+      "gouging",
+      "drilling"
+    ],
+    "g_th": [
+      "การเจาะให้กลวง",
+      "การตักออก",
+      "การเซาะออก",
+      "การเจาะ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_215.json",
+    "bank_index": 32,
+    "entry_key": "くり貫き",
+    "term": "くり貫き",
+    "reading": "くりぬき",
+    "seq": 2868885,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "hollowing out",
+        "context": {
+          "term": "くり貫き",
+          "reading": "くりぬき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "drilling",
+        "context": {
+          "term": "くり貫き",
+          "reading": "くりぬき"
+        }
+      }
+    ],
+    "g": [
+      "hollowing out",
+      "scooping out",
+      "gouging",
+      "drilling"
+    ],
+    "g_th": [
+      "การเจาะให้กลวง",
+      "การตักออก",
+      "การเซาะออก",
+      "การเจาะ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_215.json",
+    "bank_index": 33,
+    "entry_key": "刳り抜き",
+    "term": "刳り抜き",
+    "reading": "くりぬき",
+    "seq": 2868885,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "hollowing out",
+        "context": {
+          "term": "刳り抜き",
+          "reading": "くりぬき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "drilling",
+        "context": {
+          "term": "刳り抜き",
+          "reading": "くりぬき"
+        }
+      }
+    ],
+    "g": [
+      "hollowing out",
+      "scooping out",
+      "gouging",
+      "drilling"
+    ],
+    "g_th": [
+      "การเจาะให้กลวง",
+      "การตักออก",
+      "การเซาะออก",
+      "การเจาะ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_215.json",
+    "bank_index": 34,
+    "entry_key": "刳り貫き",
+    "term": "刳り貫き",
+    "reading": "くりぬき",
+    "seq": 2868885,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "hollowing out",
+        "context": {
+          "term": "刳り貫き",
+          "reading": "くりぬき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "drilling",
+        "context": {
+          "term": "刳り貫き",
+          "reading": "くりぬき"
+        }
+      }
+    ],
+    "g": [
+      "hollowing out",
+      "scooping out",
+      "gouging",
+      "drilling"
+    ],
+    "g_th": [
+      "การเจาะให้กลวง",
+      "การตักออก",
+      "การเซาะออก",
+      "การเจาะ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_215.json",
+    "bank_index": 43,
+    "entry_key": "連鎖販売取引",
+    "term": "連鎖販売取引",
+    "reading": "れんさはんばいとりひき",
+    "seq": 2868890,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "multi-level marketing",
+        "context": {
+          "term": "連鎖販売取引",
+          "reading": "れんさはんばいとりひき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "MLM",
+        "context": {
+          "term": "連鎖販売取引",
+          "reading": "れんさはんばいとりひき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "network marketing",
+        "context": {
+          "term": "連鎖販売取引",
+          "reading": "れんさはんばいとりひき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "pyramid selling",
+        "context": {
+          "term": "連鎖販売取引",
+          "reading": "れんさはんばいとりひき"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "multi-level marketing; MLM; network marketing; pyramid selling",
+        "context": {
+          "term": "連鎖販売取引",
+          "reading": "れんさはんばいとりひき"
+        }
+      }
+    ],
+    "g": [
+      "multi-level marketing",
+      "MLM",
+      "network marketing",
+      "pyramid selling"
+    ],
+    "g_th": [
+      "การตลาดหลายระดับ",
+      "การตลาดหลายระดับ (MLM)",
+      "การตลาดเครือข่าย",
+      "การขายแบบแชร์ลูกโซ่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "multi-level marketing; MLM; network marketing; pyramid selling"
+    ],
+    "xr_th": [
+      "การตลาดหลายระดับ; MLM; การตลาดเครือข่าย; การขายแบบแชร์ลูกโซ่"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_215.json",
+    "bank_index": 47,
+    "entry_key": "がくり",
+    "term": "がくり",
+    "reading": "がくり",
+    "seq": 2868891,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "sharply",
+        "context": {
+          "term": "がくり",
+          "reading": "がくり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "with a jerk",
+        "context": {
+          "term": "がくり",
+          "reading": "がくり"
+        }
+      }
+    ],
+    "g": [
+      "suddenly (e.g. falling, weakening, etc.)",
+      "sharply",
+      "with a jerk"
+    ],
+    "g_th": [
+      "อย่างฉับพลัน (เช่น ลดลงหรืออ่อนแรง)",
+      "อย่างฉับพลัน",
+      "อย่างกระตุก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_215.json",
+    "bank_index": 48,
+    "entry_key": "ガクリ",
+    "term": "ガクリ",
+    "reading": "ガクリ",
+    "seq": 2868891,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "sharply",
+        "context": {
+          "term": "ガクリ",
+          "reading": "ガクリ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "with a jerk",
+        "context": {
+          "term": "ガクリ",
+          "reading": "ガクリ"
+        }
+      }
+    ],
+    "g": [
+      "suddenly (e.g. falling, weakening, etc.)",
+      "sharply",
+      "with a jerk"
+    ],
+    "g_th": [
+      "อย่างฉับพลัน (เช่น ลดลงหรืออ่อนแรง)",
+      "อย่างฉับพลัน",
+      "อย่างกระตุก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_215.json",
+    "bank_index": 57,
+    "entry_key": "日配品",
+    "term": "日配品",
+    "reading": "にっぱいひん",
+    "seq": 2868896,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "perishables",
+        "context": {
+          "term": "日配品",
+          "reading": "にっぱいひん"
+        }
+      }
+    ],
+    "g": [
+      "(perishable) foods delivered daily to retailers",
+      "perishables"
+    ],
+    "g_th": [
+      "อาหารสดที่ส่งให้ร้านค้าทุกวัน",
+      "สินค้าเน่าเสียง่าย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_215.json",
+    "bank_index": 58,
+    "entry_key": "あり荷",
+    "term": "あり荷",
+    "reading": "ありに",
+    "seq": 2868897,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "stock",
+        "context": {
+          "term": "あり荷",
+          "reading": "ありに"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "inventory",
+        "context": {
+          "term": "あり荷",
+          "reading": "ありに"
+        }
+      }
+    ],
+    "g": [
+      "stock",
+      "inventory"
+    ],
+    "g_th": [
+      "สินค้าคงคลัง",
+      "สินค้าคงเหลือ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① stock; inventory"
+    ],
+    "xr_th": [
+      "① สินค้าคงคลัง; สต็อก"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_215.json",
+    "bank_index": 59,
+    "entry_key": "在り荷",
+    "term": "在り荷",
+    "reading": "ありに",
+    "seq": 2868897,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "stock",
+        "context": {
+          "term": "在り荷",
+          "reading": "ありに"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "inventory",
+        "context": {
+          "term": "在り荷",
+          "reading": "ありに"
+        }
+      }
+    ],
+    "g": [
+      "stock",
+      "inventory"
+    ],
+    "g_th": [
+      "สินค้าคงคลัง",
+      "สินค้าคงเหลือ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① stock; inventory"
+    ],
+    "xr_th": [
+      "① สินค้าคงคลัง; สต็อก"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_215.json",
+    "bank_index": 61,
+    "entry_key": "デイリーフーズ",
+    "term": "デイリーフーズ",
+    "reading": "デイリーフーズ",
+    "seq": 2868898,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "perishables",
+        "context": {
+          "term": "デイリーフーズ",
+          "reading": "デイリーフーズ"
+        }
+      }
+    ],
+    "g": [
+      "(perishable) foods delivered daily to retailers",
+      "perishables"
+    ],
+    "g_th": [
+      "อาหารสดที่ส่งให้ร้านค้าทุกวัน",
+      "สินค้าเน่าเสียง่าย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "(perishable) foods delivered daily to retailers; perishables"
+    ],
+    "xr_th": [
+      "อาหารสดที่ส่งร้านทุกวัน; ของสด"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_215.json",
+    "bank_index": 62,
+    "entry_key": "デイリー・フーズ",
+    "term": "デイリー・フーズ",
+    "reading": "デイリー・フーズ",
+    "seq": 2868898,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "perishables",
+        "context": {
+          "term": "デイリー・フーズ",
+          "reading": "デイリー・フーズ"
+        }
+      }
+    ],
+    "g": [
+      "(perishable) foods delivered daily to retailers",
+      "perishables"
+    ],
+    "g_th": [
+      "อาหารสดที่ส่งให้ร้านค้าทุกวัน",
+      "สินค้าเน่าเสียง่าย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "(perishable) foods delivered daily to retailers; perishables"
+    ],
+    "xr_th": [
+      "อาหารสดที่ส่งร้านทุกวัน; ของสด"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_215.json",
+    "bank_index": 64,
+    "entry_key": "城番",
+    "term": "城番",
+    "reading": "じょうばん",
+    "seq": 2868900,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "castle guard",
+        "context": {
+          "term": "城番",
+          "reading": "じょうばん"
+        }
+      }
+    ],
+    "g": [
+      "castle guard"
+    ],
+    "g_th": [
+      "ทหารยามเฝ้าปราสาท"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_215.json",
+    "bank_index": 77,
+    "entry_key": "じょっぴん",
+    "term": "じょっぴん",
+    "reading": "じょっぴん",
+    "seq": 2868907,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "key",
+        "context": {
+          "term": "じょっぴん",
+          "reading": "じょっぴん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "lock",
+        "context": {
+          "term": "じょっぴん",
+          "reading": "じょっぴん"
+        }
+      }
+    ],
+    "g": [
+      "key",
+      "lock"
+    ],
+    "g_th": [
+      "กุญแจ",
+      "แม่กุญแจ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_215.json",
+    "bank_index": 78,
+    "entry_key": "ジョッピン",
+    "term": "ジョッピン",
+    "reading": "ジョッピン",
+    "seq": 2868907,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "key",
+        "context": {
+          "term": "ジョッピン",
+          "reading": "ジョッピン"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "lock",
+        "context": {
+          "term": "ジョッピン",
+          "reading": "ジョッピン"
+        }
+      }
+    ],
+    "g": [
+      "key",
+      "lock"
+    ],
+    "g_th": [
+      "กุญแจ",
+      "แม่กุญแจ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_215.json",
+    "bank_index": 80,
+    "entry_key": "じょっぴんかる",
+    "term": "じょっぴんかる",
+    "reading": "じょっぴんかる",
+    "seq": 2868908,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to lock (a door, etc.)",
+        "context": {
+          "term": "じょっぴんかる",
+          "reading": "じょっぴんかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to lock up",
+        "context": {
+          "term": "じょっぴんかる",
+          "reading": "じょっぴんかる"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① key",
+        "context": {
+          "term": "じょっぴんかる",
+          "reading": "じょっぴんかる"
+        }
+      }
+    ],
+    "g": [
+      "to lock (a door, etc.)",
+      "to lock up"
+    ],
+    "g_th": [
+      "ล็อก (ประตู เป็นต้น)",
+      "ล็อกให้แน่น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① key"
+    ],
+    "xr_th": [
+      "① กุญแจ"
+    ],
+    "ex": [],
+    "ex_th": []
+  }
+]

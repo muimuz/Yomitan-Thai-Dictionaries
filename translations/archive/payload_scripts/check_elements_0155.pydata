@@ -1,0 +1,10 @@
+import glob
+import json
+
+for fpath in glob.glob("scratch/jitendex_chunks/*translated*.json")[:20]:
+    with open(fpath, "r", encoding="utf-8") as f:
+        data = json.load(f)
+    for item in data:
+        for g in item.get("g_th", []):
+            if any(k in g for k in ["เนียม", "ธาตุ", "กรด"]):
+                print(f"{item.get('seq')}: {g}")

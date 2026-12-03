@@ -1,0 +1,2240 @@
+[
+  {
+    "bank_file": "term_bank_74.json",
+    "bank_index": 30,
+    "entry_key": "旗振り",
+    "term": "旗振り",
+    "reading": "はたふり",
+    "seq": 1756950,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "flagman",
+        "context": {
+          "term": "旗振り",
+          "reading": "はたふり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "instigator",
+        "context": {
+          "term": "旗振り",
+          "reading": "はたふり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "leader",
+        "context": {
+          "term": "旗振り",
+          "reading": "はたふり"
+        }
+      }
+    ],
+    "g": [
+      "flagwaving",
+      "flagman",
+      "(in athletic competition) starter",
+      "instigator",
+      "leader"
+    ],
+    "g_th": [
+      "การโบกธง",
+      "ผู้ถือธง; ผู้ให้สัญญาณ",
+      "ผู้ให้สัญญาณปล่อยตัว (ในการแข่งขันกีฬา)",
+      "ผู้ยุยง; ผู้ปลุกปั่น",
+      "ผู้นำ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_74.json",
+    "bank_index": 31,
+    "entry_key": "旗鼓",
+    "term": "旗鼓",
+    "reading": "きこ",
+    "seq": 1756960,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "army",
+        "context": {
+          "term": "旗鼓",
+          "reading": "きこ"
+        }
+      }
+    ],
+    "g": [
+      "banner and drums",
+      "army"
+    ],
+    "g_th": [
+      "ธงรบและกลองศึก",
+      "กองทัพ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_74.json",
+    "bank_index": 32,
+    "entry_key": "示度",
+    "term": "示度",
+    "reading": "しど",
+    "seq": 1756980,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "indication",
+        "context": {
+          "term": "示度",
+          "reading": "しど"
+        }
+      }
+    ],
+    "g": [
+      "indication",
+      "(thermometer) reading"
+    ],
+    "g_th": [
+      "ค่าที่แสดง; ค่าที่อ่านได้",
+      "ค่าที่อ่านได้ (จากเทอร์โมมิเตอร์หรือมาตรวัด)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_74.json",
+    "bank_index": 33,
+    "entry_key": "示威運動",
+    "term": "示威運動",
+    "reading": "じいうんどう",
+    "seq": 1756990,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "demonstration",
+        "context": {
+          "term": "示威運動",
+          "reading": "じいうんどう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "parade",
+        "context": {
+          "term": "示威運動",
+          "reading": "じいうんどう"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① demonstration; protest",
+        "context": {
+          "term": "示威運動",
+          "reading": "じいうんどう"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "① demonstration; protest",
+        "context": {
+          "term": "示威運動",
+          "reading": "じいうんどう"
+        }
+      }
+    ],
+    "g": [
+      "demonstration",
+      "parade",
+      "show of strength"
+    ],
+    "g_th": [
+      "การชุมนุมประท้วง",
+      "ขบวนแห่; ขบวนพาเหรด",
+      "การแสดงแสนยานุภาพ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① demonstration; protest",
+      "① demonstration; protest"
+    ],
+    "xr_th": [
+      "① การชุมนุมประท้วง",
+      "① การชุมนุมประท้วง"
+    ],
+    "ex": [
+      {
+        "ja": "１９６０年代に日本の大学生は政府に対して示威運動を起こした。",
+        "en": "In the 1960's, Japanese college students demonstrated against their government."
+      }
+    ],
+    "ex_th": [
+      "ในช่วงทศวรรษ ๑๙๖๐ นักศึกษามหาวิทยาลัยในญี่ปุ่นได้ก่อการเดินขบวนประท้วงต่อต้านรัฐบาล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_74.json",
+    "bank_index": 734,
+    "entry_key": "極楽往生",
+    "term": "極楽往生",
+    "reading": "ごくらくおうじょう",
+    "seq": 1760700,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "rebirth in the Pure Land",
+        "context": {
+          "term": "極楽往生",
+          "reading": "ごくらくおうじょう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "peaceful death",
+        "context": {
+          "term": "極楽往生",
+          "reading": "ごくらくおうじょう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "dying without suffering",
+        "context": {
+          "term": "極楽往生",
+          "reading": "ごくらくおうじょう"
+        }
+      }
+    ],
+    "g": [
+      "rebirth in paradise",
+      "rebirth in the Pure Land",
+      "peaceful death",
+      "dying without suffering"
+    ],
+    "g_th": [
+      "การไปเกิดในแดนสุขาวดี",
+      "การไปเกิดในแดนบริสุทธิ์",
+      "การตายอย่างสงบ",
+      "การเสียชีวิตโดยไม่ทุกข์ทรมาน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① Sukhavati (Amitabha's Pure Land)"
+    ],
+    "xr_th": [
+      "① สุขาวดี (แดนบริสุทธิ์ของพระอมิตาภะ)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_74.json",
+    "bank_index": 1163,
+    "entry_key": "如才ない",
+    "term": "如才ない",
+    "reading": "じょさいない",
+    "seq": 1762340,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "tactful",
+        "context": {
+          "term": "如才ない",
+          "reading": "じょさいない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "adroit",
+        "context": {
+          "term": "如才ない",
+          "reading": "じょさいない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "shrewd",
+        "context": {
+          "term": "如才ない",
+          "reading": "じょさいない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "clever",
+        "context": {
+          "term": "如才ない",
+          "reading": "じょさいない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "smart",
+        "context": {
+          "term": "如才ない",
+          "reading": "じょさいない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "affable",
+        "context": {
+          "term": "如才ない",
+          "reading": "じょさいない"
+        }
+      }
+    ],
+    "g": [
+      "tactful",
+      "adroit",
+      "shrewd",
+      "clever",
+      "smart",
+      "affable"
+    ],
+    "g_th": [
+      "มีไหวพริบในการวางตัว",
+      "คล่องแคล่ว; ชำนาญ",
+      "เจ้าเล่ห์; ฉลาดแกมโกง",
+      "ฉลาด",
+      "หลักแหลม",
+      "อัธยาศัยดี"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "私の第一印象は、彼は如才ない政治家であるということでした。",
+        "en": "My first impression was that he was a tactful politician."
+      }
+    ],
+    "ex_th": [
+      "ความประทับใจแรกของผมคือเขาเป็นนักการเมืองที่รู้จักวางตัวและมีไหวพริบ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_74.json",
+    "bank_index": 1164,
+    "entry_key": "如才無い",
+    "term": "如才無い",
+    "reading": "じょさいない",
+    "seq": 1762340,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "tactful",
+        "context": {
+          "term": "如才無い",
+          "reading": "じょさいない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "adroit",
+        "context": {
+          "term": "如才無い",
+          "reading": "じょさいない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "shrewd",
+        "context": {
+          "term": "如才無い",
+          "reading": "じょさいない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "clever",
+        "context": {
+          "term": "如才無い",
+          "reading": "じょさいない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "smart",
+        "context": {
+          "term": "如才無い",
+          "reading": "じょさいない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "affable",
+        "context": {
+          "term": "如才無い",
+          "reading": "じょさいない"
+        }
+      }
+    ],
+    "g": [
+      "tactful",
+      "adroit",
+      "shrewd",
+      "clever",
+      "smart",
+      "affable"
+    ],
+    "g_th": [
+      "มีไหวพริบในการวางตัว",
+      "คล่องแคล่ว; ชำนาญ",
+      "เจ้าเล่ห์; ฉลาดแกมโกง",
+      "ฉลาด",
+      "หลักแหลม",
+      "อัธยาศัยดี"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "私の第一印象は、彼は如才ない政治家であるということでした。",
+        "en": "My first impression was that he was a tactful politician."
+      }
+    ],
+    "ex_th": [
+      "ความประทับใจแรกของผมคือเขาเป็นนักการเมืองที่รู้จักวางตัวและมีไหวพริบ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_74.json",
+    "bank_index": 1165,
+    "entry_key": "如在無い",
+    "term": "如在無い",
+    "reading": "じょさいない",
+    "seq": 1762340,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "tactful",
+        "context": {
+          "term": "如在無い",
+          "reading": "じょさいない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "adroit",
+        "context": {
+          "term": "如在無い",
+          "reading": "じょさいない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "shrewd",
+        "context": {
+          "term": "如在無い",
+          "reading": "じょさいない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "clever",
+        "context": {
+          "term": "如在無い",
+          "reading": "じょさいない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "smart",
+        "context": {
+          "term": "如在無い",
+          "reading": "じょさいない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "affable",
+        "context": {
+          "term": "如在無い",
+          "reading": "じょさいない"
+        }
+      }
+    ],
+    "g": [
+      "tactful",
+      "adroit",
+      "shrewd",
+      "clever",
+      "smart",
+      "affable"
+    ],
+    "g_th": [
+      "มีไหวพริบในการวางตัว",
+      "คล่องแคล่ว; ชำนาญ",
+      "เจ้าเล่ห์; ฉลาดแกมโกง",
+      "ฉลาด",
+      "หลักแหลม",
+      "อัธยาศัยดี"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "私の第一印象は、彼は如才ない政治家であるということでした。",
+        "en": "My first impression was that he was a tactful politician."
+      }
+    ],
+    "ex_th": [
+      "ความประทับใจแรกของผมคือเขาเป็นนักการเมืองที่รู้จักวางตัวและมีไหวพริบ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_75.json",
+    "bank_index": 1,
+    "entry_key": "西土",
+    "term": "西土",
+    "reading": "せいど",
+    "seq": 1766660,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "the West",
+        "context": {
+          "term": "西土",
+          "reading": "せいど"
+        }
+      }
+    ],
+    "g": [
+      "western lands (China, India, etc.)",
+      "the West"
+    ],
+    "g_th": [
+      "ดินแดนทางตะวันตก (เช่น จีน อินเดีย เป็นต้น)",
+      "โลกตะวันตก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_75.json",
+    "bank_index": 2,
+    "entry_key": "西日本",
+    "term": "西日本",
+    "reading": "にしにほん",
+    "seq": 1766670,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "eastern Japan (usu. east of the Chūbu region)",
+        "context": {
+          "term": "西日本",
+          "reading": "にしにほん"
+        }
+      }
+    ],
+    "g": [
+      "western Japan (usu. Chūbu region and westward)"
+    ],
+    "g_th": [
+      "ญี่ปุ่นตะวันตก (โดยทั่วไปหมายถึงภูมิภาคชูบุไปทางทิศตะวันตก)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "eastern Japan (usu. east of the Chūbu region)"
+    ],
+    "xr_th": [
+      "ญี่ปุ่นตะวันออก (โดยทั่วไปคือตะวันออกของภูมิภาคชูบุ)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_75.json",
+    "bank_index": 3,
+    "entry_key": "西日本",
+    "term": "西日本",
+    "reading": "にしにっぽん",
+    "seq": 1766670,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "eastern Japan (usu. east of the Chūbu region)",
+        "context": {
+          "term": "西日本",
+          "reading": "にしにっぽん"
+        }
+      }
+    ],
+    "g": [
+      "western Japan (usu. Chūbu region and westward)"
+    ],
+    "g_th": [
+      "ญี่ปุ่นตะวันตก (โดยทั่วไปหมายถึงภูมิภาคชูบุไปทางทิศตะวันตก)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "eastern Japan (usu. east of the Chūbu region)"
+    ],
+    "xr_th": [
+      "ญี่ปุ่นตะวันออก (โดยทั่วไปคือตะวันออกของภูมิภาคชูบุ)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_75.json",
+    "bank_index": 6,
+    "entry_key": "西明かり",
+    "term": "西明かり",
+    "reading": "にしあかり",
+    "seq": 1766700,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "twilight",
+        "context": {
+          "term": "西明かり",
+          "reading": "にしあかり"
+        }
+      }
+    ],
+    "g": [
+      "twilight",
+      "western evening sky"
+    ],
+    "g_th": [
+      "แสงสนธยา",
+      "ท้องฟ้าทิศตะวันตกยามเย็น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_75.json",
+    "bank_index": 7,
+    "entry_key": "西欧化",
+    "term": "西欧化",
+    "reading": "せいおうか",
+    "seq": 1766710,
+    "needs": [
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "In most cases, modernization is identified with Westernization.",
+        "context": {
+          "term": "西欧化",
+          "reading": "せいおうか",
+          "japanese_example": "ほとんどの場合、近代化は西欧化と同一のものとみなされる。"
+        }
+      }
+    ],
+    "g": [
+      "westernization",
+      "westernisation"
+    ],
+    "g_th": [
+      "การทำให้เป็นแบบตะวันตก",
+      "การรับวัฒนธรรมตะวันตก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "ほとんどの場合、近代化は西欧化と同一のものとみなされる。",
+        "en": "In most cases, modernization is identified with Westernization."
+      }
+    ],
+    "ex_th": [
+      "ในกรณีส่วนใหญ่ การทำให้ทันสมัยมักถูกมองว่าเป็นสิ่งเดียวกับการทำให้เป็นแบบตะวันตก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_75.json",
+    "bank_index": 11,
+    "entry_key": "西洋画",
+    "term": "西洋画",
+    "reading": "せいようが",
+    "seq": 1766740,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "Western painting",
+        "context": {
+          "term": "西洋画",
+          "reading": "せいようが"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① Western painting",
+        "context": {
+          "term": "西洋画",
+          "reading": "せいようが"
+        }
+      }
+    ],
+    "g": [
+      "Western painting"
+    ],
+    "g_th": [
+      "จิตรกรรมตะวันตก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① Western painting"
+    ],
+    "xr_th": [
+      "① จิตรกรรมตะวันตก"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_75.json",
+    "bank_index": 17,
+    "entry_key": "スペイン",
+    "term": "スペイン",
+    "reading": "スペイン",
+    "seq": 1766800,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "Spain",
+        "context": {
+          "term": "スペイン",
+          "reading": "スペイン"
+        }
+      }
+    ],
+    "g": [
+      "Spain"
+    ],
+    "g_th": [
+      "สเปน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "これは私がスペインで買った物です。",
+        "en": "This is what I bought in Spain."
+      }
+    ],
+    "ex_th": [
+      "สิ่งนี้คือของที่ฉันซื้อมาจากประเทศสเปน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_75.json",
+    "bank_index": 18,
+    "entry_key": "西班牙",
+    "term": "西班牙",
+    "reading": "スペイン",
+    "seq": 1766800,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "Spain",
+        "context": {
+          "term": "西班牙",
+          "reading": "スペイン"
+        }
+      }
+    ],
+    "g": [
+      "Spain"
+    ],
+    "g_th": [
+      "สเปน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "これは私がスペインで買った物です。",
+        "en": "This is what I bought in Spain."
+      }
+    ],
+    "ex_th": [
+      "สิ่งนี้คือของที่ฉันซื้อมาจากประเทศสเปน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_75.json",
+    "bank_index": 28,
+    "entry_key": "晒し粉",
+    "term": "晒し粉",
+    "reading": "さらしこ",
+    "seq": 1766880,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "bleaching powder",
+        "context": {
+          "term": "晒し粉",
+          "reading": "さらしこ"
+        }
+      }
+    ],
+    "g": [
+      "bleaching powder"
+    ],
+    "g_th": [
+      "ผงฟอกขาว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_75.json",
+    "bank_index": 29,
+    "entry_key": "さらし粉",
+    "term": "さらし粉",
+    "reading": "さらしこ",
+    "seq": 1766880,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "bleaching powder",
+        "context": {
+          "term": "さらし粉",
+          "reading": "さらしこ"
+        }
+      }
+    ],
+    "g": [
+      "bleaching powder"
+    ],
+    "g_th": [
+      "ผงฟอกขาว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_75.json",
+    "bank_index": 30,
+    "entry_key": "さらし飴",
+    "term": "さらし飴",
+    "reading": "さらしあめ",
+    "seq": 1766890,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "sweet rice jelly",
+        "context": {
+          "term": "さらし飴",
+          "reading": "さらしあめ"
+        }
+      }
+    ],
+    "g": [
+      "sweet rice jelly",
+      "(whitish) rice candy"
+    ],
+    "g_th": [
+      "เยลลี่ข้าวหวาน",
+      "ลูกอมข้าว (สีขาวขุ่น)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_75.json",
+    "bank_index": 31,
+    "entry_key": "晒し飴",
+    "term": "晒し飴",
+    "reading": "さらしあめ",
+    "seq": 1766890,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "sweet rice jelly",
+        "context": {
+          "term": "晒し飴",
+          "reading": "さらしあめ"
+        }
+      }
+    ],
+    "g": [
+      "sweet rice jelly",
+      "(whitish) rice candy"
+    ],
+    "g_th": [
+      "เยลลี่ข้าวหวาน",
+      "ลูกอมข้าว (สีขาวขุ่น)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_75.json",
+    "bank_index": 32,
+    "entry_key": "晒飴",
+    "term": "晒飴",
+    "reading": "さらしあめ",
+    "seq": 1766890,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "sweet rice jelly",
+        "context": {
+          "term": "晒飴",
+          "reading": "さらしあめ"
+        }
+      }
+    ],
+    "g": [
+      "sweet rice jelly",
+      "(whitish) rice candy"
+    ],
+    "g_th": [
+      "เยลลี่ข้าวหวาน",
+      "ลูกอมข้าว (สีขาวขุ่น)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_75.json",
+    "bank_index": 34,
+    "entry_key": "遷延",
+    "term": "遷延",
+    "reading": "せんえん",
+    "seq": 1766910,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "delay",
+        "context": {
+          "term": "遷延",
+          "reading": "せんえん"
+        }
+      }
+    ],
+    "g": [
+      "delay",
+      "procrastination"
+    ],
+    "g_th": [
+      "ความล่าช้า; การผัดวันประกันพรุ่ง",
+      "การผัดวันประกันพรุ่ง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_75.json",
+    "bank_index": 46,
+    "entry_key": "四天王",
+    "term": "四天王",
+    "reading": "してんのう",
+    "seq": 1766970,
+    "needs": [
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "I'd defeated the four sub-bosses and got through the damn long underground labyrinth.",
+        "context": {
+          "term": "四天王",
+          "reading": "してんのう",
+          "japanese_example": "四天王も倒した、クソ長い地下迷宮もクリアした。"
+        }
+      }
+    ],
+    "g": [
+      "the Four Heavenly Kings (Dhrtarastra, Virudhaka, Virupaksa, and Vaisravana)",
+      "the big four (i.e. four leaders in a given field)"
+    ],
+    "g_th": [
+      "จตุมหาราชิกา (ท้าวธตรฐ ท้าววิรุฬหก ท้าววิรูปักษ์ และท้าวเวสวัณ)",
+      "สี่จตุรเทพ (ผู้นำหรือผู้ยิ่งใหญ่สี่คนในวงการใดวงการหนึ่ง)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "四天王も倒した、クソ長い地下迷宮もクリアした。",
+        "en": "I'd defeated the four sub-bosses and got through the damn long underground labyrinth."
+      }
+    ],
+    "ex_th": [
+      "ฉันเอาชนะหัวหน้ารองทั้งสี่และผ่านเขาวงกตใต้ดินที่ยาวบ้าบอนั่นมาได้แล้ว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_75.json",
+    "bank_index": 47,
+    "entry_key": "四六判",
+    "term": "四六判",
+    "reading": "しろくばん",
+    "seq": 1766980,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "shirokuban (paper size of 127x188mm)",
+        "context": {
+          "term": "四六判",
+          "reading": "しろくばん"
+        }
+      }
+    ],
+    "g": [
+      "shirokuban (paper size of 127x188mm)",
+      "duodecimo"
+    ],
+    "g_th": [
+      "ชิโรคุบัง (ขนาดกระดาษ 127 × 188 มม.)",
+      "ขนาดหนังสือสิบสองหน้ายก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_75.json",
+    "bank_index": 48,
+    "entry_key": "四六版",
+    "term": "四六版",
+    "reading": "しろくばん",
+    "seq": 1766980,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "shirokuban (paper size of 127x188mm)",
+        "context": {
+          "term": "四六版",
+          "reading": "しろくばん"
+        }
+      }
+    ],
+    "g": [
+      "shirokuban (paper size of 127x188mm)",
+      "duodecimo"
+    ],
+    "g_th": [
+      "ชิโรคุบัง (ขนาดกระดาษ 127 × 188 มม.)",
+      "ขนาดหนังสือสิบสองหน้ายก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_75.json",
+    "bank_index": 49,
+    "entry_key": "４／６判",
+    "term": "４／６判",
+    "reading": "し／ろくばん",
+    "seq": 1766980,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "shirokuban (paper size of 127x188mm)",
+        "context": {
+          "term": "４／６判",
+          "reading": "し／ろくばん"
+        }
+      }
+    ],
+    "g": [
+      "shirokuban (paper size of 127x188mm)",
+      "duodecimo"
+    ],
+    "g_th": [
+      "ชิโรคุบัง (ขนาดกระดาษ 127 × 188 มม.)",
+      "ขนาดหนังสือสิบสองหน้ายก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_75.json",
+    "bank_index": 50,
+    "entry_key": "四分円",
+    "term": "四分円",
+    "reading": "しぶんえん",
+    "seq": 1766990,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "quadrant",
+        "context": {
+          "term": "四分円",
+          "reading": "しぶんえん"
+        }
+      }
+    ],
+    "g": [
+      "quadrant"
+    ],
+    "g_th": [
+      "หนึ่งในสี่ของวงกลม; ควอดแรนต์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_76.json",
+    "bank_index": 7,
+    "entry_key": "虚名",
+    "term": "虚名",
+    "reading": "きょめい",
+    "seq": 1776180,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "empty name",
+        "context": {
+          "term": "虚名",
+          "reading": "きょめい"
+        }
+      }
+    ],
+    "g": [
+      "false reputation",
+      "empty title",
+      "empty name"
+    ],
+    "g_th": [
+      "ชื่อเสียงจอมปลอม",
+      "ตำแหน่งที่ว่างเปล่า",
+      "ชื่อว่างเปล่า"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_76.json",
+    "bank_index": 15,
+    "entry_key": "虚弱体質",
+    "term": "虚弱体質",
+    "reading": "きょじゃくたいしつ",
+    "seq": 1776210,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "weak constitution",
+        "context": {
+          "term": "虚弱体質",
+          "reading": "きょじゃくたいしつ"
+        }
+      }
+    ],
+    "g": [
+      "weak constitution"
+    ],
+    "g_th": [
+      "ร่างกายอ่อนแอ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "エマは虚弱体質だ。",
+        "en": "Emma has a very poor constitution."
+      }
+    ],
+    "ex_th": [
+      "เอ็มม่ามีร่างกายที่อ่อนแอ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_76.json",
+    "bank_index": 25,
+    "entry_key": "虚無的",
+    "term": "虚無的",
+    "reading": "きょむてき",
+    "seq": 1776240,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "nihilistic",
+        "context": {
+          "term": "虚無的",
+          "reading": "きょむてき"
+        }
+      }
+    ],
+    "g": [
+      "nihilistic"
+    ],
+    "g_th": [
+      "นิฮิลิสติก; มองโลกอย่างไร้ความหมาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_76.json",
+    "bank_index": 31,
+    "entry_key": "虚辞",
+    "term": "虚辞",
+    "reading": "きょじ",
+    "seq": 1776260,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "falsehood",
+        "context": {
+          "term": "虚辞",
+          "reading": "きょじ"
+        }
+      }
+    ],
+    "g": [
+      "falsehood",
+      "syntactic expletive"
+    ],
+    "g_th": [
+      "คำเท็จ; ข้อความเท็จ",
+      "คำเติมเต็มทางวากยสัมพันธ์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_76.json",
+    "bank_index": 37,
+    "entry_key": "虚説",
+    "term": "虚説",
+    "reading": "きょせつ",
+    "seq": 1776280,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "groundless rumor",
+        "context": {
+          "term": "虚説",
+          "reading": "きょせつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "groundless rumour",
+        "context": {
+          "term": "虚説",
+          "reading": "きょせつ"
+        }
+      }
+    ],
+    "g": [
+      "groundless rumor",
+      "groundless rumour"
+    ],
+    "g_th": [
+      "ข่าวลือที่ไม่มีมูล",
+      "ข่าวลือที่ไม่มีมูล"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_76.json",
+    "bank_index": 43,
+    "entry_key": "虚聞",
+    "term": "虚聞",
+    "reading": "きょぶん",
+    "seq": 1776300,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "false rumour",
+        "context": {
+          "term": "虚聞",
+          "reading": "きょぶん"
+        }
+      }
+    ],
+    "g": [
+      "false rumor",
+      "false rumour",
+      "false reputation"
+    ],
+    "g_th": [
+      "ข่าวลือเท็จ",
+      "ข่าวลือเท็จ",
+      "ชื่อเสียงจอมปลอม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_76.json",
+    "bank_index": 45,
+    "entry_key": "許可制",
+    "term": "許可制",
+    "reading": "きょかせい",
+    "seq": 1776310,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "licence system",
+        "context": {
+          "term": "許可制",
+          "reading": "きょかせい"
+        }
+      }
+    ],
+    "g": [
+      "license system",
+      "licence system",
+      "permit system",
+      "approval basis"
+    ],
+    "g_th": [
+      "ระบบใบอนุญาต",
+      "ระบบใบอนุญาต",
+      "ระบบการออกใบอนุญาต",
+      "หลักเกณฑ์การอนุมัติ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_76.json",
+    "bank_index": 46,
+    "entry_key": "許可証",
+    "term": "許可証",
+    "reading": "きょかしょう",
+    "seq": 1776320,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "permit",
+        "context": {
+          "term": "許可証",
+          "reading": "きょかしょう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "license",
+        "context": {
+          "term": "許可証",
+          "reading": "きょかしょう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "licence",
+        "context": {
+          "term": "許可証",
+          "reading": "きょかしょう"
+        }
+      }
+    ],
+    "g": [
+      "permit",
+      "license",
+      "licence"
+    ],
+    "g_th": [
+      "ใบอนุญาต",
+      "ไลเซนส์; ใบอนุญาต",
+      "ไลเซนส์; ใบอนุญาต"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "このセンターに入るには許可証を提示するよう求められている。",
+        "en": "You are asked to produce your permit to get in this center."
+      }
+    ],
+    "ex_th": [
+      "การจะเข้าไปในศูนย์แห่งนี้จำเป็นต้องแสดงใบอนุญาต"
+    ]
+  },
+  {
+    "bank_file": "term_bank_76.json",
+    "bank_index": 48,
+    "entry_key": "許否",
+    "term": "許否",
+    "reading": "きょひ",
+    "seq": 1776330,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "approval and disapproval",
+        "context": {
+          "term": "許否",
+          "reading": "きょひ"
+        }
+      }
+    ],
+    "g": [
+      "approval and disapproval"
+    ],
+    "g_th": [
+      "การอนุมัติหรือไม่อนุมัติ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_77.json",
+    "bank_index": 1,
+    "entry_key": "製粉機",
+    "term": "製粉機",
+    "reading": "せいふんき",
+    "seq": 1785020,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "milling machine",
+        "context": {
+          "term": "製粉機",
+          "reading": "せいふんき"
+        }
+      }
+    ],
+    "g": [
+      "milling machine",
+      "a mill"
+    ],
+    "g_th": [
+      "เครื่องโม่แป้ง; โรงโม่",
+      "โรงโม่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_77.json",
+    "bank_index": 2,
+    "entry_key": "製菓業者",
+    "term": "製菓業者",
+    "reading": "せいかぎょうしゃ",
+    "seq": 1785030,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "confectioner",
+        "context": {
+          "term": "製菓業者",
+          "reading": "せいかぎょうしゃ"
+        }
+      }
+    ],
+    "g": [
+      "confectioner"
+    ],
+    "g_th": [
+      "ผู้ทำขนมหวาน; ผู้ผลิตขนม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_77.json",
+    "bank_index": 9,
+    "entry_key": "製鉄所",
+    "term": "製鉄所",
+    "reading": "せいてつじょ",
+    "seq": 1785070,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "ironworks",
+        "context": {
+          "term": "製鉄所",
+          "reading": "せいてつじょ"
+        }
+      }
+    ],
+    "g": [
+      "ironworks",
+      "steelworks"
+    ],
+    "g_th": [
+      "โรงถลุงเหล็ก; โรงงานเหล็กกล้า",
+      "โรงงานเหล็กกล้า"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_77.json",
+    "bank_index": 10,
+    "entry_key": "製鉄所",
+    "term": "製鉄所",
+    "reading": "せいてつしょ",
+    "seq": 1785070,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "ironworks",
+        "context": {
+          "term": "製鉄所",
+          "reading": "せいてつしょ"
+        }
+      }
+    ],
+    "g": [
+      "ironworks",
+      "steelworks"
+    ],
+    "g_th": [
+      "โรงถลุงเหล็ก; โรงงานเหล็กกล้า",
+      "โรงงานเหล็กกล้า"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_77.json",
+    "bank_index": 14,
+    "entry_key": "製糖所",
+    "term": "製糖所",
+    "reading": "せいとうじょ",
+    "seq": 1785090,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "sugar refinery",
+        "context": {
+          "term": "製糖所",
+          "reading": "せいとうじょ"
+        }
+      }
+    ],
+    "g": [
+      "sugar refinery"
+    ],
+    "g_th": [
+      "โรงกลั่นน้ำตาล"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_77.json",
+    "bank_index": 16,
+    "entry_key": "設立者",
+    "term": "設立者",
+    "reading": "せつりつしゃ",
+    "seq": 1785110,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "founder",
+        "context": {
+          "term": "設立者",
+          "reading": "せつりつしゃ"
+        }
+      }
+    ],
+    "g": [
+      "founder"
+    ],
+    "g_th": [
+      "ผู้ก่อตั้ง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_77.json",
+    "bank_index": 18,
+    "entry_key": "設備投資",
+    "term": "設備投資",
+    "reading": "せつびとうし",
+    "seq": 1785120,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "capital investment",
+        "context": {
+          "term": "設備投資",
+          "reading": "せつびとうし"
+        }
+      }
+    ],
+    "g": [
+      "capital investment",
+      "capital expenditure",
+      "investment in plant and equipment"
+    ],
+    "g_th": [
+      "การลงทุนในสินทรัพย์ถาวร; การลงทุนในโรงงานและอุปกรณ์",
+      "รายจ่ายฝ่ายทุน",
+      "การลงทุนในโรงงานและเครื่องจักร"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "同社の今年の設備投資計画は１００億円と決められている。",
+        "en": "The company's capital expenditure program is set to be 10 billion yen for this year."
+      }
+    ],
+    "ex_th": [
+      "แผนการลงทุนในสินทรัพย์ถาวรของบริษัทสำหรับปีนี้กำหนดไว้ที่ 1 หมื่นล้านเยน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_77.json",
+    "bank_index": 19,
+    "entry_key": "勢威",
+    "term": "勢威",
+    "reading": "せいい",
+    "seq": 1785130,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "force",
+        "context": {
+          "term": "勢威",
+          "reading": "せいい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "power",
+        "context": {
+          "term": "勢威",
+          "reading": "せいい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "influence",
+        "context": {
+          "term": "勢威",
+          "reading": "せいい"
+        }
+      }
+    ],
+    "g": [
+      "force",
+      "power",
+      "influence"
+    ],
+    "g_th": [
+      "กำลัง",
+      "อำนาจ",
+      "อิทธิพล"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_77.json",
+    "bank_index": 21,
+    "entry_key": "大入り袋",
+    "term": "大入り袋",
+    "reading": "おおいりぶくろ",
+    "seq": 1785150,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "large attendance; full house; capacity audience",
+        "context": {
+          "term": "大入り袋",
+          "reading": "おおいりぶくろ"
+        }
+      }
+    ],
+    "g": [
+      "envelope containing a bonus paid to venue staff on the occasion of a full house",
+      "full house bonus"
+    ],
+    "g_th": [
+      "ซองเงินโบนัสที่มอบให้พนักงานเมื่อมีผู้เข้าชมเต็มความจุ",
+      "โบนัสผู้ชมเต็มโรง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "large attendance; full house; capacity audience"
+    ],
+    "xr_th": [
+      "ผู้เข้าชมจำนวนมาก; เต็มโรง; ผู้ชมเต็มความจุ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_77.json",
+    "bank_index": 22,
+    "entry_key": "大入袋",
+    "term": "大入袋",
+    "reading": "おおいりぶくろ",
+    "seq": 1785150,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "large attendance; full house; capacity audience",
+        "context": {
+          "term": "大入袋",
+          "reading": "おおいりぶくろ"
+        }
+      }
+    ],
+    "g": [
+      "envelope containing a bonus paid to venue staff on the occasion of a full house",
+      "full house bonus"
+    ],
+    "g_th": [
+      "ซองเงินโบนัสที่มอบให้พนักงานเมื่อมีผู้เข้าชมเต็มความจุ",
+      "โบนัสผู้ชมเต็มโรง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "large attendance; full house; capacity audience"
+    ],
+    "xr_th": [
+      "ผู้เข้าชมจำนวนมาก; เต็มโรง; ผู้ชมเต็มความจุ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_77.json",
+    "bank_index": 23,
+    "entry_key": "大入道",
+    "term": "大入道",
+    "reading": "おおにゅうどう",
+    "seq": 1785160,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "large, bald-headed monster",
+        "context": {
+          "term": "大入道",
+          "reading": "おおにゅうどう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "giant",
+        "context": {
+          "term": "大入道",
+          "reading": "おおにゅうどう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "large, bald man",
+        "context": {
+          "term": "大入道",
+          "reading": "おおにゅうどう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "big baldy",
+        "context": {
+          "term": "大入道",
+          "reading": "おおにゅうどう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "large monk",
+        "context": {
+          "term": "大入道",
+          "reading": "おおにゅうどう"
+        }
+      }
+    ],
+    "g": [
+      "large, bald-headed monster",
+      "giant",
+      "large, bald man",
+      "big baldy",
+      "large monk"
+    ],
+    "g_th": [
+      "อสูรหัวล้านร่างใหญ่",
+      "ยักษ์",
+      "ชายร่างใหญ่หัวล้าน",
+      "เจ้าหัวล้านตัวใหญ่",
+      "พระรูปใหญ่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_77.json",
+    "bank_index": 24,
+    "entry_key": "大人",
+    "term": "大人",
+    "reading": "たいじん",
+    "seq": 1785170,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "great person",
+        "context": {
+          "term": "大人",
+          "reading": "たいじん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "magnanimous person",
+        "context": {
+          "term": "大人",
+          "reading": "たいじん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "giant",
+        "context": {
+          "term": "大人",
+          "reading": "たいじん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "adult",
+        "context": {
+          "term": "大人",
+          "reading": "たいじん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "exalted person",
+        "context": {
+          "term": "大人",
+          "reading": "たいじん"
+        }
+      }
+    ],
+    "g": [
+      "person of virtue",
+      "great person",
+      "magnanimous person",
+      "giant",
+      "adult",
+      "exalted person"
+    ],
+    "g_th": [
+      "ผู้ทรงคุณธรรม",
+      "บุคคลผู้ยิ่งใหญ่",
+      "คนใจกว้าง",
+      "ยักษ์",
+      "ผู้ใหญ่",
+      "บุคคลผู้สูงส่ง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "adult; grown-up"
+    ],
+    "xr_th": [
+      "ผู้ใหญ่; ผู้บรรลุนิติภาวะ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_77.json",
+    "bank_index": 25,
+    "entry_key": "大人物",
+    "term": "大人物",
+    "reading": "だいじんぶつ",
+    "seq": 1785180,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "great person",
+        "context": {
+          "term": "大人物",
+          "reading": "だいじんぶつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "great figure",
+        "context": {
+          "term": "大人物",
+          "reading": "だいじんぶつ"
+        }
+      }
+    ],
+    "g": [
+      "great person",
+      "great figure",
+      "person of great character"
+    ],
+    "g_th": [
+      "บุคคลผู้ยิ่งใหญ่",
+      "บุคคลสำคัญ",
+      "ผู้มีบุคลิกภาพอันยิ่งใหญ่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_77.json",
+    "bank_index": 31,
+    "entry_key": "大弓",
+    "term": "大弓",
+    "reading": "だいきゅう",
+    "seq": 1785240,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "bow",
+        "context": {
+          "term": "大弓",
+          "reading": "だいきゅう"
+        }
+      }
+    ],
+    "g": [
+      "bow",
+      "longbow"
+    ],
+    "g_th": [
+      "ธนูยาว",
+      "ธนูยาว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "small bow"
+    ],
+    "xr_th": [
+      "ธนูเล็ก"
+    ],
+    "ex": [],
+    "ex_th": []
+  }
+]

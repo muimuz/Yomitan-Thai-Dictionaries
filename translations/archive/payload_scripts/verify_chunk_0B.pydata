@@ -1,0 +1,23 @@
+import json
+import sys
+
+with open('scratch/dojg_chunk_0B_translated.json', 'r', encoding='utf-8') as f:
+    translated = json.load(f)
+with open('scratch/dojg_chunk_0B.json', 'r', encoding='utf-8') as f:
+    source = json.load(f)
+
+start = int(sys.argv[1]) if len(sys.argv) > 1 else 0
+end = int(sys.argv[2]) if len(sys.argv) > 2 else len(translated)
+
+for i in range(start, end):
+    t, s = translated[i], source[i]
+    print('='*70)
+    print(f"[{i}] Bank Index: {t['bank_index']} | Headword: {t['headword']} ({t['category']})")
+    print(f"ความหมาย: {t['meaning_th']}")
+    print(f"คำอธิบาย: {t['explanation_th']}")
+    print(f"การเชื่อมรูป: {repr(t['connection_th'])}")
+    print(f"ตัวอย่าง ({len(t['examples_th'])} ประโยค):")
+    for j, th in zip(s['examples'], t['examples_th']):
+        print(f"  JA: {j['ja']}")
+        print(f"  EN: {j['en']}")
+        print(f"  TH: {th}")

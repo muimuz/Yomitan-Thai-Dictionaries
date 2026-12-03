@@ -1,0 +1,2638 @@
+[
+  {
+    "bank_file": "term_bank_136.json",
+    "bank_index": 29,
+    "entry_key": "飲酒店",
+    "term": "飲酒店",
+    "reading": "いんしゅてん",
+    "seq": 2423040,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "drinking establishment",
+        "context": {
+          "term": "飲酒店",
+          "reading": "いんしゅてん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "bar",
+        "context": {
+          "term": "飲酒店",
+          "reading": "いんしゅてん"
+        }
+      }
+    ],
+    "g": [
+      "drinking establishment",
+      "bar"
+    ],
+    "g_th": [
+      "สถานที่ดื่มสุรา",
+      "บาร์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_136.json",
+    "bank_index": 33,
+    "entry_key": "険",
+    "term": "険",
+    "reading": "けん",
+    "seq": 2423060,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "steep place",
+        "context": {
+          "term": "険",
+          "reading": "けん"
+        }
+      }
+    ],
+    "g": [
+      "steepness",
+      "steep place",
+      "harsh (look)",
+      "sharp (tongue)"
+    ],
+    "g_th": [
+      "ความชัน",
+      "ที่ลาดชัน",
+      "ดูดุดัน",
+      "ปากคม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "esp. 険, but also written as 権 or 慳"
+    ],
+    "n_th": [
+      "มักเขียนด้วยอักษรที่หมายถึงอันตราย แต่อาจใช้อักษรที่หมายถึงสิทธิอำนาจหรือความตระหนี่"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_136.json",
+    "bank_index": 34,
+    "entry_key": "嶮",
+    "term": "嶮",
+    "reading": "けん",
+    "seq": 2423060,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "steep place",
+        "context": {
+          "term": "嶮",
+          "reading": "けん"
+        }
+      }
+    ],
+    "g": [
+      "steepness",
+      "steep place",
+      "harsh (look)",
+      "sharp (tongue)"
+    ],
+    "g_th": [
+      "ความชัน",
+      "ที่ลาดชัน",
+      "ดูดุดัน",
+      "ปากคม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "esp. 険, but also written as 権 or 慳"
+    ],
+    "n_th": [
+      "มักเขียนด้วยอักษรที่หมายถึงอันตราย แต่อาจใช้อักษรที่หมายถึงสิทธิอำนาจหรือความตระหนี่"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_136.json",
+    "bank_index": 36,
+    "entry_key": "らしくない",
+    "term": "らしくない",
+    "reading": "らしくない",
+    "seq": 2423070,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "unusual",
+        "context": {
+          "term": "らしくない",
+          "reading": "らしくない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "different",
+        "context": {
+          "term": "らしくない",
+          "reading": "らしくない"
+        }
+      }
+    ],
+    "g": [
+      "unusual",
+      "different"
+    ],
+    "g_th": [
+      "ไม่ธรรมดา",
+      "แตกต่าง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① seeming ...; appearing ..."
+    ],
+    "xr_th": [
+      "① ดูเหมือนว่า...; ปรากฏว่า..."
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_136.json",
+    "bank_index": 61,
+    "entry_key": "町全体",
+    "term": "町全体",
+    "reading": "まちぜんたい",
+    "seq": 2423170,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "the whole town",
+        "context": {
+          "term": "町全体",
+          "reading": "まちぜんたい"
+        }
+      }
+    ],
+    "g": [
+      "the whole town"
+    ],
+    "g_th": [
+      "ทั่วทั้งเมือง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_136.json",
+    "bank_index": 63,
+    "entry_key": "タルタル",
+    "term": "タルタル",
+    "reading": "タルタル",
+    "seq": 2423180,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "tartar",
+        "context": {
+          "term": "タルタル",
+          "reading": "タルタル"
+        }
+      }
+    ],
+    "g": [
+      "tartar",
+      "tartare"
+    ],
+    "g_th": [
+      "ซอสทาร์ทาร์",
+      "ทาร์ทาร์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_136.json",
+    "bank_index": 64,
+    "entry_key": "性風俗",
+    "term": "性風俗",
+    "reading": "せいふうぞく",
+    "seq": 2423190,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "prostitution",
+        "context": {
+          "term": "性風俗",
+          "reading": "せいふうぞく"
+        }
+      }
+    ],
+    "g": [
+      "sexual culture",
+      "sexual mores",
+      "prostitution"
+    ],
+    "g_th": [
+      "วัฒนธรรมทางเพศ",
+      "จารีตทางเพศ",
+      "การค้าประเวณี"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_136.json",
+    "bank_index": 66,
+    "entry_key": "始点",
+    "term": "始点",
+    "reading": "してん",
+    "seq": 2423210,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "point of departure",
+        "context": {
+          "term": "始点",
+          "reading": "してん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "starting point",
+        "context": {
+          "term": "始点",
+          "reading": "してん"
+        }
+      }
+    ],
+    "g": [
+      "point of departure",
+      "initial point",
+      "starting point"
+    ],
+    "g_th": [
+      "จุดออกเดินทาง",
+      "จุดเริ่มต้น",
+      "จุดเริ่มต้น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_136.json",
+    "bank_index": 68,
+    "entry_key": "派遣会社",
+    "term": "派遣会社",
+    "reading": "はけんかいしゃ",
+    "seq": 2423220,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "employment agency",
+        "context": {
+          "term": "派遣会社",
+          "reading": "はけんかいしゃ"
+        }
+      }
+    ],
+    "g": [
+      "temporary staff recruitment agency",
+      "employment agency"
+    ],
+    "g_th": [
+      "บริษัทจัดหาพนักงานชั่วคราว",
+      "บริษัทจัดหางาน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "temporary employment agency; personnel placement agency; staffing agency; temp agency; temping agency"
+    ],
+    "xr_th": [
+      "บริษัทจัดหางานชั่วคราว; บริษัทจัดหาบุคลากร; บริษัทจัดหาพนักงาน; บริษัทจัดหางานชั่วคราว; บริษัทจัดหางานชั่วคราว"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_136.json",
+    "bank_index": 69,
+    "entry_key": "派遣会社",
+    "term": "派遣会社",
+    "reading": "はけんがいしゃ",
+    "seq": 2423220,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "employment agency",
+        "context": {
+          "term": "派遣会社",
+          "reading": "はけんがいしゃ"
+        }
+      }
+    ],
+    "g": [
+      "temporary staff recruitment agency",
+      "employment agency"
+    ],
+    "g_th": [
+      "บริษัทจัดหาพนักงานชั่วคราว",
+      "บริษัทจัดหางาน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "temporary employment agency; personnel placement agency; staffing agency; temp agency; temping agency"
+    ],
+    "xr_th": [
+      "บริษัทจัดหางานชั่วคราว; บริษัทจัดหาบุคลากร; บริษัทจัดหาพนักงาน; บริษัทจัดหางานชั่วคราว; บริษัทจัดหางานชั่วคราว"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_136.json",
+    "bank_index": 74,
+    "entry_key": "玄関口",
+    "term": "玄関口",
+    "reading": "げんかんぐち",
+    "seq": 2423240,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "front door",
+        "context": {
+          "term": "玄関口",
+          "reading": "げんかんぐち"
+        }
+      }
+    ],
+    "g": [
+      "entrance door",
+      "front door",
+      "gateway (to a region, etc.)"
+    ],
+    "g_th": [
+      "ประตูทางเข้า",
+      "ประตูหน้า",
+      "ประตูสู่ภูมิภาค เป็นต้น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_136.json",
+    "bank_index": 76,
+    "entry_key": "お米",
+    "term": "お米",
+    "reading": "おこめ",
+    "seq": 2423250,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "(husked grains of) rice",
+        "context": {
+          "term": "お米",
+          "reading": "おこめ"
+        }
+      }
+    ],
+    "g": [
+      "(husked grains of) rice"
+    ],
+    "g_th": [
+      "ข้าวสาร"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① (husked grains of) rice"
+    ],
+    "xr_th": [
+      "① เมล็ดข้าวที่สีเปลือกแล้ว"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_136.json",
+    "bank_index": 81,
+    "entry_key": "へったくれ",
+    "term": "へったくれ",
+    "reading": "へったくれ",
+    "seq": 2423270,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "worthless thing",
+        "context": {
+          "term": "へったくれ",
+          "reading": "へったくれ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "trivial thing",
+        "context": {
+          "term": "へったくれ",
+          "reading": "へったくれ"
+        }
+      }
+    ],
+    "g": [
+      "worthless thing",
+      "trivial thing"
+    ],
+    "g_th": [
+      "สิ่งไร้ค่า",
+      "เรื่องเล็กน้อย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "oft. as ...もへったくれもない"
+    ],
+    "n_th": [
+      "มักใช้ในสำนวนปฏิเสธอย่างหนักแน่นว่า “ไม่ต้องพูดถึง...ด้วยซ้ำ”"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "規則もへったくれもあるものか。",
+        "en": "To hell with conventions!"
+      }
+    ],
+    "ex_th": [
+      "ช่างหัวธรรมเนียมเถอะ!"
+    ]
+  },
+  {
+    "bank_file": "term_bank_136.json",
+    "bank_index": 82,
+    "entry_key": "捨て駒",
+    "term": "捨て駒",
+    "reading": "すてごま",
+    "seq": 2423280,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "sacrifice",
+        "context": {
+          "term": "捨て駒",
+          "reading": "すてごま"
+        }
+      }
+    ],
+    "g": [
+      "sacrificial pawn",
+      "sacrificed piece",
+      "sacrifice"
+    ],
+    "g_th": [
+      "เบี้ยที่สละ",
+      "หมากที่ถูกสละ",
+      "เครื่องสังเวย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_136.json",
+    "bank_index": 83,
+    "entry_key": "捨駒",
+    "term": "捨駒",
+    "reading": "すてごま",
+    "seq": 2423280,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "sacrifice",
+        "context": {
+          "term": "捨駒",
+          "reading": "すてごま"
+        }
+      }
+    ],
+    "g": [
+      "sacrificial pawn",
+      "sacrificed piece",
+      "sacrifice"
+    ],
+    "g_th": [
+      "เบี้ยที่สละ",
+      "หมากที่ถูกสละ",
+      "เครื่องสังเวย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_136.json",
+    "bank_index": 87,
+    "entry_key": "鳥の子紙",
+    "term": "鳥の子紙",
+    "reading": "とりのこがみ",
+    "seq": 2423310,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① Diplomorpha sikokiana (species of flowering plant)",
+        "context": {
+          "term": "鳥の子紙",
+          "reading": "とりのこがみ"
+        }
+      }
+    ],
+    "g": [
+      "torinoko paper",
+      "torinokogami"
+    ],
+    "g_th": [
+      "กระดาษโทริโนะโกะ",
+      "กระดาษโทริโนะโกะ"
+    ],
+    "ig": [
+      "high-quality eggshell-colored Japanese paper made primarily of Diplomorpha sikokiana fibres"
+    ],
+    "ig_th": [
+      "กระดาษญี่ปุ่นคุณภาพสูงสีเปลือกไข่ ทำจากเส้นใยของพืชมิตสึมาตะเป็นหลัก"
+    ],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① Diplomorpha sikokiana (species of flowering plant)"
+    ],
+    "xr_th": [
+      "① Diplomorpha sikokiana (พืชดอกชนิดหนึ่ง)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_136.json",
+    "bank_index": 88,
+    "entry_key": "鳥子紙",
+    "term": "鳥子紙",
+    "reading": "とりのこがみ",
+    "seq": 2423310,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① Diplomorpha sikokiana (species of flowering plant)",
+        "context": {
+          "term": "鳥子紙",
+          "reading": "とりのこがみ"
+        }
+      }
+    ],
+    "g": [
+      "torinoko paper",
+      "torinokogami"
+    ],
+    "g_th": [
+      "กระดาษโทริโนะโกะ",
+      "กระดาษโทริโนะโกะ"
+    ],
+    "ig": [
+      "high-quality eggshell-colored Japanese paper made primarily of Diplomorpha sikokiana fibres"
+    ],
+    "ig_th": [
+      "กระดาษญี่ปุ่นคุณภาพสูงสีเปลือกไข่ ทำจากเส้นใยของพืชมิตสึมาตะเป็นหลัก"
+    ],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① Diplomorpha sikokiana (species of flowering plant)"
+    ],
+    "xr_th": [
+      "① Diplomorpha sikokiana (พืชดอกชนิดหนึ่ง)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_136.json",
+    "bank_index": 89,
+    "entry_key": "地",
+    "term": "地",
+    "reading": "じ",
+    "seq": 2423320,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "ground",
+        "context": {
+          "term": "地",
+          "reading": "じ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "land",
+        "context": {
+          "term": "地",
+          "reading": "じ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "earth",
+        "context": {
+          "term": "地",
+          "reading": "じ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "soil",
+        "context": {
+          "term": "地",
+          "reading": "じ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "skin",
+        "context": {
+          "term": "地",
+          "reading": "じ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "texture",
+        "context": {
+          "term": "地",
+          "reading": "じ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "fabric",
+        "context": {
+          "term": "地",
+          "reading": "じ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "material",
+        "context": {
+          "term": "地",
+          "reading": "じ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "weave",
+        "context": {
+          "term": "地",
+          "reading": "じ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 11,
+        "source": "base",
+        "context": {
+          "term": "地",
+          "reading": "じ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 12,
+        "source": "background",
+        "context": {
+          "term": "地",
+          "reading": "じ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 13,
+        "source": "one's true nature",
+        "context": {
+          "term": "地",
+          "reading": "じ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 16,
+        "source": "actuality",
+        "context": {
+          "term": "地",
+          "reading": "じ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 17,
+        "source": "territory",
+        "context": {
+          "term": "地",
+          "reading": "じ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 18,
+        "source": "noh chorus",
+        "context": {
+          "term": "地",
+          "reading": "じ"
+        }
+      }
+    ],
+    "g": [
+      "ground",
+      "land",
+      "earth",
+      "soil",
+      "the region in question",
+      "the local area",
+      "skin",
+      "texture",
+      "fabric",
+      "material",
+      "weave",
+      "base",
+      "background",
+      "one's true nature",
+      "narrative (i.e. descriptive part of a story)",
+      "real life",
+      "actuality",
+      "territory",
+      "noh chorus",
+      "accompaniment music (in Japanese dance)",
+      "basic phrase (in Japanese music; usu. repetitive)",
+      "base part (of multiple shamisens)"
+    ],
+    "g_th": [
+      "พื้นดิน",
+      "ผืนดิน",
+      "โลก",
+      "ดิน",
+      "ภูมิภาคที่กล่าวถึง",
+      "บริเวณท้องถิ่น",
+      "ผิวหน้า",
+      "เนื้อสัมผัส",
+      "ผ้า",
+      "วัสดุ",
+      "การทอ",
+      "ฐาน",
+      "พื้นหลัง",
+      "ธาตุแท้ของตน",
+      "ส่วนบรรยายของเรื่องเล่า",
+      "ชีวิตจริง",
+      "ความเป็นจริง",
+      "เขตแดน",
+      "คณะขับร้องละครโนห์",
+      "ดนตรีประกอบการร่ายรำญี่ปุ่น",
+      "วลีพื้นฐานในดนตรีญี่ปุ่น (มักเล่นซ้ำ)",
+      "ส่วนเสียงเบส (ของวงซามิเซ็งหลายตัว)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "noh chorus"
+    ],
+    "xr_th": [
+      "คณะขับร้องละครโนห์"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_136.json",
+    "bank_index": 92,
+    "entry_key": "五万と",
+    "term": "五万と",
+    "reading": "ごまんと",
+    "seq": 2423350,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "plentifully",
+        "context": {
+          "term": "五万と",
+          "reading": "ごまんと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "greatly",
+        "context": {
+          "term": "五万と",
+          "reading": "ごまんと"
+        }
+      }
+    ],
+    "g": [
+      "in a great quantity",
+      "plentifully",
+      "greatly"
+    ],
+    "g_th": [
+      "ในปริมาณมาก",
+      "อย่างมากมาย",
+      "อย่างมาก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_136.json",
+    "bank_index": 93,
+    "entry_key": "ゴマンと",
+    "term": "ゴマンと",
+    "reading": "ゴマンと",
+    "seq": 2423350,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "plentifully",
+        "context": {
+          "term": "ゴマンと",
+          "reading": "ゴマンと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "greatly",
+        "context": {
+          "term": "ゴマンと",
+          "reading": "ゴマンと"
+        }
+      }
+    ],
+    "g": [
+      "in a great quantity",
+      "plentifully",
+      "greatly"
+    ],
+    "g_th": [
+      "ในปริมาณมาก",
+      "อย่างมากมาย",
+      "อย่างมาก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_136.json",
+    "bank_index": 587,
+    "entry_key": "なの",
+    "term": "なの",
+    "reading": "なの",
+    "seq": 2425930,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "that's the way it is",
+        "context": {
+          "term": "なの",
+          "reading": "なの"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "yes",
+        "context": {
+          "term": "なの",
+          "reading": "なの"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "is that so?",
+        "context": {
+          "term": "なの",
+          "reading": "なの"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "is it?",
+        "context": {
+          "term": "なの",
+          "reading": "なの"
+        }
+      }
+    ],
+    "g": [
+      "that's the way it is",
+      "yes",
+      "is that so?",
+      "is it?"
+    ],
+    "g_th": [
+      "ก็เป็นอย่างนั้นแหละ",
+      "ใช่",
+      "อย่างนั้นหรือ?",
+      "ใช่ไหม?"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "at sentence-end with falling intonation; used to make an assertion",
+      "at sentence-end with rising intonation"
+    ],
+    "n_th": [
+      "ใช้ท้ายประโยคด้วยเสียงต่ำเพื่อยืนยัน",
+      "ใช้ท้ายประโยคด้วยเสียงสูง"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "母は私がアルバイトをすることに反対なの。",
+        "en": "My mother objected to my working part time."
+      }
+    ],
+    "ex_th": [
+      "แม่คัดค้านที่ฉันทำงานพาร์ตไทม์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_136.json",
+    "bank_index": 1096,
+    "entry_key": "い",
+    "term": "い",
+    "reading": "い",
+    "seq": 2428180,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "yes?; no?; isn't it?; is it?",
+        "context": {
+          "term": "い",
+          "reading": "い"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "don't you think?",
+        "context": {
+          "term": "い",
+          "reading": "い"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 3,
+        "source": "① indicates emotion or exclamation",
+        "context": {
+          "term": "い",
+          "reading": "い"
+        }
+      }
+    ],
+    "g": [
+      "strengthens a question, assertion, etc."
+    ],
+    "g_th": [
+      "เน้นย้ำคำถามหรือคำยืนยัน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "yes?; no?; isn't it?; is it?",
+      "don't you think?",
+      "① is it?; isn't it?",
+      "① indicates emotion or exclamation"
+    ],
+    "xr_th": [
+      "ใช่หรือ?; ไม่ใช่หรือ?; ใช่ไหม?; จริงหรือ?",
+      "คุณว่าไหม?",
+      "① ใช่ไหม; ไม่ใช่หรือ",
+      "① ใช้แสดงอารมณ์หรือคำอุทาน"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_136.json",
+    "bank_index": 1564,
+    "entry_key": "アーカイブス",
+    "term": "アーカイブス",
+    "reading": "アーカイブス",
+    "seq": 2430660,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "archives",
+        "context": {
+          "term": "アーカイブス",
+          "reading": "アーカイブス"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① archive; archives",
+        "context": {
+          "term": "アーカイブス",
+          "reading": "アーカイブス"
+        }
+      }
+    ],
+    "g": [
+      "archives"
+    ],
+    "g_th": [
+      "หอจดหมายเหตุ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① archive; archives"
+    ],
+    "xr_th": [
+      "① คลังจัดเก็บ; หอจดหมายเหตุ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_136.json",
+    "bank_index": 1565,
+    "entry_key": "アーカイブズ",
+    "term": "アーカイブズ",
+    "reading": "アーカイブズ",
+    "seq": 2430660,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "archives",
+        "context": {
+          "term": "アーカイブズ",
+          "reading": "アーカイブズ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① archive; archives",
+        "context": {
+          "term": "アーカイブズ",
+          "reading": "アーカイブズ"
+        }
+      }
+    ],
+    "g": [
+      "archives"
+    ],
+    "g_th": [
+      "หอจดหมายเหตุ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① archive; archives"
+    ],
+    "xr_th": [
+      "① คลังจัดเก็บ; หอจดหมายเหตุ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_137.json",
+    "bank_index": 3,
+    "entry_key": "神",
+    "term": "神",
+    "reading": "しん",
+    "seq": 2433050,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "spirit",
+        "context": {
+          "term": "神",
+          "reading": "しん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "god",
+        "context": {
+          "term": "神",
+          "reading": "しん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "divinity",
+        "context": {
+          "term": "神",
+          "reading": "しん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "kami",
+        "context": {
+          "term": "神",
+          "reading": "しん"
+        }
+      }
+    ],
+    "g": [
+      "spirit",
+      "psyche",
+      "god",
+      "deity",
+      "divinity",
+      "kami"
+    ],
+    "g_th": [
+      "วิญญาณ",
+      "จิตใจ",
+      "พระเจ้า",
+      "เทพเจ้า",
+      "ความเป็นเทพ",
+      "คามิ (เทพเจ้าตามความเชื่อญี่ปุ่น)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① god; deity; divinity; spirit; kami"
+    ],
+    "xr_th": [
+      "① เทพ; เทวดา; วิญญาณ; คามิ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_137.json",
+    "bank_index": 4,
+    "entry_key": "神",
+    "term": "神",
+    "reading": "じん",
+    "seq": 2433050,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "spirit",
+        "context": {
+          "term": "神",
+          "reading": "じん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "god",
+        "context": {
+          "term": "神",
+          "reading": "じん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "divinity",
+        "context": {
+          "term": "神",
+          "reading": "じん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "kami",
+        "context": {
+          "term": "神",
+          "reading": "じん"
+        }
+      }
+    ],
+    "g": [
+      "spirit",
+      "psyche",
+      "god",
+      "deity",
+      "divinity",
+      "kami"
+    ],
+    "g_th": [
+      "วิญญาณ",
+      "จิตใจ",
+      "พระเจ้า",
+      "เทพเจ้า",
+      "ความเป็นเทพ",
+      "คามิ (เทพเจ้าตามความเชื่อญี่ปุ่น)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① god; deity; divinity; spirit; kami"
+    ],
+    "xr_th": [
+      "① เทพ; เทวดา; วิญญาณ; คามิ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_137.json",
+    "bank_index": 11,
+    "entry_key": "妊娠検査",
+    "term": "妊娠検査",
+    "reading": "にんしんけんさ",
+    "seq": 2433090,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "pregnancy test",
+        "context": {
+          "term": "妊娠検査",
+          "reading": "にんしんけんさ"
+        }
+      }
+    ],
+    "g": [
+      "pregnancy test"
+    ],
+    "g_th": [
+      "การตรวจการตั้งครรภ์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_137.json",
+    "bank_index": 19,
+    "entry_key": "受嘱",
+    "term": "受嘱",
+    "reading": "じゅしょく",
+    "seq": 2433140,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "being entrusted with",
+        "context": {
+          "term": "受嘱",
+          "reading": "じゅしょく"
+        }
+      }
+    ],
+    "g": [
+      "being entrusted with",
+      "being delegated with"
+    ],
+    "g_th": [
+      "การได้รับมอบหมายให้ดูแล",
+      "การได้รับมอบหมาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_137.json",
+    "bank_index": 21,
+    "entry_key": "牽引役",
+    "term": "牽引役",
+    "reading": "けんいんやく",
+    "seq": 2433160,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "driving force",
+        "context": {
+          "term": "牽引役",
+          "reading": "けんいんやく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "leader",
+        "context": {
+          "term": "牽引役",
+          "reading": "けんいんやく"
+        }
+      }
+    ],
+    "g": [
+      "leading force",
+      "driving force",
+      "leader"
+    ],
+    "g_th": [
+      "แรงขับเคลื่อนหลัก",
+      "แรงขับเคลื่อน",
+      "ผู้นำ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_137.json",
+    "bank_index": 28,
+    "entry_key": "ぶっ込み",
+    "term": "ぶっ込み",
+    "reading": "ぶっこみ",
+    "seq": 2433190,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "driving into",
+        "context": {
+          "term": "ぶっ込み",
+          "reading": "ぶっこみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "throwing in",
+        "context": {
+          "term": "ぶっ込み",
+          "reading": "ぶっこみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "mixing",
+        "context": {
+          "term": "ぶっ込み",
+          "reading": "ぶっこみ"
+        }
+      }
+    ],
+    "g": [
+      "striking into",
+      "driving into",
+      "throwing in",
+      "tossing in",
+      "mixing",
+      "wearing (a sword)",
+      "bottom fishing",
+      "legering",
+      "gap between pegs in a pachinko machine (that a ball can pass through)"
+    ],
+    "g_th": [
+      "การตีหรือกระแทกเข้าไป",
+      "การตอกหรือกระแทกเข้าไป",
+      "การโยนใส่",
+      "การโยนใส่",
+      "การผสม",
+      "การพกดาบ",
+      "การตกปลาหน้าดิน",
+      "การตกปลาหน้าดิน",
+      "ช่องระหว่างหมุดในเครื่องปาจิงโกะที่ลูกบอลลอดผ่านได้"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① to drive (something) into; to strike into; to hammer in",
+      "② to throw into; to toss into; to cast into",
+      "③ to mix",
+      "④ to wear (a sword); to carry",
+      "bottom fishing; legering"
+    ],
+    "xr_th": [
+      "① ตอกหรือกระแทกสิ่งหนึ่งเข้าไป",
+      "② โยนเข้าไป",
+      "③ ผสม",
+      "④ พกดาบ; ถือ",
+      "การตกปลาหน้าดิน"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_137.json",
+    "bank_index": 29,
+    "entry_key": "打っ込み",
+    "term": "打っ込み",
+    "reading": "ぶっこみ",
+    "seq": 2433190,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "driving into",
+        "context": {
+          "term": "打っ込み",
+          "reading": "ぶっこみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "throwing in",
+        "context": {
+          "term": "打っ込み",
+          "reading": "ぶっこみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "mixing",
+        "context": {
+          "term": "打っ込み",
+          "reading": "ぶっこみ"
+        }
+      }
+    ],
+    "g": [
+      "striking into",
+      "driving into",
+      "throwing in",
+      "tossing in",
+      "mixing",
+      "wearing (a sword)",
+      "bottom fishing",
+      "legering",
+      "gap between pegs in a pachinko machine (that a ball can pass through)"
+    ],
+    "g_th": [
+      "การตีหรือกระแทกเข้าไป",
+      "การตอกหรือกระแทกเข้าไป",
+      "การโยนใส่",
+      "การโยนใส่",
+      "การผสม",
+      "การพกดาบ",
+      "การตกปลาหน้าดิน",
+      "การตกปลาหน้าดิน",
+      "ช่องระหว่างหมุดในเครื่องปาจิงโกะที่ลูกบอลลอดผ่านได้"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① to drive (something) into; to strike into; to hammer in",
+      "② to throw into; to toss into; to cast into",
+      "③ to mix",
+      "④ to wear (a sword); to carry",
+      "bottom fishing; legering"
+    ],
+    "xr_th": [
+      "① ตอกหรือกระแทกสิ่งหนึ่งเข้าไป",
+      "② โยนเข้าไป",
+      "③ ผสม",
+      "④ พกดาบ; ถือ",
+      "การตกปลาหน้าดิน"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_137.json",
+    "bank_index": 30,
+    "entry_key": "ブッコミ",
+    "term": "ブッコミ",
+    "reading": "ブッコミ",
+    "seq": 2433190,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "driving into",
+        "context": {
+          "term": "ブッコミ",
+          "reading": "ブッコミ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "throwing in",
+        "context": {
+          "term": "ブッコミ",
+          "reading": "ブッコミ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "mixing",
+        "context": {
+          "term": "ブッコミ",
+          "reading": "ブッコミ"
+        }
+      }
+    ],
+    "g": [
+      "striking into",
+      "driving into",
+      "throwing in",
+      "tossing in",
+      "mixing",
+      "wearing (a sword)",
+      "bottom fishing",
+      "legering",
+      "gap between pegs in a pachinko machine (that a ball can pass through)"
+    ],
+    "g_th": [
+      "การตีหรือกระแทกเข้าไป",
+      "การตอกหรือกระแทกเข้าไป",
+      "การโยนใส่",
+      "การโยนใส่",
+      "การผสม",
+      "การพกดาบ",
+      "การตกปลาหน้าดิน",
+      "การตกปลาหน้าดิน",
+      "ช่องระหว่างหมุดในเครื่องปาจิงโกะที่ลูกบอลลอดผ่านได้"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① to drive (something) into; to strike into; to hammer in",
+      "② to throw into; to toss into; to cast into",
+      "③ to mix",
+      "④ to wear (a sword); to carry",
+      "bottom fishing; legering"
+    ],
+    "xr_th": [
+      "① ตอกหรือกระแทกสิ่งหนึ่งเข้าไป",
+      "② โยนเข้าไป",
+      "③ ผสม",
+      "④ พกดาบ; ถือ",
+      "การตกปลาหน้าดิน"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_137.json",
+    "bank_index": 31,
+    "entry_key": "それどころ",
+    "term": "それどころ",
+    "reading": "それどころ",
+    "seq": 2433200,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "(not) that much",
+        "context": {
+          "term": "それどころ",
+          "reading": "それどころ"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "usu. before a verb in negative form",
+        "context": {
+          "term": "それどころ",
+          "reading": "それどころ"
+        }
+      }
+    ],
+    "g": [
+      "(not) so much",
+      "(not) that much"
+    ],
+    "g_th": [
+      "ไม่มากนัก",
+      "(ไม่)ถึงขนาดนั้น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "usu. before a verb in negative form"
+    ],
+    "n_th": [
+      "มักใช้หน้าคำกริยารูปปฏิเสธ"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_137.json",
+    "bank_index": 32,
+    "entry_key": "其れ処",
+    "term": "其れ処",
+    "reading": "それどころ",
+    "seq": 2433200,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "(not) that much",
+        "context": {
+          "term": "其れ処",
+          "reading": "それどころ"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "usu. before a verb in negative form",
+        "context": {
+          "term": "其れ処",
+          "reading": "それどころ"
+        }
+      }
+    ],
+    "g": [
+      "(not) so much",
+      "(not) that much"
+    ],
+    "g_th": [
+      "ไม่มากนัก",
+      "(ไม่)ถึงขนาดนั้น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "usu. before a verb in negative form"
+    ],
+    "n_th": [
+      "มักใช้หน้าคำกริยารูปปฏิเสธ"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_137.json",
+    "bank_index": 33,
+    "entry_key": "其処",
+    "term": "其処",
+    "reading": "それどころ",
+    "seq": 2433200,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "(not) that much",
+        "context": {
+          "term": "其処",
+          "reading": "それどころ"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "usu. before a verb in negative form",
+        "context": {
+          "term": "其処",
+          "reading": "それどころ"
+        }
+      }
+    ],
+    "g": [
+      "(not) so much",
+      "(not) that much"
+    ],
+    "g_th": [
+      "ไม่มากนัก",
+      "(ไม่)ถึงขนาดนั้น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "usu. before a verb in negative form"
+    ],
+    "n_th": [
+      "มักใช้หน้าคำกริยารูปปฏิเสธ"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_137.json",
+    "bank_index": 36,
+    "entry_key": "錘",
+    "term": "錘",
+    "reading": "すい",
+    "seq": 2433210,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "weight (for scales)",
+        "context": {
+          "term": "錘",
+          "reading": "すい"
+        }
+      }
+    ],
+    "g": [
+      "counter for spindles",
+      "weight (for scales)"
+    ],
+    "g_th": [
+      "ลักษณนามของแกนม้วน",
+      "ตุ้มน้ำหนัก (สำหรับตาชั่ง)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "weight (for scales); counterweight"
+    ],
+    "xr_th": [
+      "ตุ้มน้ำหนัก; น้ำหนักถ่วง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_137.json",
+    "bank_index": 41,
+    "entry_key": "エネルギー交代",
+    "term": "エネルギー交代",
+    "reading": "エネルギーこうたい",
+    "seq": 2433240,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "energy metabolism",
+        "context": {
+          "term": "エネルギー交代",
+          "reading": "エネルギーこうたい"
+        }
+      }
+    ],
+    "g": [
+      "energy metabolism"
+    ],
+    "g_th": [
+      "การเผาผลาญพลังงาน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "energy metabolism"
+    ],
+    "xr_th": [
+      "การเผาผลาญพลังงาน"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_137.json",
+    "bank_index": 45,
+    "entry_key": "すかり",
+    "term": "すかり",
+    "reading": "すかり",
+    "seq": 2433270,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "Vespula flaviceps (species of yellowjacket)",
+        "context": {
+          "term": "すかり",
+          "reading": "すかり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "easily",
+        "context": {
+          "term": "すかり",
+          "reading": "すかり"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "Vespula flaviceps (species of yellowjacket)",
+        "context": {
+          "term": "すかり",
+          "reading": "すかり"
+        }
+      }
+    ],
+    "g": [
+      "net for caught fish",
+      "net-like tassel of Buddhist prayer beads",
+      "Vespula flaviceps (species of yellowjacket)",
+      "ant",
+      "easily"
+    ],
+    "g_th": [
+      "ถุงตาข่ายใส่ปลาที่จับได้",
+      "พู่ตาข่ายของลูกประคำพุทธ",
+      "แตนหัวเหลือง Vespula flaviceps (แตนชนิดหนึ่ง)",
+      "มด",
+      "อย่างง่ายดาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "Vespula flaviceps (species of yellowjacket)",
+      "ant"
+    ],
+    "xr_th": [
+      "แตนหัวเหลือง Vespula flaviceps (แตนชนิดหนึ่ง)",
+      "มด"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_137.json",
+    "bank_index": 46,
+    "entry_key": "すがり",
+    "term": "すがり",
+    "reading": "すがり",
+    "seq": 2433270,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "Vespula flaviceps (species of yellowjacket)",
+        "context": {
+          "term": "すがり",
+          "reading": "すがり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "easily",
+        "context": {
+          "term": "すがり",
+          "reading": "すがり"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "Vespula flaviceps (species of yellowjacket)",
+        "context": {
+          "term": "すがり",
+          "reading": "すがり"
+        }
+      }
+    ],
+    "g": [
+      "net for caught fish",
+      "net-like tassel of Buddhist prayer beads",
+      "Vespula flaviceps (species of yellowjacket)",
+      "ant",
+      "easily"
+    ],
+    "g_th": [
+      "ถุงตาข่ายใส่ปลาที่จับได้",
+      "พู่ตาข่ายของลูกประคำพุทธ",
+      "แตนหัวเหลือง Vespula flaviceps (แตนชนิดหนึ่ง)",
+      "มด",
+      "อย่างง่ายดาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "Vespula flaviceps (species of yellowjacket)",
+      "ant"
+    ],
+    "xr_th": [
+      "แตนหัวเหลือง Vespula flaviceps (แตนชนิดหนึ่ง)",
+      "มด"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_137.json",
+    "bank_index": 68,
+    "entry_key": "ぶっ込む",
+    "term": "ぶっ込む",
+    "reading": "ぶっこむ",
+    "seq": 2433340,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to strike into",
+        "context": {
+          "term": "ぶっ込む",
+          "reading": "ぶっこむ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to hammer in",
+        "context": {
+          "term": "ぶっ込む",
+          "reading": "ぶっこむ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to throw into",
+        "context": {
+          "term": "ぶっ込む",
+          "reading": "ぶっこむ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to toss into",
+        "context": {
+          "term": "ぶっ込む",
+          "reading": "ぶっこむ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "to mix",
+        "context": {
+          "term": "ぶっ込む",
+          "reading": "ぶっこむ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "to carry",
+        "context": {
+          "term": "ぶっ込む",
+          "reading": "ぶっこむ"
+        }
+      }
+    ],
+    "g": [
+      "to drive (something) into",
+      "to strike into",
+      "to hammer in",
+      "to throw into",
+      "to toss into",
+      "to cast into",
+      "to mix",
+      "to wear (a sword)",
+      "to carry"
+    ],
+    "g_th": [
+      "ตอกหรือขับสิ่งหนึ่งเข้าไป",
+      "ตอกเข้าไป",
+      "ตอกย้ำเข้าไป",
+      "โยนเข้าไป",
+      "โยนใส่",
+      "โยนลงไป",
+      "ผสม",
+      "พกดาบ",
+      "พกพา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_137.json",
+    "bank_index": 69,
+    "entry_key": "打っ込む",
+    "term": "打っ込む",
+    "reading": "ぶっこむ",
+    "seq": 2433340,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to strike into",
+        "context": {
+          "term": "打っ込む",
+          "reading": "ぶっこむ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to hammer in",
+        "context": {
+          "term": "打っ込む",
+          "reading": "ぶっこむ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to throw into",
+        "context": {
+          "term": "打っ込む",
+          "reading": "ぶっこむ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to toss into",
+        "context": {
+          "term": "打っ込む",
+          "reading": "ぶっこむ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "to mix",
+        "context": {
+          "term": "打っ込む",
+          "reading": "ぶっこむ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "to carry",
+        "context": {
+          "term": "打っ込む",
+          "reading": "ぶっこむ"
+        }
+      }
+    ],
+    "g": [
+      "to drive (something) into",
+      "to strike into",
+      "to hammer in",
+      "to throw into",
+      "to toss into",
+      "to cast into",
+      "to mix",
+      "to wear (a sword)",
+      "to carry"
+    ],
+    "g_th": [
+      "ตอกหรือขับสิ่งหนึ่งเข้าไป",
+      "ตอกเข้าไป",
+      "ตอกย้ำเข้าไป",
+      "โยนเข้าไป",
+      "โยนใส่",
+      "โยนลงไป",
+      "ผสม",
+      "พกดาบ",
+      "พกพา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_137.json",
+    "bank_index": 84,
+    "entry_key": "アナルジージク",
+    "term": "アナルジージク",
+    "reading": "アナルジージク",
+    "seq": 2433400,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "analgesic",
+        "context": {
+          "term": "アナルジージク",
+          "reading": "アナルジージク"
+        }
+      }
+    ],
+    "g": [
+      "analgesic"
+    ],
+    "g_th": [
+      "ยาแก้ปวด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_137.json",
+    "bank_index": 92,
+    "entry_key": "アナログ入力",
+    "term": "アナログ入力",
+    "reading": "アナログにゅうりょく",
+    "seq": 2433450,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "AI",
+        "context": {
+          "term": "アナログ入力",
+          "reading": "アナログにゅうりょく"
+        }
+      }
+    ],
+    "g": [
+      "analog input",
+      "AI"
+    ],
+    "g_th": [
+      "สัญญาณเข้าแอนะล็อก",
+      "AI (สัญญาณเข้าแอนะล็อก)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_137.json",
+    "bank_index": 94,
+    "entry_key": "アニール",
+    "term": "アニール",
+    "reading": "アニール",
+    "seq": 2433470,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "annealing",
+        "context": {
+          "term": "アニール",
+          "reading": "アニール"
+        }
+      }
+    ],
+    "g": [
+      "annealing"
+    ],
+    "g_th": [
+      "การอบอ่อน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "annealing"
+    ],
+    "xr_th": [
+      "การอบคืนตัว"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_138.json",
+    "bank_index": 0,
+    "entry_key": "プルーム",
+    "term": "プルーム",
+    "reading": "プルーム",
+    "seq": 2444000,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "plume",
+        "context": {
+          "term": "プルーム",
+          "reading": "プルーム"
+        }
+      }
+    ],
+    "g": [
+      "plume"
+    ],
+    "g_th": [
+      "กลุ่มควันหรือก๊าซที่พวยพุ่ง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_138.json",
+    "bank_index": 22,
+    "entry_key": "幾人か",
+    "term": "幾人か",
+    "reading": "いくにんか",
+    "seq": 2444120,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "several people",
+        "context": {
+          "term": "幾人か",
+          "reading": "いくにんか"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "some people",
+        "context": {
+          "term": "幾人か",
+          "reading": "いくにんか"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "a few people",
+        "context": {
+          "term": "幾人か",
+          "reading": "いくにんか"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "a number of people",
+        "context": {
+          "term": "幾人か",
+          "reading": "いくにんか"
+        }
+      }
+    ],
+    "g": [
+      "several people",
+      "some people",
+      "a few people",
+      "a number of people"
+    ],
+    "g_th": [
+      "คนหลายคน",
+      "คนบางคน",
+      "คนไม่กี่คน",
+      "คนจำนวนหนึ่ง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_138.json",
+    "bank_index": 24,
+    "entry_key": "幾人も",
+    "term": "幾人も",
+    "reading": "いくにんも",
+    "seq": 2444140,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "many people",
+        "context": {
+          "term": "幾人も",
+          "reading": "いくにんも"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "a large number of people",
+        "context": {
+          "term": "幾人も",
+          "reading": "いくにんも"
+        }
+      }
+    ],
+    "g": [
+      "many people",
+      "a large number of people"
+    ],
+    "g_th": [
+      "คนจำนวนมาก",
+      "ผู้คนจำนวนมาก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_138.json",
+    "bank_index": 88,
+    "entry_key": "団亀",
+    "term": "団亀",
+    "reading": "どんがめ",
+    "seq": 2444490,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "soft-shelled turtle (Trionychidae)",
+        "context": {
+          "term": "団亀",
+          "reading": "どんがめ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① Chinese soft-shelled turtle (Pelodiscus sinensis); soft-shelled turtle (Trionychidae)",
+        "context": {
+          "term": "団亀",
+          "reading": "どんがめ"
+        }
+      }
+    ],
+    "g": [
+      "Chinese soft-shelled turtle (Pelodiscus sinensis)",
+      "soft-shelled turtle (Trionychidae)"
+    ],
+    "g_th": [
+      "ตะพาบจีน",
+      "เต่ากระดองนิ่ม (วงศ์ Trionychidae)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① Chinese soft-shelled turtle (Pelodiscus sinensis); soft-shelled turtle (Trionychidae)"
+    ],
+    "xr_th": [
+      "① เต่ากระดองนิ่มจีน (Pelodiscus sinensis); เต่ากระดองนิ่ม (วงศ์ Trionychidae)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_138.json",
+    "bank_index": 92,
+    "entry_key": "唐桃",
+    "term": "唐桃",
+    "reading": "からもも",
+    "seq": 2444500,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "apricot (Prunus armeniaca)",
+        "context": {
+          "term": "唐桃",
+          "reading": "からもも"
+        }
+      }
+    ],
+    "g": [
+      "apricot (Prunus armeniaca)",
+      "Prunus persica var. densa (Chinese variety of peach)"
+    ],
+    "g_th": [
+      "แอปริคอต (Prunus armeniaca)",
+      "ลูกพีชพันธุ์จีนชนิดหนึ่ง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "Prunus persica var. densa (Chinese variety of peach)"
+    ],
+    "xr_th": [
+      "ลูกพีชพันธุ์จีนชนิดหนึ่ง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_138.json",
+    "bank_index": 93,
+    "entry_key": "カラモモ",
+    "term": "カラモモ",
+    "reading": "カラモモ",
+    "seq": 2444500,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "apricot (Prunus armeniaca)",
+        "context": {
+          "term": "カラモモ",
+          "reading": "カラモモ"
+        }
+      }
+    ],
+    "g": [
+      "apricot (Prunus armeniaca)",
+      "Prunus persica var. densa (Chinese variety of peach)"
+    ],
+    "g_th": [
+      "แอปริคอต (Prunus armeniaca)",
+      "ลูกพีชพันธุ์จีนชนิดหนึ่ง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "Prunus persica var. densa (Chinese variety of peach)"
+    ],
+    "xr_th": [
+      "ลูกพีชพันธุ์จีนชนิดหนึ่ง"
+    ],
+    "ex": [],
+    "ex_th": []
+  }
+]

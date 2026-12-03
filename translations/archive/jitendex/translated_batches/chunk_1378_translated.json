@@ -1,0 +1,2612 @@
+[
+  {
+    "bank_file": "term_bank_82.json",
+    "bank_index": 1095,
+    "entry_key": "白銅",
+    "term": "白銅",
+    "reading": "はくどう",
+    "seq": 1841700,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "nickel coin",
+        "context": {
+          "term": "白銅",
+          "reading": "はくどう"
+        }
+      }
+    ],
+    "g": [
+      "nickel and copper alloy",
+      "cupronickel",
+      "nickel coin"
+    ],
+    "g_th": [
+      "โลหะผสมนิกเกิลกับทองแดง",
+      "คิวโปรนิกเกิล",
+      "เหรียญนิกเกิล"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "nickel coin"
+    ],
+    "xr_th": [
+      "เหรียญนิกเกิล"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_82.json",
+    "bank_index": 1649,
+    "entry_key": "早変わり",
+    "term": "早変わり",
+    "reading": "はやがわり",
+    "seq": 1844670,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "suddenly turning into",
+        "context": {
+          "term": "早変わり",
+          "reading": "はやがわり"
+        }
+      }
+    ],
+    "g": [
+      "quick change (of costume)",
+      "quick transformation",
+      "suddenly turning into",
+      "(sudden) metamorphosis"
+    ],
+    "g_th": [
+      "เปลี่ยนชุดอย่างรวดเร็ว",
+      "แปลงร่างฉับพลัน",
+      "เปลี่ยนเป็น ... อย่างรวดเร็ว",
+      "การแปรสภาพอย่างฉับพลัน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_82.json",
+    "bank_index": 1650,
+    "entry_key": "早替わり",
+    "term": "早替わり",
+    "reading": "はやがわり",
+    "seq": 1844670,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "suddenly turning into",
+        "context": {
+          "term": "早替わり",
+          "reading": "はやがわり"
+        }
+      }
+    ],
+    "g": [
+      "quick change (of costume)",
+      "quick transformation",
+      "suddenly turning into",
+      "(sudden) metamorphosis"
+    ],
+    "g_th": [
+      "เปลี่ยนชุดอย่างรวดเร็ว",
+      "แปลงร่างฉับพลัน",
+      "เปลี่ยนเป็น ... อย่างรวดเร็ว",
+      "การแปรสภาพอย่างฉับพลัน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_83.json",
+    "bank_index": 0,
+    "entry_key": "多羅波蟹",
+    "term": "多羅波蟹",
+    "reading": "たらばがに",
+    "seq": 1846210,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "red king crab (Paralithodes camtschaticus)",
+        "context": {
+          "term": "多羅波蟹",
+          "reading": "たらばがに"
+        }
+      }
+    ],
+    "g": [
+      "red king crab (Paralithodes camtschaticus)"
+    ],
+    "g_th": [
+      "ปูทาราบะ/ปูราชาแดง (Paralithodes camtschaticus)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_83.json",
+    "bank_index": 4,
+    "entry_key": "丼飯",
+    "term": "丼飯",
+    "reading": "どんぶりめし",
+    "seq": 1846220,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "bowl of rice",
+        "context": {
+          "term": "丼飯",
+          "reading": "どんぶりめし"
+        }
+      }
+    ],
+    "g": [
+      "bowl of rice"
+    ],
+    "g_th": [
+      "ข้าวหนึ่งชาม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_83.json",
+    "bank_index": 5,
+    "entry_key": "どんぶり飯",
+    "term": "どんぶり飯",
+    "reading": "どんぶりめし",
+    "seq": 1846220,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "bowl of rice",
+        "context": {
+          "term": "どんぶり飯",
+          "reading": "どんぶりめし"
+        }
+      }
+    ],
+    "g": [
+      "bowl of rice"
+    ],
+    "g_th": [
+      "ข้าวหนึ่งชาม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_83.json",
+    "bank_index": 13,
+    "entry_key": "取りこめる",
+    "term": "取りこめる",
+    "reading": "とりこめる",
+    "seq": 1846260,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to shut in",
+        "context": {
+          "term": "取りこめる",
+          "reading": "とりこめる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to confine",
+        "context": {
+          "term": "取りこめる",
+          "reading": "とりこめる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to surround",
+        "context": {
+          "term": "取りこめる",
+          "reading": "とりこめる"
+        }
+      }
+    ],
+    "g": [
+      "to shut in",
+      "to confine",
+      "to surround"
+    ],
+    "g_th": [
+      "ขังไว้",
+      "กักขัง",
+      "ล้อมรอบ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_83.json",
+    "bank_index": 14,
+    "entry_key": "取り籠める",
+    "term": "取り籠める",
+    "reading": "とりこめる",
+    "seq": 1846260,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to shut in",
+        "context": {
+          "term": "取り籠める",
+          "reading": "とりこめる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to confine",
+        "context": {
+          "term": "取り籠める",
+          "reading": "とりこめる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to surround",
+        "context": {
+          "term": "取り籠める",
+          "reading": "とりこめる"
+        }
+      }
+    ],
+    "g": [
+      "to shut in",
+      "to confine",
+      "to surround"
+    ],
+    "g_th": [
+      "ขังไว้",
+      "กักขัง",
+      "ล้อมรอบ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_83.json",
+    "bank_index": 17,
+    "entry_key": "総毛立つ",
+    "term": "総毛立つ",
+    "reading": "そうけだつ",
+    "seq": 1846270,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to have one's hair stand on end",
+        "context": {
+          "term": "総毛立つ",
+          "reading": "そうけだつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to shudder",
+        "context": {
+          "term": "総毛立つ",
+          "reading": "そうけだつ"
+        }
+      }
+    ],
+    "g": [
+      "to get goosebumps",
+      "to have one's hair stand on end",
+      "to shudder"
+    ],
+    "g_th": [
+      "ขนลุก",
+      "ขนลุก",
+      "สั่นสะท้าน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_83.json",
+    "bank_index": 21,
+    "entry_key": "足掻く",
+    "term": "足掻く",
+    "reading": "あがく",
+    "seq": 1846280,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "to strive",
+        "context": {
+          "term": "足掻く",
+          "reading": "あがく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "to make every effort",
+        "context": {
+          "term": "足掻く",
+          "reading": "あがく"
+        }
+      }
+    ],
+    "g": [
+      "to paw (at) the ground",
+      "to struggle (using one's arms and legs)",
+      "to flounder",
+      "to flail about",
+      "to struggle (to escape an adverse situation)",
+      "to strive",
+      "to make every effort"
+    ],
+    "g_th": [
+      "ตะกุยพื้นด้วยเท้า",
+      "ดิ้นรนด้วยแขนขา",
+      "ตะเกียกตะกาย",
+      "ดิ้นพล่าน",
+      "พยายามดิ้นรนหนีสถานการณ์เลวร้าย",
+      "พยายามอย่างหนัก",
+      "พยายามอย่างเต็มที่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "窮地から足掻き出る。",
+        "en": "He will wriggle out of the fix."
+      }
+    ],
+    "ex_th": [
+      "เขาดิ้นรนหาทางออกจากสถานการณ์ลำบาก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_83.json",
+    "bank_index": 22,
+    "entry_key": "足搔く",
+    "term": "足搔く",
+    "reading": "あがく",
+    "seq": 1846280,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "to strive",
+        "context": {
+          "term": "足搔く",
+          "reading": "あがく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "to make every effort",
+        "context": {
+          "term": "足搔く",
+          "reading": "あがく"
+        }
+      }
+    ],
+    "g": [
+      "to paw (at) the ground",
+      "to struggle (using one's arms and legs)",
+      "to flounder",
+      "to flail about",
+      "to struggle (to escape an adverse situation)",
+      "to strive",
+      "to make every effort"
+    ],
+    "g_th": [
+      "ตะกุยพื้นด้วยเท้า",
+      "ดิ้นรนด้วยแขนขา",
+      "ตะเกียกตะกาย",
+      "ดิ้นพล่าน",
+      "พยายามดิ้นรนหนีสถานการณ์เลวร้าย",
+      "พยายามอย่างหนัก",
+      "พยายามอย่างเต็มที่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "窮地から足掻き出る。",
+        "en": "He will wriggle out of the fix."
+      }
+    ],
+    "ex_th": [
+      "เขาดิ้นรนหาทางออกจากสถานการณ์ลำบาก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_83.json",
+    "bank_index": 24,
+    "entry_key": "数え立てる",
+    "term": "数え立てる",
+    "reading": "かぞえたてる",
+    "seq": 1846290,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to enumerate",
+        "context": {
+          "term": "数え立てる",
+          "reading": "かぞえたてる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to count up",
+        "context": {
+          "term": "数え立てる",
+          "reading": "かぞえたてる"
+        }
+      }
+    ],
+    "g": [
+      "to enumerate",
+      "to count up"
+    ],
+    "g_th": [
+      "แจกแจง",
+      "นับรวม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_83.json",
+    "bank_index": 32,
+    "entry_key": "塗り込める",
+    "term": "塗り込める",
+    "reading": "ぬりこめる",
+    "seq": 1846330,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to seal up",
+        "context": {
+          "term": "塗り込める",
+          "reading": "ぬりこめる"
+        }
+      }
+    ],
+    "g": [
+      "to seal up"
+    ],
+    "g_th": [
+      "อุดปิดให้สนิท"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_83.json",
+    "bank_index": 35,
+    "entry_key": "捨て置く",
+    "term": "捨て置く",
+    "reading": "すておく",
+    "seq": 1846350,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to leave as is",
+        "context": {
+          "term": "捨て置く",
+          "reading": "すておく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to ignore",
+        "context": {
+          "term": "捨て置く",
+          "reading": "すておく"
+        }
+      }
+    ],
+    "g": [
+      "to leave as is",
+      "to ignore"
+    ],
+    "g_th": [
+      "ปล่อยไว้ตามเดิม",
+      "เพิกเฉย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_83.json",
+    "bank_index": 40,
+    "entry_key": "射通す",
+    "term": "射通す",
+    "reading": "いとおす",
+    "seq": 1846380,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to pierce",
+        "context": {
+          "term": "射通す",
+          "reading": "いとおす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to penetrate",
+        "context": {
+          "term": "射通す",
+          "reading": "いとおす"
+        }
+      }
+    ],
+    "g": [
+      "to pierce",
+      "to penetrate"
+    ],
+    "g_th": [
+      "แทงทะลุ",
+      "ทะลวงผ่าน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_83.json",
+    "bank_index": 43,
+    "entry_key": "射落とす",
+    "term": "射落とす",
+    "reading": "いおとす",
+    "seq": 1846400,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to shoot down",
+        "context": {
+          "term": "射落とす",
+          "reading": "いおとす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to gain",
+        "context": {
+          "term": "射落とす",
+          "reading": "いおとす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to get",
+        "context": {
+          "term": "射落とす",
+          "reading": "いおとす"
+        }
+      }
+    ],
+    "g": [
+      "to shoot down",
+      "to win (a position, someone's heart, etc.)",
+      "to gain",
+      "to get"
+    ],
+    "g_th": [
+      "ยิงให้ตก",
+      "ชนะตำแหน่งหรือพิชิตใจ",
+      "ได้รับ",
+      "ได้มา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_83.json",
+    "bank_index": 44,
+    "entry_key": "射落す",
+    "term": "射落す",
+    "reading": "いおとす",
+    "seq": 1846400,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to shoot down",
+        "context": {
+          "term": "射落す",
+          "reading": "いおとす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to gain",
+        "context": {
+          "term": "射落す",
+          "reading": "いおとす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to get",
+        "context": {
+          "term": "射落す",
+          "reading": "いおとす"
+        }
+      }
+    ],
+    "g": [
+      "to shoot down",
+      "to win (a position, someone's heart, etc.)",
+      "to gain",
+      "to get"
+    ],
+    "g_th": [
+      "ยิงให้ตก",
+      "ชนะตำแหน่งหรือพิชิตใจ",
+      "ได้รับ",
+      "ได้มา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_83.json",
+    "bank_index": 658,
+    "entry_key": "引きずり出す",
+    "term": "引きずり出す",
+    "reading": "ひきずりだす",
+    "seq": 1848980,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to drag out",
+        "context": {
+          "term": "引きずり出す",
+          "reading": "ひきずりだす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to pull out forcibly",
+        "context": {
+          "term": "引きずり出す",
+          "reading": "ひきずりだす"
+        }
+      }
+    ],
+    "g": [
+      "to drag out",
+      "to pull out forcibly"
+    ],
+    "g_th": [
+      "ลากออกมา",
+      "ดึงออกมาอย่างแรง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_83.json",
+    "bank_index": 659,
+    "entry_key": "引き摺り出す",
+    "term": "引き摺り出す",
+    "reading": "ひきずりだす",
+    "seq": 1848980,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to drag out",
+        "context": {
+          "term": "引き摺り出す",
+          "reading": "ひきずりだす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to pull out forcibly",
+        "context": {
+          "term": "引き摺り出す",
+          "reading": "ひきずりだす"
+        }
+      }
+    ],
+    "g": [
+      "to drag out",
+      "to pull out forcibly"
+    ],
+    "g_th": [
+      "ลากออกมา",
+      "ดึงออกมาอย่างแรง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_83.json",
+    "bank_index": 1099,
+    "entry_key": "色めき立つ",
+    "term": "色めき立つ",
+    "reading": "いろめきたつ",
+    "seq": 1850890,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to become excited",
+        "context": {
+          "term": "色めき立つ",
+          "reading": "いろめきたつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to grow lively",
+        "context": {
+          "term": "色めき立つ",
+          "reading": "いろめきたつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to become tense",
+        "context": {
+          "term": "色めき立つ",
+          "reading": "いろめきたつ"
+        }
+      }
+    ],
+    "g": [
+      "to become excited",
+      "to grow lively",
+      "to become tense",
+      "to become agitated"
+    ],
+    "g_th": [
+      "ตื่นเต้นขึ้น",
+      "คึกคักขึ้น",
+      "ตึงเครียดขึ้น",
+      "ตื่นตระหนก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_83.json",
+    "bank_index": 1100,
+    "entry_key": "色めきたつ",
+    "term": "色めきたつ",
+    "reading": "いろめきたつ",
+    "seq": 1850890,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to become excited",
+        "context": {
+          "term": "色めきたつ",
+          "reading": "いろめきたつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to grow lively",
+        "context": {
+          "term": "色めきたつ",
+          "reading": "いろめきたつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to become tense",
+        "context": {
+          "term": "色めきたつ",
+          "reading": "いろめきたつ"
+        }
+      }
+    ],
+    "g": [
+      "to become excited",
+      "to grow lively",
+      "to become tense",
+      "to become agitated"
+    ],
+    "g_th": [
+      "ตื่นเต้นขึ้น",
+      "คึกคักขึ้น",
+      "ตึงเครียดขึ้น",
+      "ตื่นตระหนก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_84.json",
+    "bank_index": 1,
+    "entry_key": "災いする",
+    "term": "災いする",
+    "reading": "わざわいする",
+    "seq": 1855020,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to do harm",
+        "context": {
+          "term": "災いする",
+          "reading": "わざわいする"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to cause trouble",
+        "context": {
+          "term": "災いする",
+          "reading": "わざわいする"
+        }
+      }
+    ],
+    "g": [
+      "to be one's ruin",
+      "to do harm",
+      "to cause trouble",
+      "to have negative consequences",
+      "to bring about a bad outcome"
+    ],
+    "g_th": [
+      "นำความหายนะมาสู่ตน",
+      "ก่ออันตราย",
+      "ก่อปัญหา",
+      "ส่งผลเสียตามมา",
+      "นำพาสู่ผลลัพธ์อันเลวร้าย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_84.json",
+    "bank_index": 2,
+    "entry_key": "禍する",
+    "term": "禍する",
+    "reading": "わざわいする",
+    "seq": 1855020,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to do harm",
+        "context": {
+          "term": "禍する",
+          "reading": "わざわいする"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to cause trouble",
+        "context": {
+          "term": "禍する",
+          "reading": "わざわいする"
+        }
+      }
+    ],
+    "g": [
+      "to be one's ruin",
+      "to do harm",
+      "to cause trouble",
+      "to have negative consequences",
+      "to bring about a bad outcome"
+    ],
+    "g_th": [
+      "นำความหายนะมาสู่ตน",
+      "ก่ออันตราย",
+      "ก่อปัญหา",
+      "ส่งผลเสียตามมา",
+      "นำพาสู่ผลลัพธ์อันเลวร้าย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_84.json",
+    "bank_index": 4,
+    "entry_key": "煩い",
+    "term": "煩い",
+    "reading": "わずらい",
+    "seq": 1855030,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "worry",
+        "context": {
+          "term": "煩い",
+          "reading": "わずらい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "trouble",
+        "context": {
+          "term": "煩い",
+          "reading": "わずらい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "anxiety",
+        "context": {
+          "term": "煩い",
+          "reading": "わずらい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "illness",
+        "context": {
+          "term": "煩い",
+          "reading": "わずらい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "sickness",
+        "context": {
+          "term": "煩い",
+          "reading": "わずらい"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "His long sickness ran him into debt.",
+        "context": {
+          "term": "煩い",
+          "reading": "わずらい",
+          "japanese_example": "長いわずらいで彼は借金をこさえた。"
+        }
+      }
+    ],
+    "g": [
+      "worry",
+      "trouble",
+      "anxiety",
+      "illness",
+      "sickness"
+    ],
+    "g_th": [
+      "ความกังวล",
+      "ความเดือดร้อน",
+      "ความวิตกกังวล",
+      "ความเจ็บป่วย",
+      "อาการป่วย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "esp. 煩い",
+      "esp. 患い"
+    ],
+    "n_th": [
+      "โดยเฉพาะ 煩い",
+      "โดยเฉพาะ 患い"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "長いわずらいで彼は借金をこさえた。",
+        "en": "His long sickness ran him into debt."
+      }
+    ],
+    "ex_th": [
+      "ความเจ็บป่วยที่ยืดเยื้อทำให้เขาเป็นหนี้"
+    ]
+  },
+  {
+    "bank_file": "term_bank_84.json",
+    "bank_index": 5,
+    "entry_key": "患い",
+    "term": "患い",
+    "reading": "わずらい",
+    "seq": 1855030,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "worry",
+        "context": {
+          "term": "患い",
+          "reading": "わずらい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "trouble",
+        "context": {
+          "term": "患い",
+          "reading": "わずらい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "anxiety",
+        "context": {
+          "term": "患い",
+          "reading": "わずらい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "illness",
+        "context": {
+          "term": "患い",
+          "reading": "わずらい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "sickness",
+        "context": {
+          "term": "患い",
+          "reading": "わずらい"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "His long sickness ran him into debt.",
+        "context": {
+          "term": "患い",
+          "reading": "わずらい",
+          "japanese_example": "長いわずらいで彼は借金をこさえた。"
+        }
+      }
+    ],
+    "g": [
+      "worry",
+      "trouble",
+      "anxiety",
+      "illness",
+      "sickness"
+    ],
+    "g_th": [
+      "ความกังวล",
+      "ความเดือดร้อน",
+      "ความวิตกกังวล",
+      "ความเจ็บป่วย",
+      "อาการป่วย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "esp. 煩い",
+      "esp. 患い"
+    ],
+    "n_th": [
+      "โดยเฉพาะ 煩い",
+      "โดยเฉพาะ 患い"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "長いわずらいで彼は借金をこさえた。",
+        "en": "His long sickness ran him into debt."
+      }
+    ],
+    "ex_th": [
+      "ความเจ็บป่วยที่ยืดเยื้อทำให้เขาเป็นหนี้"
+    ]
+  },
+  {
+    "bank_file": "term_bank_84.json",
+    "bank_index": 6,
+    "entry_key": "宿り",
+    "term": "宿り",
+    "reading": "やどり",
+    "seq": 1855050,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "lodging",
+        "context": {
+          "term": "宿り",
+          "reading": "やどり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "abode",
+        "context": {
+          "term": "宿り",
+          "reading": "やどり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "shelter",
+        "context": {
+          "term": "宿り",
+          "reading": "やどり"
+        }
+      }
+    ],
+    "g": [
+      "lodging",
+      "abode",
+      "shelter"
+    ],
+    "g_th": [
+      "ที่พัก",
+      "ที่อยู่อาศัย",
+      "ที่พักพิง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_84.json",
+    "bank_index": 7,
+    "entry_key": "奴さん",
+    "term": "奴さん",
+    "reading": "やっこさん",
+    "seq": 1855060,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "he",
+        "context": {
+          "term": "奴さん",
+          "reading": "やっこさん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "she",
+        "context": {
+          "term": "奴さん",
+          "reading": "やっこさん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "him",
+        "context": {
+          "term": "奴さん",
+          "reading": "やっこさん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "her",
+        "context": {
+          "term": "奴さん",
+          "reading": "やっこさん"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "derogatory or familiar",
+        "context": {
+          "term": "奴さん",
+          "reading": "やっこさん"
+        }
+      }
+    ],
+    "g": [
+      "he",
+      "she",
+      "him",
+      "her",
+      "samurai's attendant (in a var. of origami)",
+      "type of popular song accompanied by dance from the Edo period"
+    ],
+    "g_th": [
+      "เขา (ผู้ชาย)",
+      "เธอ (ผู้หญิง)",
+      "เขา (กรรม)",
+      "เธอ (กรรม)",
+      "ตุ๊กตากระดาษพับรูปบ่าวรับใช้ซามูไร",
+      "เพลงพื้นบ้านประกอบการร่ายรำชนิดหนึ่งในสมัยเอโดะ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "derogatory or familiar"
+    ],
+    "n_th": [
+      "ใช้ในเชิงดูแคลนหรืออย่างสนิทสนม"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_84.json",
+    "bank_index": 10,
+    "entry_key": "已んぬる哉",
+    "term": "已んぬる哉",
+    "reading": "やんぬるかな",
+    "seq": 1855090,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "I give up",
+        "context": {
+          "term": "已んぬる哉",
+          "reading": "やんぬるかな"
+        }
+      }
+    ],
+    "g": [
+      "I give up"
+    ],
+    "g_th": [
+      "ฉันยอมแพ้"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_84.json",
+    "bank_index": 13,
+    "entry_key": "雇い",
+    "term": "雇い",
+    "reading": "やとい",
+    "seq": 1855100,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "employee",
+        "context": {
+          "term": "雇い",
+          "reading": "やとい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "employment",
+        "context": {
+          "term": "雇い",
+          "reading": "やとい"
+        }
+      }
+    ],
+    "g": [
+      "employee",
+      "employment"
+    ],
+    "g_th": [
+      "ลูกจ้าง",
+      "การจ้างงาน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_84.json",
+    "bank_index": 14,
+    "entry_key": "雇",
+    "term": "雇",
+    "reading": "やとい",
+    "seq": 1855100,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "employee",
+        "context": {
+          "term": "雇",
+          "reading": "やとい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "employment",
+        "context": {
+          "term": "雇",
+          "reading": "やとい"
+        }
+      }
+    ],
+    "g": [
+      "employee",
+      "employment"
+    ],
+    "g_th": [
+      "ลูกจ้าง",
+      "การจ้างงาน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_84.json",
+    "bank_index": 15,
+    "entry_key": "傭い",
+    "term": "傭い",
+    "reading": "やとい",
+    "seq": 1855100,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "employee",
+        "context": {
+          "term": "傭い",
+          "reading": "やとい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "employment",
+        "context": {
+          "term": "傭い",
+          "reading": "やとい"
+        }
+      }
+    ],
+    "g": [
+      "employee",
+      "employment"
+    ],
+    "g_th": [
+      "ลูกจ้าง",
+      "การจ้างงาน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_84.json",
+    "bank_index": 16,
+    "entry_key": "傭",
+    "term": "傭",
+    "reading": "やとい",
+    "seq": 1855100,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "employee",
+        "context": {
+          "term": "傭",
+          "reading": "やとい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "employment",
+        "context": {
+          "term": "傭",
+          "reading": "やとい"
+        }
+      }
+    ],
+    "g": [
+      "employee",
+      "employment"
+    ],
+    "g_th": [
+      "ลูกจ้าง",
+      "การจ้างงาน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_84.json",
+    "bank_index": 17,
+    "entry_key": "揺動",
+    "term": "揺動",
+    "reading": "ようどう",
+    "seq": 1855110,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "shaking",
+        "context": {
+          "term": "揺動",
+          "reading": "ようどう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "swinging",
+        "context": {
+          "term": "揺動",
+          "reading": "ようどう"
+        }
+      }
+    ],
+    "g": [
+      "titubation",
+      "shaking",
+      "swinging"
+    ],
+    "g_th": [
+      "การสั่นคลอน",
+      "การสั่น",
+      "การแกว่ง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_84.json",
+    "bank_index": 19,
+    "entry_key": "余儀ない",
+    "term": "余儀ない",
+    "reading": "よぎない",
+    "seq": 1855120,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "unavoidable",
+        "context": {
+          "term": "余儀ない",
+          "reading": "よぎない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "inevitable",
+        "context": {
+          "term": "余儀ない",
+          "reading": "よぎない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "beyond one's control",
+        "context": {
+          "term": "余儀ない",
+          "reading": "よぎない"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "to be forced to do or experience something (against one's will); to be forced to do something because one has no other choice",
+        "context": {
+          "term": "余儀ない",
+          "reading": "よぎない"
+        }
+      }
+    ],
+    "g": [
+      "unavoidable",
+      "inevitable",
+      "beyond one's control"
+    ],
+    "g_th": [
+      "หลีกเลี่ยงไม่ได้",
+      "ไม่อาจหลีกเลี่ยงได้",
+      "เกินกว่าจะควบคุมได้"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "to be forced to do or experience something (against one's will); to be forced to do something because one has no other choice"
+    ],
+    "xr_th": [
+      "ถูกบังคับให้ทำหรือประสบกับบางสิ่ง (โดยไม่เต็มใจ); จำใจต้องทำเพราะไม่มีทางเลือกอื่น"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_84.json",
+    "bank_index": 23,
+    "entry_key": "余輩",
+    "term": "余輩",
+    "reading": "よはい",
+    "seq": 1855130,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "we",
+        "context": {
+          "term": "余輩",
+          "reading": "よはい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "us",
+        "context": {
+          "term": "余輩",
+          "reading": "よはい"
+        }
+      }
+    ],
+    "g": [
+      "we",
+      "us"
+    ],
+    "g_th": [
+      "พวกเรา",
+      "พวกเรา (กรรม)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_84.json",
+    "bank_index": 24,
+    "entry_key": "予輩",
+    "term": "予輩",
+    "reading": "よはい",
+    "seq": 1855130,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "we",
+        "context": {
+          "term": "予輩",
+          "reading": "よはい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "us",
+        "context": {
+          "term": "予輩",
+          "reading": "よはい"
+        }
+      }
+    ],
+    "g": [
+      "we",
+      "us"
+    ],
+    "g_th": [
+      "พวกเรา",
+      "พวกเรา (กรรม)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_84.json",
+    "bank_index": 27,
+    "entry_key": "酔いが回る",
+    "term": "酔いが回る",
+    "reading": "よいがまわる",
+    "seq": 1855140,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to get drunk",
+        "context": {
+          "term": "酔いが回る",
+          "reading": "よいがまわる"
+        }
+      }
+    ],
+    "g": [
+      "to get drunk",
+      "to become tipsy"
+    ],
+    "g_th": [
+      "เริ่มเมา",
+      "เริ่มกรึ่มๆ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "少し酔いが回ってしまったようですね。すみません、意味の分からないことを言って・・・。",
+        "en": "It seems I've got a little tipsy. Sorry to have talked rubbish..."
+      }
+    ],
+    "ex_th": [
+      "ดูเหมือนจะเริ่มกรึ่มๆ แล้วนะครับ ขอโทษด้วยที่พูดจาไม่รู้เรื่อง..."
+    ]
+  },
+  {
+    "bank_file": "term_bank_84.json",
+    "bank_index": 30,
+    "entry_key": "翌春",
+    "term": "翌春",
+    "reading": "よくしゅん",
+    "seq": 1855160,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "next spring",
+        "context": {
+          "term": "翌春",
+          "reading": "よくしゅん"
+        }
+      }
+    ],
+    "g": [
+      "next spring"
+    ],
+    "g_th": [
+      "ฤดูใบไม้ผลิหน้า"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_84.json",
+    "bank_index": 33,
+    "entry_key": "装い",
+    "term": "装い",
+    "reading": "よそおい",
+    "seq": 1855190,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "dress",
+        "context": {
+          "term": "装い",
+          "reading": "よそおい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "outfit",
+        "context": {
+          "term": "装い",
+          "reading": "よそおい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "equipment",
+        "context": {
+          "term": "装い",
+          "reading": "よそおい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "makeup",
+        "context": {
+          "term": "装い",
+          "reading": "よそおい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "adornment",
+        "context": {
+          "term": "装い",
+          "reading": "よそおい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "guise",
+        "context": {
+          "term": "装い",
+          "reading": "よそおい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "get-up",
+        "context": {
+          "term": "装い",
+          "reading": "よそおい"
+        }
+      }
+    ],
+    "g": [
+      "dress",
+      "outfit",
+      "equipment",
+      "makeup",
+      "adornment",
+      "guise",
+      "get-up"
+    ],
+    "g_th": [
+      "เครื่องแต่งกาย",
+      "ชุดแต่งกาย",
+      "อุปกรณ์",
+      "เครื่องสำอาง",
+      "เครื่องประดับตกแต่ง",
+      "รูปลักษณ์อำพราง",
+      "การแต่งกาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "野山は春の装いだ。",
+        "en": "Hills and fields cloaked in spring colors."
+      }
+    ],
+    "ex_th": [
+      "ภูเขาและทุ่งหญ้าถูกแต่งแต้มด้วยสีสันแห่งฤดูใบไม้ผลิ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_84.json",
+    "bank_index": 34,
+    "entry_key": "粧い",
+    "term": "粧い",
+    "reading": "よそおい",
+    "seq": 1855190,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "dress",
+        "context": {
+          "term": "粧い",
+          "reading": "よそおい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "outfit",
+        "context": {
+          "term": "粧い",
+          "reading": "よそおい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "equipment",
+        "context": {
+          "term": "粧い",
+          "reading": "よそおい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "makeup",
+        "context": {
+          "term": "粧い",
+          "reading": "よそおい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "adornment",
+        "context": {
+          "term": "粧い",
+          "reading": "よそおい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "guise",
+        "context": {
+          "term": "粧い",
+          "reading": "よそおい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "get-up",
+        "context": {
+          "term": "粧い",
+          "reading": "よそおい"
+        }
+      }
+    ],
+    "g": [
+      "dress",
+      "outfit",
+      "equipment",
+      "makeup",
+      "adornment",
+      "guise",
+      "get-up"
+    ],
+    "g_th": [
+      "เครื่องแต่งกาย",
+      "ชุดแต่งกาย",
+      "อุปกรณ์",
+      "เครื่องสำอาง",
+      "เครื่องประดับตกแต่ง",
+      "รูปลักษณ์อำพราง",
+      "การแต่งกาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "野山は春の装いだ。",
+        "en": "Hills and fields cloaked in spring colors."
+      }
+    ],
+    "ex_th": [
+      "ภูเขาและทุ่งหญ้าถูกแต่งแต้มด้วยสีสันแห่งฤดูใบไม้ผลิ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_84.json",
+    "bank_index": 37,
+    "entry_key": "四辻",
+    "term": "四辻",
+    "reading": "よつつじ",
+    "seq": 1855210,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "crossroads",
+        "context": {
+          "term": "四辻",
+          "reading": "よつつじ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "intersection",
+        "context": {
+          "term": "四辻",
+          "reading": "よつつじ"
+        }
+      }
+    ],
+    "g": [
+      "crossroads",
+      "intersection",
+      "crossway",
+      "carrefour"
+    ],
+    "g_th": [
+      "ทางแยก",
+      "สี่แยก",
+      "ทางตัด",
+      "ชุมทางสี่แพร่ง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_84.json",
+    "bank_index": 38,
+    "entry_key": "四つ辻",
+    "term": "四つ辻",
+    "reading": "よつつじ",
+    "seq": 1855210,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "crossroads",
+        "context": {
+          "term": "四つ辻",
+          "reading": "よつつじ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "intersection",
+        "context": {
+          "term": "四つ辻",
+          "reading": "よつつじ"
+        }
+      }
+    ],
+    "g": [
+      "crossroads",
+      "intersection",
+      "crossway",
+      "carrefour"
+    ],
+    "g_th": [
+      "ทางแยก",
+      "สี่แยก",
+      "ทางตัด",
+      "ชุมทางสี่แพร่ง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_84.json",
+    "bank_index": 39,
+    "entry_key": "四辻",
+    "term": "四辻",
+    "reading": "よつじ",
+    "seq": 1855210,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "crossroads",
+        "context": {
+          "term": "四辻",
+          "reading": "よつじ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "intersection",
+        "context": {
+          "term": "四辻",
+          "reading": "よつじ"
+        }
+      }
+    ],
+    "g": [
+      "crossroads",
+      "intersection",
+      "crossway",
+      "carrefour"
+    ],
+    "g_th": [
+      "ทางแยก",
+      "สี่แยก",
+      "ทางตัด",
+      "ชุมทางสี่แพร่ง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_84.json",
+    "bank_index": 46,
+    "entry_key": "揺らめく",
+    "term": "揺らめく",
+    "reading": "ゆらめく",
+    "seq": 1855250,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to flicker",
+        "context": {
+          "term": "揺らめく",
+          "reading": "ゆらめく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to quiver",
+        "context": {
+          "term": "揺らめく",
+          "reading": "ゆらめく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to waver",
+        "context": {
+          "term": "揺らめく",
+          "reading": "ゆらめく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to sway",
+        "context": {
+          "term": "揺らめく",
+          "reading": "ゆらめく"
+        }
+      }
+    ],
+    "g": [
+      "to flicker",
+      "to quiver",
+      "to waver",
+      "to sway"
+    ],
+    "g_th": [
+      "กะพริบไหว",
+      "สั่นระริก",
+      "ไหววูบ",
+      "แกว่งไกว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "ろうそくの火は２、３回ゆらめいて消えた。",
+        "en": "The candle flickered a few times and then went out."
+      }
+    ],
+    "ex_th": [
+      "เปลวเทียนวูบวาบอยู่สองสามครั้งแล้วก็ดับลง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_84.json",
+    "bank_index": 48,
+    "entry_key": "揺さぶり",
+    "term": "揺さぶり",
+    "reading": "ゆさぶり",
+    "seq": 1855260,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "shaking",
+        "context": {
+          "term": "揺さぶり",
+          "reading": "ゆさぶり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "jolting",
+        "context": {
+          "term": "揺さぶり",
+          "reading": "ゆさぶり"
+        }
+      }
+    ],
+    "g": [
+      "shaking",
+      "jolting",
+      "shaking up (e.g. one's adversary)",
+      "flustering (someone)"
+    ],
+    "g_th": [
+      "การสั่น",
+      "การกระตุก",
+      "การปั่นป่วน (เช่น คู่ต่อสู้)",
+      "การกดดันให้อีกฝ่ายเสียขวัญ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_84.json",
+    "bank_index": 49,
+    "entry_key": "揺さ振り",
+    "term": "揺さ振り",
+    "reading": "ゆさぶり",
+    "seq": 1855260,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "shaking",
+        "context": {
+          "term": "揺さ振り",
+          "reading": "ゆさぶり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "jolting",
+        "context": {
+          "term": "揺さ振り",
+          "reading": "ゆさぶり"
+        }
+      }
+    ],
+    "g": [
+      "shaking",
+      "jolting",
+      "shaking up (e.g. one's adversary)",
+      "flustering (someone)"
+    ],
+    "g_th": [
+      "การสั่น",
+      "การกระตุก",
+      "การปั่นป่วน (เช่น คู่ต่อสู้)",
+      "การกดดันให้อีกฝ่ายเสียขวัญ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_84.json",
+    "bank_index": 52,
+    "entry_key": "湧水",
+    "term": "湧水",
+    "reading": "ゆうすい",
+    "seq": 1855270,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "spring water",
+        "context": {
+          "term": "湧水",
+          "reading": "ゆうすい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "spring",
+        "context": {
+          "term": "湧水",
+          "reading": "ゆうすい"
+        }
+      }
+    ],
+    "g": [
+      "welling of water",
+      "spring water",
+      "spring"
+    ],
+    "g_th": [
+      "การผุดขึ้นของน้ำ",
+      "น้ำพุธรรมชาติ",
+      "น้ำพุ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_84.json",
+    "bank_index": 53,
+    "entry_key": "涌水",
+    "term": "涌水",
+    "reading": "ゆうすい",
+    "seq": 1855270,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "spring water",
+        "context": {
+          "term": "涌水",
+          "reading": "ゆうすい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "spring",
+        "context": {
+          "term": "涌水",
+          "reading": "ゆうすい"
+        }
+      }
+    ],
+    "g": [
+      "welling of water",
+      "spring water",
+      "spring"
+    ],
+    "g_th": [
+      "การผุดขึ้นของน้ำ",
+      "น้ำพุธรรมชาติ",
+      "น้ำพุ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_84.json",
+    "bank_index": 133,
+    "entry_key": "枡形",
+    "term": "枡形",
+    "reading": "ますがた",
+    "seq": 1855730,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "square (shape)",
+        "context": {
+          "term": "枡形",
+          "reading": "ますがた"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "square bearing block (at the top of a pillar)",
+        "context": {
+          "term": "枡形",
+          "reading": "ますがた"
+        }
+      }
+    ],
+    "g": [
+      "square (shape)",
+      "square bearing block (at the top of a pillar)",
+      "rectangular space between the inner and outer gates of a castle (where troops can gather)"
+    ],
+    "g_th": [
+      "รูปสี่เหลี่ยมจัตุรัส",
+      "แท่นรองรับทรงสี่เหลี่ยม (บนยอดเสา)",
+      "ลานสี่เหลี่ยมระหว่างประตูชั้นในและชั้นนอกของปราสาท (สำหรับรวมพลทหาร)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_84.json",
+    "bank_index": 134,
+    "entry_key": "升形",
+    "term": "升形",
+    "reading": "ますがた",
+    "seq": 1855730,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "square (shape)",
+        "context": {
+          "term": "升形",
+          "reading": "ますがた"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "square bearing block (at the top of a pillar)",
+        "context": {
+          "term": "升形",
+          "reading": "ますがた"
+        }
+      }
+    ],
+    "g": [
+      "square (shape)",
+      "square bearing block (at the top of a pillar)",
+      "rectangular space between the inner and outer gates of a castle (where troops can gather)"
+    ],
+    "g_th": [
+      "รูปสี่เหลี่ยมจัตุรัส",
+      "แท่นรองรับทรงสี่เหลี่ยม (บนยอดเสา)",
+      "ลานสี่เหลี่ยมระหว่างประตูชั้นในและชั้นนอกของปราสาท (สำหรับรวมพลทหาร)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  }
+]

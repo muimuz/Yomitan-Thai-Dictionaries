@@ -1,0 +1,967 @@
+[
+  {
+    "bank_index": 30,
+    "headword": "なさい",
+    "category": "基本",
+    "explanation_en": "A polite imperative used by superiors such as parents or teachers to their inferiors (=people of younger age and lower rank)",
+    "meaning_en": "Do something",
+    "connection_en": "Vます | なさい | | \n | 話しなさい | Talk | \n | 食べなさい | Eat |",
+    "examples": [
+      {
+        "section": "例文A",
+        "ja": "(ks).　もっと沢山食べなさい。",
+        "en": "Eat more."
+      },
+      {
+        "section": "例文B",
+        "ja": "(a).　遊ばないで勉強しなさい。",
+        "en": "Don't play. Study."
+      },
+      {
+        "section": "例文B",
+        "ja": "(b).　早くうちに帰って来なさいよ。",
+        "en": "Come home early, OK?"
+      },
+      {
+        "section": "例文B",
+        "ja": "(c).　もう遅いから歯を磨いて寝なさい。",
+        "en": "It's late now, so brush your teeth and go to bed."
+      }
+    ],
+    "raw_payload": [
+      "なさい",
+      "なさい",
+      "",
+      "",
+      0,
+      [
+        "文法項目 | なさい  | 基本 \n [解説] \n  A polite imperative used by superiors such as parents or teachers to their inferiors (=people of younger age and lower rank) \n\n [意味]\n Do something \n\n [例文A] \n (ks).　もっと沢山食べなさい。\n Eat more.\n \n \n[例文B]\n (a).　遊ばないで勉強しなさい。\n Don't play. Study.\n \n (b).　早くうちに帰って来なさいよ。\n Come home early, OK?\n \n (c).　もう遅いから歯を磨いて寝なさい。\n It's late now, so brush your teeth and go to bed.\n \n\n [接続] \n \nVます | なさい | | \n | 話しなさい | Talk | \n | 食べなさい | Eat | \n "
+      ],
+      0,
+      "DOJG基本"
+    ]
+  },
+  {
+    "bank_index": 31,
+    "headword": "あげる",
+    "category": "基本",
+    "explanation_en": "あげる (1) Someone gives something to a person who is not a member of the giver’s in group but whose status is about equal to that of the giver.",
+    "meaning_en": "Give",
+    "connection_en": "",
+    "examples": [
+      {
+        "section": "例文A",
+        "ja": "(ks).　私は良子に花をあげた・あげました。",
+        "en": "I gave Yoshiko flowers."
+      },
+      {
+        "section": "例文B",
+        "ja": "(a).　大野さんは山本さんに本をあげた。",
+        "en": "Ms. Ono gave Mr. Yamamoto a book."
+      },
+      {
+        "section": "例文B",
+        "ja": "(b).　君はアンに何をあげましたか。",
+        "en": "What did you give to Ann?"
+      }
+    ],
+    "raw_payload": [
+      "あげる",
+      "あげる",
+      "",
+      "",
+      0,
+      [
+        "文法項目 | あげる  | 基本 \n [解説] \n  あげる (1) Someone gives something to a person who is not a member of the giver’s in group but whose status is about equal to that of the giver. \n\n [意味]\n Give \n\n [例文A] \n (ks).　私は良子に花をあげた・あげました。\n I gave Yoshiko flowers.\n \n \n[例文B]\n (a).　大野さんは山本さんに本をあげた。\n Ms. Ono gave Mr. Yamamoto a book.\n \n (b).　君はアンに何をあげましたか。\n What did you give to Ann?\n \n "
+      ],
+      0,
+      "DOJG基本"
+    ]
+  },
+  {
+    "bank_index": 32,
+    "headword": "もらう",
+    "category": "基本",
+    "explanation_en": "もらう (1)The first person or someone the speaker empathises with receives something from someone whose status is not as high as the receiver’s.",
+    "meaning_en": "Get; receive; be given",
+    "connection_en": "",
+    "examples": [
+      {
+        "section": "例文A",
+        "ja": "(ks).　（私は）山本さんに本をもらった・もらいました。",
+        "en": "I got a book from Mr. Yamamoto."
+      },
+      {
+        "section": "例文B",
+        "ja": "(a).　山川さんは橋本さんにウイスキーをもらった。",
+        "en": "Mr. Yamakawa got whiskey from Mr. Hashimoto."
+      },
+      {
+        "section": "例文B",
+        "ja": "(b).　（あなたは）モリスさんに何をもらったの？",
+        "en": "What did you get from Mr. Morris?"
+      }
+    ],
+    "raw_payload": [
+      "もらう",
+      "もらう",
+      "",
+      "",
+      0,
+      [
+        "文法項目 | もらう  | 基本 \n [解説] \n  もらう (1)The first person or someone the speaker empathises with receives something from someone whose status is not as high as the receiver’s. \n\n [意味]\n Get; receive; be given \n\n [例文A] \n (ks).　（私は）山本さんに本をもらった・もらいました。\n I got a book from Mr. Yamamoto.\n \n \n[例文B]\n (a).　山川さんは橋本さんにウイスキーをもらった。\n Mr. Yamakawa got whiskey from Mr. Hashimoto.\n \n (b).　（あなたは）モリスさんに何をもらったの？\n What did you get from Mr. Morris?\n \n "
+      ],
+      0,
+      "DOJG基本"
+    ]
+  },
+  {
+    "bank_index": 33,
+    "headword": "それで",
+    "category": "基本",
+    "explanation_en": "A conjunction to indicate that what is stated in the preceding sentence is the reason or cause for what is stated in the following sentence.",
+    "meaning_en": "And; because of that; that is why; therefore; so",
+    "connection_en": "",
+    "examples": [
+      {
+        "section": "例文A",
+        "ja": "(ks).　昨日は風邪を引きました。それで学校を休んだんです。",
+        "en": "I had a cold yesterday. That's why I took a day off from school."
+      },
+      {
+        "section": "例文B",
+        "ja": "(a).　ちょっと大阪で用事がありました。それで昨日いなかったんです。",
+        "en": "I had some business in Osaka. That's why I wasn't here yesterday."
+      },
+      {
+        "section": "例文B",
+        "ja": "(b).　A:昨日はちょっと大阪で用事がありました。  B:ああ、それでいらっしゃらなかったんですね。",
+        "en": "A: Yesterday I had to run an errand in Osaka.  B: Oh, that why you weren't here."
+      },
+      {
+        "section": "例文B",
+        "ja": "(c).　A:昨日小川君とピンポンの試合をしたんだ。  B:それで、先週新しいラケットを買ったんですね。",
+        "en": "A: Yesterday I played ping pong with Mr. Ogawa.  B: That's why he bought a new paddle last week."
+      }
+    ],
+    "raw_payload": [
+      "それで",
+      "それで",
+      "",
+      "",
+      0,
+      [
+        "文法項目 | それで  | 基本 \n [解説] \n  A conjunction to indicate that what is stated in the preceding sentence is the reason or cause for what is stated in the following sentence. \n\n [意味]\n And; because of that; that is why; therefore; so \n\n [例文A] \n (ks).　昨日は風邪を引きました。それで学校を休んだんです。\n I had a cold yesterday. That's why I took a day off from school.\n \n \n[例文B]\n (a).　ちょっと大阪で用事がありました。それで昨日いなかったんです。\n I had some business in Osaka. That's why I wasn't here yesterday.\n \n (b).　A:昨日はちょっと大阪で用事がありました。  B:ああ、それでいらっしゃらなかったんですね。\n A: Yesterday I had to run an errand in Osaka.  B: Oh, that why you weren't here.\n \n (c).　A:昨日小川君とピンポンの試合をしたんだ。  B:それで、先週新しいラケットを買ったんですね。\n A: Yesterday I played ping pong with Mr. Ogawa.  B: That's why he bought a new paddle last week.\n \n "
+      ],
+      0,
+      "DOJG基本"
+    ]
+  },
+  {
+    "bank_index": 34,
+    "headword": "らしい",
+    "category": "基本",
+    "explanation_en": "An auxiliary adjective which indicates that the preceding sentence is the speaker’s conjecture based on what he has heard, read or seen.",
+    "meaning_en": "Seem; look like; apparently; I heard",
+    "connection_en": "(i) {V/Adjective い} informal | らしい | | \n | {話す /話した} らしい | It seems that someone (will) talk/talked | \n | {高い /高かった} らしい | It seems that something is/was expensive | \n(ii) {Adjective な stem/ Noun} | {Ø/だった} らしい | | \n | {静か /静かだった} らしい | It seems that something is/was quiet | \n | {先生 /先生だった} らしい | It seemst aht someone is/was a teacher |",
+    "examples": [
+      {
+        "section": "例文A",
+        "ja": "(ks).　松田さんはアメリカへ行くらしい・らしいです。",
+        "en": "It seems that Mr. Matsuda is going to America."
+      },
+      {
+        "section": "例文B",
+        "ja": "(a).　杉本さんはもう帰ったらしいです。",
+        "en": "Mr. Sugimoto seems to have gone home already."
+      },
+      {
+        "section": "例文B",
+        "ja": "(b).　あの学校の入学試験は難しいらしい。",
+        "en": "That school's entrance exam seems difficult."
+      },
+      {
+        "section": "例文B",
+        "ja": "(c).　この辺りはとても静からしいです。",
+        "en": "This neighbourhood seems very quiet."
+      },
+      {
+        "section": "例文B",
+        "ja": "(d).　その話は本当らしい。",
+        "en": "That story seems true."
+      },
+      {
+        "section": "例文B",
+        "ja": "(e).　ここは学校らしい。",
+        "en": "This place seems to be a school."
+      }
+    ],
+    "raw_payload": [
+      "らしい",
+      "らしい",
+      "",
+      "",
+      0,
+      [
+        "文法項目 | らしい  | 基本 \n [解説] \n  An auxiliary adjective which indicates that the preceding sentence is the speaker’s conjecture based on what he has heard, read or seen. \n\n [意味]\n Seem; look like; apparently; I heard \n\n [例文A] \n (ks).　松田さんはアメリカへ行くらしい・らしいです。\n It seems that Mr. Matsuda is going to America.\n \n \n[例文B]\n (a).　杉本さんはもう帰ったらしいです。\n Mr. Sugimoto seems to have gone home already.\n \n (b).　あの学校の入学試験は難しいらしい。\n That school's entrance exam seems difficult.\n \n (c).　この辺りはとても静からしいです。\n This neighbourhood seems very quiet.\n \n (d).　その話は本当らしい。\n That story seems true.\n \n (e).　ここは学校らしい。\n This place seems to be a school.\n \n\n [接続] \n \n(i) {V/Adjective い} informal | らしい | | \n | {話す /話した} らしい | It seems that someone (will) talk/talked | \n | {高い /高かった} らしい | It seems that something is/was expensive | \n(ii) {Adjective な stem/ Noun} | {Ø/だった} らしい | | \n | {静か /静かだった} らしい | It seems that something is/was quiet | \n | {先生 /先生だった} らしい | It seemst aht someone is/was a teacher | \n "
+      ],
+      0,
+      "DOJG基本"
+    ]
+  },
+  {
+    "bank_index": 35,
+    "headword": "さ",
+    "category": "基本",
+    "explanation_en": "A suffix that makes a noun out of an adjective by attaching it to the stem of an Adj (い) or much less frequently to the stem of an Adj (な)",
+    "meaning_en": "-ness; -ly",
+    "connection_en": "Adjective (い/な) stem | さ | | \n | 高さ | Height | \n | 静かさ | quietness |",
+    "examples": [
+      {
+        "section": "例文A",
+        "ja": "(ks).　このうちの広さはちょうどいい・いいです。",
+        "en": "This size of this house is just right."
+      },
+      {
+        "section": "例文B",
+        "ja": "(a).　富士山の高さはどのぐらいですか。",
+        "en": "What is the approximate height of Mt. Fuji?"
+      },
+      {
+        "section": "例文B",
+        "ja": "(b).　日本語の難しさがよく分かりました。",
+        "en": "I'm now well aware of the difficulty of Japanese."
+      },
+      {
+        "section": "例文B",
+        "ja": "(c).　アメリカのよさはパイオニア・スピリットでしょう。",
+        "en": "One of America's good qualities is perhaps its pioneering spirit."
+      }
+    ],
+    "raw_payload": [
+      "さ",
+      "さ",
+      "",
+      "",
+      0,
+      [
+        "文法項目 | さ  | 基本 \n [解説] \n  A suffix that makes a noun out of an adjective by attaching it to the stem of an Adj (い) or much less frequently to the stem of an Adj (な) \n\n [意味]\n -ness; -ly \n\n [例文A] \n (ks).　このうちの広さはちょうどいい・いいです。\n This size of this house is just right.\n \n \n[例文B]\n (a).　富士山の高さはどのぐらいですか。\n What is the approximate height of Mt. Fuji?\n \n (b).　日本語の難しさがよく分かりました。\n I'm now well aware of the difficulty of Japanese.\n \n (c).　アメリカのよさはパイオニア・スピリットでしょう。\n One of America's good qualities is perhaps its pioneering spirit.\n \n\n [接続] \n \nAdjective (い/な) stem | さ | | \n | 高さ | Height | \n | 静かさ | quietness | \n "
+      ],
+      0,
+      "DOJG基本"
+    ]
+  },
+  {
+    "bank_index": 36,
+    "headword": "など",
+    "category": "基本",
+    "explanation_en": "A marker that indicates exemplification.",
+    "meaning_en": "And so on; and the like; for example; things like ~",
+    "connection_en": "",
+    "examples": [
+      {
+        "section": "例文A",
+        "ja": "(ks).　日本の食べ物の中では寿司や天ぷらなどが好きだ・好きです。",
+        "en": "Among Japanese foods I like things like sushi and tempura."
+      },
+      {
+        "section": "例文B",
+        "ja": "(a).　A:冬休みはどこに行きましょうか。  B:ハワイなどどうですか。",
+        "en": "A: Where shall we go during the winter vacation?  B: How about Hawaii, for example?"
+      },
+      {
+        "section": "例文B",
+        "ja": "(b).　大学ではフランス語やドイツ語などを勉強した。",
+        "en": "In college I studied French and German and the like."
+      },
+      {
+        "section": "例文B",
+        "ja": "(c).　この大学には中国や韓国などから学生が大勢来ます。",
+        "en": "A lot of students from China, Korea and so on come to this college."
+      },
+      {
+        "section": "例文B",
+        "ja": "(d).　A:経済学を専攻するつもりですか。  B:いいえ、経済学など専攻するつもりはありません。",
+        "en": "A: Are you going to major in economics?  B: No, I have no intention of majoring in things like economics."
+      },
+      {
+        "section": "例文B",
+        "ja": "(e).　A:この翻訳をして下さいませんか。  B:こんな難しいもの、私などには出来ません。",
+        "en": "A: Could you kindly translate this for me?  B: A person like me cannot translate such a difficult thing."
+      }
+    ],
+    "raw_payload": [
+      "など",
+      "など",
+      "",
+      "",
+      0,
+      [
+        "文法項目 | など  | 基本 \n [解説] \n  A marker that indicates exemplification. \n\n [意味]\n And so on; and the like; for example; things like ~ \n\n [例文A] \n (ks).　日本の食べ物の中では寿司や天ぷらなどが好きだ・好きです。\n Among Japanese foods I like things like sushi and tempura.\n \n \n[例文B]\n (a).　A:冬休みはどこに行きましょうか。  B:ハワイなどどうですか。\n A: Where shall we go during the winter vacation?  B: How about Hawaii, for example?\n \n (b).　大学ではフランス語やドイツ語などを勉強した。\n In college I studied French and German and the like.\n \n (c).　この大学には中国や韓国などから学生が大勢来ます。\n A lot of students from China, Korea and so on come to this college.\n \n (d).　A:経済学を専攻するつもりですか。  B:いいえ、経済学など専攻するつもりはありません。\n A: Are you going to major in economics?  B: No, I have no intention of majoring in things like economics.\n \n (e).　A:この翻訳をして下さいませんか。  B:こんな難しいもの、私などには出来ません。\n A: Could you kindly translate this for me?  B: A person like me cannot translate such a difficult thing.\n \n "
+      ],
+      0,
+      "DOJG基本"
+    ]
+  },
+  {
+    "bank_index": 37,
+    "headword": "ばかり",
+    "category": "基本",
+    "explanation_en": "A particle which indicates that something is the only thing or state which exists, or the action someone will take, takes, is taking or took.",
+    "meaning_en": "Only; just; be ready to do something; have just done something; just did something; be just doing something; about",
+    "connection_en": "(i) Vinformal nonpast | ばかり | | \n | 話すばかり | Be ready to talk | \n(ii) Vて | ばかり | | \n | 話してばかり | Be just talking | \n | 食べてばかり | Be just eating | \n(iii) Vinformal past | ばかり | | \n | 話したばかり | Have just talked | \n | 食べたばかり | Just have eaten | \n(iv) {Adjective い informal nonpast/Adjectiveな stem} | ばかり | | \n | 高いばかり | Just expensive | \n | 静かなばかり | Just quiet | \n(v) Noun | ばかり | | \n | 先生ばかり | Only teachers | \n(vi) Noun+Particle | ばかり | | \n | 学生にばかり | Only to students | \n(vii) Quantifier | ばかり | | \n | 一時間ばかり | About an hour |",
+    "examples": [
+      {
+        "section": "例文A",
+        "ja": "(ksa).　デザートは食べるばかりになっている・います。",
+        "en": "The only thing left to do with the dessert is to eat it./The dessert is ready to eat."
+      },
+      {
+        "section": "例文B",
+        "ja": "(ksb).　友子は遊んでばかりいる・います。",
+        "en": "The only thing Tomoko is doing is playing./Tomoko is doing nothing but playing."
+      },
+      {
+        "section": "例文B",
+        "ja": "(ksc).　私は昼ご飯を食べたばかりだ・です。",
+        "en": "I had my lunch and haven't done anything else since then./I have just eaten my lunch."
+      },
+      {
+        "section": "例文B",
+        "ja": "(ksd).　このレストランは安いばかりだ・です。",
+        "en": "The only merit of this restaurant is that the food is inexpensive./This restaurant is just cheap."
+      },
+      {
+        "section": "例文B",
+        "ja": "(kse).　デニスはビールばかり飲んでいる・います",
+        "en": "Dennis is drinking only beer."
+      },
+      {
+        "section": "例文B",
+        "ja": "(ksf).　私は一月ばかりパリにいた・いました。",
+        "en": "I was in Paris for about a month."
+      },
+      {
+        "section": "例文B",
+        "ja": "(a).　このレポートはあと結論を書くばかりだ。",
+        "en": "The only thing left to do with this report is to write a conclusion."
+      },
+      {
+        "section": "例文B",
+        "ja": "(b).　春江は泣いてばかりいて何も話そうとしない。",
+        "en": "Harue is just crying and won't talk about anything."
+      },
+      {
+        "section": "例文B",
+        "ja": "(c).　松山さんは今シカゴに着いたばかりです。",
+        "en": "Mr. Matsuyama has just arrived in Chicago now."
+      },
+      {
+        "section": "例文B",
+        "ja": "(d).　この仕事は面倒なばかりであまり儲かりません。",
+        "en": "This job is troublesome and doesn't bring us big profits."
+      },
+      {
+        "section": "例文B",
+        "ja": "(e).　この寮に住んでいるのは男子学生ばかりだ。",
+        "en": "The students who are living in this dorm are all boys."
+      },
+      {
+        "section": "例文B",
+        "ja": "(f).　フィッシャー先生はリサとばかり話している。",
+        "en": "Professor Fisher is talking only with Lisa."
+      },
+      {
+        "section": "例文B",
+        "ja": "(g).　十人ばかりの友達が手伝ってくれました。",
+        "en": "About ten friends helped me."
+      }
+    ],
+    "raw_payload": [
+      "ばかり",
+      "ばかり",
+      "",
+      "",
+      0,
+      [
+        "文法項目 | ばかり  | 基本 \n [解説] \n  A particle which indicates that something is the only thing or state which exists, or the action someone will take, takes, is taking or took. \n\n [意味]\n Only; just; be ready to do something; have just done something; just did something; be just doing something; about \n\n [例文A] \n (ksa).　デザートは食べるばかりになっている・います。\n The only thing left to do with the dessert is to eat it./The dessert is ready to eat.\n \n \n[例文B]\n (ksb).　友子は遊んでばかりいる・います。\n The only thing Tomoko is doing is playing./Tomoko is doing nothing but playing.\n \n (ksc).　私は昼ご飯を食べたばかりだ・です。\n I had my lunch and haven't done anything else since then./I have just eaten my lunch.\n \n (ksd).　このレストランは安いばかりだ・です。\n The only merit of this restaurant is that the food is inexpensive./This restaurant is just cheap.\n \n (kse).　デニスはビールばかり飲んでいる・います\n Dennis is drinking only beer.\n \n (ksf).　私は一月ばかりパリにいた・いました。\n I was in Paris for about a month.\n \n (a).　このレポートはあと結論を書くばかりだ。\n The only thing left to do with this report is to write a conclusion.\n \n (b).　春江は泣いてばかりいて何も話そうとしない。\n Harue is just crying and won't talk about anything.\n \n (c).　松山さんは今シカゴに着いたばかりです。\n Mr. Matsuyama has just arrived in Chicago now.\n \n (d).　この仕事は面倒なばかりであまり儲かりません。\n This job is troublesome and doesn't bring us big profits.\n \n (e).　この寮に住んでいるのは男子学生ばかりだ。\n The students who are living in this dorm are all boys.\n \n (f).　フィッシャー先生はリサとばかり話している。\n Professor Fisher is talking only with Lisa.\n \n (g).　十人ばかりの友達が手伝ってくれました。\n About ten friends helped me.\n \n\n [接続] \n \n(i) Vinformal nonpast | ばかり | | \n | 話すばかり | Be ready to talk | \n(ii) Vて | ばかり | | \n | 話してばかり | Be just talking | \n | 食べてばかり | Be just eating | \n(iii) Vinformal past | ばかり | | \n | 話したばかり | Have just talked | \n | 食べたばかり | Just have eaten | \n(iv) {Adjective い informal nonpast/Adjectiveな stem} | ばかり | | \n | 高いばかり | Just expensive | \n | 静かなばかり | Just quiet | \n(v) Noun | ばかり | | \n | 先生ばかり | Only teachers | \n(vi) Noun+Particle | ばかり | | \n | 学生にばかり | Only to students | \n(vii) Quantifier | ばかり | | \n | 一時間ばかり | About an hour | \n "
+      ],
+      0,
+      "DOJG基本"
+    ]
+  },
+  {
+    "bank_index": 38,
+    "headword": "ごろ",
+    "category": "基本",
+    "explanation_en": "Approximately (with a specific point of time).",
+    "meaning_en": "About; around",
+    "connection_en": "Noun (time) | ごろ(に) | | \n | 三時ごろ(に) | At about 3 o'clock |",
+    "examples": [
+      {
+        "section": "例文A",
+        "ja": "(ks).　鈴木さんは朝七時ごろうちを出る・出ます。",
+        "en": "Mr. Suzuki leaves home at about 7:00 o'clock in the morning."
+      },
+      {
+        "section": "例文B",
+        "ja": "(a).　A:いつごろ北京に行きますか。  B:来年の六月ごろ行きます。",
+        "en": "A: About when are you going to Beijing?  B: I'm going there around June of next year."
+      },
+      {
+        "section": "例文B",
+        "ja": "(b).　A:今朝は何時ごろまで寝ていましたか。  B:十時ごろまで寝ていました。",
+        "en": "A: Until about what time were you asleep this morning?  B: I was asleep until about 10 o'clock."
+      },
+      {
+        "section": "例文B",
+        "ja": "(c).　去年の今ごろは大雪でしたね。",
+        "en": "About this time last year it snowed heavily, didn't it?"
+      }
+    ],
+    "raw_payload": [
+      "ごろ",
+      "ごろ",
+      "",
+      "",
+      0,
+      [
+        "文法項目 | ごろ  | 基本 \n [解説] \n  Approximately (with a specific point of time). \n\n [意味]\n About; around \n\n [例文A] \n (ks).　鈴木さんは朝七時ごろうちを出る・出ます。\n Mr. Suzuki leaves home at about 7:00 o'clock in the morning.\n \n \n[例文B]\n (a).　A:いつごろ北京に行きますか。  B:来年の六月ごろ行きます。\n A: About when are you going to Beijing?  B: I'm going there around June of next year.\n \n (b).　A:今朝は何時ごろまで寝ていましたか。  B:十時ごろまで寝ていました。\n A: Until about what time were you asleep this morning?  B: I was asleep until about 10 o'clock.\n \n (c).　去年の今ごろは大雪でしたね。\n About this time last year it snowed heavily, didn't it?\n \n\n [接続] \n \nNoun (time) | ごろ(に) | | \n | 三時ごろ(に) | At about 3 o'clock | \n "
+      ],
+      0,
+      "DOJG基本"
+    ]
+  },
+  {
+    "bank_index": 39,
+    "headword": "ようと思う",
+    "category": "基本",
+    "explanation_en": "The speaker desires or decides to do something.",
+    "meaning_en": "~ think ~ will",
+    "connection_en": "(i) Vinformal volitional | と思う | | \n | 話そうと思う | I think I will talk | \n | 食べようと思う | I think I will eat | \n(ii) Vinformal nonpast | まいと思う | | \n | 話すまいと思う | I think I will not talk | \n | 食べるまいと思う | I think I will not eat |",
+    "examples": [
+      {
+        "section": "例文A",
+        "ja": "(ksa).　私は日本歴史を読もうと思う・思います。",
+        "en": "I think I will read Japanese history (books)."
+      },
+      {
+        "section": "例文B",
+        "ja": "(ksb).　私はもう酒を飲むまいと思う・思います。",
+        "en": "I think I will not drink alcohol any longer."
+      },
+      {
+        "section": "例文B",
+        "ja": "(a).　夏休みに日本アルプスに登ろうと思います。",
+        "en": "I think I will climb the Japan Alps during summer vacation."
+      },
+      {
+        "section": "例文B",
+        "ja": "(b).　森さんはワープロを買おうと思っています。",
+        "en": "Mr. Mori is thinking of buying a word processor."
+      },
+      {
+        "section": "例文B",
+        "ja": "(c).　僕はあの人とはもう話すまいと思う。",
+        "en": "I think I won't talk to that person any more."
+      }
+    ],
+    "raw_payload": [
+      "ようと思う",
+      "ようとおもう",
+      "",
+      "",
+      0,
+      [
+        "文法項目 | ようと思う  | 基本 \n [解説] \n  The speaker desires or decides to do something. \n\n [意味]\n ~ think ~ will \n\n [例文A] \n (ksa).　私は日本歴史を読もうと思う・思います。\n I think I will read Japanese history (books).\n \n \n[例文B]\n (ksb).　私はもう酒を飲むまいと思う・思います。\n I think I will not drink alcohol any longer.\n \n (a).　夏休みに日本アルプスに登ろうと思います。\n I think I will climb the Japan Alps during summer vacation.\n \n (b).　森さんはワープロを買おうと思っています。\n Mr. Mori is thinking of buying a word processor.\n \n (c).　僕はあの人とはもう話すまいと思う。\n I think I won't talk to that person any more.\n \n\n [接続] \n \n(i) Vinformal volitional | と思う | | \n | 話そうと思う | I think I will talk | \n | 食べようと思う | I think I will eat | \n(ii) Vinformal nonpast | まいと思う | | \n | 話すまいと思う | I think I will not talk | \n | 食べるまいと思う | I think I will not eat | \n "
+      ],
+      0,
+      "DOJG基本"
+    ]
+  },
+  {
+    "bank_index": 40,
+    "headword": "ことになる",
+    "category": "基本",
+    "explanation_en": "An event takes place as if spontaneously, irrespective of the speaker's volition.",
+    "meaning_en": "It will be decided that ~; come about ~; be arranged that ~; turn out that ~",
+    "connection_en": "Vinformal nonpast | ことに {なる/なった} | | \n | 話すことに {なる/なった} | It will be decided/it has been decided that someone will talk | \n | 食べることに {なる/なった} | It will be decide/it has been decided that someone will eat |",
+    "examples": [
+      {
+        "section": "例文A",
+        "ja": "().　私は来年大阪に転勤することになった・なりました。",
+        "en": "I'm going to be transferred to Osaka next year."
+      },
+      {
+        "section": "例文B",
+        "ja": "().　日本では車は道の左側を走ることになっている・います。",
+        "en": "In Japan cars are supposed to be driven on the left side of the street."
+      },
+      {
+        "section": "例文B",
+        "ja": "().　私は来月から会社に勤めることになりました。",
+        "en": "It has decided that I will be employed at a company beginning next month."
+      },
+      {
+        "section": "例文B",
+        "ja": "().　多分ジャンセンさんは日本で英語を教えることになるでしょう。",
+        "en": "Perhaps it will turn out that Mr. Jansen will teach English in Japan."
+      },
+      {
+        "section": "例文B",
+        "ja": "().　来年六月に結婚することになりました。",
+        "en": "It's been arranged that I will get married next June."
+      },
+      {
+        "section": "例文B",
+        "ja": "().　スミスさんは日本で英語を教えることになっている。",
+        "en": "Mr. Smith is supposed to teach English in Japan."
+      },
+      {
+        "section": "例文B",
+        "ja": "().　今日山田先生に会うことになっています。",
+        "en": "Today (it's been arranged that) I'm seeing Professor Yamada."
+      }
+    ],
+    "raw_payload": [
+      "ことになる",
+      "ことになる",
+      "",
+      "",
+      0,
+      [
+        "文法項目 | ことになる  | 基本 \n [解説] \n  An event takes place as if spontaneously, irrespective of the speaker's volition. \n\n [意味]\n It will be decided that ~; come about ~; be arranged that ~; turn out that ~ \n\n [例文A] \n ().　私は来年大阪に転勤することになった・なりました。\n I'm going to be transferred to Osaka next year.\n \n \n[例文B]\n ().　日本では車は道の左側を走ることになっている・います。\n In Japan cars are supposed to be driven on the left side of the street.\n \n ().　私は来月から会社に勤めることになりました。\n It has decided that I will be employed at a company beginning next month.\n \n ().　多分ジャンセンさんは日本で英語を教えることになるでしょう。\n Perhaps it will turn out that Mr. Jansen will teach English in Japan.\n \n ().　来年六月に結婚することになりました。\n It's been arranged that I will get married next June.\n \n ().　スミスさんは日本で英語を教えることになっている。\n Mr. Smith is supposed to teach English in Japan.\n \n ().　今日山田先生に会うことになっています。\n Today (it's been arranged that) I'm seeing Professor Yamada.\n \n\n [接続] \n \nVinformal nonpast | ことに {なる/なった} | | \n | 話すことに {なる/なった} | It will be decided/it has been decided that someone will talk | \n | 食べることに {なる/なった} | It will be decide/it has been decided that someone will eat | \n "
+      ],
+      0,
+      "DOJG基本"
+    ]
+  },
+  {
+    "bank_index": 41,
+    "headword": "それなら",
+    "category": "基本",
+    "explanation_en": "If that is the case,",
+    "meaning_en": "Then; in that case",
+    "connection_en": "",
+    "examples": [
+      {
+        "section": "例文A",
+        "ja": "(ks).　A:頭が痛いんです。  B:それなら直ぐ寝なさい。",
+        "en": "A: I have a headache.  B: In that case, go to sleep right away."
+      },
+      {
+        "section": "例文B",
+        "ja": "(a).　A:映画を見に行きませんか。  B:明日試験があるんです。  A:それなら、明後日はどうですか。",
+        "en": "A: Wouldn't you like to go see a movie?  B: I have an exam tomorrow.  A: Then, how about the day after tomorrow?"
+      },
+      {
+        "section": "例文B",
+        "ja": "(b).　A:日本にはどのぐらいいましたか。  B:三年です。  A:それなら、日本のことはよく知っているでしょうね。",
+        "en": "A: How long did you stay in Japan?  B: Three years. A: Then, you must know a lot about Japan."
+      }
+    ],
+    "raw_payload": [
+      "それなら",
+      "それなら",
+      "",
+      "",
+      0,
+      [
+        "文法項目 | それなら  | 基本 \n [解説] \n  If that is the case, \n\n [意味]\n Then; in that case \n\n [例文A] \n (ks).　A:頭が痛いんです。  B:それなら直ぐ寝なさい。\n A: I have a headache.  B: In that case, go to sleep right away.\n \n \n[例文B]\n (a).　A:映画を見に行きませんか。  B:明日試験があるんです。  A:それなら、明後日はどうですか。\n A: Wouldn't you like to go see a movie?  B: I have an exam tomorrow.  A: Then, how about the day after tomorrow?\n \n (b).　A:日本にはどのぐらいいましたか。  B:三年です。  A:それなら、日本のことはよく知っているでしょうね。\n A: How long did you stay in Japan?  B: Three years. A: Then, you must know a lot about Japan.\n \n "
+      ],
+      0,
+      "DOJG基本"
+    ]
+  },
+  {
+    "bank_index": 42,
+    "headword": "やはり",
+    "category": "基本",
+    "explanation_en": "An adverb indicating that the actual situation expectedly/anticipatively conforms to a standard based on past experience, comparison with other people, or common sense.",
+    "meaning_en": "Still; also; after all; as expected; you know",
+    "connection_en": "",
+    "examples": [
+      {
+        "section": "例文A",
+        "ja": "(ks).　ベイリーさんはやはり来なかった・来ませんでしたね。",
+        "en": "As expected, Mr. Bailey hasn't come, has he?"
+      },
+      {
+        "section": "例文B",
+        "ja": "(a).　雪子さんは今でもやはり奇麗です。",
+        "en": "Yukiko is still pretty."
+      },
+      {
+        "section": "例文B",
+        "ja": "(b).　お兄さんはテニスが上手ですが、弟さんもやっぱり上手ですよ。",
+        "en": "The other brother is good at tennis, and the younger brother is also good at it."
+      },
+      {
+        "section": "例文B",
+        "ja": "(c).　やはり日本のビールは美味しいですね。",
+        "en": "As expected, Japanese beer is good."
+      },
+      {
+        "section": "例文B",
+        "ja": "(d).　僕はやはり結婚することにしました。",
+        "en": "I've decided to get married, after all."
+      }
+    ],
+    "raw_payload": [
+      "やはり",
+      "やはり",
+      "",
+      "",
+      0,
+      [
+        "文法項目 | やはり  | 基本 \n [解説] \n  An adverb indicating that the actual situation expectedly/anticipatively conforms to a standard based on past experience, comparison with other people, or common sense. \n\n [意味]\n Still; also; after all; as expected; you know \n\n [例文A] \n (ks).　ベイリーさんはやはり来なかった・来ませんでしたね。\n As expected, Mr. Bailey hasn't come, has he?\n \n \n[例文B]\n (a).　雪子さんは今でもやはり奇麗です。\n Yukiko is still pretty.\n \n (b).　お兄さんはテニスが上手ですが、弟さんもやっぱり上手ですよ。\n The other brother is good at tennis, and the younger brother is also good at it.\n \n (c).　やはり日本のビールは美味しいですね。\n As expected, Japanese beer is good.\n \n (d).　僕はやはり結婚することにしました。\n I've decided to get married, after all.\n \n "
+      ],
+      0,
+      "DOJG基本"
+    ]
+  },
+  {
+    "bank_index": 43,
+    "headword": "や",
+    "category": "基本",
+    "explanation_en": "A coordinate conjunction that is used to list two or more items (nouns or noun phrases) in an inexhaustive fashion.",
+    "meaning_en": "And",
+    "connection_en": "",
+    "examples": [
+      {
+        "section": "例文A",
+        "ja": "(ks).　山田さんや小川さんが来た・来ました。",
+        "en": "Mr. Yamada and Mr. Ogawa (and others) came."
+      },
+      {
+        "section": "例文B",
+        "ja": "(a).　山本さんやスミスさんがテニスをしている。",
+        "en": "Mr. Yamamoto, Mr. Smith and others are playing tennis."
+      },
+      {
+        "section": "例文B",
+        "ja": "(b).　僕はビールやワインを飲んだ。",
+        "en": "I drank beer, wine and other things like that."
+      },
+      {
+        "section": "例文B",
+        "ja": "(c).　土田さんは大川さんや鈴木さんに手紙を書いた。",
+        "en": "Mr. Tsuchida wrote a letter to Mr. Okawa and Mr. Suzuki (and others)."
+      }
+    ],
+    "raw_payload": [
+      "や",
+      "や",
+      "",
+      "",
+      0,
+      [
+        "文法項目 | や  | 基本 \n [解説] \n  A coordinate conjunction that is used to list two or more items (nouns or noun phrases) in an inexhaustive fashion. \n\n [意味]\n And \n\n [例文A] \n (ks).　山田さんや小川さんが来た・来ました。\n Mr. Yamada and Mr. Ogawa (and others) came.\n \n \n[例文B]\n (a).　山本さんやスミスさんがテニスをしている。\n Mr. Yamamoto, Mr. Smith and others are playing tennis.\n \n (b).　僕はビールやワインを飲んだ。\n I drank beer, wine and other things like that.\n \n (c).　土田さんは大川さんや鈴木さんに手紙を書いた。\n Mr. Tsuchida wrote a letter to Mr. Okawa and Mr. Suzuki (and others).\n \n "
+      ],
+      0,
+      "DOJG基本"
+    ]
+  },
+  {
+    "bank_index": 44,
+    "headword": "けれども",
+    "category": "基本",
+    "explanation_en": "A disjunctive subordinate conjunction that combines two sentences.",
+    "meaning_en": "Although; though",
+    "connection_en": "Sinformal | けれども | | \n | {話す /話した} けれども | Although someone (will) talk/talked | \n | {高い /高かった} けれども | Although something is/was expensive | \n | {静かだ /静かだった} けれども | Although something is/was quiet | \n | {先生だ /先生だった} けれども | Although someone is/was a teacher |",
+    "examples": [
+      {
+        "section": "例文A",
+        "ja": "(ks).　私は言わなかったけれどもトムは知っていた・いました。",
+        "en": "Although I didn't tell him, Tom knew (about it)."
+      },
+      {
+        "section": "例文B",
+        "ja": "(a).　この本は高いけれどもいい本ですよ。",
+        "en": "Although it is expensive, this book is a good book."
+      },
+      {
+        "section": "例文B",
+        "ja": "(b).　僕はドイツ語があまり好きじゃないけれども勉強しなければならない。",
+        "en": "Although I don't like German very much, I have to study it."
+      },
+      {
+        "section": "例文B",
+        "ja": "(c).　大野さんは九十歳だけれどもとても元気だ。",
+        "en": "Although Mr. Ono is ninety years old, he is very healthy."
+      }
+    ],
+    "raw_payload": [
+      "けれども",
+      "けれども",
+      "",
+      "",
+      0,
+      [
+        "文法項目 | けれども  | 基本 \n [解説] \n  A disjunctive subordinate conjunction that combines two sentences. \n\n [意味]\n Although; though \n\n [例文A] \n (ks).　私は言わなかったけれどもトムは知っていた・いました。\n Although I didn't tell him, Tom knew (about it).\n \n \n[例文B]\n (a).　この本は高いけれどもいい本ですよ。\n Although it is expensive, this book is a good book.\n \n (b).　僕はドイツ語があまり好きじゃないけれども勉強しなければならない。\n Although I don't like German very much, I have to study it.\n \n (c).　大野さんは九十歳だけれどもとても元気だ。\n Although Mr. Ono is ninety years old, he is very healthy.\n \n\n [接続] \n \nSinformal | けれども | | \n | {話す /話した} けれども | Although someone (will) talk/talked | \n | {高い /高かった} けれども | Although something is/was expensive | \n | {静かだ /静かだった} けれども | Although something is/was quiet | \n | {先生だ /先生だった} けれども | Although someone is/was a teacher | \n "
+      ],
+      0,
+      "DOJG基本"
+    ]
+  },
+  {
+    "bank_index": 45,
+    "headword": "そして",
+    "category": "基本",
+    "explanation_en": "A coordinate conjunction that connects two sentences.",
+    "meaning_en": "And; and then",
+    "connection_en": "",
+    "examples": [
+      {
+        "section": "例文A",
+        "ja": "(ks).　今日は東京に行った・行きました。そして友達に会った・会いました。",
+        "en": "I went to Tokyo today. And I met my friend there."
+      },
+      {
+        "section": "例文B",
+        "ja": "(a).　昨日は朝ゴルフをしました。そして午後はテニスをしました。",
+        "en": "Yesterday I played golf in the morning. And I played tennis in the afternoon."
+      },
+      {
+        "section": "例文B",
+        "ja": "(b).　この映画はつまらない。そして長過ぎる。",
+        "en": "This movie is uninteresting. And it's too long."
+      },
+      {
+        "section": "例文B",
+        "ja": "(c).　この花は奇麗です。そして安いです。",
+        "en": "This flower is pretty. And it is inexpensive."
+      }
+    ],
+    "raw_payload": [
+      "そして",
+      "そして",
+      "",
+      "",
+      0,
+      [
+        "文法項目 | そして  | 基本 \n [解説] \n  A coordinate conjunction that connects two sentences. \n\n [意味]\n And; and then \n\n [例文A] \n (ks).　今日は東京に行った・行きました。そして友達に会った・会いました。\n I went to Tokyo today. And I met my friend there.\n \n \n[例文B]\n (a).　昨日は朝ゴルフをしました。そして午後はテニスをしました。\n Yesterday I played golf in the morning. And I played tennis in the afternoon.\n \n (b).　この映画はつまらない。そして長過ぎる。\n This movie is uninteresting. And it's too long.\n \n (c).　この花は奇麗です。そして安いです。\n This flower is pretty. And it is inexpensive.\n \n "
+      ],
+      0,
+      "DOJG基本"
+    ]
+  },
+  {
+    "bank_index": 46,
+    "headword": "それから",
+    "category": "基本",
+    "explanation_en": "A conjunction that indicates (1) temporally contiguous actions or states, or (2) a cumulative listing of objects, actions or states.",
+    "meaning_en": "After that; and then; in addition to that",
+    "connection_en": "(i) {Vて/Vます} | それから | | \n | {話して /話し}, それから | Someone talks, and then ~ | \n | {食べて /食べ}, それから | Someone eats, and then ~ | \n(ii) Adjective い stem | く(て)、それから | | \n | 高く(て)、それから | Something is not only expensive but ~ | \n(iii) Adjective な stem | で、それから | | \n | 静かで、それから | Something is not only quiet but ~ | \n(iv) Noun1 (と) Noun 2 (と) | それからNoun3 | | \n | 英語(と)日本語(と)、それから中国語 | English, Japanese and Chinese |",
+    "examples": [
+      {
+        "section": "例文A",
+        "ja": "(ksa).　昨日は二時間ぐらい友達と飲んでそれからうちに帰った・帰りました。",
+        "en": "Yesterday I drank with my friend for about two hours and then went home."
+      },
+      {
+        "section": "例文B",
+        "ja": "(ksb).　昨日は二時間ぐらい友達と飲んだ。それから本屋に寄ってうちに帰った。",
+        "en": "Yesterday I drank with my friend for about two hours. Then I dropped by a bookstore and went home."
+      },
+      {
+        "section": "例文B",
+        "ja": "(a).　十時まで宿題をしました。それから映画に行きました。",
+        "en": "I did my homework until 10 o'clock. And then, I went to the movie."
+      },
+      {
+        "section": "例文B",
+        "ja": "(b).　昨日は朝銀座に行って、それから映画を見に行った。",
+        "en": "Yesterday morning I went to Ginza and then went to see a movie."
+      },
+      {
+        "section": "例文B",
+        "ja": "(c).　レストランではステーキとサラダとそれからチーズケーキを食べました。",
+        "en": "At the restaurant I ate steak, salad, and cheesecake."
+      },
+      {
+        "section": "例文B",
+        "ja": "(d).　湖の色は初めは青く、それから緑になりました。",
+        "en": "The colour of the lake was blue in the beginning and then turned green."
+      },
+      {
+        "section": "例文B",
+        "ja": "(e).　月曜、火曜、それから木曜もとても忙しいです。",
+        "en": "I am very busy on Monday, Tuesday, and Thursday, too."
+      }
+    ],
+    "raw_payload": [
+      "それから",
+      "それから",
+      "",
+      "",
+      0,
+      [
+        "文法項目 | それから  | 基本 \n [解説] \n  A conjunction that indicates (1) temporally contiguous actions or states, or (2) a cumulative listing of objects, actions or states. \n\n [意味]\n After that; and then; in addition to that \n\n [例文A] \n (ksa).　昨日は二時間ぐらい友達と飲んでそれからうちに帰った・帰りました。\n Yesterday I drank with my friend for about two hours and then went home.\n \n \n[例文B]\n (ksb).　昨日は二時間ぐらい友達と飲んだ。それから本屋に寄ってうちに帰った。\n Yesterday I drank with my friend for about two hours. Then I dropped by a bookstore and went home.\n \n (a).　十時まで宿題をしました。それから映画に行きました。\n I did my homework until 10 o'clock. And then, I went to the movie.\n \n (b).　昨日は朝銀座に行って、それから映画を見に行った。\n Yesterday morning I went to Ginza and then went to see a movie.\n \n (c).　レストランではステーキとサラダとそれからチーズケーキを食べました。\n At the restaurant I ate steak, salad, and cheesecake.\n \n (d).　湖の色は初めは青く、それから緑になりました。\n The colour of the lake was blue in the beginning and then turned green.\n \n (e).　月曜、火曜、それから木曜もとても忙しいです。\n I am very busy on Monday, Tuesday, and Thursday, too.\n \n\n [接続] \n \n(i) {Vて/Vます} | それから | | \n | {話して /話し}, それから | Someone talks, and then ~ | \n | {食べて /食べ}, それから | Someone eats, and then ~ | \n(ii) Adjective い stem | く(て)、それから | | \n | 高く(て)、それから | Something is not only expensive but ~ | \n(iii) Adjective な stem | で、それから | | \n | 静かで、それから | Something is not only quiet but ~ | \n(iv) Noun1 (と) Noun 2 (と) | それからNoun3 | | \n | 英語(と)日本語(と)、それから中国語 | English, Japanese and Chinese | \n "
+      ],
+      0,
+      "DOJG基本"
+    ]
+  },
+  {
+    "bank_index": 47,
+    "headword": "ことは",
+    "category": "基本",
+    "explanation_en": "Speaking of proposition X, X is certainly true.",
+    "meaning_en": "Indeed one does something alright, (but ~); indeed ~ (but ~); do ~ (but ~)",
+    "connection_en": "(i) {V1/Adjective い1} informal | ことは{V2/Adjective い2} | Where {V1/Adjective い1}={V1/Adjective い2} | \n | 話すことは{話す/話します} | Someone does talk | \n | 話したことは{話した/話しました} | Someone did talk | \n | 高いことは高い(です} | Something is expensive | \n | 高かったことは高かった(です} | Something was expensive | \n(ii) {Adjective な stem1 なこと/Noun1} | は{Adjective な stem2/Noun2} {だ /です} | Where {Adjective な stem1 / Noun1}={Adjective な stem2/Noun2} | \n | 静かなことは静か{だ/です} | Something is quiet | \n | いい人はいい人{だ/です} | Someone is a good person | \n(iii) {Adjective な stem1/ Noun1} | だったことは {Adjective な stem2/ Noun2} {だった/でした} | Where {Adjective な stem1/Noun1}={Adjective な stem2/ Noun2} | \n | 静かだったことは静か{だった/でした} | Something was quiet | \n | いい人だったことは人{だった/でした} | Someone was a good person |",
+    "examples": [
+      {
+        "section": "例文A",
+        "ja": "(ks).　私はテニスをすることはする・しますが上手じゃない・上手じゃありません。",
+        "en": "I do play tennis, but I am not good at it."
+      },
+      {
+        "section": "例文B",
+        "ja": "(a).　ジョーンズさんは日本語を話すことは話しますが、簡単なことしか言えません。",
+        "en": "Mr. Jones does speak Japanese, but he can say only simply things."
+      },
+      {
+        "section": "例文B",
+        "ja": "(b).　ボストンシンフォニーの切符は買えたことは買えましたが、大変悪い席でした。",
+        "en": "I could buy a ticket for the Boston Symphony alright, but it was a very bad seat."
+      },
+      {
+        "section": "例文B",
+        "ja": "(c).　この店は安いことは安いですが、ものが良くありません。",
+        "en": "This store is inexpensive alright, but its goods are of poor quality."
+      },
+      {
+        "section": "例文B",
+        "ja": "(d).　今日の試験は難しかったことは難しかったが、よく出来た。",
+        "en": "Today's test was indeed difficult, but I did well on it."
+      },
+      {
+        "section": "例文B",
+        "ja": "(e).　私のアパートは駅に近くて便利なことは便利ですが、家賃がとても高いです。",
+        "en": "My apartment is close to the station and convenient alright, but the rent is very high."
+      },
+      {
+        "section": "例文B",
+        "ja": "(f).　その女の子が好きだったことは好きでしたが、結婚はしなかったんです。",
+        "en": "I did like the girl, but I didn’t marry her."
+      },
+      {
+        "section": "例文B",
+        "ja": "(g).　あの人はいい人はいいだったけれど頑固だったね。",
+        "en": "He was indeed a good person, but he was stubborn, wasn’t he?"
+      }
+    ],
+    "raw_payload": [
+      "ことは",
+      "ことは",
+      "",
+      "",
+      0,
+      [
+        "文法項目 | ことは  | 基本 \n [解説] \n  Speaking of proposition X, X is certainly true. \n\n [意味]\n Indeed one does something alright, (but ~); indeed ~ (but ~); do ~ (but ~) \n\n [例文A] \n (ks).　私はテニスをすることはする・しますが上手じゃない・上手じゃありません。\n I do play tennis, but I am not good at it.\n \n \n[例文B]\n (a).　ジョーンズさんは日本語を話すことは話しますが、簡単なことしか言えません。\n Mr. Jones does speak Japanese, but he can say only simply things.\n \n (b).　ボストンシンフォニーの切符は買えたことは買えましたが、大変悪い席でした。\n I could buy a ticket for the Boston Symphony alright, but it was a very bad seat.\n \n (c).　この店は安いことは安いですが、ものが良くありません。\n This store is inexpensive alright, but its goods are of poor quality.\n \n (d).　今日の試験は難しかったことは難しかったが、よく出来た。\n Today's test was indeed difficult, but I did well on it.\n \n (e).　私のアパートは駅に近くて便利なことは便利ですが、家賃がとても高いです。\n My apartment is close to the station and convenient alright, but the rent is very high.\n \n (f).　その女の子が好きだったことは好きでしたが、結婚はしなかったんです。\n I did like the girl, but I didn’t marry her.\n \n (g).　あの人はいい人はいいだったけれど頑固だったね。\n He was indeed a good person, but he was stubborn, wasn’t he?\n \n\n [接続] \n \n(i) {V1/Adjective い1} informal | ことは{V2/Adjective い2} | Where {V1/Adjective い1}={V1/Adjective い2} | \n | 話すことは{話す/話します} | Someone does talk | \n | 話したことは{話した/話しました} | Someone did talk | \n | 高いことは高い(です} | Something is expensive | \n | 高かったことは高かった(です} | Something was expensive | \n(ii) {Adjective な stem1 なこと/Noun1} | は{Adjective な stem2/Noun2} {だ /です} | Where {Adjective な stem1 / Noun1}={Adjective な stem2/Noun2} | \n | 静かなことは静か{だ/です} | Something is quiet | \n | いい人はいい人{だ/です} | Someone is a good person | \n(iii) {Adjective な stem1/ Noun1} | だったことは {Adjective な stem2/ Noun2} {だった/でした} | Where {Adjective な stem1/Noun1}={Adjective な stem2/ Noun2} | \n | 静かだったことは静か{だった/でした} | Something was quiet | \n | いい人だったことは人{だった/でした} | Someone was a good person | \n "
+      ],
+      0,
+      "DOJG基本"
+    ]
+  },
+  {
+    "bank_index": 48,
+    "headword": "にしては",
+    "category": "基本",
+    "explanation_en": "A phrase that indicates a generally agreed upon standard (the entire sentence that includes this phrase expresses some deviation from that standard.)",
+    "meaning_en": "For ~; considering that ~",
+    "connection_en": "(i) Noun | (だった) にしては | | \n | 先生(だった) にしては | Considering that someone is/was a teacher | \n(ii) Vinformal | にしては | | \n | {話す /話した} にしては | Considering that someone talks/talked |",
+    "examples": [
+      {
+        "section": "例文A",
+        "ja": "(ksa).　高山さんは日本人にしては大きい・大きいです。",
+        "en": "Mr. Takayama is big for a Japanese person."
+      },
+      {
+        "section": "例文B",
+        "ja": "(ksb).　ボブは日本語をよく勉強しているにしては下手だ・下手です。",
+        "en": "Considering that Bob is studying Japanese hard, he is poor at it."
+      },
+      {
+        "section": "例文B",
+        "ja": "(a).　八月にしては涼しいですね。",
+        "en": "For August is it cool, isn't it?"
+      },
+      {
+        "section": "例文B",
+        "ja": "(b).　これは日本の車にしては大きいですね。",
+        "en": "For a Japanese car this is big, isn't it?"
+      },
+      {
+        "section": "例文B",
+        "ja": "(c).　彼はレスラーだったにしては体が小さい。",
+        "en": "Considering that he was a wrestler, he is small."
+      },
+      {
+        "section": "例文B",
+        "ja": "(d).　青木さんはアメリカに十年いたにしては英語があまり上手じゃない。",
+        "en": "Considering that Mr. Aoki spent ten years in America, his English is not very good."
+      }
+    ],
+    "raw_payload": [
+      "にしては",
+      "にしては",
+      "",
+      "",
+      0,
+      [
+        "文法項目 | にしては  | 基本 \n [解説] \n  A phrase that indicates a generally agreed upon standard (the entire sentence that includes this phrase expresses some deviation from that standard.) \n\n [意味]\n For ~; considering that ~ \n\n [例文A] \n (ksa).　高山さんは日本人にしては大きい・大きいです。\n Mr. Takayama is big for a Japanese person.\n \n \n[例文B]\n (ksb).　ボブは日本語をよく勉強しているにしては下手だ・下手です。\n Considering that Bob is studying Japanese hard, he is poor at it.\n \n (a).　八月にしては涼しいですね。\n For August is it cool, isn't it?\n \n (b).　これは日本の車にしては大きいですね。\n For a Japanese car this is big, isn't it?\n \n (c).　彼はレスラーだったにしては体が小さい。\n Considering that he was a wrestler, he is small.\n \n (d).　青木さんはアメリカに十年いたにしては英語があまり上手じゃない。\n Considering that Mr. Aoki spent ten years in America, his English is not very good.\n \n\n [接続] \n \n(i) Noun | (だった) にしては | | \n | 先生(だった) にしては | Considering that someone is/was a teacher | \n(ii) Vinformal | にしては | | \n | {話す /話した} にしては | Considering that someone talks/talked | \n "
+      ],
+      0,
+      "DOJG基本"
+    ]
+  },
+  {
+    "bank_index": 49,
+    "headword": "それでは",
+    "category": "基本",
+    "explanation_en": "If that is the case",
+    "meaning_en": "If so; then; well then",
+    "connection_en": "",
+    "examples": [
+      {
+        "section": "例文A",
+        "ja": "(ks).　A:このオレンジは甘くないです。  B:それではこれはどう（ですか）。",
+        "en": "A: This orange is not sweet.  B: How about this one, then?"
+      },
+      {
+        "section": "例文B",
+        "ja": "(a).　A:僕は魚も肉も嫌いです。  B:それでは何を食べるんですか。",
+        "en": "A: I hate both fish and meat.  B: Then, what do you eat."
+      },
+      {
+        "section": "例文B",
+        "ja": "(b).　A:今日の午後テニスをしませんか。  B:今日の午後はちょっと都合が悪いんですが。 A:それでは明日の午後はどうですか。",
+        "en": "A: Wouldn't you like to play tennis this afternoon?  B: This afternoon is not convenient for me, but...  A: Then, how about tomorrow afternoon?"
+      },
+      {
+        "section": "例文B",
+        "ja": "(c).　それでは二十分ぐらい休みましょう。",
+        "en": "Well then, let's take a break for about twenty minutes."
+      },
+      {
+        "section": "例文B",
+        "ja": "(d).　それではまた来週の金曜日に来ます。",
+        "en": "Well then, I'll come again next Friday."
+      }
+    ],
+    "raw_payload": [
+      "それでは",
+      "それでは",
+      "",
+      "",
+      0,
+      [
+        "文法項目 | それでは  | 基本 \n [解説] \n  If that is the case \n\n [意味]\n If so; then; well then \n\n [例文A] \n (ks).　A:このオレンジは甘くないです。  B:それではこれはどう（ですか）。\n A: This orange is not sweet.  B: How about this one, then?\n \n \n[例文B]\n (a).　A:僕は魚も肉も嫌いです。  B:それでは何を食べるんですか。\n A: I hate both fish and meat.  B: Then, what do you eat.\n \n (b).　A:今日の午後テニスをしませんか。  B:今日の午後はちょっと都合が悪いんですが。 A:それでは明日の午後はどうですか。\n A: Wouldn't you like to play tennis this afternoon?  B: This afternoon is not convenient for me, but...  A: Then, how about tomorrow afternoon?\n \n (c).　それでは二十分ぐらい休みましょう。\n Well then, let's take a break for about twenty minutes.\n \n (d).　それではまた来週の金曜日に来ます。\n Well then, I'll come again next Friday.\n \n "
+      ],
+      0,
+      "DOJG基本"
+    ]
+  }
+]

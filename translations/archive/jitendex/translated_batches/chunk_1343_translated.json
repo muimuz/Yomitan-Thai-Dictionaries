@@ -1,0 +1,2674 @@
+[
+  {
+    "bank_file": "term_bank_218.json",
+    "bank_index": 2,
+    "entry_key": "水夫長",
+    "term": "水夫長",
+    "reading": "すいふちょう",
+    "seq": 2871705,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "boatswain",
+        "context": {
+          "term": "水夫長",
+          "reading": "すいふちょう"
+        }
+      }
+    ],
+    "g": [
+      "boatswain"
+    ],
+    "g_th": [
+      "หัวหน้าลูกเรือฝ่ายดาดฟ้า"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① boatswain; bosun"
+    ],
+    "xr_th": [
+      "① ต้นหนเรือ; ผู้ช่วยนายเรือ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_218.json",
+    "bank_index": 19,
+    "entry_key": "給水タンク",
+    "term": "給水タンク",
+    "reading": "きゅうすいタンク",
+    "seq": 2871715,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "water tank",
+        "context": {
+          "term": "給水タンク",
+          "reading": "きゅうすいタンク"
+        }
+      }
+    ],
+    "g": [
+      "water tank"
+    ],
+    "g_th": [
+      "ถังเก็บน้ำ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_218.json",
+    "bank_index": 20,
+    "entry_key": "悪魔的",
+    "term": "悪魔的",
+    "reading": "あくまてき",
+    "seq": 2871716,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "devilish",
+        "context": {
+          "term": "悪魔的",
+          "reading": "あくまてき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "diabolic",
+        "context": {
+          "term": "悪魔的",
+          "reading": "あくまてき"
+        }
+      }
+    ],
+    "g": [
+      "demonic",
+      "devilish",
+      "satanic",
+      "diabolic"
+    ],
+    "g_th": [
+      "ชั่วร้ายดุจปีศาจ",
+      "เหมือนปีศาจ",
+      "เกี่ยวกับซาตาน",
+      "ชั่วร้ายราวกับปีศาจ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_218.json",
+    "bank_index": 22,
+    "entry_key": "小悪魔的",
+    "term": "小悪魔的",
+    "reading": "こあくまてき",
+    "seq": 2871717,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "coquettish",
+        "context": {
+          "term": "小悪魔的",
+          "reading": "こあくまてき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "teasing",
+        "context": {
+          "term": "小悪魔的",
+          "reading": "こあくまてき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "mischievous",
+        "context": {
+          "term": "小悪魔的",
+          "reading": "こあくまてき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "devilish",
+        "context": {
+          "term": "小悪魔的",
+          "reading": "こあくまてき"
+        }
+      }
+    ],
+    "g": [
+      "coquettish",
+      "teasing",
+      "mischievous",
+      "devilish"
+    ],
+    "g_th": [
+      "ยั่วยวนแบบมีจริต",
+      "หยอกเย้า",
+      "ซุกซน",
+      "เหมือนปีศาจ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_218.json",
+    "bank_index": 24,
+    "entry_key": "通り魔的",
+    "term": "通り魔的",
+    "reading": "とおりまてき",
+    "seq": 2871718,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "indiscriminate",
+        "context": {
+          "term": "通り魔的",
+          "reading": "とおりまてき"
+        }
+      }
+    ],
+    "g": [
+      "random (e.g. attack, killing)",
+      "indiscriminate",
+      "unprovoked"
+    ],
+    "g_th": [
+      "โดยไม่เลือกเป้าหมาย (เช่น การโจมตี การฆ่า)",
+      "ไม่เลือกหน้า",
+      "โดยไม่มีการยั่วยุ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_218.json",
+    "bank_index": 25,
+    "entry_key": "魔的",
+    "term": "魔的",
+    "reading": "まてき",
+    "seq": 2871719,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "bewitching",
+        "context": {
+          "term": "魔的",
+          "reading": "まてき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "alluring",
+        "context": {
+          "term": "魔的",
+          "reading": "まてき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "enchanting",
+        "context": {
+          "term": "魔的",
+          "reading": "まてき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "captivating",
+        "context": {
+          "term": "魔的",
+          "reading": "まてき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "devilish",
+        "context": {
+          "term": "魔的",
+          "reading": "まてき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "fiendish",
+        "context": {
+          "term": "魔的",
+          "reading": "まてき"
+        }
+      }
+    ],
+    "g": [
+      "bewitching",
+      "alluring",
+      "enchanting",
+      "captivating",
+      "demonic",
+      "devilish",
+      "fiendish"
+    ],
+    "g_th": [
+      "ชวนให้หลงใหล",
+      "มีเสน่ห์เย้ายวน",
+      "น่าหลงใหล",
+      "น่าดึงดูดใจ",
+      "ชั่วร้ายดุจปีศาจ",
+      "เหมือนปีศาจ",
+      "ชั่วร้ายดุจปีศาจ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_218.json",
+    "bank_index": 26,
+    "entry_key": "魔術的",
+    "term": "魔術的",
+    "reading": "まじゅつてき",
+    "seq": 2871720,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "magical",
+        "context": {
+          "term": "魔術的",
+          "reading": "まじゅつてき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "magic",
+        "context": {
+          "term": "魔術的",
+          "reading": "まじゅつてき"
+        }
+      }
+    ],
+    "g": [
+      "magical",
+      "voodoo",
+      "magic"
+    ],
+    "g_th": [
+      "มหัศจรรย์",
+      "วูดู",
+      "เวทมนตร์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_218.json",
+    "bank_index": 27,
+    "entry_key": "宙空",
+    "term": "宙空",
+    "reading": "ちゅうくう",
+    "seq": 2871721,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "(in) the air",
+        "context": {
+          "term": "宙空",
+          "reading": "ちゅうくう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "midair",
+        "context": {
+          "term": "宙空",
+          "reading": "ちゅうくう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "sky",
+        "context": {
+          "term": "宙空",
+          "reading": "ちゅうくう"
+        }
+      }
+    ],
+    "g": [
+      "(in) the air",
+      "midair",
+      "sky",
+      "(empty) space"
+    ],
+    "g_th": [
+      "(อยู่) ในอากาศ",
+      "กลางอากาศ",
+      "ท้องฟ้า",
+      "อวกาศว่างเปล่า"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_218.json",
+    "bank_index": 28,
+    "entry_key": "純血種",
+    "term": "純血種",
+    "reading": "じゅんけつしゅ",
+    "seq": 2871722,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "thoroughbred",
+        "context": {
+          "term": "純血種",
+          "reading": "じゅんけつしゅ"
+        }
+      }
+    ],
+    "g": [
+      "purebred",
+      "thoroughbred",
+      "pureblood"
+    ],
+    "g_th": [
+      "พันธุ์แท้",
+      "พันธุ์แท้",
+      "สายเลือดบริสุทธิ์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_218.json",
+    "bank_index": 35,
+    "entry_key": "恩恵的",
+    "term": "恩恵的",
+    "reading": "おんけいてき",
+    "seq": 2871725,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "favorable",
+        "context": {
+          "term": "恩恵的",
+          "reading": "おんけいてき"
+        }
+      }
+    ],
+    "g": [
+      "beneficial",
+      "favorable"
+    ],
+    "g_th": [
+      "เป็นประโยชน์",
+      "เป็นคุณ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_218.json",
+    "bank_index": 37,
+    "entry_key": "現身",
+    "term": "現身",
+    "reading": "うつせみ",
+    "seq": 2871726,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "this transient life",
+        "context": {
+          "term": "現身",
+          "reading": "うつせみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "this world",
+        "context": {
+          "term": "現身",
+          "reading": "うつせみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "one's current body",
+        "context": {
+          "term": "現身",
+          "reading": "うつせみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "one's mortal shell",
+        "context": {
+          "term": "現身",
+          "reading": "うつせみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "one's flesh and blood",
+        "context": {
+          "term": "現身",
+          "reading": "うつせみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "this physical body",
+        "context": {
+          "term": "現身",
+          "reading": "うつせみ"
+        }
+      }
+    ],
+    "g": [
+      "this fleeting world",
+      "this transient life",
+      "this world",
+      "one's current body",
+      "one's mortal shell",
+      "one's flesh and blood",
+      "this physical body"
+    ],
+    "g_th": [
+      "โลกอันไม่จีรังนี้",
+      "ชีวิตอันไม่เที่ยงนี้",
+      "โลกนี้",
+      "ร่างกายในปัจจุบันของตน",
+      "สังขารอันไม่จีรังของตน",
+      "เนื้อหนังและเลือดเนื้อของตน",
+      "ร่างกายนี้"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_218.json",
+    "bank_index": 38,
+    "entry_key": "現身",
+    "term": "現身",
+    "reading": "うつそみ",
+    "seq": 2871726,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "this transient life",
+        "context": {
+          "term": "現身",
+          "reading": "うつそみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "this world",
+        "context": {
+          "term": "現身",
+          "reading": "うつそみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "one's current body",
+        "context": {
+          "term": "現身",
+          "reading": "うつそみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "one's mortal shell",
+        "context": {
+          "term": "現身",
+          "reading": "うつそみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "one's flesh and blood",
+        "context": {
+          "term": "現身",
+          "reading": "うつそみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "this physical body",
+        "context": {
+          "term": "現身",
+          "reading": "うつそみ"
+        }
+      }
+    ],
+    "g": [
+      "this fleeting world",
+      "this transient life",
+      "this world",
+      "one's current body",
+      "one's mortal shell",
+      "one's flesh and blood",
+      "this physical body"
+    ],
+    "g_th": [
+      "โลกอันไม่จีรังนี้",
+      "ชีวิตอันไม่เที่ยงนี้",
+      "โลกนี้",
+      "ร่างกายในปัจจุบันของตน",
+      "สังขารอันไม่จีรังของตน",
+      "เนื้อหนังและเลือดเนื้อของตน",
+      "ร่างกายนี้"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_218.json",
+    "bank_index": 39,
+    "entry_key": "現し身",
+    "term": "現し身",
+    "reading": "うつしみ",
+    "seq": 2871727,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "one's current body",
+        "context": {
+          "term": "現し身",
+          "reading": "うつしみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "one's mortal shell",
+        "context": {
+          "term": "現し身",
+          "reading": "うつしみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "one's flesh and blood",
+        "context": {
+          "term": "現し身",
+          "reading": "うつしみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "this physical body",
+        "context": {
+          "term": "現し身",
+          "reading": "うつしみ"
+        }
+      }
+    ],
+    "g": [
+      "one's current body",
+      "one's mortal shell",
+      "one's flesh and blood",
+      "this physical body"
+    ],
+    "g_th": [
+      "ร่างกายในปัจจุบันของตน",
+      "สังขารอันไม่จีรังของตน",
+      "เนื้อหนังและเลือดเนื้อของตน",
+      "ร่างกายนี้"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_218.json",
+    "bank_index": 40,
+    "entry_key": "現身",
+    "term": "現身",
+    "reading": "うつしみ",
+    "seq": 2871727,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "one's current body",
+        "context": {
+          "term": "現身",
+          "reading": "うつしみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "one's mortal shell",
+        "context": {
+          "term": "現身",
+          "reading": "うつしみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "one's flesh and blood",
+        "context": {
+          "term": "現身",
+          "reading": "うつしみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "this physical body",
+        "context": {
+          "term": "現身",
+          "reading": "うつしみ"
+        }
+      }
+    ],
+    "g": [
+      "one's current body",
+      "one's mortal shell",
+      "one's flesh and blood",
+      "this physical body"
+    ],
+    "g_th": [
+      "ร่างกายในปัจจุบันของตน",
+      "สังขารอันไม่จีรังของตน",
+      "เนื้อหนังและเลือดเนื้อของตน",
+      "ร่างกายนี้"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_218.json",
+    "bank_index": 44,
+    "entry_key": "思えらく",
+    "term": "思えらく",
+    "reading": "おもえらく",
+    "seq": 2871731,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "I think",
+        "context": {
+          "term": "思えらく",
+          "reading": "おもえらく"
+        }
+      }
+    ],
+    "g": [
+      "it seems (to me)",
+      "presumably",
+      "I think"
+    ],
+    "g_th": [
+      "ดูเหมือนว่า (สำหรับฉัน)",
+      "สันนิษฐานว่า",
+      "ฉันคิดว่า"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_218.json",
+    "bank_index": 45,
+    "entry_key": "以為らく",
+    "term": "以為らく",
+    "reading": "おもえらく",
+    "seq": 2871731,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "I think",
+        "context": {
+          "term": "以為らく",
+          "reading": "おもえらく"
+        }
+      }
+    ],
+    "g": [
+      "it seems (to me)",
+      "presumably",
+      "I think"
+    ],
+    "g_th": [
+      "ดูเหมือนว่า (สำหรับฉัน)",
+      "สันนิษฐานว่า",
+      "ฉันคิดว่า"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_218.json",
+    "bank_index": 46,
+    "entry_key": "謂えらく",
+    "term": "謂えらく",
+    "reading": "おもえらく",
+    "seq": 2871731,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "I think",
+        "context": {
+          "term": "謂えらく",
+          "reading": "おもえらく"
+        }
+      }
+    ],
+    "g": [
+      "it seems (to me)",
+      "presumably",
+      "I think"
+    ],
+    "g_th": [
+      "ดูเหมือนว่า (สำหรับฉัน)",
+      "สันนิษฐานว่า",
+      "ฉันคิดว่า"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_218.json",
+    "bank_index": 50,
+    "entry_key": "惰性的",
+    "term": "惰性的",
+    "reading": "だせいてき",
+    "seq": 2871732,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "mechanical",
+        "context": {
+          "term": "惰性的",
+          "reading": "だせいてき"
+        }
+      }
+    ],
+    "g": [
+      "out of habit",
+      "by inertia",
+      "by force of habit",
+      "mechanical"
+    ],
+    "g_th": [
+      "ด้วยความเคยชิน",
+      "ตามแรงเฉื่อย",
+      "เพราะความเคยชิน",
+      "เป็นกลไก; ทำไปโดยอัตโนมัติ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_218.json",
+    "bank_index": 58,
+    "entry_key": "感覚鈍麻",
+    "term": "感覚鈍麻",
+    "reading": "かんかくどんま",
+    "seq": 2871739,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "numbness",
+        "context": {
+          "term": "感覚鈍麻",
+          "reading": "かんかくどんま"
+        }
+      }
+    ],
+    "g": [
+      "hypoesthesia",
+      "hypesthesia",
+      "numbness"
+    ],
+    "g_th": [
+      "ภาวะรับความรู้สึกลดลง",
+      "ภาวะรับความรู้สึกลดลง",
+      "อาการชา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_218.json",
+    "bank_index": 64,
+    "entry_key": "合目",
+    "term": "合目",
+    "reading": "ごうめ",
+    "seq": 2871743,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "one-tenth of the distance from the base to the summit of a mountain",
+        "context": {
+          "term": "合目",
+          "reading": "ごうめ"
+        }
+      }
+    ],
+    "g": [
+      "one-tenth of the distance from the base to the summit of a mountain"
+    ],
+    "g_th": [
+      "หนึ่งในสิบของระยะทางจากเชิงเขาถึงยอดเขา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "③ one-tenth of the distance from the base to the summit of a mountain"
+    ],
+    "xr_th": [
+      "③ หนึ่งในสิบของระยะทางจากเชิงเขาถึงยอดเขา"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_218.json",
+    "bank_index": 65,
+    "entry_key": "凶暴性",
+    "term": "凶暴性",
+    "reading": "きょうぼうせい",
+    "seq": 2871744,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "brutality",
+        "context": {
+          "term": "凶暴性",
+          "reading": "きょうぼうせい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "ferocity",
+        "context": {
+          "term": "凶暴性",
+          "reading": "きょうぼうせい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "savagery",
+        "context": {
+          "term": "凶暴性",
+          "reading": "きょうぼうせい"
+        }
+      }
+    ],
+    "g": [
+      "brutality",
+      "ferocity",
+      "savagery"
+    ],
+    "g_th": [
+      "ความโหดเหี้ยม",
+      "ความดุร้าย",
+      "ความป่าเถื่อน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_218.json",
+    "bank_index": 66,
+    "entry_key": "反発心",
+    "term": "反発心",
+    "reading": "はんぱつしん",
+    "seq": 2871745,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "rebellious spirit",
+        "context": {
+          "term": "反発心",
+          "reading": "はんぱつしん"
+        }
+      }
+    ],
+    "g": [
+      "rebellious spirit",
+      "feeling of defiance",
+      "rebellious attitude"
+    ],
+    "g_th": [
+      "จิตใจขบถ",
+      "ความรู้สึกท้าทาย",
+      "ท่าทีขัดขืน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_218.json",
+    "bank_index": 69,
+    "entry_key": "恐惶",
+    "term": "恐惶",
+    "reading": "きょうこう",
+    "seq": 2871746,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "fear",
+        "context": {
+          "term": "恐惶",
+          "reading": "きょうこう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "dread",
+        "context": {
+          "term": "恐惶",
+          "reading": "きょうこう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "consternation",
+        "context": {
+          "term": "恐惶",
+          "reading": "きょうこう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "respectfully",
+        "context": {
+          "term": "恐惶",
+          "reading": "きょうこう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "yours sincerely",
+        "context": {
+          "term": "恐惶",
+          "reading": "きょうこう"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "very truly yours; very respectfully yours",
+        "context": {
+          "term": "恐惶",
+          "reading": "きょうこう"
+        }
+      }
+    ],
+    "g": [
+      "fear",
+      "dread",
+      "consternation",
+      "respectfully",
+      "yours sincerely"
+    ],
+    "g_th": [
+      "ความกลัว",
+      "ความหวาดกลัว",
+      "ความตกตะลึง",
+      "ด้วยความเคารพ",
+      "ขอแสดงความนับถือ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "used at the end of letters"
+    ],
+    "n_th": [
+      "ใช้ลงท้ายจดหมาย"
+    ],
+    "xr": [
+      "very truly yours; very respectfully yours"
+    ],
+    "xr_th": [
+      "ขอแสดงความนับถืออย่างสูง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_218.json",
+    "bank_index": 74,
+    "entry_key": "成膜",
+    "term": "成膜",
+    "reading": "せいまく",
+    "seq": 2871749,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "coating",
+        "context": {
+          "term": "成膜",
+          "reading": "せいまく"
+        }
+      }
+    ],
+    "g": [
+      "film deposition",
+      "coating"
+    ],
+    "g_th": [
+      "การเคลือบฟิล์ม",
+      "การเคลือบ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_218.json",
+    "bank_index": 92,
+    "entry_key": "末梢性",
+    "term": "末梢性",
+    "reading": "まっしょうせい",
+    "seq": 2871752,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "peripheral",
+        "context": {
+          "term": "末梢性",
+          "reading": "まっしょうせい"
+        }
+      }
+    ],
+    "g": [
+      "peripheral"
+    ],
+    "g_th": [
+      "ส่วนปลาย; รอบนอก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_218.json",
+    "bank_index": 97,
+    "entry_key": "脳内麻薬",
+    "term": "脳内麻薬",
+    "reading": "のうないまやく",
+    "seq": 2871755,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "endorphin",
+        "context": {
+          "term": "脳内麻薬",
+          "reading": "のうないまやく"
+        }
+      }
+    ],
+    "g": [
+      "endorphin",
+      "endogenous opioid (in the brain)"
+    ],
+    "g_th": [
+      "เอนดอร์ฟิน",
+      "สารโอปิออยด์ที่ร่างกายสร้างขึ้น (ในสมอง)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_218.json",
+    "bank_index": 105,
+    "entry_key": "能力者",
+    "term": "能力者",
+    "reading": "のうりょくしゃ",
+    "seq": 2871756,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "capable person",
+        "context": {
+          "term": "能力者",
+          "reading": "のうりょくしゃ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "talented person",
+        "context": {
+          "term": "能力者",
+          "reading": "のうりょくしゃ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "competent person",
+        "context": {
+          "term": "能力者",
+          "reading": "のうりょくしゃ"
+        }
+      }
+    ],
+    "g": [
+      "capable person",
+      "talented person",
+      "person with supernatural powers (in fiction)",
+      "competent person",
+      "person with legal capacity"
+    ],
+    "g_th": [
+      "คนที่มีความสามารถ",
+      "คนมีพรสวรรค์",
+      "ผู้มีพลังเหนือธรรมชาติ (ในนิยาย)",
+      "คนที่มีความสามารถและมีประสิทธิภาพ",
+      "ผู้มีความสามารถตามกฎหมาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_218.json",
+    "bank_index": 109,
+    "entry_key": "言語療法士",
+    "term": "言語療法士",
+    "reading": "げんごりょうほうし",
+    "seq": 2871759,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "speech therapist",
+        "context": {
+          "term": "言語療法士",
+          "reading": "げんごりょうほうし"
+        }
+      }
+    ],
+    "g": [
+      "speech therapist"
+    ],
+    "g_th": [
+      "นักแก้ไขการพูด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "speech therapist"
+    ],
+    "xr_th": [
+      "นักแก้ไขการพูด"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_218.json",
+    "bank_index": 110,
+    "entry_key": "言語治療士",
+    "term": "言語治療士",
+    "reading": "げんごちりょうし",
+    "seq": 2871760,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "speech therapist",
+        "context": {
+          "term": "言語治療士",
+          "reading": "げんごちりょうし"
+        }
+      }
+    ],
+    "g": [
+      "speech therapist"
+    ],
+    "g_th": [
+      "นักแก้ไขการพูด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "speech therapist"
+    ],
+    "xr_th": [
+      "นักแก้ไขการพูด"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_218.json",
+    "bank_index": 111,
+    "entry_key": "言語治療",
+    "term": "言語治療",
+    "reading": "げんごちりょう",
+    "seq": 2871761,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "speech therapy",
+        "context": {
+          "term": "言語治療",
+          "reading": "げんごちりょう"
+        }
+      }
+    ],
+    "g": [
+      "speech therapy"
+    ],
+    "g_th": [
+      "การแก้ไขการพูด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "speech therapy"
+    ],
+    "xr_th": [
+      "การบำบัดการพูด"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_218.json",
+    "bank_index": 118,
+    "entry_key": "妬み嫉み",
+    "term": "妬み嫉み",
+    "reading": "ねたみそねみ",
+    "seq": 2871766,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "jealousy",
+        "context": {
+          "term": "妬み嫉み",
+          "reading": "ねたみそねみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "envy",
+        "context": {
+          "term": "妬み嫉み",
+          "reading": "ねたみそねみ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "jealousy; envy",
+        "context": {
+          "term": "妬み嫉み",
+          "reading": "ねたみそねみ"
+        }
+      }
+    ],
+    "g": [
+      "jealousy",
+      "envy",
+      "jealous contempt"
+    ],
+    "g_th": [
+      "ความหึงหวง",
+      "ความอิจฉา",
+      "ความดูแคลนด้วยความหึงหวง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "jealousy; envy"
+    ],
+    "xr_th": [
+      "ความหึงหวง; ความอิจฉา"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_218.json",
+    "bank_index": 121,
+    "entry_key": "吹き値",
+    "term": "吹き値",
+    "reading": "ふきね",
+    "seq": 2871768,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "spurt",
+        "context": {
+          "term": "吹き値",
+          "reading": "ふきね"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "boom",
+        "context": {
+          "term": "吹き値",
+          "reading": "ふきね"
+        }
+      }
+    ],
+    "g": [
+      "jump (in prices)",
+      "spurt",
+      "boom"
+    ],
+    "g_th": [
+      "การกระโดดขึ้นของราคา",
+      "การพุ่งขึ้นอย่างรวดเร็ว",
+      "ความเฟื่องฟู"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_218.json",
+    "bank_index": 607,
+    "entry_key": "面と向かって",
+    "term": "面と向かって",
+    "reading": "めんとむかって",
+    "seq": 2872007,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to one's face",
+        "context": {
+          "term": "面と向かって",
+          "reading": "めんとむかって"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "face to face",
+        "context": {
+          "term": "面と向かって",
+          "reading": "めんとむかって"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "directly",
+        "context": {
+          "term": "面と向かって",
+          "reading": "めんとむかって"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "openly",
+        "context": {
+          "term": "面と向かって",
+          "reading": "めんとむかって"
+        }
+      }
+    ],
+    "g": [
+      "to one's face",
+      "face to face",
+      "directly",
+      "openly"
+    ],
+    "g_th": [
+      "ต่อหน้า",
+      "เผชิญหน้ากัน",
+      "โดยตรง",
+      "อย่างเปิดเผย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_218.json",
+    "bank_index": 621,
+    "entry_key": "おっ母",
+    "term": "おっ母",
+    "reading": "おっかあ",
+    "seq": 2872015,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "mother",
+        "context": {
+          "term": "おっ母",
+          "reading": "おっかあ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "mom",
+        "context": {
+          "term": "おっ母",
+          "reading": "おっかあ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "ma",
+        "context": {
+          "term": "おっ母",
+          "reading": "おっかあ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "wife",
+        "context": {
+          "term": "おっ母",
+          "reading": "おっかあ"
+        }
+      }
+    ],
+    "g": [
+      "mother",
+      "mom",
+      "ma",
+      "wife",
+      "proprietress (of a shop)",
+      "female shopkeeper",
+      "middle-aged woman",
+      "older woman"
+    ],
+    "g_th": [
+      "แม่",
+      "แม่",
+      "แม่",
+      "ภรรยา",
+      "เจ้าของร้านหญิง",
+      "แม่ค้าร้านค้า",
+      "หญิงวัยกลางคน",
+      "ผู้หญิงสูงวัย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "child's address for one's mother",
+      "husband's address for his wife; also of another's wife"
+    ],
+    "n_th": [
+      "คำเรียกแม่ของเด็ก",
+      "คำเรียกภรรยาของสามี และภรรยาของผู้อื่น"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_218.json",
+    "bank_index": 1121,
+    "entry_key": "滑らか",
+    "term": "滑らか",
+    "reading": "すべらか",
+    "seq": 2872264,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "glassy",
+        "context": {
+          "term": "滑らか",
+          "reading": "すべらか"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "silky",
+        "context": {
+          "term": "滑らか",
+          "reading": "すべらか"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "glossy",
+        "context": {
+          "term": "滑らか",
+          "reading": "すべらか"
+        }
+      }
+    ],
+    "g": [
+      "smooth (of hair, skin, etc.)",
+      "glassy",
+      "silky",
+      "glossy"
+    ],
+    "g_th": [
+      "เรียบลื่น (เส้นผม ผิว ฯลฯ)",
+      "ใสเหมือนแก้ว",
+      "นุ่มลื่นเหมือนไหม",
+      "เป็นเงามันวาว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① smooth (of a surface); glassy; velvety; soft"
+    ],
+    "xr_th": [
+      "① เรียบลื่น; มันวาว; นุ่มละมุน; อ่อนนุ่ม"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 0,
+    "entry_key": "二重処罰",
+    "term": "二重処罰",
+    "reading": "にじゅうしょばつ",
+    "seq": 2872700,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "double jeopardy",
+        "context": {
+          "term": "二重処罰",
+          "reading": "にじゅうしょばつ"
+        }
+      }
+    ],
+    "g": [
+      "double jeopardy",
+      "double punishment",
+      "double penalty"
+    ],
+    "g_th": [
+      "การดำเนินคดีซ้ำในความผิดเดิม",
+      "การลงโทษซ้ำซ้อน",
+      "บทลงโทษซ้ำซ้อน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "double jeopardy"
+    ],
+    "xr_th": [
+      "การถูกลงโทษซ้ำในคดีเดียวกัน"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 5,
+    "entry_key": "千里鏡",
+    "term": "千里鏡",
+    "reading": "せんりきょう",
+    "seq": 2872704,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "telescope",
+        "context": {
+          "term": "千里鏡",
+          "reading": "せんりきょう"
+        }
+      }
+    ],
+    "g": [
+      "telescope"
+    ],
+    "g_th": [
+      "กล้องโทรทรรศน์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "telescope"
+    ],
+    "xr_th": [
+      "กล้องโทรทรรศน์"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 6,
+    "entry_key": "ナチ公",
+    "term": "ナチ公",
+    "reading": "ナチこう",
+    "seq": 2872705,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "German",
+        "context": {
+          "term": "ナチ公",
+          "reading": "ナチこう"
+        }
+      }
+    ],
+    "g": [
+      "Nazi",
+      "kraut",
+      "German"
+    ],
+    "g_th": [
+      "นาซี",
+      "คำดูหมิ่นชาวเยอรมัน",
+      "ชาวเยอรมัน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 7,
+    "entry_key": "お祓い棒",
+    "term": "お祓い棒",
+    "reading": "おはらいぼう",
+    "seq": 2872706,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "staff with plaited paper streamers",
+        "context": {
+          "term": "お祓い棒",
+          "reading": "おはらいぼう"
+        }
+      }
+    ],
+    "g": [
+      "purification wand with paper streamers used in rites"
+    ],
+    "g_th": [
+      "ไม้ชำระล้างที่ประดับกระดาษ ใช้ในพิธีกรรม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "staff with plaited paper streamers"
+    ],
+    "xr_th": [
+      "ไม้พิธีที่ประดับด้วยแถบกระดาษพับ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 8,
+    "entry_key": "お払い棒",
+    "term": "お払い棒",
+    "reading": "おはらいぼう",
+    "seq": 2872706,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "staff with plaited paper streamers",
+        "context": {
+          "term": "お払い棒",
+          "reading": "おはらいぼう"
+        }
+      }
+    ],
+    "g": [
+      "purification wand with paper streamers used in rites"
+    ],
+    "g_th": [
+      "ไม้ชำระล้างที่ประดับกระดาษ ใช้ในพิธีกรรม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "staff with plaited paper streamers"
+    ],
+    "xr_th": [
+      "ไม้พิธีที่ประดับด้วยแถบกระดาษพับ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 12,
+    "entry_key": "やわやわ",
+    "term": "やわやわ",
+    "reading": "やわやわ",
+    "seq": 2872708,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "softly",
+        "context": {
+          "term": "やわやわ",
+          "reading": "やわやわ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "smoothly",
+        "context": {
+          "term": "やわやわ",
+          "reading": "やわやわ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "gently",
+        "context": {
+          "term": "やわやわ",
+          "reading": "やわやわ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "mildly",
+        "context": {
+          "term": "やわやわ",
+          "reading": "やわやわ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "calmly",
+        "context": {
+          "term": "やわやわ",
+          "reading": "やわやわ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "carefully",
+        "context": {
+          "term": "やわやわ",
+          "reading": "やわやわ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "unhurriedly",
+        "context": {
+          "term": "やわやわ",
+          "reading": "やわやわ"
+        }
+      }
+    ],
+    "g": [
+      "softly",
+      "smoothly",
+      "tenderly",
+      "pliantly",
+      "gently",
+      "mildly",
+      "calmly",
+      "carefully",
+      "unhurriedly"
+    ],
+    "g_th": [
+      "อย่างนุ่มนวล",
+      "อย่างราบรื่น",
+      "อย่างอ่อนโยน",
+      "อย่างยืดหยุ่น",
+      "อย่างอ่อนโยน",
+      "อย่างอ่อนๆ",
+      "อย่างสงบ",
+      "อย่างระมัดระวัง",
+      "อย่างไม่เร่งรีบ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 13,
+    "entry_key": "柔々",
+    "term": "柔々",
+    "reading": "やわやわ",
+    "seq": 2872708,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "softly",
+        "context": {
+          "term": "柔々",
+          "reading": "やわやわ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "smoothly",
+        "context": {
+          "term": "柔々",
+          "reading": "やわやわ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "gently",
+        "context": {
+          "term": "柔々",
+          "reading": "やわやわ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "mildly",
+        "context": {
+          "term": "柔々",
+          "reading": "やわやわ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "calmly",
+        "context": {
+          "term": "柔々",
+          "reading": "やわやわ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "carefully",
+        "context": {
+          "term": "柔々",
+          "reading": "やわやわ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "unhurriedly",
+        "context": {
+          "term": "柔々",
+          "reading": "やわやわ"
+        }
+      }
+    ],
+    "g": [
+      "softly",
+      "smoothly",
+      "tenderly",
+      "pliantly",
+      "gently",
+      "mildly",
+      "calmly",
+      "carefully",
+      "unhurriedly"
+    ],
+    "g_th": [
+      "อย่างนุ่มนวล",
+      "อย่างราบรื่น",
+      "อย่างอ่อนโยน",
+      "อย่างยืดหยุ่น",
+      "อย่างอ่อนโยน",
+      "อย่างอ่อนๆ",
+      "อย่างสงบ",
+      "อย่างระมัดระวัง",
+      "อย่างไม่เร่งรีบ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 14,
+    "entry_key": "柔柔",
+    "term": "柔柔",
+    "reading": "やわやわ",
+    "seq": 2872708,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "softly",
+        "context": {
+          "term": "柔柔",
+          "reading": "やわやわ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "smoothly",
+        "context": {
+          "term": "柔柔",
+          "reading": "やわやわ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "gently",
+        "context": {
+          "term": "柔柔",
+          "reading": "やわやわ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "mildly",
+        "context": {
+          "term": "柔柔",
+          "reading": "やわやわ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "calmly",
+        "context": {
+          "term": "柔柔",
+          "reading": "やわやわ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "carefully",
+        "context": {
+          "term": "柔柔",
+          "reading": "やわやわ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "unhurriedly",
+        "context": {
+          "term": "柔柔",
+          "reading": "やわやわ"
+        }
+      }
+    ],
+    "g": [
+      "softly",
+      "smoothly",
+      "tenderly",
+      "pliantly",
+      "gently",
+      "mildly",
+      "calmly",
+      "carefully",
+      "unhurriedly"
+    ],
+    "g_th": [
+      "อย่างนุ่มนวล",
+      "อย่างราบรื่น",
+      "อย่างอ่อนโยน",
+      "อย่างยืดหยุ่น",
+      "อย่างอ่อนโยน",
+      "อย่างอ่อนๆ",
+      "อย่างสงบ",
+      "อย่างระมัดระวัง",
+      "อย่างไม่เร่งรีบ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 15,
+    "entry_key": "ヤワヤワ",
+    "term": "ヤワヤワ",
+    "reading": "ヤワヤワ",
+    "seq": 2872708,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "softly",
+        "context": {
+          "term": "ヤワヤワ",
+          "reading": "ヤワヤワ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "smoothly",
+        "context": {
+          "term": "ヤワヤワ",
+          "reading": "ヤワヤワ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "gently",
+        "context": {
+          "term": "ヤワヤワ",
+          "reading": "ヤワヤワ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "mildly",
+        "context": {
+          "term": "ヤワヤワ",
+          "reading": "ヤワヤワ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "calmly",
+        "context": {
+          "term": "ヤワヤワ",
+          "reading": "ヤワヤワ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "carefully",
+        "context": {
+          "term": "ヤワヤワ",
+          "reading": "ヤワヤワ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "unhurriedly",
+        "context": {
+          "term": "ヤワヤワ",
+          "reading": "ヤワヤワ"
+        }
+      }
+    ],
+    "g": [
+      "softly",
+      "smoothly",
+      "tenderly",
+      "pliantly",
+      "gently",
+      "mildly",
+      "calmly",
+      "carefully",
+      "unhurriedly"
+    ],
+    "g_th": [
+      "อย่างนุ่มนวล",
+      "อย่างราบรื่น",
+      "อย่างอ่อนโยน",
+      "อย่างยืดหยุ่น",
+      "อย่างอ่อนโยน",
+      "อย่างอ่อนๆ",
+      "อย่างสงบ",
+      "อย่างระมัดระวัง",
+      "อย่างไม่เร่งรีบ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 16,
+    "entry_key": "診療室",
+    "term": "診療室",
+    "reading": "しんりょうしつ",
+    "seq": 2872711,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "examination room",
+        "context": {
+          "term": "診療室",
+          "reading": "しんりょうしつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "doctor's office",
+        "context": {
+          "term": "診療室",
+          "reading": "しんりょうしつ"
+        }
+      }
+    ],
+    "g": [
+      "examination room",
+      "treatment room",
+      "doctor's office"
+    ],
+    "g_th": [
+      "ห้องตรวจ",
+      "ห้องรักษา",
+      "ห้องทำงานแพทย์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 23,
+    "entry_key": "精彩を欠く",
+    "term": "精彩を欠く",
+    "reading": "せいさいをかく",
+    "seq": 2872714,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to be dull",
+        "context": {
+          "term": "精彩を欠く",
+          "reading": "せいさいをかく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to be sluggish",
+        "context": {
+          "term": "精彩を欠く",
+          "reading": "せいさいをかく"
+        }
+      }
+    ],
+    "g": [
+      "to lack luster",
+      "to be dull",
+      "to be unimpressive",
+      "to be off form",
+      "to be sluggish",
+      "to be lethargic"
+    ],
+    "g_th": [
+      "ขาดความโดดเด่น",
+      "ทึม; ไม่สดใส",
+      "ไม่น่าประทับใจ",
+      "ฟอร์มตก",
+      "เชื่องช้า",
+      "เฉื่อยชา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 24,
+    "entry_key": "生彩を欠く",
+    "term": "生彩を欠く",
+    "reading": "せいさいをかく",
+    "seq": 2872714,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to be dull",
+        "context": {
+          "term": "生彩を欠く",
+          "reading": "せいさいをかく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to be sluggish",
+        "context": {
+          "term": "生彩を欠く",
+          "reading": "せいさいをかく"
+        }
+      }
+    ],
+    "g": [
+      "to lack luster",
+      "to be dull",
+      "to be unimpressive",
+      "to be off form",
+      "to be sluggish",
+      "to be lethargic"
+    ],
+    "g_th": [
+      "ขาดความโดดเด่น",
+      "ทึม; ไม่สดใส",
+      "ไม่น่าประทับใจ",
+      "ฟอร์มตก",
+      "เชื่องช้า",
+      "เฉื่อยชา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 41,
+    "entry_key": "おそ下がり",
+    "term": "おそ下がり",
+    "reading": "おそさがり",
+    "seq": 2872720,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "late fall",
+        "context": {
+          "term": "おそ下がり",
+          "reading": "おそさがり"
+        }
+      }
+    ],
+    "g": [
+      "peak delay (of pitch accent)",
+      "late fall",
+      "delayed drop"
+    ],
+    "g_th": [
+      "การเลื่อนจุดสูงสุดของสำเนียงระดับเสียง",
+      "ช่วงปลายฤดูใบไม้ร่วง",
+      "การตกช้ากว่ากำหนด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 42,
+    "entry_key": "遅下がり",
+    "term": "遅下がり",
+    "reading": "おそさがり",
+    "seq": 2872720,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "late fall",
+        "context": {
+          "term": "遅下がり",
+          "reading": "おそさがり"
+        }
+      }
+    ],
+    "g": [
+      "peak delay (of pitch accent)",
+      "late fall",
+      "delayed drop"
+    ],
+    "g_th": [
+      "การเลื่อนจุดสูงสุดของสำเนียงระดับเสียง",
+      "ช่วงปลายฤดูใบไม้ร่วง",
+      "การตกช้ากว่ากำหนด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 59,
+    "entry_key": "負い",
+    "term": "負い",
+    "reading": "おい",
+    "seq": 2872729,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "additional",
+        "context": {
+          "term": "負い",
+          "reading": "おい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "more",
+        "context": {
+          "term": "負い",
+          "reading": "おい"
+        }
+      }
+    ],
+    "g": [
+      "extra (afterwards)",
+      "additional",
+      "more"
+    ],
+    "g_th": [
+      "เพิ่มเติมภายหลัง",
+      "เพิ่มเติม",
+      "มากขึ้น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "esp. with food"
+    ],
+    "n_th": [
+      "โดยเฉพาะเมื่อรับประทานกับอาหาร"
+    ],
+    "xr": [
+      "① to chase; to run after; to pursue; to follow after"
+    ],
+    "xr_th": [
+      "① ไล่ตาม; วิ่งตาม; ติดตาม"
+    ],
+    "ex": [],
+    "ex_th": []
+  }
+]

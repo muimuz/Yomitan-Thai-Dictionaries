@@ -1,0 +1,3608 @@
+[
+  {
+    "bank_file": "term_bank_87.json",
+    "bank_index": 1608,
+    "entry_key": "雇い口",
+    "term": "雇い口",
+    "reading": "やといぐち",
+    "seq": 1913300,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "job opening",
+        "context": {
+          "term": "雇い口",
+          "reading": "やといぐち"
+        }
+      }
+    ],
+    "g": [
+      "job opening",
+      "employment opportunity"
+    ],
+    "g_th": [
+      "ตำแหน่งงานว่าง; โอกาสได้งาน",
+      "โอกาสในการทำงาน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_88.json",
+    "bank_index": 9,
+    "entry_key": "連衡",
+    "term": "連衡",
+    "reading": "れんこう",
+    "seq": 1916670,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "alliance (esp. originally of the Six Kingdoms against the Qin dynasty)",
+        "context": {
+          "term": "連衡",
+          "reading": "れんこう"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "Qin dynasty (of China; 221-207 BCE); Ch'in dynasty",
+        "context": {
+          "term": "連衡",
+          "reading": "れんこう"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 2,
+        "source": "① the Six Kingdoms (of China's Warring States period: Qi, Chu, Yan, Han, Wei and Zhao)",
+        "context": {
+          "term": "連衡",
+          "reading": "れんこう"
+        }
+      }
+    ],
+    "g": [
+      "alliance (esp. originally of individual member states of the Six Kingdoms with the Qin dynasty)"
+    ],
+    "g_th": [
+      "พันธมิตรระหว่างรัฐ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "alliance (esp. originally of the Six Kingdoms against the Qin dynasty)",
+      "Qin dynasty (of China; 221-207 BCE); Ch'in dynasty",
+      "① the Six Kingdoms (of China's Warring States period: Qi, Chu, Yan, Han, Wei and Zhao)"
+    ],
+    "xr_th": [
+      "พันธมิตร (เดิมหมายถึงแคว้นต่าง ๆ ในหกรัฐที่ร่วมมือกับราชวงศ์ฉิน)",
+      "ราชวงศ์ฉินของจีน (221–207 ปีก่อนคริสตกาล)",
+      "① หกรัฐในยุครณรัฐของจีน (ฉี ฉู่ เยียน หาน เว่ย และจ้าว)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_88.json",
+    "bank_index": 13,
+    "entry_key": "連辞",
+    "term": "連辞",
+    "reading": "れんじ",
+    "seq": 1916690,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "copula",
+        "context": {
+          "term": "連辞",
+          "reading": "れんじ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "copula",
+        "context": {
+          "term": "連辞",
+          "reading": "れんじ"
+        }
+      }
+    ],
+    "g": [
+      "copula"
+    ],
+    "g_th": [
+      "คำเชื่อมแสดงภาคแสดง (copula)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "copula"
+    ],
+    "xr_th": [
+      "คำเชื่อมแสดงภาคแสดง (copula)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_88.json",
+    "bank_index": 17,
+    "entry_key": "憐情",
+    "term": "憐情",
+    "reading": "れんじょう",
+    "seq": 1916710,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "compassion",
+        "context": {
+          "term": "憐情",
+          "reading": "れんじょう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "pity",
+        "context": {
+          "term": "憐情",
+          "reading": "れんじょう"
+        }
+      }
+    ],
+    "g": [
+      "compassion",
+      "pity"
+    ],
+    "g_th": [
+      "ความเมตตา",
+      "ความสงสาร"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_88.json",
+    "bank_index": 21,
+    "entry_key": "煉丹術",
+    "term": "煉丹術",
+    "reading": "れんたんじゅつ",
+    "seq": 1916750,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "alchemy",
+        "context": {
+          "term": "煉丹術",
+          "reading": "れんたんじゅつ"
+        }
+      }
+    ],
+    "g": [
+      "art of making elixirs (e.g. in Chinese trad. medicine)",
+      "alchemy"
+    ],
+    "g_th": [
+      "การปรุงยาอายุวัฒนะ",
+      "การเล่นแร่แปรธาตุ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_88.json",
+    "bank_index": 22,
+    "entry_key": "錬丹術",
+    "term": "錬丹術",
+    "reading": "れんたんじゅつ",
+    "seq": 1916750,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "alchemy",
+        "context": {
+          "term": "錬丹術",
+          "reading": "れんたんじゅつ"
+        }
+      }
+    ],
+    "g": [
+      "art of making elixirs (e.g. in Chinese trad. medicine)",
+      "alchemy"
+    ],
+    "g_th": [
+      "การปรุงยาอายุวัฒนะ",
+      "การเล่นแร่แปรธาตุ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_88.json",
+    "bank_index": 23,
+    "entry_key": "練丹術",
+    "term": "練丹術",
+    "reading": "れんたんじゅつ",
+    "seq": 1916750,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "alchemy",
+        "context": {
+          "term": "練丹術",
+          "reading": "れんたんじゅつ"
+        }
+      }
+    ],
+    "g": [
+      "art of making elixirs (e.g. in Chinese trad. medicine)",
+      "alchemy"
+    ],
+    "g_th": [
+      "การปรุงยาอายุวัฒนะ",
+      "การเล่นแร่แปรธาตุ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_88.json",
+    "bank_index": 26,
+    "entry_key": "連チャン",
+    "term": "連チャン",
+    "reading": "レンチャン",
+    "seq": 1916760,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "streak",
+        "context": {
+          "term": "連チャン",
+          "reading": "レンチャン"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "straight",
+        "context": {
+          "term": "連チャン",
+          "reading": "レンチャン"
+        }
+      }
+    ],
+    "g": [
+      "repeated events (e.g. meetings, drinking sessions)",
+      "series of events",
+      "streak",
+      "straight",
+      "dealer continuing as dealer and east after winning",
+      "dealer keep"
+    ],
+    "g_th": [
+      "การประชุมที่เกิดซ้ำ",
+      "การดื่มสังสรรค์ซ้ำๆ",
+      "การเกิดติดต่อกันเป็นชุด",
+      "การต่อเนื่องเป็นลำดับ; ตรง ๆ",
+      "ชนะรวด",
+      "เจ้ามือได้เป็นเจ้ามือต่อหลังชนะ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "orig. meaning"
+    ],
+    "n_th": [
+      "ความหมายดั้งเดิม"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_88.json",
+    "bank_index": 27,
+    "entry_key": "連荘",
+    "term": "連荘",
+    "reading": "レンチャン",
+    "seq": 1916760,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "streak",
+        "context": {
+          "term": "連荘",
+          "reading": "レンチャン"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "straight",
+        "context": {
+          "term": "連荘",
+          "reading": "レンチャン"
+        }
+      }
+    ],
+    "g": [
+      "repeated events (e.g. meetings, drinking sessions)",
+      "series of events",
+      "streak",
+      "straight",
+      "dealer continuing as dealer and east after winning",
+      "dealer keep"
+    ],
+    "g_th": [
+      "การประชุมที่เกิดซ้ำ",
+      "การดื่มสังสรรค์ซ้ำๆ",
+      "การเกิดติดต่อกันเป็นชุด",
+      "การต่อเนื่องเป็นลำดับ; ตรง ๆ",
+      "ชนะรวด",
+      "เจ้ามือได้เป็นเจ้ามือต่อหลังชนะ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "orig. meaning"
+    ],
+    "n_th": [
+      "ความหมายดั้งเดิม"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_88.json",
+    "bank_index": 34,
+    "entry_key": "連絡を絶つ",
+    "term": "連絡を絶つ",
+    "reading": "れんらくをたつ",
+    "seq": 1916800,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to disappear",
+        "context": {
+          "term": "連絡を絶つ",
+          "reading": "れんらくをたつ"
+        }
+      }
+    ],
+    "g": [
+      "to lose contact with (someone)",
+      "to stop communication with",
+      "to go missing",
+      "to disappear"
+    ],
+    "g_th": [
+      "ขาดการติดต่อ",
+      "หยุดการสื่อสาร",
+      "หายตัวไป",
+      "หายตัวไป"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_88.json",
+    "bank_index": 38,
+    "entry_key": "連絡を取る",
+    "term": "連絡を取る",
+    "reading": "れんらくをとる",
+    "seq": 1916810,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to get in touch with",
+        "context": {
+          "term": "連絡を取る",
+          "reading": "れんらくをとる"
+        }
+      }
+    ],
+    "g": [
+      "to get in touch with"
+    ],
+    "g_th": [
+      "ติดต่อ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "私は彼と連絡を取る事ができない。",
+        "en": "I cannot get in touch with him."
+      }
+    ],
+    "ex_th": [
+      "ฉันติดต่อเขาไม่ได้"
+    ]
+  },
+  {
+    "bank_file": "term_bank_88.json",
+    "bank_index": 39,
+    "entry_key": "連絡をとる",
+    "term": "連絡をとる",
+    "reading": "れんらくをとる",
+    "seq": 1916810,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to get in touch with",
+        "context": {
+          "term": "連絡をとる",
+          "reading": "れんらくをとる"
+        }
+      }
+    ],
+    "g": [
+      "to get in touch with"
+    ],
+    "g_th": [
+      "ติดต่อ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "私は彼と連絡を取る事ができない。",
+        "en": "I cannot get in touch with him."
+      }
+    ],
+    "ex_th": [
+      "ฉันติดต่อเขาไม่ได้"
+    ]
+  },
+  {
+    "bank_file": "term_bank_88.json",
+    "bank_index": 42,
+    "entry_key": "楼観",
+    "term": "楼観",
+    "reading": "ろうかん",
+    "seq": 1916840,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "watchtower",
+        "context": {
+          "term": "楼観",
+          "reading": "ろうかん"
+        }
+      }
+    ],
+    "g": [
+      "watchtower"
+    ],
+    "g_th": [
+      "หอคอยเฝ้าระวัง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_88.json",
+    "bank_index": 48,
+    "entry_key": "郎君",
+    "term": "郎君",
+    "reading": "ろうくん",
+    "seq": 1916880,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "young man",
+        "context": {
+          "term": "郎君",
+          "reading": "ろうくん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "boy",
+        "context": {
+          "term": "郎君",
+          "reading": "ろうくん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "husband",
+        "context": {
+          "term": "郎君",
+          "reading": "ろうくん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "(male) lover",
+        "context": {
+          "term": "郎君",
+          "reading": "ろうくん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "dear",
+        "context": {
+          "term": "郎君",
+          "reading": "ろうくん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "darling",
+        "context": {
+          "term": "郎君",
+          "reading": "ろうくん"
+        }
+      }
+    ],
+    "g": [
+      "young man",
+      "boy",
+      "son (of one's master, employer, etc.)",
+      "husband",
+      "(male) lover",
+      "dear",
+      "darling"
+    ],
+    "g_th": [
+      "เด็กหนุ่ม",
+      "ลูกชายของนายหรือเจ้านาย",
+      "บุตรชายของนายจ้าง",
+      "สามี",
+      "คนรักชาย",
+      "ที่รัก",
+      "สุดที่รัก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "usu. as a term of address"
+    ],
+    "n_th": [
+      "มักใช้เป็นคำเรียกขาน"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_88.json",
+    "bank_index": 1070,
+    "entry_key": "よすが",
+    "term": "よすが",
+    "reading": "よすが",
+    "seq": 1922790,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "aid",
+        "context": {
+          "term": "よすが",
+          "reading": "よすが"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "clue",
+        "context": {
+          "term": "よすが",
+          "reading": "よすが"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "way",
+        "context": {
+          "term": "よすが",
+          "reading": "よすが"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "means",
+        "context": {
+          "term": "よすが",
+          "reading": "よすが"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "relative",
+        "context": {
+          "term": "よすが",
+          "reading": "よすが"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "reminder",
+        "context": {
+          "term": "よすが",
+          "reading": "よすが"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "memento",
+        "context": {
+          "term": "よすが",
+          "reading": "よすが"
+        }
+      }
+    ],
+    "g": [
+      "something to rely on",
+      "aid",
+      "clue",
+      "way",
+      "means",
+      "someone to rely on",
+      "relative",
+      "reminder",
+      "memento"
+    ],
+    "g_th": [
+      "สิ่งที่พึ่งพาได้",
+      "ความช่วยเหลือ",
+      "เบาะแส",
+      "หนทาง",
+      "วิธีการ",
+      "คนที่พึ่งพาได้",
+      "ญาติ",
+      "สิ่งเตือนใจ",
+      "ของที่ระลึก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_88.json",
+    "bank_index": 1071,
+    "entry_key": "縁",
+    "term": "縁",
+    "reading": "よすが",
+    "seq": 1922790,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "aid",
+        "context": {
+          "term": "縁",
+          "reading": "よすが"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "clue",
+        "context": {
+          "term": "縁",
+          "reading": "よすが"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "way",
+        "context": {
+          "term": "縁",
+          "reading": "よすが"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "means",
+        "context": {
+          "term": "縁",
+          "reading": "よすが"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "relative",
+        "context": {
+          "term": "縁",
+          "reading": "よすが"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "reminder",
+        "context": {
+          "term": "縁",
+          "reading": "よすが"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "memento",
+        "context": {
+          "term": "縁",
+          "reading": "よすが"
+        }
+      }
+    ],
+    "g": [
+      "something to rely on",
+      "aid",
+      "clue",
+      "way",
+      "means",
+      "someone to rely on",
+      "relative",
+      "reminder",
+      "memento"
+    ],
+    "g_th": [
+      "สิ่งที่พึ่งพาได้",
+      "ความช่วยเหลือ",
+      "เบาะแส",
+      "หนทาง",
+      "วิธีการ",
+      "คนที่พึ่งพาได้",
+      "ญาติ",
+      "สิ่งเตือนใจ",
+      "ของที่ระลึก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_88.json",
+    "bank_index": 1072,
+    "entry_key": "因",
+    "term": "因",
+    "reading": "よすが",
+    "seq": 1922790,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "aid",
+        "context": {
+          "term": "因",
+          "reading": "よすが"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "clue",
+        "context": {
+          "term": "因",
+          "reading": "よすが"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "way",
+        "context": {
+          "term": "因",
+          "reading": "よすが"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "means",
+        "context": {
+          "term": "因",
+          "reading": "よすが"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "relative",
+        "context": {
+          "term": "因",
+          "reading": "よすが"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "reminder",
+        "context": {
+          "term": "因",
+          "reading": "よすが"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "memento",
+        "context": {
+          "term": "因",
+          "reading": "よすが"
+        }
+      }
+    ],
+    "g": [
+      "something to rely on",
+      "aid",
+      "clue",
+      "way",
+      "means",
+      "someone to rely on",
+      "relative",
+      "reminder",
+      "memento"
+    ],
+    "g_th": [
+      "สิ่งที่พึ่งพาได้",
+      "ความช่วยเหลือ",
+      "เบาะแส",
+      "หนทาง",
+      "วิธีการ",
+      "คนที่พึ่งพาได้",
+      "ญาติ",
+      "สิ่งเตือนใจ",
+      "ของที่ระลึก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_88.json",
+    "bank_index": 1073,
+    "entry_key": "便",
+    "term": "便",
+    "reading": "よすが",
+    "seq": 1922790,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "aid",
+        "context": {
+          "term": "便",
+          "reading": "よすが"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "clue",
+        "context": {
+          "term": "便",
+          "reading": "よすが"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "way",
+        "context": {
+          "term": "便",
+          "reading": "よすが"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "means",
+        "context": {
+          "term": "便",
+          "reading": "よすが"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "relative",
+        "context": {
+          "term": "便",
+          "reading": "よすが"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "reminder",
+        "context": {
+          "term": "便",
+          "reading": "よすが"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "memento",
+        "context": {
+          "term": "便",
+          "reading": "よすが"
+        }
+      }
+    ],
+    "g": [
+      "something to rely on",
+      "aid",
+      "clue",
+      "way",
+      "means",
+      "someone to rely on",
+      "relative",
+      "reminder",
+      "memento"
+    ],
+    "g_th": [
+      "สิ่งที่พึ่งพาได้",
+      "ความช่วยเหลือ",
+      "เบาะแส",
+      "หนทาง",
+      "วิธีการ",
+      "คนที่พึ่งพาได้",
+      "ญาติ",
+      "สิ่งเตือนใจ",
+      "ของที่ระลึก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_88.json",
+    "bank_index": 1320,
+    "entry_key": "ぱんピー",
+    "term": "ぱんピー",
+    "reading": "ぱんピー",
+    "seq": 1924650,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "common folk",
+        "context": {
+          "term": "ぱんピー",
+          "reading": "ぱんピー"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "commoner",
+        "context": {
+          "term": "ぱんピー",
+          "reading": "ぱんピー"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "normie",
+        "context": {
+          "term": "ぱんピー",
+          "reading": "ぱんピー"
+        }
+      }
+    ],
+    "g": [
+      "common folk",
+      "commoner",
+      "non-fan",
+      "non-otaku",
+      "non-visual-keier",
+      "normie"
+    ],
+    "g_th": [
+      "คนทั่วไป",
+      "สามัญชน",
+      "คนที่ไม่ใช่แฟนคลับ",
+      "คนที่ไม่ใช่โอตาคุ",
+      "คนที่ไม่ใช่แฟนสายวิชวลเค",
+      "คนธรรมดาที่ไม่ใช่แฟนหรือโอตาคุ; นอร์มี"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "ordinary people"
+    ],
+    "xr_th": [
+      "คนทั่วไป"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_88.json",
+    "bank_index": 1321,
+    "entry_key": "般ピー",
+    "term": "般ピー",
+    "reading": "ぱんピー",
+    "seq": 1924650,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "common folk",
+        "context": {
+          "term": "般ピー",
+          "reading": "ぱんピー"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "commoner",
+        "context": {
+          "term": "般ピー",
+          "reading": "ぱんピー"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "normie",
+        "context": {
+          "term": "般ピー",
+          "reading": "ぱんピー"
+        }
+      }
+    ],
+    "g": [
+      "common folk",
+      "commoner",
+      "non-fan",
+      "non-otaku",
+      "non-visual-keier",
+      "normie"
+    ],
+    "g_th": [
+      "คนทั่วไป",
+      "สามัญชน",
+      "คนที่ไม่ใช่แฟนคลับ",
+      "คนที่ไม่ใช่โอตาคุ",
+      "คนที่ไม่ใช่แฟนสายวิชวลเค",
+      "คนธรรมดาที่ไม่ใช่แฟนหรือโอตาคุ; นอร์มี"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "ordinary people"
+    ],
+    "xr_th": [
+      "คนทั่วไป"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_88.json",
+    "bank_index": 1322,
+    "entry_key": "パンピー",
+    "term": "パンピー",
+    "reading": "パンピー",
+    "seq": 1924650,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "common folk",
+        "context": {
+          "term": "パンピー",
+          "reading": "パンピー"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "commoner",
+        "context": {
+          "term": "パンピー",
+          "reading": "パンピー"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "normie",
+        "context": {
+          "term": "パンピー",
+          "reading": "パンピー"
+        }
+      }
+    ],
+    "g": [
+      "common folk",
+      "commoner",
+      "non-fan",
+      "non-otaku",
+      "non-visual-keier",
+      "normie"
+    ],
+    "g_th": [
+      "คนทั่วไป",
+      "สามัญชน",
+      "คนที่ไม่ใช่แฟนคลับ",
+      "คนที่ไม่ใช่โอตาคุ",
+      "คนที่ไม่ใช่แฟนสายวิชวลเค",
+      "คนธรรมดาที่ไม่ใช่แฟนหรือโอตาคุ; นอร์มี"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "ordinary people"
+    ],
+    "xr_th": [
+      "คนทั่วไป"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_88.json",
+    "bank_index": 1323,
+    "entry_key": "パンピ",
+    "term": "パンピ",
+    "reading": "パンピ",
+    "seq": 1924650,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "common folk",
+        "context": {
+          "term": "パンピ",
+          "reading": "パンピ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "commoner",
+        "context": {
+          "term": "パンピ",
+          "reading": "パンピ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "normie",
+        "context": {
+          "term": "パンピ",
+          "reading": "パンピ"
+        }
+      }
+    ],
+    "g": [
+      "common folk",
+      "commoner",
+      "non-fan",
+      "non-otaku",
+      "non-visual-keier",
+      "normie"
+    ],
+    "g_th": [
+      "คนทั่วไป",
+      "สามัญชน",
+      "คนที่ไม่ใช่แฟนคลับ",
+      "คนที่ไม่ใช่โอตาคุ",
+      "คนที่ไม่ใช่แฟนสายวิชวลเค",
+      "คนธรรมดาที่ไม่ใช่แฟนหรือโอตาคุ; นอร์มี"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "ordinary people"
+    ],
+    "xr_th": [
+      "คนทั่วไป"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_89.json",
+    "bank_index": 0,
+    "entry_key": "進ずる",
+    "term": "進ずる",
+    "reading": "しんずる",
+    "seq": 1928600,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to give",
+        "context": {
+          "term": "進ずる",
+          "reading": "しんずる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to present",
+        "context": {
+          "term": "進ずる",
+          "reading": "しんずる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to offer",
+        "context": {
+          "term": "進ずる",
+          "reading": "しんずる"
+        }
+      }
+    ],
+    "g": [
+      "to give",
+      "to present",
+      "to offer",
+      "to do for someone's sake"
+    ],
+    "g_th": [
+      "มอบให้",
+      "ถวาย",
+      "เสนอให้",
+      "ทำเพื่อประโยชน์ของใคร"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "after -te form of verb"
+    ],
+    "n_th": [
+      "ใช้ต่อจากรูปเตของคำกริยา"
+    ],
+    "xr": [
+      "① to give; to present; to offer",
+      "② to do for someone's sake"
+    ],
+    "xr_th": [
+      "ให้ มอบให้ หรือเสนอให้",
+      "ทำเพื่อประโยชน์ของผู้อื่น"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_89.json",
+    "bank_index": 6,
+    "entry_key": "使いっ走り",
+    "term": "使いっ走り",
+    "reading": "つかいっぱしり",
+    "seq": 1928650,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "dogsbody",
+        "context": {
+          "term": "使いっ走り",
+          "reading": "つかいっぱしり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "person who is made to do things or get things for someone else",
+        "context": {
+          "term": "使いっ走り",
+          "reading": "つかいっぱしり"
+        }
+      }
+    ],
+    "g": [
+      "gofer",
+      "dogsbody",
+      "person who is made to do things or get things for someone else"
+    ],
+    "g_th": [
+      "คนรับใช้จิปาถะ",
+      "เด็กวิ่งธุระ; คนรับใช้",
+      "คนที่ถูกใช้ให้ทำธุระหรือไปเอาของให้ผู้อื่น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_89.json",
+    "bank_index": 9,
+    "entry_key": "パシリ",
+    "term": "パシリ",
+    "reading": "パシリ",
+    "seq": 1928660,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "dogsbody",
+        "context": {
+          "term": "パシリ",
+          "reading": "パシリ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "person who is made to do things or get things for someone else",
+        "context": {
+          "term": "パシリ",
+          "reading": "パシリ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "gofer; dogsbody; person who is made to do things or get things for someone else",
+        "context": {
+          "term": "パシリ",
+          "reading": "パシリ"
+        }
+      }
+    ],
+    "g": [
+      "gofer",
+      "dogsbody",
+      "person who is made to do things or get things for someone else"
+    ],
+    "g_th": [
+      "คนรับใช้จิปาถะ",
+      "เด็กวิ่งธุระ; คนรับใช้",
+      "คนที่ถูกใช้ให้ทำธุระหรือไปเอาของให้ผู้อื่น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "gofer; dogsbody; person who is made to do things or get things for someone else"
+    ],
+    "xr_th": [
+      "เด็กวิ่งธุระ; คนรับใช้; คนที่ถูกใช้ให้ทำธุระแทนผู้อื่น"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_89.json",
+    "bank_index": 10,
+    "entry_key": "ぱしり",
+    "term": "ぱしり",
+    "reading": "ぱしり",
+    "seq": 1928660,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "dogsbody",
+        "context": {
+          "term": "ぱしり",
+          "reading": "ぱしり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "person who is made to do things or get things for someone else",
+        "context": {
+          "term": "ぱしり",
+          "reading": "ぱしり"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "gofer; dogsbody; person who is made to do things or get things for someone else",
+        "context": {
+          "term": "ぱしり",
+          "reading": "ぱしり"
+        }
+      }
+    ],
+    "g": [
+      "gofer",
+      "dogsbody",
+      "person who is made to do things or get things for someone else"
+    ],
+    "g_th": [
+      "คนรับใช้จิปาถะ",
+      "เด็กวิ่งธุระ; คนรับใช้",
+      "คนที่ถูกใช้ให้ทำธุระหรือไปเอาของให้ผู้อื่น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "gofer; dogsbody; person who is made to do things or get things for someone else"
+    ],
+    "xr_th": [
+      "เด็กวิ่งธุระ; คนรับใช้; คนที่ถูกใช้ให้ทำธุระแทนผู้อื่น"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_89.json",
+    "bank_index": 11,
+    "entry_key": "だろう",
+    "term": "だろう",
+    "reading": "だろう",
+    "seq": 1928670,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "probably",
+        "context": {
+          "term": "だろう",
+          "reading": "だろう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "likely",
+        "context": {
+          "term": "だろう",
+          "reading": "だろう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "I think",
+        "context": {
+          "term": "だろう",
+          "reading": "だろう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "I guess",
+        "context": {
+          "term": "だろう",
+          "reading": "だろう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "I reckon",
+        "context": {
+          "term": "だろう",
+          "reading": "だろう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "right?",
+        "context": {
+          "term": "だろう",
+          "reading": "だろう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "isn't it?",
+        "context": {
+          "term": "だろう",
+          "reading": "だろう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "didn't I?",
+        "context": {
+          "term": "だろう",
+          "reading": "だろう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "I wonder",
+        "context": {
+          "term": "だろう",
+          "reading": "だろう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "could it be (that) ...?",
+        "context": {
+          "term": "だろう",
+          "reading": "だろう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 11,
+        "source": "I'm not sure (if, whether, etc.)",
+        "context": {
+          "term": "だろう",
+          "reading": "だろう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 13,
+        "source": "as if",
+        "context": {
+          "term": "だろう",
+          "reading": "だろう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 14,
+        "source": "would ... ever ...?",
+        "context": {
+          "term": "だろう",
+          "reading": "だろう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 15,
+        "source": "how ...!",
+        "context": {
+          "term": "だろう",
+          "reading": "だろう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 17,
+        "source": "how ... would ...!",
+        "context": {
+          "term": "だろう",
+          "reading": "だろう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 18,
+        "source": "even if",
+        "context": {
+          "term": "だろう",
+          "reading": "だろう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 19,
+        "source": "whether ... or ...",
+        "context": {
+          "term": "だろう",
+          "reading": "だろう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 20,
+        "source": "no matter (whether)",
+        "context": {
+          "term": "だろう",
+          "reading": "だろう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 21,
+        "source": "would have ... (if only)",
+        "context": {
+          "term": "だろう",
+          "reading": "だろう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 22,
+        "source": "must ... (and yet)",
+        "context": {
+          "term": "だろう",
+          "reading": "だろう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 23,
+        "source": "I bet",
+        "context": {
+          "term": "だろう",
+          "reading": "だろう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 24,
+        "source": "yeah",
+        "context": {
+          "term": "だろう",
+          "reading": "だろう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 25,
+        "source": "I'd think so",
+        "context": {
+          "term": "だろう",
+          "reading": "だろう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 26,
+        "source": "see?",
+        "context": {
+          "term": "だろう",
+          "reading": "だろう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 27,
+        "source": "told you",
+        "context": {
+          "term": "だろう",
+          "reading": "だろう"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "indicates conjecture or supposition",
+        "context": {
+          "term": "だろう",
+          "reading": "だろう"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 1,
+        "source": "with rising intonation; seeks the listener's confirmation or agreement, also to establish common ground",
+        "context": {
+          "term": "だろう",
+          "reading": "だろう"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 2,
+        "source": "as ～か or preceded by an interrogative; indicates doubt or concern",
+        "context": {
+          "term": "だろう",
+          "reading": "だろう"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 3,
+        "source": "oft. as ～か, or paired with an interrogative; indicates rhetorical question",
+        "context": {
+          "term": "だろう",
+          "reading": "だろう"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 4,
+        "source": "paired with adverbs such as なんて, どんなに, etc.; indicates exclamation",
+        "context": {
+          "term": "だろう",
+          "reading": "だろう"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 5,
+        "source": "as ～が or ～と, also repeatedly; indicates concessive condition",
+        "context": {
+          "term": "だろう",
+          "reading": "だろう"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 6,
+        "source": "as ～に; indicates regret, sympathy or reproach about what is presumed, or would have been the case",
+        "context": {
+          "term": "だろう",
+          "reading": "だろう"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 7,
+        "source": "in response to another's statement",
+        "context": {
+          "term": "だろう",
+          "reading": "だろう"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① it seems; I think; I guess; I wonder",
+        "context": {
+          "term": "だろう",
+          "reading": "だろう"
+        }
+      }
+    ],
+    "g": [
+      "probably",
+      "likely",
+      "I think",
+      "I suppose",
+      "I guess",
+      "I reckon",
+      "right?",
+      "isn't it?",
+      "didn't I?",
+      "I wonder",
+      "could it be (that) ...?",
+      "I'm not sure (if, whether, etc.)",
+      "how could ...?",
+      "as if",
+      "would ... ever ...?",
+      "how ...!",
+      "what (a) ...!",
+      "how ... would ...!",
+      "even if",
+      "whether ... or ...",
+      "no matter (whether)",
+      "would have ... (if only)",
+      "must ... (and yet)",
+      "I bet",
+      "yeah",
+      "I'd think so",
+      "see?",
+      "told you"
+    ],
+    "g_th": [
+      "อาจจะ; คงจะ",
+      "น่าจะ; เป็นไปได้ว่า",
+      "ฉันคิดว่า",
+      "ฉันคิดว่า",
+      "ฉันเดาว่า",
+      "ฉันคาดว่า; ฉันว่า",
+      "ใช่ไหม?",
+      "ใช่ไหมล่ะ?",
+      "ฉันไม่ได้พูดไว้เหรอ?",
+      "สงสัยว่า",
+      "หรือว่า...",
+      "ไม่แน่ใจว่า...หรือไม่",
+      "จะ...ได้อย่างไรกัน",
+      "ราวกับว่า...",
+      "จะ...ได้อย่างไรกัน?",
+      "ช่าง...อะไรเช่นนี้!",
+      "ช่างเป็น...อะไรอย่างนี้!",
+      "ถ้า...จะ...ขนาดไหน!",
+      "แม้ว่า...ก็ตาม",
+      "ไม่ว่า...หรือ...",
+      "ไม่ว่า...จะ...หรือไม่",
+      "น่าจะ...ถ้าหาก...",
+      "ต้อง...แน่ ๆ (ทั้งที่...)",
+      "พนันได้เลยว่า...",
+      "ใช่; เออ",
+      "ฉันก็คิดอย่างนั้น",
+      "เห็นไหม?",
+      "บอกแล้วไง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "indicates conjecture or supposition",
+      "with rising intonation; seeks the listener's confirmation or agreement, also to establish common ground",
+      "as ～か or preceded by an interrogative; indicates doubt or concern",
+      "oft. as ～か, or paired with an interrogative; indicates rhetorical question",
+      "paired with adverbs such as なんて, どんなに, etc.; indicates exclamation",
+      "as ～が or ～と, also repeatedly; indicates concessive condition",
+      "as ～に; indicates regret, sympathy or reproach about what is presumed, or would have been the case",
+      "in response to another's statement"
+    ],
+    "n_th": [
+      "ใช้แสดงการคาดเดาหรือสันนิษฐาน",
+      "ใช้เสียงสูงเพื่อขอคำยืนยันหรือความเห็นพ้องจากผู้ฟัง และสร้างความเข้าใจร่วมกัน",
+      "ใช้หลัง ～か หรือคำถามเพื่อแสดงความสงสัยหรือกังวล",
+      "มักใช้ในรูป ～か หรือคู่กับคำถามเพื่อแสดงคำถามเชิงวาทศิลป์",
+      "ใช้คู่กับคำวิเศษณ์ เช่น なんて หรือ どんなに เพื่อแสดงความอุทาน",
+      "ใช้ในรูป ～が หรือ ～と และอาจกล่าวซ้ำ เพื่อแสดงเงื่อนไขยอมรับ",
+      "ใช้ในรูป ～に เพื่อแสดงความเสียดาย เห็นใจ หรือตำหนิต่อสิ่งที่คาดว่าเกิดขึ้นหรือควรเกิดขึ้น",
+      "ใช้ตอบรับคำพูดของอีกฝ่าย"
+    ],
+    "xr": [
+      "① it seems; I think; I guess; I wonder",
+      "⑤ hmm; huh; I wonder (if, why, etc.); it might (be); maybe; perhaps it's (because of); could it be (that)"
+    ],
+    "xr_th": [
+      "① ดูเหมือนว่า; ฉันคิดว่า; ฉันเดาว่า; ฉันสงสัยว่า",
+      "⑤ อืม; หืม; สงสัยว่า (หรือไม่, เพราะอะไร เป็นต้น); อาจจะ; บางทีอาจเป็นเพราะ; หรือว่าจะเป็น"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_89.json",
+    "bank_index": 12,
+    "entry_key": "だろ",
+    "term": "だろ",
+    "reading": "だろ",
+    "seq": 1928670,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "probably",
+        "context": {
+          "term": "だろ",
+          "reading": "だろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "likely",
+        "context": {
+          "term": "だろ",
+          "reading": "だろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "I think",
+        "context": {
+          "term": "だろ",
+          "reading": "だろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "I guess",
+        "context": {
+          "term": "だろ",
+          "reading": "だろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "I reckon",
+        "context": {
+          "term": "だろ",
+          "reading": "だろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "right?",
+        "context": {
+          "term": "だろ",
+          "reading": "だろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "isn't it?",
+        "context": {
+          "term": "だろ",
+          "reading": "だろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "didn't I?",
+        "context": {
+          "term": "だろ",
+          "reading": "だろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "I wonder",
+        "context": {
+          "term": "だろ",
+          "reading": "だろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "could it be (that) ...?",
+        "context": {
+          "term": "だろ",
+          "reading": "だろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 11,
+        "source": "I'm not sure (if, whether, etc.)",
+        "context": {
+          "term": "だろ",
+          "reading": "だろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 13,
+        "source": "as if",
+        "context": {
+          "term": "だろ",
+          "reading": "だろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 14,
+        "source": "would ... ever ...?",
+        "context": {
+          "term": "だろ",
+          "reading": "だろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 15,
+        "source": "how ...!",
+        "context": {
+          "term": "だろ",
+          "reading": "だろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 17,
+        "source": "how ... would ...!",
+        "context": {
+          "term": "だろ",
+          "reading": "だろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 18,
+        "source": "even if",
+        "context": {
+          "term": "だろ",
+          "reading": "だろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 19,
+        "source": "whether ... or ...",
+        "context": {
+          "term": "だろ",
+          "reading": "だろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 20,
+        "source": "no matter (whether)",
+        "context": {
+          "term": "だろ",
+          "reading": "だろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 21,
+        "source": "would have ... (if only)",
+        "context": {
+          "term": "だろ",
+          "reading": "だろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 22,
+        "source": "must ... (and yet)",
+        "context": {
+          "term": "だろ",
+          "reading": "だろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 23,
+        "source": "I bet",
+        "context": {
+          "term": "だろ",
+          "reading": "だろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 24,
+        "source": "yeah",
+        "context": {
+          "term": "だろ",
+          "reading": "だろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 25,
+        "source": "I'd think so",
+        "context": {
+          "term": "だろ",
+          "reading": "だろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 26,
+        "source": "see?",
+        "context": {
+          "term": "だろ",
+          "reading": "だろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 27,
+        "source": "told you",
+        "context": {
+          "term": "だろ",
+          "reading": "だろ"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "indicates conjecture or supposition",
+        "context": {
+          "term": "だろ",
+          "reading": "だろ"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 1,
+        "source": "with rising intonation; seeks the listener's confirmation or agreement, also to establish common ground",
+        "context": {
+          "term": "だろ",
+          "reading": "だろ"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 2,
+        "source": "as ～か or preceded by an interrogative; indicates doubt or concern",
+        "context": {
+          "term": "だろ",
+          "reading": "だろ"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 3,
+        "source": "oft. as ～か, or paired with an interrogative; indicates rhetorical question",
+        "context": {
+          "term": "だろ",
+          "reading": "だろ"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 4,
+        "source": "paired with adverbs such as なんて, どんなに, etc.; indicates exclamation",
+        "context": {
+          "term": "だろ",
+          "reading": "だろ"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 5,
+        "source": "as ～が or ～と, also repeatedly; indicates concessive condition",
+        "context": {
+          "term": "だろ",
+          "reading": "だろ"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 6,
+        "source": "as ～に; indicates regret, sympathy or reproach about what is presumed, or would have been the case",
+        "context": {
+          "term": "だろ",
+          "reading": "だろ"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 7,
+        "source": "in response to another's statement",
+        "context": {
+          "term": "だろ",
+          "reading": "だろ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① it seems; I think; I guess; I wonder",
+        "context": {
+          "term": "だろ",
+          "reading": "だろ"
+        }
+      }
+    ],
+    "g": [
+      "probably",
+      "likely",
+      "I think",
+      "I suppose",
+      "I guess",
+      "I reckon",
+      "right?",
+      "isn't it?",
+      "didn't I?",
+      "I wonder",
+      "could it be (that) ...?",
+      "I'm not sure (if, whether, etc.)",
+      "how could ...?",
+      "as if",
+      "would ... ever ...?",
+      "how ...!",
+      "what (a) ...!",
+      "how ... would ...!",
+      "even if",
+      "whether ... or ...",
+      "no matter (whether)",
+      "would have ... (if only)",
+      "must ... (and yet)",
+      "I bet",
+      "yeah",
+      "I'd think so",
+      "see?",
+      "told you"
+    ],
+    "g_th": [
+      "อาจจะ; คงจะ",
+      "น่าจะ; เป็นไปได้ว่า",
+      "ฉันคิดว่า",
+      "ฉันคิดว่า",
+      "ฉันเดาว่า",
+      "ฉันคาดว่า; ฉันว่า",
+      "ใช่ไหม?",
+      "ใช่ไหมล่ะ?",
+      "ฉันไม่ได้พูดไว้เหรอ?",
+      "สงสัยว่า",
+      "หรือว่า...",
+      "ไม่แน่ใจว่า...หรือไม่",
+      "จะ...ได้อย่างไรกัน",
+      "ราวกับว่า...",
+      "จะ...ได้อย่างไรกัน?",
+      "ช่าง...อะไรเช่นนี้!",
+      "ช่างเป็น...อะไรอย่างนี้!",
+      "ถ้า...จะ...ขนาดไหน!",
+      "แม้ว่า...ก็ตาม",
+      "ไม่ว่า...หรือ...",
+      "ไม่ว่า...จะ...หรือไม่",
+      "น่าจะ...ถ้าหาก...",
+      "ต้อง...แน่ ๆ (ทั้งที่...)",
+      "พนันได้เลยว่า...",
+      "ใช่; เออ",
+      "ฉันก็คิดอย่างนั้น",
+      "เห็นไหม?",
+      "บอกแล้วไง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "indicates conjecture or supposition",
+      "with rising intonation; seeks the listener's confirmation or agreement, also to establish common ground",
+      "as ～か or preceded by an interrogative; indicates doubt or concern",
+      "oft. as ～か, or paired with an interrogative; indicates rhetorical question",
+      "paired with adverbs such as なんて, どんなに, etc.; indicates exclamation",
+      "as ～が or ～と, also repeatedly; indicates concessive condition",
+      "as ～に; indicates regret, sympathy or reproach about what is presumed, or would have been the case",
+      "in response to another's statement"
+    ],
+    "n_th": [
+      "ใช้แสดงการคาดเดาหรือสันนิษฐาน",
+      "ใช้เสียงสูงเพื่อขอคำยืนยันหรือความเห็นพ้องจากผู้ฟัง และสร้างความเข้าใจร่วมกัน",
+      "ใช้หลัง ～か หรือคำถามเพื่อแสดงความสงสัยหรือกังวล",
+      "มักใช้ในรูป ～か หรือคู่กับคำถามเพื่อแสดงคำถามเชิงวาทศิลป์",
+      "ใช้คู่กับคำวิเศษณ์ เช่น なんて หรือ どんなに เพื่อแสดงความอุทาน",
+      "ใช้ในรูป ～が หรือ ～と และอาจกล่าวซ้ำ เพื่อแสดงเงื่อนไขยอมรับ",
+      "ใช้ในรูป ～に เพื่อแสดงความเสียดาย เห็นใจ หรือตำหนิต่อสิ่งที่คาดว่าเกิดขึ้นหรือควรเกิดขึ้น",
+      "ใช้ตอบรับคำพูดของอีกฝ่าย"
+    ],
+    "xr": [
+      "① it seems; I think; I guess; I wonder",
+      "⑤ hmm; huh; I wonder (if, why, etc.); it might (be); maybe; perhaps it's (because of); could it be (that)"
+    ],
+    "xr_th": [
+      "① ดูเหมือนว่า; ฉันคิดว่า; ฉันเดาว่า; ฉันสงสัยว่า",
+      "⑤ อืม; หืม; สงสัยว่า (หรือไม่, เพราะอะไร เป็นต้น); อาจจะ; บางทีอาจเป็นเพราะ; หรือว่าจะเป็น"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_89.json",
+    "bank_index": 14,
+    "entry_key": "からっきし",
+    "term": "からっきし",
+    "reading": "からっきし",
+    "seq": 1928690,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "quite",
+        "context": {
+          "term": "からっきし",
+          "reading": "からっきし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "utterly",
+        "context": {
+          "term": "からっきし",
+          "reading": "からっきし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "(not) at all",
+        "context": {
+          "term": "からっきし",
+          "reading": "からっきし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "completely",
+        "context": {
+          "term": "からっきし",
+          "reading": "からっきし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "wholly",
+        "context": {
+          "term": "からっきし",
+          "reading": "からっきし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "entirely",
+        "context": {
+          "term": "からっきし",
+          "reading": "からっきし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "totally",
+        "context": {
+          "term": "からっきし",
+          "reading": "からっきし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "altogether",
+        "context": {
+          "term": "からっきし",
+          "reading": "からっきし"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "with neg. sentence",
+        "context": {
+          "term": "からっきし",
+          "reading": "からっきし"
+        }
+      }
+    ],
+    "g": [
+      "quite",
+      "utterly",
+      "(not) at all",
+      "completely",
+      "wholly",
+      "entirely",
+      "totally",
+      "altogether"
+    ],
+    "g_th": [
+      "ค่อนข้าง",
+      "อย่างสิ้นเชิง",
+      "(ไม่) เลยแม้แต่น้อย",
+      "ทั้งหมด",
+      "โดยสิ้นเชิง",
+      "อย่างสมบูรณ์",
+      "อย่างเต็มที่",
+      "ทั้งหมดทั้งสิ้น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "with neg. sentence"
+    ],
+    "n_th": [
+      "ใช้กับประโยคปฏิเสธ"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "ちなみに私は英語がからきし駄目なんです。",
+        "en": "By the way, my English is absolutely hopeless."
+      }
+    ],
+    "ex_th": [
+      "อีกอย่าง ภาษาอังกฤษของฉันแย่มากจนแทบใช้ไม่ได้เลย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_89.json",
+    "bank_index": 15,
+    "entry_key": "からきし",
+    "term": "からきし",
+    "reading": "からきし",
+    "seq": 1928690,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "quite",
+        "context": {
+          "term": "からきし",
+          "reading": "からきし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "utterly",
+        "context": {
+          "term": "からきし",
+          "reading": "からきし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "(not) at all",
+        "context": {
+          "term": "からきし",
+          "reading": "からきし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "completely",
+        "context": {
+          "term": "からきし",
+          "reading": "からきし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "wholly",
+        "context": {
+          "term": "からきし",
+          "reading": "からきし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "entirely",
+        "context": {
+          "term": "からきし",
+          "reading": "からきし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "totally",
+        "context": {
+          "term": "からきし",
+          "reading": "からきし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "altogether",
+        "context": {
+          "term": "からきし",
+          "reading": "からきし"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "with neg. sentence",
+        "context": {
+          "term": "からきし",
+          "reading": "からきし"
+        }
+      }
+    ],
+    "g": [
+      "quite",
+      "utterly",
+      "(not) at all",
+      "completely",
+      "wholly",
+      "entirely",
+      "totally",
+      "altogether"
+    ],
+    "g_th": [
+      "ค่อนข้าง",
+      "อย่างสิ้นเชิง",
+      "(ไม่) เลยแม้แต่น้อย",
+      "ทั้งหมด",
+      "โดยสิ้นเชิง",
+      "อย่างสมบูรณ์",
+      "อย่างเต็มที่",
+      "ทั้งหมดทั้งสิ้น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "with neg. sentence"
+    ],
+    "n_th": [
+      "ใช้กับประโยคปฏิเสธ"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "ちなみに私は英語がからきし駄目なんです。",
+        "en": "By the way, my English is absolutely hopeless."
+      }
+    ],
+    "ex_th": [
+      "อีกอย่าง ภาษาอังกฤษของฉันแย่มากจนแทบใช้ไม่ได้เลย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_89.json",
+    "bank_index": 18,
+    "entry_key": "関説",
+    "term": "関説",
+    "reading": "かんせつ",
+    "seq": 1928720,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "allusion",
+        "context": {
+          "term": "関説",
+          "reading": "かんせつ"
+        }
+      }
+    ],
+    "g": [
+      "allusion",
+      "alluding",
+      "related explanation"
+    ],
+    "g_th": [
+      "การพาดพิง; คำอธิบายที่เกี่ยวข้อง",
+      "การกล่าวพาดพิง",
+      "คำอธิบายที่เกี่ยวข้อง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_89.json",
+    "bank_index": 19,
+    "entry_key": "関説",
+    "term": "関説",
+    "reading": "かんぜい",
+    "seq": 1928720,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "allusion",
+        "context": {
+          "term": "関説",
+          "reading": "かんぜい"
+        }
+      }
+    ],
+    "g": [
+      "allusion",
+      "alluding",
+      "related explanation"
+    ],
+    "g_th": [
+      "การพาดพิง; คำอธิบายที่เกี่ยวข้อง",
+      "การกล่าวพาดพิง",
+      "คำอธิบายที่เกี่ยวข้อง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_89.json",
+    "bank_index": 25,
+    "entry_key": "蕗の薹",
+    "term": "蕗の薹",
+    "reading": "ふきのとう",
+    "seq": 1928790,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "giant butterbur (Petasites japonicus); Japanese sweet coltsfoot",
+        "context": {
+          "term": "蕗の薹",
+          "reading": "ふきのとう"
+        }
+      }
+    ],
+    "g": [
+      "edible flower bud of a giant butterbur plant"
+    ],
+    "g_th": [
+      "ดอกตูมกินได้ของต้นบัตเตอร์เบอร์ยักษ์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "giant butterbur (Petasites japonicus); Japanese sweet coltsfoot"
+    ],
+    "xr_th": [
+      "ฟุกิโนโตะ (Petasites japonicus); ฟุกิโนะโท"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_89.json",
+    "bank_index": 26,
+    "entry_key": "フキノトウ",
+    "term": "フキノトウ",
+    "reading": "フキノトウ",
+    "seq": 1928790,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "giant butterbur (Petasites japonicus); Japanese sweet coltsfoot",
+        "context": {
+          "term": "フキノトウ",
+          "reading": "フキノトウ"
+        }
+      }
+    ],
+    "g": [
+      "edible flower bud of a giant butterbur plant"
+    ],
+    "g_th": [
+      "ดอกตูมกินได้ของต้นบัตเตอร์เบอร์ยักษ์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "giant butterbur (Petasites japonicus); Japanese sweet coltsfoot"
+    ],
+    "xr_th": [
+      "ฟุกิโนโตะ (Petasites japonicus); ฟุกิโนะโท"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_89.json",
+    "bank_index": 27,
+    "entry_key": "強がる",
+    "term": "強がる",
+    "reading": "つよがる",
+    "seq": 1928800,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to bluff",
+        "context": {
+          "term": "強がる",
+          "reading": "つよがる"
+        }
+      }
+    ],
+    "g": [
+      "to pretend to be tough",
+      "to put on a brave front",
+      "to whistle in the dark",
+      "to bluff"
+    ],
+    "g_th": [
+      "แสร้งทำเป็นเข้มแข็ง",
+      "วางท่ากล้าหาญ",
+      "ทำเป็นไม่กลัว",
+      "แสร้งทำเป็นมั่นใจ; ทำทีว่าไม่กลัว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_89.json",
+    "bank_index": 29,
+    "entry_key": "後釜に座る",
+    "term": "後釜に座る",
+    "reading": "あとがまにすわる",
+    "seq": 1928820,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to take someone's place",
+        "context": {
+          "term": "後釜に座る",
+          "reading": "あとがまにすわる"
+        }
+      }
+    ],
+    "g": [
+      "to succeed to someone's post",
+      "to take someone's place",
+      "to take over someone's position",
+      "to step into someone's shoes"
+    ],
+    "g_th": [
+      "สืบทอดตำแหน่งของใคร",
+      "เข้ารับตำแหน่งแทนใครบางคน",
+      "รับช่วงตำแหน่งต่อ",
+      "ก้าวเข้าไปแทนที่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_89.json",
+    "bank_index": 30,
+    "entry_key": "後釜にすわる",
+    "term": "後釜にすわる",
+    "reading": "あとがまにすわる",
+    "seq": 1928820,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to take someone's place",
+        "context": {
+          "term": "後釜にすわる",
+          "reading": "あとがまにすわる"
+        }
+      }
+    ],
+    "g": [
+      "to succeed to someone's post",
+      "to take someone's place",
+      "to take over someone's position",
+      "to step into someone's shoes"
+    ],
+    "g_th": [
+      "สืบทอดตำแหน่งของใคร",
+      "เข้ารับตำแหน่งแทนใครบางคน",
+      "รับช่วงตำแหน่งต่อ",
+      "ก้าวเข้าไปแทนที่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_89.json",
+    "bank_index": 31,
+    "entry_key": "茶を濁す",
+    "term": "茶を濁す",
+    "reading": "ちゃをにごす",
+    "seq": 1928830,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to evade (questions)",
+        "context": {
+          "term": "茶を濁す",
+          "reading": "ちゃをにごす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to reply evasively",
+        "context": {
+          "term": "茶を濁す",
+          "reading": "ちゃをにごす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to throw up a smoke screen",
+        "context": {
+          "term": "茶を濁す",
+          "reading": "ちゃをにごす"
+        }
+      }
+    ],
+    "g": [
+      "to evade (questions)",
+      "to reply evasively",
+      "to beat around the bush",
+      "to throw up a smoke screen"
+    ],
+    "g_th": [
+      "หลบเลี่ยงคำถาม",
+      "ตอบอย่างเลี่ยง ๆ",
+      "พูดอ้อมค้อม",
+      "สร้างม่านควัน; เบี่ยงเบนความสนใจ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_89.json",
+    "bank_index": 32,
+    "entry_key": "どさくさ",
+    "term": "どさくさ",
+    "reading": "どさくさ",
+    "seq": 1928840,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "confusion",
+        "context": {
+          "term": "どさくさ",
+          "reading": "どさくさ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "bustle",
+        "context": {
+          "term": "どさくさ",
+          "reading": "どさくさ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "turmoil",
+        "context": {
+          "term": "どさくさ",
+          "reading": "どさくさ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "trouble",
+        "context": {
+          "term": "どさくさ",
+          "reading": "どさくさ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "to act frantically",
+        "context": {
+          "term": "どさくさ",
+          "reading": "どさくさ"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "He disappeared, taking advantage of the confusion.",
+        "context": {
+          "term": "どさくさ",
+          "reading": "どさくさ",
+          "japanese_example": "彼はどさくさにまぎれて行方をくらました。"
+        }
+      }
+    ],
+    "g": [
+      "confusion",
+      "bustle",
+      "turmoil",
+      "trouble",
+      "to rush around",
+      "to act frantically"
+    ],
+    "g_th": [
+      "ความสับสน",
+      "ความวุ่นวาย",
+      "ความโกลาหล",
+      "ปัญหา; ความยุ่งยาก",
+      "วิ่งวุ่น",
+      "ทำอะไรอย่างลนลาน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "彼はどさくさにまぎれて行方をくらました。",
+        "en": "He disappeared, taking advantage of the confusion."
+      }
+    ],
+    "ex_th": [
+      "เขาหายตัวไปโดยฉวยโอกาสในช่วงชุลมุน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_89.json",
+    "bank_index": 33,
+    "entry_key": "ドサクサ",
+    "term": "ドサクサ",
+    "reading": "ドサクサ",
+    "seq": 1928840,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "confusion",
+        "context": {
+          "term": "ドサクサ",
+          "reading": "ドサクサ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "bustle",
+        "context": {
+          "term": "ドサクサ",
+          "reading": "ドサクサ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "turmoil",
+        "context": {
+          "term": "ドサクサ",
+          "reading": "ドサクサ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "trouble",
+        "context": {
+          "term": "ドサクサ",
+          "reading": "ドサクサ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "to act frantically",
+        "context": {
+          "term": "ドサクサ",
+          "reading": "ドサクサ"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "He disappeared, taking advantage of the confusion.",
+        "context": {
+          "term": "ドサクサ",
+          "reading": "ドサクサ",
+          "japanese_example": "彼はどさくさにまぎれて行方をくらました。"
+        }
+      }
+    ],
+    "g": [
+      "confusion",
+      "bustle",
+      "turmoil",
+      "trouble",
+      "to rush around",
+      "to act frantically"
+    ],
+    "g_th": [
+      "ความสับสน",
+      "ความวุ่นวาย",
+      "ความโกลาหล",
+      "ปัญหา; ความยุ่งยาก",
+      "วิ่งวุ่น",
+      "ทำอะไรอย่างลนลาน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "彼はどさくさにまぎれて行方をくらました。",
+        "en": "He disappeared, taking advantage of the confusion."
+      }
+    ],
+    "ex_th": [
+      "เขาหายตัวไปโดยฉวยโอกาสในช่วงชุลมุน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_89.json",
+    "bank_index": 34,
+    "entry_key": "ボロを出す",
+    "term": "ボロを出す",
+    "reading": "ボロをだす",
+    "seq": 1928850,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to expose one's faults",
+        "context": {
+          "term": "ボロを出す",
+          "reading": "ボロをだす"
+        }
+      }
+    ],
+    "g": [
+      "to expose one's faults",
+      "to have one's defects exposed",
+      "to show oneself up"
+    ],
+    "g_th": [
+      "เผยข้อเสียของตน; เผยพิรุธ",
+      "ถูกเปิดโปงข้อบกพร่อง",
+      "ทำให้เห็นความเปิ่นของตน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "あいつでかいことばかり言ってるけど、そのうちぼろを出すよ。",
+        "en": "He's always talking like a big shot, but it won't be long before all his faults are exposed."
+      }
+    ],
+    "ex_th": [
+      "หมอนั่นเอาแต่พูดโอ้อวด อีกไม่นานก็ต้องเผยข้อบกพร่องออกมา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_89.json",
+    "bank_index": 35,
+    "entry_key": "ぼろを出す",
+    "term": "ぼろを出す",
+    "reading": "ぼろをだす",
+    "seq": 1928850,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to expose one's faults",
+        "context": {
+          "term": "ぼろを出す",
+          "reading": "ぼろをだす"
+        }
+      }
+    ],
+    "g": [
+      "to expose one's faults",
+      "to have one's defects exposed",
+      "to show oneself up"
+    ],
+    "g_th": [
+      "เผยข้อเสียของตน; เผยพิรุธ",
+      "ถูกเปิดโปงข้อบกพร่อง",
+      "ทำให้เห็นความเปิ่นของตน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "あいつでかいことばかり言ってるけど、そのうちぼろを出すよ。",
+        "en": "He's always talking like a big shot, but it won't be long before all his faults are exposed."
+      }
+    ],
+    "ex_th": [
+      "หมอนั่นเอาแต่พูดโอ้อวด อีกไม่นานก็ต้องเผยข้อบกพร่องออกมา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_89.json",
+    "bank_index": 37,
+    "entry_key": "馬脚を現す",
+    "term": "馬脚を現す",
+    "reading": "ばきゃくをあらわす",
+    "seq": 1928870,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to give oneself away",
+        "context": {
+          "term": "馬脚を現す",
+          "reading": "ばきゃくをあらわす"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "He has finally shown his true colors.",
+        "context": {
+          "term": "馬脚を現す",
+          "reading": "ばきゃくをあらわす",
+          "japanese_example": "彼もついに馬脚を露わした。"
+        }
+      }
+    ],
+    "g": [
+      "to reveal one's true nature",
+      "to show one's true colours",
+      "to give oneself away",
+      "to be exposed (of a lie, etc.)"
+    ],
+    "g_th": [
+      "เผยธาตุแท้",
+      "แสดงสีสันที่แท้จริง",
+      "เปิดเผยธาตุแท้ของตน",
+      "ถูกเปิดโปง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "彼もついに馬脚を露わした。",
+        "en": "He has finally shown his true colors."
+      }
+    ],
+    "ex_th": [
+      "เขาเผยธาตุแท้ของตนออกมาในที่สุด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_89.json",
+    "bank_index": 38,
+    "entry_key": "馬脚を表す",
+    "term": "馬脚を表す",
+    "reading": "ばきゃくをあらわす",
+    "seq": 1928870,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to give oneself away",
+        "context": {
+          "term": "馬脚を表す",
+          "reading": "ばきゃくをあらわす"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "He has finally shown his true colors.",
+        "context": {
+          "term": "馬脚を表す",
+          "reading": "ばきゃくをあらわす",
+          "japanese_example": "彼もついに馬脚を露わした。"
+        }
+      }
+    ],
+    "g": [
+      "to reveal one's true nature",
+      "to show one's true colours",
+      "to give oneself away",
+      "to be exposed (of a lie, etc.)"
+    ],
+    "g_th": [
+      "เผยธาตุแท้",
+      "แสดงสีสันที่แท้จริง",
+      "เปิดเผยธาตุแท้ของตน",
+      "ถูกเปิดโปง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "彼もついに馬脚を露わした。",
+        "en": "He has finally shown his true colors."
+      }
+    ],
+    "ex_th": [
+      "เขาเผยธาตุแท้ของตนออกมาในที่สุด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_89.json",
+    "bank_index": 39,
+    "entry_key": "馬脚を露わす",
+    "term": "馬脚を露わす",
+    "reading": "ばきゃくをあらわす",
+    "seq": 1928870,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to give oneself away",
+        "context": {
+          "term": "馬脚を露わす",
+          "reading": "ばきゃくをあらわす"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "He has finally shown his true colors.",
+        "context": {
+          "term": "馬脚を露わす",
+          "reading": "ばきゃくをあらわす",
+          "japanese_example": "彼もついに馬脚を露わした。"
+        }
+      }
+    ],
+    "g": [
+      "to reveal one's true nature",
+      "to show one's true colours",
+      "to give oneself away",
+      "to be exposed (of a lie, etc.)"
+    ],
+    "g_th": [
+      "เผยธาตุแท้",
+      "แสดงสีสันที่แท้จริง",
+      "เปิดเผยธาตุแท้ของตน",
+      "ถูกเปิดโปง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "彼もついに馬脚を露わした。",
+        "en": "He has finally shown his true colors."
+      }
+    ],
+    "ex_th": [
+      "เขาเผยธาตุแท้ของตนออกมาในที่สุด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_89.json",
+    "bank_index": 48,
+    "entry_key": "亜鉛鉄板",
+    "term": "亜鉛鉄板",
+    "reading": "あえんてっぱん",
+    "seq": 1928910,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "corrugated iron; corrugated sheet metal; galvanised sheet iron",
+        "context": {
+          "term": "亜鉛鉄板",
+          "reading": "あえんてっぱん"
+        }
+      }
+    ],
+    "g": [
+      "galvanized sheet iron",
+      "galvanised sheet iron",
+      "galvanized sheet metal"
+    ],
+    "g_th": [
+      "แผ่นเหล็กชุบสังกะสี",
+      "แผ่นเหล็กชุบสังกะสี",
+      "แผ่นโลหะชุบสังกะสี"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "corrugated iron; corrugated sheet metal; galvanised sheet iron"
+    ],
+    "xr_th": [
+      "เหล็กแผ่นลูกฟูก; แผ่นโลหะลูกฟูกชุบสังกะสี"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_89.json",
+    "bank_index": 795,
+    "entry_key": "管弦楽法",
+    "term": "管弦楽法",
+    "reading": "かんげんがくほう",
+    "seq": 1932380,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "orchestration",
+        "context": {
+          "term": "管弦楽法",
+          "reading": "かんげんがくほう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "instrumentation",
+        "context": {
+          "term": "管弦楽法",
+          "reading": "かんげんがくほう"
+        }
+      }
+    ],
+    "g": [
+      "orchestration",
+      "instrumentation"
+    ],
+    "g_th": [
+      "การเรียบเรียงดนตรีสำหรับวงออร์เคสตรา",
+      "การจัดเครื่องดนตรี"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_9.json",
+    "bank_index": 0,
+    "entry_key": "パーティション",
+    "term": "パーティション",
+    "reading": "パーティション",
+    "seq": 1100800,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "partition",
+        "context": {
+          "term": "パーティション",
+          "reading": "パーティション"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "room divider",
+        "context": {
+          "term": "パーティション",
+          "reading": "パーティション"
+        }
+      }
+    ],
+    "g": [
+      "partition",
+      "room divider",
+      "partition (on a disk)"
+    ],
+    "g_th": [
+      "ฉากกั้นห้อง",
+      "พาร์ทิชัน (ส่วนแบ่งบนดิสก์)",
+      "พาร์ติชัน (การแบ่งส่วนข้อมูลในดิสก์)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_9.json",
+    "bank_index": 1,
+    "entry_key": "パーテーション",
+    "term": "パーテーション",
+    "reading": "パーテーション",
+    "seq": 1100800,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "partition",
+        "context": {
+          "term": "パーテーション",
+          "reading": "パーテーション"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "room divider",
+        "context": {
+          "term": "パーテーション",
+          "reading": "パーテーション"
+        }
+      }
+    ],
+    "g": [
+      "partition",
+      "room divider",
+      "partition (on a disk)"
+    ],
+    "g_th": [
+      "ฉากกั้นห้อง",
+      "พาร์ทิชัน (ส่วนแบ่งบนดิสก์)",
+      "พาร์ติชัน (การแบ่งส่วนข้อมูลในดิสก์)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_9.json",
+    "bank_index": 84,
+    "entry_key": "パウンドケーキ",
+    "term": "パウンドケーキ",
+    "reading": "パウンドケーキ",
+    "seq": 1101360,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "pound cake",
+        "context": {
+          "term": "パウンドケーキ",
+          "reading": "パウンドケーキ"
+        }
+      }
+    ],
+    "g": [
+      "pound cake"
+    ],
+    "g_th": [
+      "เค้กปอนด์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  }
+]

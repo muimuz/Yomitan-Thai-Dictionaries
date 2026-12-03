@@ -1,0 +1,2341 @@
+[
+  {
+    "bank_file": "term_bank_205.json",
+    "bank_index": 100,
+    "entry_key": "ゲリピー",
+    "term": "ゲリピー",
+    "reading": "ゲリピー",
+    "seq": 2858433,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "diarrhea",
+        "context": {
+          "term": "ゲリピー",
+          "reading": "ゲリピー"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "diarrhoea",
+        "context": {
+          "term": "ゲリピー",
+          "reading": "ゲリピー"
+        }
+      }
+    ],
+    "g": [
+      "diarrhea",
+      "diarrhoea"
+    ],
+    "g_th": [
+      "ท้องเสีย",
+      "ท้องเสีย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_205.json",
+    "bank_index": 609,
+    "entry_key": "何方",
+    "term": "何方",
+    "reading": "いずかた",
+    "seq": 2858702,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "where",
+        "context": {
+          "term": "何方",
+          "reading": "いずかた"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "who",
+        "context": {
+          "term": "何方",
+          "reading": "いずかた"
+        }
+      }
+    ],
+    "g": [
+      "which way",
+      "which direction",
+      "where",
+      "who"
+    ],
+    "g_th": [
+      "ทางไหน",
+      "ทิศทางใด",
+      "ที่ไหน",
+      "ใคร"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_205.json",
+    "bank_index": 1246,
+    "entry_key": "高血糖症",
+    "term": "高血糖症",
+    "reading": "こうけっとうしょう",
+    "seq": 2859018,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "hyperglycemia; hyperglycaemia; high blood sugar",
+        "context": {
+          "term": "高血糖症",
+          "reading": "こうけっとうしょう"
+        }
+      }
+    ],
+    "g": [
+      "hyperglycemia"
+    ],
+    "g_th": [
+      "ภาวะน้ำตาลในเลือดสูง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "hyperglycemia; hyperglycaemia; high blood sugar"
+    ],
+    "xr_th": [
+      "ภาวะน้ำตาลในเลือดสูง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_205.json",
+    "bank_index": 1390,
+    "entry_key": "卿",
+    "term": "卿",
+    "reading": "けい",
+    "seq": 2859092,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "you",
+        "context": {
+          "term": "卿",
+          "reading": "けい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "you",
+        "context": {
+          "term": "卿",
+          "reading": "けい"
+        }
+      }
+    ],
+    "g": [
+      "you",
+      "you"
+    ],
+    "g_th": [
+      "คุณ",
+      "คุณ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "used to address someone of equal or lower status",
+      "used by a ruler to address a subject"
+    ],
+    "n_th": [
+      "ใช้เรียกผู้มีสถานะเท่ากันหรือต่ำกว่า",
+      "ใช้เมื่อผู้ปกครองกล่าวกับผู้ใต้ปกครอง"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_205.json",
+    "bank_index": 1597,
+    "entry_key": "ぶちのめす",
+    "term": "ぶちのめす",
+    "reading": "ぶちのめす",
+    "seq": 2859186,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to knock (someone) down",
+        "context": {
+          "term": "ぶちのめす",
+          "reading": "ぶちのめす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to floor",
+        "context": {
+          "term": "ぶちのめす",
+          "reading": "ぶちのめす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to beat up",
+        "context": {
+          "term": "ぶちのめす",
+          "reading": "ぶちのめす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to beat to a pulp",
+        "context": {
+          "term": "ぶちのめす",
+          "reading": "ぶちのめす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to deal a devastating blow (from which one cannot recover)",
+        "context": {
+          "term": "ぶちのめす",
+          "reading": "ぶちのめす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "to devastate (emotionally)",
+        "context": {
+          "term": "ぶちのめす",
+          "reading": "ぶちのめす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "to crush",
+        "context": {
+          "term": "ぶちのめす",
+          "reading": "ぶちのめす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "to overwhelm",
+        "context": {
+          "term": "ぶちのめす",
+          "reading": "ぶちのめす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "to give (an opponent) a drubbing",
+        "context": {
+          "term": "ぶちのめす",
+          "reading": "ぶちのめす"
+        }
+      }
+    ],
+    "g": [
+      "to knock (someone) down",
+      "to floor",
+      "to beat up",
+      "to beat to a pulp",
+      "to deal a devastating blow (from which one cannot recover)",
+      "to devastate (emotionally)",
+      "to crush",
+      "to overwhelm",
+      "to defeat resoundingly",
+      "to give (an opponent) a drubbing"
+    ],
+    "g_th": [
+      "ทำให้ (ใครบางคน) ล้มลง",
+      "ทำให้ล้มลงกับพื้น",
+      "ซ้อม",
+      "ซ้อมจนปางตาย",
+      "โจมตีอย่างหนักจนฟื้นตัวไม่ได้",
+      "ทำให้เสียใจอย่างรุนแรง",
+      "บดขยี้",
+      "ครอบงำ; ถาโถมใส่",
+      "เอาชนะอย่างขาดลอย",
+      "เอาชนะคู่ต่อสู้อย่างยับเยิน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_205.json",
+    "bank_index": 1598,
+    "entry_key": "打ちのめす",
+    "term": "打ちのめす",
+    "reading": "ぶちのめす",
+    "seq": 2859186,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to knock (someone) down",
+        "context": {
+          "term": "打ちのめす",
+          "reading": "ぶちのめす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to floor",
+        "context": {
+          "term": "打ちのめす",
+          "reading": "ぶちのめす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to beat up",
+        "context": {
+          "term": "打ちのめす",
+          "reading": "ぶちのめす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to beat to a pulp",
+        "context": {
+          "term": "打ちのめす",
+          "reading": "ぶちのめす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to deal a devastating blow (from which one cannot recover)",
+        "context": {
+          "term": "打ちのめす",
+          "reading": "ぶちのめす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "to devastate (emotionally)",
+        "context": {
+          "term": "打ちのめす",
+          "reading": "ぶちのめす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "to crush",
+        "context": {
+          "term": "打ちのめす",
+          "reading": "ぶちのめす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "to overwhelm",
+        "context": {
+          "term": "打ちのめす",
+          "reading": "ぶちのめす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "to give (an opponent) a drubbing",
+        "context": {
+          "term": "打ちのめす",
+          "reading": "ぶちのめす"
+        }
+      }
+    ],
+    "g": [
+      "to knock (someone) down",
+      "to floor",
+      "to beat up",
+      "to beat to a pulp",
+      "to deal a devastating blow (from which one cannot recover)",
+      "to devastate (emotionally)",
+      "to crush",
+      "to overwhelm",
+      "to defeat resoundingly",
+      "to give (an opponent) a drubbing"
+    ],
+    "g_th": [
+      "ทำให้ (ใครบางคน) ล้มลง",
+      "ทำให้ล้มลงกับพื้น",
+      "ซ้อม",
+      "ซ้อมจนปางตาย",
+      "โจมตีอย่างหนักจนฟื้นตัวไม่ได้",
+      "ทำให้เสียใจอย่างรุนแรง",
+      "บดขยี้",
+      "ครอบงำ; ถาโถมใส่",
+      "เอาชนะอย่างขาดลอย",
+      "เอาชนะคู่ต่อสู้อย่างยับเยิน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_206.json",
+    "bank_index": 4,
+    "entry_key": "オサレ",
+    "term": "オサレ",
+    "reading": "オサレ",
+    "seq": 2859357,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "fashionable",
+        "context": {
+          "term": "オサレ",
+          "reading": "オサレ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "stylish",
+        "context": {
+          "term": "オサレ",
+          "reading": "オサレ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "chic",
+        "context": {
+          "term": "オサレ",
+          "reading": "オサレ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① stylish; fashionable; trendy; chic; smartly dressed; careful about one's appearance",
+        "context": {
+          "term": "オサレ",
+          "reading": "オサレ"
+        }
+      }
+    ],
+    "g": [
+      "fashionable",
+      "stylish",
+      "chic"
+    ],
+    "g_th": [
+      "ทันสมัย",
+      "มีสไตล์",
+      "เก๋ไก๋"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "oft. used sarcastically"
+    ],
+    "n_th": [
+      "มักใช้ในเชิงประชดประชัน"
+    ],
+    "xr": [
+      "① stylish; fashionable; trendy; chic; smartly dressed; careful about one's appearance"
+    ],
+    "xr_th": [
+      "① มีสไตล์; ทันสมัย; ตามกระแสนิยม; เก๋ไก๋; แต่งตัวดูดี; ใส่ใจรูปลักษณ์ของตน"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_206.json",
+    "bank_index": 5,
+    "entry_key": "おされ",
+    "term": "おされ",
+    "reading": "おされ",
+    "seq": 2859357,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "fashionable",
+        "context": {
+          "term": "おされ",
+          "reading": "おされ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "stylish",
+        "context": {
+          "term": "おされ",
+          "reading": "おされ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "chic",
+        "context": {
+          "term": "おされ",
+          "reading": "おされ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① stylish; fashionable; trendy; chic; smartly dressed; careful about one's appearance",
+        "context": {
+          "term": "おされ",
+          "reading": "おされ"
+        }
+      }
+    ],
+    "g": [
+      "fashionable",
+      "stylish",
+      "chic"
+    ],
+    "g_th": [
+      "ทันสมัย",
+      "มีสไตล์",
+      "เก๋ไก๋"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "oft. used sarcastically"
+    ],
+    "n_th": [
+      "มักใช้ในเชิงประชดประชัน"
+    ],
+    "xr": [
+      "① stylish; fashionable; trendy; chic; smartly dressed; careful about one's appearance"
+    ],
+    "xr_th": [
+      "① มีสไตล์; ทันสมัย; ตามกระแสนิยม; เก๋ไก๋; แต่งตัวดูดี; ใส่ใจรูปลักษณ์ของตน"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_206.json",
+    "bank_index": 9,
+    "entry_key": "ｋｇ",
+    "term": "ｋｇ",
+    "reading": "ケー・ジー",
+    "seq": 2859360,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "kilogramme",
+        "context": {
+          "term": "ｋｇ",
+          "reading": "ケー・ジー"
+        }
+      }
+    ],
+    "g": [
+      "kilogram",
+      "kilogramme"
+    ],
+    "g_th": [
+      "กิโลกรัม",
+      "กิโลกรัม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "usu. read キロ"
+    ],
+    "n_th": [
+      "มักอ่านว่า กิโล"
+    ],
+    "xr": [
+      "② kilogram; kilogramme"
+    ],
+    "xr_th": [
+      "② กิโลกรัม"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_206.json",
+    "bank_index": 11,
+    "entry_key": "身体的",
+    "term": "身体的",
+    "reading": "しんたいてき",
+    "seq": 2859361,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "physical",
+        "context": {
+          "term": "身体的",
+          "reading": "しんたいてき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "bodily",
+        "context": {
+          "term": "身体的",
+          "reading": "しんたいてき"
+        }
+      }
+    ],
+    "g": [
+      "physical",
+      "bodily"
+    ],
+    "g_th": [
+      "ทางกายภาพ",
+      "เกี่ยวกับร่างกาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_206.json",
+    "bank_index": 27,
+    "entry_key": "雲消霧散",
+    "term": "雲消霧散",
+    "reading": "うんしょうむさん",
+    "seq": 2859369,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "vanishing like mist",
+        "context": {
+          "term": "雲消霧散",
+          "reading": "うんしょうむさん"
+        }
+      }
+    ],
+    "g": [
+      "vanishing like mist"
+    ],
+    "g_th": [
+      "หายไปดั่งหมอกสลาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "vanishing like mist"
+    ],
+    "xr_th": [
+      "เลือนหายไปราวกับหมอก"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_206.json",
+    "bank_index": 28,
+    "entry_key": "ゲル",
+    "term": "ゲル",
+    "reading": "ゲル",
+    "seq": 2859370,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "money",
+        "context": {
+          "term": "ゲル",
+          "reading": "ゲル"
+        }
+      }
+    ],
+    "g": [
+      "money"
+    ],
+    "g_th": [
+      "เงิน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "pre-WWII students' slang"
+    ],
+    "n_th": [
+      "คำสแลงนักเรียนก่อนสงครามโลกครั้งที่สอง"
+    ],
+    "xr": [
+      "money"
+    ],
+    "xr_th": [
+      "เงิน"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_206.json",
+    "bank_index": 37,
+    "entry_key": "幼少時",
+    "term": "幼少時",
+    "reading": "ようしょうじ",
+    "seq": 2859376,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "childhood",
+        "context": {
+          "term": "幼少時",
+          "reading": "ようしょうじ"
+        }
+      }
+    ],
+    "g": [
+      "childhood"
+    ],
+    "g_th": [
+      "วัยเด็ก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_206.json",
+    "bank_index": 48,
+    "entry_key": "俎上の鯉",
+    "term": "俎上の鯉",
+    "reading": "そじょうのこい",
+    "seq": 2859385,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "someone doomed to their fate",
+        "context": {
+          "term": "俎上の鯉",
+          "reading": "そじょうのこい"
+        }
+      }
+    ],
+    "g": [
+      "someone doomed to their fate"
+    ],
+    "g_th": [
+      "ผู้ที่ต้องเผชิญชะตากรรมของตน"
+    ],
+    "ig": [
+      "fish on the chopping board"
+    ],
+    "ig_th": [
+      "ปลาบนเขียง"
+    ],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "someone doomed to their fate"
+    ],
+    "xr_th": [
+      "ผู้ที่หนีชะตากรรมไม่พ้น"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_206.json",
+    "bank_index": 49,
+    "entry_key": "俎上之鯉",
+    "term": "俎上之鯉",
+    "reading": "そじょうのこい",
+    "seq": 2859385,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "someone doomed to their fate",
+        "context": {
+          "term": "俎上之鯉",
+          "reading": "そじょうのこい"
+        }
+      }
+    ],
+    "g": [
+      "someone doomed to their fate"
+    ],
+    "g_th": [
+      "ผู้ที่ต้องเผชิญชะตากรรมของตน"
+    ],
+    "ig": [
+      "fish on the chopping board"
+    ],
+    "ig_th": [
+      "ปลาบนเขียง"
+    ],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "someone doomed to their fate"
+    ],
+    "xr_th": [
+      "ผู้ที่หนีชะตากรรมไม่พ้น"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_206.json",
+    "bank_index": 56,
+    "entry_key": "網羅率",
+    "term": "網羅率",
+    "reading": "もうらりつ",
+    "seq": 2859388,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "coverage",
+        "context": {
+          "term": "網羅率",
+          "reading": "もうらりつ"
+        }
+      }
+    ],
+    "g": [
+      "coverage"
+    ],
+    "g_th": [
+      "ความครอบคลุม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_206.json",
+    "bank_index": 67,
+    "entry_key": "やるじゃん",
+    "term": "やるじゃん",
+    "reading": "やるじゃん",
+    "seq": 2859392,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "well done!",
+        "context": {
+          "term": "やるじゃん",
+          "reading": "やるじゃん"
+        }
+      }
+    ],
+    "g": [
+      "way to go!",
+      "well done!"
+    ],
+    "g_th": [
+      "เยี่ยมไปเลย!",
+      "ทำได้ดีมาก!"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_206.json",
+    "bank_index": 76,
+    "entry_key": "携帯性",
+    "term": "携帯性",
+    "reading": "けいたいせい",
+    "seq": 2859396,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "portability",
+        "context": {
+          "term": "携帯性",
+          "reading": "けいたいせい"
+        }
+      }
+    ],
+    "g": [
+      "portability"
+    ],
+    "g_th": [
+      "ความสะดวกในการพกพา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_206.json",
+    "bank_index": 80,
+    "entry_key": "見向き",
+    "term": "見向き",
+    "reading": "みむき",
+    "seq": 2859399,
+    "needs": [
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "usu. with neg. sentence",
+        "context": {
+          "term": "見向き",
+          "reading": "みむき"
+        }
+      }
+    ],
+    "g": [
+      "looking towards",
+      "taking notice (of)",
+      "showing interest (in)"
+    ],
+    "g_th": [
+      "มองไปทาง",
+      "การใส่ใจ",
+      "การแสดงความสนใจ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "usu. with neg. sentence"
+    ],
+    "n_th": [
+      "มักใช้ในประโยคปฏิเสธ"
+    ],
+    "xr": [
+      "taking no notice (of); showing no interest (in); paying no attention (to); ignoring completely"
+    ],
+    "xr_th": [
+      "ไม่ใส่ใจ; ไม่สนใจ; เมินเฉยโดยสิ้นเชิง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_206.json",
+    "bank_index": 81,
+    "entry_key": "スーパークラス",
+    "term": "スーパークラス",
+    "reading": "スーパークラス",
+    "seq": 2859400,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "superclass",
+        "context": {
+          "term": "スーパークラス",
+          "reading": "スーパークラス"
+        }
+      }
+    ],
+    "g": [
+      "superclass"
+    ],
+    "g_th": [
+      "ซูเปอร์คลาส"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "subclass"
+    ],
+    "xr_th": [
+      "คลาสย่อย"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_206.json",
+    "bank_index": 82,
+    "entry_key": "完成物",
+    "term": "完成物",
+    "reading": "かんせいぶつ",
+    "seq": 2859401,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "finished product",
+        "context": {
+          "term": "完成物",
+          "reading": "かんせいぶつ"
+        }
+      }
+    ],
+    "g": [
+      "finished product",
+      "final product"
+    ],
+    "g_th": [
+      "ผลิตภัณฑ์สำเร็จรูป",
+      "ผลิตภัณฑ์ขั้นสุดท้าย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_206.json",
+    "bank_index": 83,
+    "entry_key": "目を皿のようにする",
+    "term": "目を皿のようにする",
+    "reading": "めをさらのようにする",
+    "seq": 2859402,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "to open one's eyes wide",
+        "context": {
+          "term": "目を皿のようにする",
+          "reading": "めをさらのようにする"
+        }
+      }
+    ],
+    "g": [
+      "to open one's eyes wide"
+    ],
+    "g_th": [
+      "เบิกตากว้าง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "to open one's eyes wide"
+    ],
+    "xr_th": [
+      "เบิกตากว้าง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_206.json",
+    "bank_index": 90,
+    "entry_key": "ふん捕まえる",
+    "term": "ふん捕まえる",
+    "reading": "ふんづかまえる",
+    "seq": 2859404,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to catch",
+        "context": {
+          "term": "ふん捕まえる",
+          "reading": "ふんづかまえる"
+        }
+      }
+    ],
+    "g": [
+      "to grab hold of",
+      "to catch"
+    ],
+    "g_th": [
+      "คว้าจับไว้",
+      "จับ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① to catch; to capture; to arrest; to seize; to restrain"
+    ],
+    "xr_th": [
+      "① จับ; จับกุม; ยึด; ควบคุม"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_206.json",
+    "bank_index": 94,
+    "entry_key": "鼻風",
+    "term": "鼻風",
+    "reading": "はなかぜ",
+    "seq": 2859407,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "head cold",
+        "context": {
+          "term": "鼻風",
+          "reading": "はなかぜ"
+        }
+      }
+    ],
+    "g": [
+      "head cold",
+      "snorting (esp. of a horse, cow, etc.)",
+      "heavy nasal breathing"
+    ],
+    "g_th": [
+      "หวัดลงจมูก",
+      "การพ่นลมหายใจเสียงดัง (โดยเฉพาะม้าหรือวัว)",
+      "การหายใจทางจมูกเสียงดัง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "head cold"
+    ],
+    "xr_th": [
+      "หวัดขึ้นจมูก"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_206.json",
+    "bank_index": 102,
+    "entry_key": "目頭が熱くなる",
+    "term": "目頭が熱くなる",
+    "reading": "めがしらがあつくなる",
+    "seq": 2859413,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to be moved to tears",
+        "context": {
+          "term": "目頭が熱くなる",
+          "reading": "めがしらがあつくなる"
+        }
+      }
+    ],
+    "g": [
+      "to be moved to tears"
+    ],
+    "g_th": [
+      "ซาบซึ้งจนน้ำตาไหล"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_206.json",
+    "bank_index": 363,
+    "entry_key": "三足",
+    "term": "三足",
+    "reading": "さんそく",
+    "seq": 2859561,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "tripod",
+        "context": {
+          "term": "三足",
+          "reading": "さんそく"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① tripod; three legs",
+        "context": {
+          "term": "三足",
+          "reading": "さんそく"
+        }
+      }
+    ],
+    "g": [
+      "three legs",
+      "tripod",
+      "three pairs"
+    ],
+    "g_th": [
+      "สามขา",
+      "ขาตั้งสามขา",
+      "สามคู่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① tripod; three legs"
+    ],
+    "xr_th": [
+      "① ขาตั้งสามขา; สามขา"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_206.json",
+    "bank_index": 364,
+    "entry_key": "３足",
+    "term": "３足",
+    "reading": "さんそく",
+    "seq": 2859561,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "tripod",
+        "context": {
+          "term": "３足",
+          "reading": "さんそく"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① tripod; three legs",
+        "context": {
+          "term": "３足",
+          "reading": "さんそく"
+        }
+      }
+    ],
+    "g": [
+      "three legs",
+      "tripod",
+      "three pairs"
+    ],
+    "g_th": [
+      "สามขา",
+      "ขาตั้งสามขา",
+      "สามคู่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① tripod; three legs"
+    ],
+    "xr_th": [
+      "① ขาตั้งสามขา; สามขา"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_206.json",
+    "bank_index": 365,
+    "entry_key": "三足",
+    "term": "三足",
+    "reading": "さんぞく",
+    "seq": 2859561,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "tripod",
+        "context": {
+          "term": "三足",
+          "reading": "さんぞく"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① tripod; three legs",
+        "context": {
+          "term": "三足",
+          "reading": "さんぞく"
+        }
+      }
+    ],
+    "g": [
+      "three legs",
+      "tripod",
+      "three pairs"
+    ],
+    "g_th": [
+      "สามขา",
+      "ขาตั้งสามขา",
+      "สามคู่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① tripod; three legs"
+    ],
+    "xr_th": [
+      "① ขาตั้งสามขา; สามขา"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_206.json",
+    "bank_index": 366,
+    "entry_key": "３足",
+    "term": "３足",
+    "reading": "さんぞく",
+    "seq": 2859561,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "tripod",
+        "context": {
+          "term": "３足",
+          "reading": "さんぞく"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① tripod; three legs",
+        "context": {
+          "term": "３足",
+          "reading": "さんぞく"
+        }
+      }
+    ],
+    "g": [
+      "three legs",
+      "tripod",
+      "three pairs"
+    ],
+    "g_th": [
+      "สามขา",
+      "ขาตั้งสามขา",
+      "สามคู่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① tripod; three legs"
+    ],
+    "xr_th": [
+      "① ขาตั้งสามขา; สามขา"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_207.json",
+    "bank_index": 5,
+    "entry_key": "伝染性単核症",
+    "term": "伝染性単核症",
+    "reading": "でんせんせいたんかくしょう",
+    "seq": 2860372,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "infectious mononucleosis",
+        "context": {
+          "term": "伝染性単核症",
+          "reading": "でんせんせいたんかくしょう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "mono",
+        "context": {
+          "term": "伝染性単核症",
+          "reading": "でんせんせいたんかくしょう"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "infectious mononucleosis; mono; glandular fever",
+        "context": {
+          "term": "伝染性単核症",
+          "reading": "でんせんせいたんかくしょう"
+        }
+      }
+    ],
+    "g": [
+      "infectious mononucleosis",
+      "mono",
+      "glandular fever"
+    ],
+    "g_th": [
+      "โรคโมโนนิวคลีโอซิสติดเชื้อ",
+      "โมโน (โรคโมโนนิวคลีโอซิส)",
+      "ไข้ต่อมน้ำเหลือง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "infectious mononucleosis; mono; glandular fever"
+    ],
+    "xr_th": [
+      "โรคโมโนนิวคลีโอซิสติดเชื้อ; โมโน; ไข้ต่อมน้ำเหลือง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_207.json",
+    "bank_index": 9,
+    "entry_key": "社交室",
+    "term": "社交室",
+    "reading": "しゃこうしつ",
+    "seq": 2860373,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "lounge",
+        "context": {
+          "term": "社交室",
+          "reading": "しゃこうしつ"
+        }
+      }
+    ],
+    "g": [
+      "day room (e.g. on a liner)",
+      "lounge",
+      "social hall"
+    ],
+    "g_th": [
+      "ห้องพักผ่อนกลางวัน (เช่น บนเรือโดยสาร)",
+      "ห้องพักผ่อน",
+      "หอประชุมสังคม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_207.json",
+    "bank_index": 14,
+    "entry_key": "家庭婦人",
+    "term": "家庭婦人",
+    "reading": "かていふじん",
+    "seq": 2860376,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "housewife",
+        "context": {
+          "term": "家庭婦人",
+          "reading": "かていふじん"
+        }
+      }
+    ],
+    "g": [
+      "housewife"
+    ],
+    "g_th": [
+      "แม่บ้าน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_207.json",
+    "bank_index": 17,
+    "entry_key": "甄別",
+    "term": "甄別",
+    "reading": "けんべつ",
+    "seq": 2860378,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "distinction",
+        "context": {
+          "term": "甄別",
+          "reading": "けんべつ"
+        }
+      }
+    ],
+    "g": [
+      "distinction"
+    ],
+    "g_th": [
+      "การแยกแยะ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_207.json",
+    "bank_index": 24,
+    "entry_key": "おま環",
+    "term": "おま環",
+    "reading": "おまかん",
+    "seq": 2860382,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "unavailability of online content or services in one's country (e.g. due to licensing agreements); geo-blocking",
+        "context": {
+          "term": "おま環",
+          "reading": "おまかん"
+        }
+      }
+    ],
+    "g": [
+      "computer environment-specific bug"
+    ],
+    "g_th": [
+      "ข้อผิดพลาดที่เกิดจากสภาพแวดล้อมคอมพิวเตอร์เฉพาะเครื่อง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "from お前の環境"
+    ],
+    "n_th": [
+      "ที่มาจากวลีที่หมายถึงสภาพแวดล้อมของคุณ"
+    ],
+    "xr": [
+      "unavailability of online content or services in one's country (e.g. due to licensing agreements); geo-blocking"
+    ],
+    "xr_th": [
+      "การที่เนื้อหาหรือบริการออนไลน์ไม่พร้อมให้ใช้ในประเทศของตน (เช่น เนื่องจากข้อตกลงการอนุญาตให้ใช้สิทธิ); การปิดกั้นตามภูมิภาค"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_207.json",
+    "bank_index": 29,
+    "entry_key": "以深",
+    "term": "以深",
+    "reading": "いしん",
+    "seq": 2860386,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "... and below",
+        "context": {
+          "term": "以深",
+          "reading": "いしん"
+        }
+      }
+    ],
+    "g": [
+      "... or deeper",
+      "... and below"
+    ],
+    "g_th": [
+      "... หรือลึกกว่านั้น",
+      "...และต่ำกว่า"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_207.json",
+    "bank_index": 39,
+    "entry_key": "学術的",
+    "term": "学術的",
+    "reading": "がくじゅつてき",
+    "seq": 2860391,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "academic",
+        "context": {
+          "term": "学術的",
+          "reading": "がくじゅつてき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "scientific",
+        "context": {
+          "term": "学術的",
+          "reading": "がくじゅつてき"
+        }
+      }
+    ],
+    "g": [
+      "academic",
+      "scholarly",
+      "scientific"
+    ],
+    "g_th": [
+      "เชิงวิชาการ",
+      "เชิงวิชาการ",
+      "เชิงวิทยาศาสตร์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_207.json",
+    "bank_index": 42,
+    "entry_key": "表層Ｗｅｂ",
+    "term": "表層Ｗｅｂ",
+    "reading": "ひょうそうウェブ",
+    "seq": 2860393,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "deep web; invisible web",
+        "context": {
+          "term": "表層Ｗｅｂ",
+          "reading": "ひょうそうウェブ"
+        }
+      }
+    ],
+    "g": [
+      "surface web",
+      "visible web"
+    ],
+    "g_th": [
+      "เว็บที่เข้าถึงได้ทั่วไป",
+      "เว็บที่ค้นหาและเข้าถึงได้ทั่วไป"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "deep web; invisible web"
+    ],
+    "xr_th": [
+      "เว็บลึก; เว็บที่มองไม่เห็น"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_207.json",
+    "bank_index": 43,
+    "entry_key": "表層ウェブ",
+    "term": "表層ウェブ",
+    "reading": "ひょうそうウェブ",
+    "seq": 2860393,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "deep web; invisible web",
+        "context": {
+          "term": "表層ウェブ",
+          "reading": "ひょうそうウェブ"
+        }
+      }
+    ],
+    "g": [
+      "surface web",
+      "visible web"
+    ],
+    "g_th": [
+      "เว็บที่เข้าถึงได้ทั่วไป",
+      "เว็บที่ค้นหาและเข้าถึงได้ทั่วไป"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "deep web; invisible web"
+    ],
+    "xr_th": [
+      "เว็บลึก; เว็บที่มองไม่เห็น"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_207.json",
+    "bank_index": 46,
+    "entry_key": "サーフェスウェブ",
+    "term": "サーフェスウェブ",
+    "reading": "サーフェスウェブ",
+    "seq": 2860394,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "deep web; invisible web",
+        "context": {
+          "term": "サーフェスウェブ",
+          "reading": "サーフェスウェブ"
+        }
+      }
+    ],
+    "g": [
+      "surface web",
+      "visible web"
+    ],
+    "g_th": [
+      "เว็บที่เข้าถึงได้ทั่วไป",
+      "เว็บที่ค้นหาและเข้าถึงได้ทั่วไป"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "deep web; invisible web"
+    ],
+    "xr_th": [
+      "เว็บลึก; เว็บที่มองไม่เห็น"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_207.json",
+    "bank_index": 47,
+    "entry_key": "サーフェス・ウェブ",
+    "term": "サーフェス・ウェブ",
+    "reading": "サーフェス・ウェブ",
+    "seq": 2860394,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "deep web; invisible web",
+        "context": {
+          "term": "サーフェス・ウェブ",
+          "reading": "サーフェス・ウェブ"
+        }
+      }
+    ],
+    "g": [
+      "surface web",
+      "visible web"
+    ],
+    "g_th": [
+      "เว็บที่เข้าถึงได้ทั่วไป",
+      "เว็บที่ค้นหาและเข้าถึงได้ทั่วไป"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "deep web; invisible web"
+    ],
+    "xr_th": [
+      "เว็บลึก; เว็บที่มองไม่เห็น"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_207.json",
+    "bank_index": 50,
+    "entry_key": "排水口",
+    "term": "排水口",
+    "reading": "はいすいこう",
+    "seq": 2860399,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "drain",
+        "context": {
+          "term": "排水口",
+          "reading": "はいすいこう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "overflow",
+        "context": {
+          "term": "排水口",
+          "reading": "はいすいこう"
+        }
+      }
+    ],
+    "g": [
+      "drain",
+      "overflow"
+    ],
+    "g_th": [
+      "ท่อระบายน้ำ",
+      "ช่องน้ำล้น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_207.json",
+    "bank_index": 52,
+    "entry_key": "黒子",
+    "term": "黒子",
+    "reading": "こくし",
+    "seq": 2860401,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "lentigo",
+        "context": {
+          "term": "黒子",
+          "reading": "こくし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "mole",
+        "context": {
+          "term": "黒子",
+          "reading": "こくし"
+        }
+      }
+    ],
+    "g": [
+      "lentigo",
+      "mole"
+    ],
+    "g_th": [
+      "กระสีน้ำตาล",
+      "ไฝ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_207.json",
+    "bank_index": 54,
+    "entry_key": "滑稽画",
+    "term": "滑稽画",
+    "reading": "こっけいが",
+    "seq": 2860402,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "caricature",
+        "context": {
+          "term": "滑稽画",
+          "reading": "こっけいが"
+        }
+      }
+    ],
+    "g": [
+      "caricature"
+    ],
+    "g_th": [
+      "ภาพล้อเลียน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "caricature"
+    ],
+    "xr_th": [
+      "ภาพล้อเลียน"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_207.json",
+    "bank_index": 56,
+    "entry_key": "ＫＫ",
+    "term": "ＫＫ",
+    "reading": "ケー・ケー",
+    "seq": 2860403,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "KK",
+        "context": {
+          "term": "ＫＫ",
+          "reading": "ケー・ケー"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "in company names",
+        "context": {
+          "term": "ＫＫ",
+          "reading": "ケー・ケー"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "stock company; corporation; kabushiki kaisha; KK",
+        "context": {
+          "term": "ＫＫ",
+          "reading": "ケー・ケー"
+        }
+      }
+    ],
+    "g": [
+      "Inc.",
+      "Ltd.",
+      "KK"
+    ],
+    "g_th": [
+      "บริษัทจำกัด",
+      "บริษัทจำกัด",
+      "บริษัทหุ้น; บริษัทจำกัดแบบคาบุชิกิไกชา (KK)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "in company names"
+    ],
+    "n_th": [
+      "ใช้ในชื่อบริษัท"
+    ],
+    "xr": [
+      "stock company; corporation; kabushiki kaisha; KK"
+    ],
+    "xr_th": [
+      "บริษัทหุ้น; นิติบุคคล; คาบุชิกิไกชา; KK"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_207.json",
+    "bank_index": 65,
+    "entry_key": "万策尽きる",
+    "term": "万策尽きる",
+    "reading": "ばんさくつきる",
+    "seq": 2860408,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to be at one's wits' end",
+        "context": {
+          "term": "万策尽きる",
+          "reading": "ばんさくつきる"
+        }
+      }
+    ],
+    "g": [
+      "to exhaust all possible means",
+      "to come to the end of one's resources",
+      "to reach the end of one's tether",
+      "to be at one's wits' end",
+      "to play one's last card"
+    ],
+    "g_th": [
+      "ใช้ทุกวิถีทางจนหมด",
+      "หมดหนทาง",
+      "ถึงขีดสุดของความอดทน",
+      "จนปัญญา",
+      "ใช้ไพ่ใบสุดท้าย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_207.json",
+    "bank_index": 71,
+    "entry_key": "主",
+    "term": "主",
+    "reading": "しゅう",
+    "seq": 2860409,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "(one's) master",
+        "context": {
+          "term": "主",
+          "reading": "しゅう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "(one's) employer",
+        "context": {
+          "term": "主",
+          "reading": "しゅう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "(one's) lord",
+        "context": {
+          "term": "主",
+          "reading": "しゅう"
+        }
+      }
+    ],
+    "g": [
+      "(one's) master",
+      "(one's) employer",
+      "(one's) lord"
+    ],
+    "g_th": [
+      "นายของตน",
+      "นายจ้างของตน",
+      "เจ้านายของตน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① (one's) master; (one's) employer; (one's) lord"
+    ],
+    "xr_th": [
+      "① นาย; นายจ้าง; เจ้านายของตน"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_207.json",
+    "bank_index": 72,
+    "entry_key": "後がつかえる",
+    "term": "後がつかえる",
+    "reading": "あとがつかえる",
+    "seq": 2860410,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to make (the next person) wait",
+        "context": {
+          "term": "後がつかえる",
+          "reading": "あとがつかえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to hold up a place",
+        "context": {
+          "term": "後がつかえる",
+          "reading": "あとがつかえる"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① to stick; to get stuck; to get caught; to get jammed; to clog",
+        "context": {
+          "term": "後がつかえる",
+          "reading": "あとがつかえる"
+        }
+      }
+    ],
+    "g": [
+      "to make (the next person) wait",
+      "to hold up a place"
+    ],
+    "g_th": [
+      "ทำให้ (คนถัดไป) ต้องรอ",
+      "ทำให้สถานที่หนึ่งติดขัด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① to stick; to get stuck; to get caught; to get jammed; to clog"
+    ],
+    "xr_th": [
+      "① ติด; ติดขัด; ถูกเกี่ยวติด; ค้าง; อุดตัน"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_207.json",
+    "bank_index": 73,
+    "entry_key": "後が支える",
+    "term": "後が支える",
+    "reading": "あとがつかえる",
+    "seq": 2860410,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to make (the next person) wait",
+        "context": {
+          "term": "後が支える",
+          "reading": "あとがつかえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to hold up a place",
+        "context": {
+          "term": "後が支える",
+          "reading": "あとがつかえる"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① to stick; to get stuck; to get caught; to get jammed; to clog",
+        "context": {
+          "term": "後が支える",
+          "reading": "あとがつかえる"
+        }
+      }
+    ],
+    "g": [
+      "to make (the next person) wait",
+      "to hold up a place"
+    ],
+    "g_th": [
+      "ทำให้ (คนถัดไป) ต้องรอ",
+      "ทำให้สถานที่หนึ่งติดขัด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① to stick; to get stuck; to get caught; to get jammed; to clog"
+    ],
+    "xr_th": [
+      "① ติด; ติดขัด; ถูกเกี่ยวติด; ค้าง; อุดตัน"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_207.json",
+    "bank_index": 82,
+    "entry_key": "画面焼け",
+    "term": "画面焼け",
+    "reading": "がめんやけ",
+    "seq": 2860415,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "ghost image",
+        "context": {
+          "term": "画面焼け",
+          "reading": "がめんやけ"
+        }
+      }
+    ],
+    "g": [
+      "screen burn-in",
+      "ghost image"
+    ],
+    "g_th": [
+      "ภาพค้างบนหน้าจอ",
+      "ภาพติดหน้าจอ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① burn-in (on a screen); ghost image"
+    ],
+    "xr_th": [
+      "① ภาพค้างบนหน้าจอ; ภาพเงาติดจอ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_207.json",
+    "bank_index": 86,
+    "entry_key": "能書きを垂れる",
+    "term": "能書きを垂れる",
+    "reading": "のうがきをたれる",
+    "seq": 2860416,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to boast",
+        "context": {
+          "term": "能書きを垂れる",
+          "reading": "のうがきをたれる"
+        }
+      }
+    ],
+    "g": [
+      "to self-advertise",
+      "to boast",
+      "to dwell at length (on merits)"
+    ],
+    "g_th": [
+      "โฆษณาตนเอง",
+      "โอ้อวด",
+      "กล่าวถึงข้อดีอย่างยืดยาว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① advertising the excellence of one's wares; boasting; self-advertisement"
+    ],
+    "xr_th": [
+      "① โฆษณาคุณภาพสินค้าของตน; โอ้อวด; โฆษณาตนเอง"
+    ],
+    "ex": [],
+    "ex_th": []
+  }
+]

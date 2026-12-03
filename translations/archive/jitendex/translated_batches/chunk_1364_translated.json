@@ -1,0 +1,3053 @@
+[
+  {
+    "bank_file": "term_bank_54.json",
+    "bank_index": 1507,
+    "entry_key": "代替",
+    "term": "代替",
+    "reading": "だいかえ",
+    "seq": 1581470,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "substitution",
+        "context": {
+          "term": "代替",
+          "reading": "だいかえ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "alternative",
+        "context": {
+          "term": "代替",
+          "reading": "だいかえ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "substitute",
+        "context": {
+          "term": "代替",
+          "reading": "だいかえ"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "When applying for tickets, please give alternative dates.",
+        "context": {
+          "term": "代替",
+          "reading": "だいかえ",
+          "japanese_example": "切符を申し込まれる際は代替日もご指定ください。"
+        }
+      }
+    ],
+    "g": [
+      "substitution",
+      "alternative",
+      "substitute"
+    ],
+    "g_th": [
+      "การทดแทน",
+      "ทางเลือก",
+      "สิ่งทดแทน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "切符を申し込まれる際は代替日もご指定ください。",
+        "en": "When applying for tickets, please give alternative dates."
+      }
+    ],
+    "ex_th": [
+      "เมื่อสมัครซื้อตั๋ว โปรดระบุวันอื่นที่สะดวกด้วย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 0,
+    "entry_key": "反故",
+    "term": "反故",
+    "reading": "ほうご",
+    "seq": 1583210,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "wastepaper",
+        "context": {
+          "term": "反故",
+          "reading": "ほうご"
+        }
+      }
+    ],
+    "g": [
+      "wastepaper",
+      "scrap paper"
+    ],
+    "g_th": [
+      "กระดาษใช้แล้ว",
+      "เศษกระดาษ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 1,
+    "entry_key": "反古",
+    "term": "反古",
+    "reading": "ほうご",
+    "seq": 1583210,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "wastepaper",
+        "context": {
+          "term": "反古",
+          "reading": "ほうご"
+        }
+      }
+    ],
+    "g": [
+      "wastepaper",
+      "scrap paper"
+    ],
+    "g_th": [
+      "กระดาษใช้แล้ว",
+      "เศษกระดาษ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 2,
+    "entry_key": "反故",
+    "term": "反故",
+    "reading": "ほうぐ",
+    "seq": 1583210,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "wastepaper",
+        "context": {
+          "term": "反故",
+          "reading": "ほうぐ"
+        }
+      }
+    ],
+    "g": [
+      "wastepaper",
+      "scrap paper"
+    ],
+    "g_th": [
+      "กระดาษใช้แล้ว",
+      "เศษกระดาษ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 3,
+    "entry_key": "反古",
+    "term": "反古",
+    "reading": "ほうぐ",
+    "seq": 1583210,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "wastepaper",
+        "context": {
+          "term": "反古",
+          "reading": "ほうぐ"
+        }
+      }
+    ],
+    "g": [
+      "wastepaper",
+      "scrap paper"
+    ],
+    "g_th": [
+      "กระดาษใช้แล้ว",
+      "เศษกระดาษ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 4,
+    "entry_key": "反故",
+    "term": "反故",
+    "reading": "ほんご",
+    "seq": 1583210,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "wastepaper",
+        "context": {
+          "term": "反故",
+          "reading": "ほんご"
+        }
+      }
+    ],
+    "g": [
+      "wastepaper",
+      "scrap paper"
+    ],
+    "g_th": [
+      "กระดาษใช้แล้ว",
+      "เศษกระดาษ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 5,
+    "entry_key": "反古",
+    "term": "反古",
+    "reading": "ほんご",
+    "seq": 1583210,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "wastepaper",
+        "context": {
+          "term": "反古",
+          "reading": "ほんご"
+        }
+      }
+    ],
+    "g": [
+      "wastepaper",
+      "scrap paper"
+    ],
+    "g_th": [
+      "กระดาษใช้แล้ว",
+      "เศษกระดาษ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 6,
+    "entry_key": "反故",
+    "term": "反故",
+    "reading": "ほんぐ",
+    "seq": 1583210,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "wastepaper",
+        "context": {
+          "term": "反故",
+          "reading": "ほんぐ"
+        }
+      }
+    ],
+    "g": [
+      "wastepaper",
+      "scrap paper"
+    ],
+    "g_th": [
+      "กระดาษใช้แล้ว",
+      "เศษกระดาษ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 7,
+    "entry_key": "反古",
+    "term": "反古",
+    "reading": "ほんぐ",
+    "seq": 1583210,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "wastepaper",
+        "context": {
+          "term": "反古",
+          "reading": "ほんぐ"
+        }
+      }
+    ],
+    "g": [
+      "wastepaper",
+      "scrap paper"
+    ],
+    "g_th": [
+      "กระดาษใช้แล้ว",
+      "เศษกระดาษ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 8,
+    "entry_key": "反駁",
+    "term": "反駁",
+    "reading": "はんばく",
+    "seq": 1583220,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "refutation",
+        "context": {
+          "term": "反駁",
+          "reading": "はんばく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "rebuttal",
+        "context": {
+          "term": "反駁",
+          "reading": "はんばく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "retort",
+        "context": {
+          "term": "反駁",
+          "reading": "はんばく"
+        }
+      }
+    ],
+    "g": [
+      "refutation",
+      "rebuttal",
+      "retort"
+    ],
+    "g_th": [
+      "การโต้แย้งหักล้าง",
+      "คำโต้แย้ง",
+      "คำพูดโต้กลับ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "これらの事実には反駁の余地がない。",
+        "en": "These facts admit of no contradiction."
+      }
+    ],
+    "ex_th": [
+      "ข้อเท็จจริงเหล่านี้ไม่อาจโต้แย้งได้"
+    ]
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 9,
+    "entry_key": "反ばく",
+    "term": "反ばく",
+    "reading": "はんばく",
+    "seq": 1583220,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "refutation",
+        "context": {
+          "term": "反ばく",
+          "reading": "はんばく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "rebuttal",
+        "context": {
+          "term": "反ばく",
+          "reading": "はんばく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "retort",
+        "context": {
+          "term": "反ばく",
+          "reading": "はんばく"
+        }
+      }
+    ],
+    "g": [
+      "refutation",
+      "rebuttal",
+      "retort"
+    ],
+    "g_th": [
+      "การโต้แย้งหักล้าง",
+      "คำโต้แย้ง",
+      "คำพูดโต้กลับ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "これらの事実には反駁の余地がない。",
+        "en": "These facts admit of no contradiction."
+      }
+    ],
+    "ex_th": [
+      "ข้อเท็จจริงเหล่านี้ไม่อาจโต้แย้งได้"
+    ]
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 10,
+    "entry_key": "反駁",
+    "term": "反駁",
+    "reading": "はんぱく",
+    "seq": 1583220,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "refutation",
+        "context": {
+          "term": "反駁",
+          "reading": "はんぱく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "rebuttal",
+        "context": {
+          "term": "反駁",
+          "reading": "はんぱく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "retort",
+        "context": {
+          "term": "反駁",
+          "reading": "はんぱく"
+        }
+      }
+    ],
+    "g": [
+      "refutation",
+      "rebuttal",
+      "retort"
+    ],
+    "g_th": [
+      "การโต้แย้งหักล้าง",
+      "คำโต้แย้ง",
+      "คำพูดโต้กลับ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "これらの事実には反駁の余地がない。",
+        "en": "These facts admit of no contradiction."
+      }
+    ],
+    "ex_th": [
+      "ข้อเท็จจริงเหล่านี้ไม่อาจโต้แย้งได้"
+    ]
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 11,
+    "entry_key": "帆船",
+    "term": "帆船",
+    "reading": "はんせん",
+    "seq": 1583230,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "sailing boat",
+        "context": {
+          "term": "帆船",
+          "reading": "はんせん"
+        }
+      }
+    ],
+    "g": [
+      "sailing ship",
+      "sailing boat",
+      "sailing vessel"
+    ],
+    "g_th": [
+      "เรือใบ",
+      "เรือใบ",
+      "เรือกำปั่นใบ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 12,
+    "entry_key": "帆船",
+    "term": "帆船",
+    "reading": "ほぶね",
+    "seq": 1583230,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "sailing boat",
+        "context": {
+          "term": "帆船",
+          "reading": "ほぶね"
+        }
+      }
+    ],
+    "g": [
+      "sailing ship",
+      "sailing boat",
+      "sailing vessel"
+    ],
+    "g_th": [
+      "เรือใบ",
+      "เรือใบ",
+      "เรือกำปั่นใบ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 13,
+    "entry_key": "斑",
+    "term": "斑",
+    "reading": "ぶち",
+    "seq": 1583240,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "spots",
+        "context": {
+          "term": "斑",
+          "reading": "ぶち"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "speckles",
+        "context": {
+          "term": "斑",
+          "reading": "ぶち"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "mottles",
+        "context": {
+          "term": "斑",
+          "reading": "ぶち"
+        }
+      }
+    ],
+    "g": [
+      "spots",
+      "speckles",
+      "mottles"
+    ],
+    "g_th": [
+      "จุดด่าง",
+      "จุดเล็ก ๆ",
+      "รอยด่าง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 14,
+    "entry_key": "駁",
+    "term": "駁",
+    "reading": "ぶち",
+    "seq": 1583240,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "spots",
+        "context": {
+          "term": "駁",
+          "reading": "ぶち"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "speckles",
+        "context": {
+          "term": "駁",
+          "reading": "ぶち"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "mottles",
+        "context": {
+          "term": "駁",
+          "reading": "ぶち"
+        }
+      }
+    ],
+    "g": [
+      "spots",
+      "speckles",
+      "mottles"
+    ],
+    "g_th": [
+      "จุดด่าง",
+      "จุดเล็ก ๆ",
+      "รอยด่าง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 15,
+    "entry_key": "駮",
+    "term": "駮",
+    "reading": "ぶち",
+    "seq": 1583240,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "spots",
+        "context": {
+          "term": "駮",
+          "reading": "ぶち"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "speckles",
+        "context": {
+          "term": "駮",
+          "reading": "ぶち"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "mottles",
+        "context": {
+          "term": "駮",
+          "reading": "ぶち"
+        }
+      }
+    ],
+    "g": [
+      "spots",
+      "speckles",
+      "mottles"
+    ],
+    "g_th": [
+      "จุดด่าง",
+      "จุดเล็ก ๆ",
+      "รอยด่าง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 16,
+    "entry_key": "斑",
+    "term": "斑",
+    "reading": "はん",
+    "seq": 1583240,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "spots",
+        "context": {
+          "term": "斑",
+          "reading": "はん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "speckles",
+        "context": {
+          "term": "斑",
+          "reading": "はん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "mottles",
+        "context": {
+          "term": "斑",
+          "reading": "はん"
+        }
+      }
+    ],
+    "g": [
+      "spots",
+      "speckles",
+      "mottles"
+    ],
+    "g_th": [
+      "จุดด่าง",
+      "จุดเล็ก ๆ",
+      "รอยด่าง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 17,
+    "entry_key": "斑",
+    "term": "斑",
+    "reading": "ふ",
+    "seq": 1583240,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "spots",
+        "context": {
+          "term": "斑",
+          "reading": "ふ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "speckles",
+        "context": {
+          "term": "斑",
+          "reading": "ふ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "mottles",
+        "context": {
+          "term": "斑",
+          "reading": "ふ"
+        }
+      }
+    ],
+    "g": [
+      "spots",
+      "speckles",
+      "mottles"
+    ],
+    "g_th": [
+      "จุดด่าง",
+      "จุดเล็ก ๆ",
+      "รอยด่าง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 18,
+    "entry_key": "斑",
+    "term": "斑",
+    "reading": "ふち",
+    "seq": 1583240,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "spots",
+        "context": {
+          "term": "斑",
+          "reading": "ふち"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "speckles",
+        "context": {
+          "term": "斑",
+          "reading": "ふち"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "mottles",
+        "context": {
+          "term": "斑",
+          "reading": "ふち"
+        }
+      }
+    ],
+    "g": [
+      "spots",
+      "speckles",
+      "mottles"
+    ],
+    "g_th": [
+      "จุดด่าง",
+      "จุดเล็ก ๆ",
+      "รอยด่าง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 19,
+    "entry_key": "駁",
+    "term": "駁",
+    "reading": "ふち",
+    "seq": 1583240,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "spots",
+        "context": {
+          "term": "駁",
+          "reading": "ふち"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "speckles",
+        "context": {
+          "term": "駁",
+          "reading": "ふち"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "mottles",
+        "context": {
+          "term": "駁",
+          "reading": "ふち"
+        }
+      }
+    ],
+    "g": [
+      "spots",
+      "speckles",
+      "mottles"
+    ],
+    "g_th": [
+      "จุดด่าง",
+      "จุดเล็ก ๆ",
+      "รอยด่าง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 20,
+    "entry_key": "駮",
+    "term": "駮",
+    "reading": "ふち",
+    "seq": 1583240,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "spots",
+        "context": {
+          "term": "駮",
+          "reading": "ふち"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "speckles",
+        "context": {
+          "term": "駮",
+          "reading": "ふち"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "mottles",
+        "context": {
+          "term": "駮",
+          "reading": "ふち"
+        }
+      }
+    ],
+    "g": [
+      "spots",
+      "speckles",
+      "mottles"
+    ],
+    "g_th": [
+      "จุดด่าง",
+      "จุดเล็ก ๆ",
+      "รอยด่าง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 21,
+    "entry_key": "いいえ",
+    "term": "いいえ",
+    "reading": "いいえ",
+    "seq": 1583250,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "no",
+        "context": {
+          "term": "いいえ",
+          "reading": "いいえ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "you're welcome",
+        "context": {
+          "term": "いいえ",
+          "reading": "いいえ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "not at all",
+        "context": {
+          "term": "いいえ",
+          "reading": "いいえ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "don't mention it",
+        "context": {
+          "term": "いいえ",
+          "reading": "いいえ"
+        }
+      }
+    ],
+    "g": [
+      "no",
+      "you're welcome",
+      "not at all",
+      "don't mention it"
+    ],
+    "g_th": [
+      "ไม่",
+      "ด้วยความยินดี",
+      "ไม่เป็นไร",
+      "ไม่ต้องพูดถึงหรอก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "「机の中に本がありますか」「いいえ、ありません」",
+        "en": "\"Is there a book in the desk?\" \"No, there isn't.\""
+      }
+    ],
+    "ex_th": [
+      "\"ในโต๊ะมีหนังสือไหม\" \"ไม่มีครับ\""
+    ]
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 22,
+    "entry_key": "いえ",
+    "term": "いえ",
+    "reading": "いえ",
+    "seq": 1583250,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "no",
+        "context": {
+          "term": "いえ",
+          "reading": "いえ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "you're welcome",
+        "context": {
+          "term": "いえ",
+          "reading": "いえ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "not at all",
+        "context": {
+          "term": "いえ",
+          "reading": "いえ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "don't mention it",
+        "context": {
+          "term": "いえ",
+          "reading": "いえ"
+        }
+      }
+    ],
+    "g": [
+      "no",
+      "you're welcome",
+      "not at all",
+      "don't mention it"
+    ],
+    "g_th": [
+      "ไม่",
+      "ด้วยความยินดี",
+      "ไม่เป็นไร",
+      "ไม่ต้องพูดถึงหรอก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "「机の中に本がありますか」「いいえ、ありません」",
+        "en": "\"Is there a book in the desk?\" \"No, there isn't.\""
+      }
+    ],
+    "ex_th": [
+      "\"ในโต๊ะมีหนังสือไหม\" \"ไม่มีครับ\""
+    ]
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 23,
+    "entry_key": "避ける",
+    "term": "避ける",
+    "reading": "さける",
+    "seq": 1583260,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to ward off",
+        "context": {
+          "term": "避ける",
+          "reading": "さける"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "to avert",
+        "context": {
+          "term": "避ける",
+          "reading": "さける"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "to put aside",
+        "context": {
+          "term": "避ける",
+          "reading": "さける"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "to move out of the way",
+        "context": {
+          "term": "避ける",
+          "reading": "さける"
+        }
+      }
+    ],
+    "g": [
+      "to avoid (physical contact with)",
+      "to avoid (situation)",
+      "to evade (question, subject)",
+      "to shirk (one's responsibilities)",
+      "to ward off",
+      "to avert",
+      "to put aside",
+      "to move out of the way"
+    ],
+    "g_th": [
+      "หลีกเลี่ยง (การสัมผัสทางกาย)",
+      "หลีกเลี่ยง (สถานการณ์)",
+      "เลี่ยง (คำถาม หัวข้อ)",
+      "หลบเลี่ยง (ความรับผิดชอบ)",
+      "ปัดป้อง",
+      "ป้องกัน",
+      "วางไว้ข้าง ๆ",
+      "หลีกทาง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 24,
+    "entry_key": "避ける",
+    "term": "避ける",
+    "reading": "よける",
+    "seq": 1583260,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to ward off",
+        "context": {
+          "term": "避ける",
+          "reading": "よける"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "to avert",
+        "context": {
+          "term": "避ける",
+          "reading": "よける"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "to put aside",
+        "context": {
+          "term": "避ける",
+          "reading": "よける"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "to move out of the way",
+        "context": {
+          "term": "避ける",
+          "reading": "よける"
+        }
+      }
+    ],
+    "g": [
+      "to avoid (physical contact with)",
+      "to avoid (situation)",
+      "to evade (question, subject)",
+      "to shirk (one's responsibilities)",
+      "to ward off",
+      "to avert",
+      "to put aside",
+      "to move out of the way"
+    ],
+    "g_th": [
+      "หลีกเลี่ยง (การสัมผัสทางกาย)",
+      "หลีกเลี่ยง (สถานการณ์)",
+      "เลี่ยง (คำถาม หัวข้อ)",
+      "หลบเลี่ยง (ความรับผิดชอบ)",
+      "ปัดป้อง",
+      "ป้องกัน",
+      "วางไว้ข้าง ๆ",
+      "หลีกทาง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 25,
+    "entry_key": "除ける",
+    "term": "除ける",
+    "reading": "よける",
+    "seq": 1583260,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to ward off",
+        "context": {
+          "term": "除ける",
+          "reading": "よける"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "to avert",
+        "context": {
+          "term": "除ける",
+          "reading": "よける"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "to put aside",
+        "context": {
+          "term": "除ける",
+          "reading": "よける"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "to move out of the way",
+        "context": {
+          "term": "除ける",
+          "reading": "よける"
+        }
+      }
+    ],
+    "g": [
+      "to avoid (physical contact with)",
+      "to avoid (situation)",
+      "to evade (question, subject)",
+      "to shirk (one's responsibilities)",
+      "to ward off",
+      "to avert",
+      "to put aside",
+      "to move out of the way"
+    ],
+    "g_th": [
+      "หลีกเลี่ยง (การสัมผัสทางกาย)",
+      "หลีกเลี่ยง (สถานการณ์)",
+      "เลี่ยง (คำถาม หัวข้อ)",
+      "หลบเลี่ยง (ความรับผิดชอบ)",
+      "ปัดป้อง",
+      "ป้องกัน",
+      "วางไว้ข้าง ๆ",
+      "หลีกทาง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 26,
+    "entry_key": "飛沫",
+    "term": "飛沫",
+    "reading": "しぶき",
+    "seq": 1583270,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "spray",
+        "context": {
+          "term": "飛沫",
+          "reading": "しぶき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "splash",
+        "context": {
+          "term": "飛沫",
+          "reading": "しぶき"
+        }
+      }
+    ],
+    "g": [
+      "spray",
+      "splash"
+    ],
+    "g_th": [
+      "ละอองน้ำ",
+      "น้ำกระเซ็น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① splash; spray"
+    ],
+    "xr_th": [
+      "① น้ำกระเซ็น; ละอองน้ำ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 27,
+    "entry_key": "繁吹き",
+    "term": "繁吹き",
+    "reading": "しぶき",
+    "seq": 1583270,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "spray",
+        "context": {
+          "term": "繁吹き",
+          "reading": "しぶき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "splash",
+        "context": {
+          "term": "繁吹き",
+          "reading": "しぶき"
+        }
+      }
+    ],
+    "g": [
+      "spray",
+      "splash"
+    ],
+    "g_th": [
+      "ละอองน้ำ",
+      "น้ำกระเซ็น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① splash; spray"
+    ],
+    "xr_th": [
+      "① น้ำกระเซ็น; ละอองน้ำ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 28,
+    "entry_key": "繁吹",
+    "term": "繁吹",
+    "reading": "しぶき",
+    "seq": 1583270,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "spray",
+        "context": {
+          "term": "繁吹",
+          "reading": "しぶき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "splash",
+        "context": {
+          "term": "繁吹",
+          "reading": "しぶき"
+        }
+      }
+    ],
+    "g": [
+      "spray",
+      "splash"
+    ],
+    "g_th": [
+      "ละอองน้ำ",
+      "น้ำกระเซ็น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① splash; spray"
+    ],
+    "xr_th": [
+      "① น้ำกระเซ็น; ละอองน้ำ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 31,
+    "entry_key": "美男子",
+    "term": "美男子",
+    "reading": "びだんし",
+    "seq": 1583280,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "handsome man",
+        "context": {
+          "term": "美男子",
+          "reading": "びだんし"
+        }
+      }
+    ],
+    "g": [
+      "handsome man"
+    ],
+    "g_th": [
+      "ชายรูปงาม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "当時私は自分を美男子だと思う傾向があった。",
+        "en": "In those days I tended to think of myself as a nice looking guy."
+      }
+    ],
+    "ex_th": [
+      "ในสมัยนั้นผมมักจะคิดว่าตัวเองเป็นชายหนุ่มรูปงาม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 32,
+    "entry_key": "美男子",
+    "term": "美男子",
+    "reading": "びなんし",
+    "seq": 1583280,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "handsome man",
+        "context": {
+          "term": "美男子",
+          "reading": "びなんし"
+        }
+      }
+    ],
+    "g": [
+      "handsome man"
+    ],
+    "g_th": [
+      "ชายรูปงาม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "当時私は自分を美男子だと思う傾向があった。",
+        "en": "In those days I tended to think of myself as a nice looking guy."
+      }
+    ],
+    "ex_th": [
+      "ในสมัยนั้นผมมักจะคิดว่าตัวเองเป็นชายหนุ่มรูปงาม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 35,
+    "entry_key": "鼻血",
+    "term": "鼻血",
+    "reading": "はなぢ",
+    "seq": 1583300,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "nosebleed",
+        "context": {
+          "term": "鼻血",
+          "reading": "はなぢ"
+        }
+      }
+    ],
+    "g": [
+      "nosebleed"
+    ],
+    "g_th": [
+      "เลือดกำเดาไหล"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "鼻血が止まりません。",
+        "en": "I can't stop my nosebleed."
+      }
+    ],
+    "ex_th": [
+      "เลือดกำเดาไหลไม่หยุดเลยค่ะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 36,
+    "entry_key": "鼻血",
+    "term": "鼻血",
+    "reading": "はなじ",
+    "seq": 1583300,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "nosebleed",
+        "context": {
+          "term": "鼻血",
+          "reading": "はなじ"
+        }
+      }
+    ],
+    "g": [
+      "nosebleed"
+    ],
+    "g_th": [
+      "เลือดกำเดาไหล"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "鼻血が止まりません。",
+        "en": "I can't stop my nosebleed."
+      }
+    ],
+    "ex_th": [
+      "เลือดกำเดาไหลไม่หยุดเลยค่ะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 352,
+    "entry_key": "万能",
+    "term": "万能",
+    "reading": "ばんのう",
+    "seq": 1584530,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "all-purpose",
+        "context": {
+          "term": "万能",
+          "reading": "ばんのう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "utility",
+        "context": {
+          "term": "万能",
+          "reading": "ばんのう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "universal",
+        "context": {
+          "term": "万能",
+          "reading": "ばんのう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "almighty",
+        "context": {
+          "term": "万能",
+          "reading": "ばんのう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "omnipotent",
+        "context": {
+          "term": "万能",
+          "reading": "ばんのう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "fork hoe",
+        "context": {
+          "term": "万能",
+          "reading": "ばんのう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "harrow",
+        "context": {
+          "term": "万能",
+          "reading": "ばんのう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "rake",
+        "context": {
+          "term": "万能",
+          "reading": "ばんのう"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "harrow; rake",
+        "context": {
+          "term": "万能",
+          "reading": "ばんのう"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "fork hoe",
+        "context": {
+          "term": "万能",
+          "reading": "ばんのう"
+        }
+      }
+    ],
+    "g": [
+      "all-purpose",
+      "utility",
+      "universal",
+      "all-powerful",
+      "almighty",
+      "omnipotent",
+      "all-round (e.g. athlete)",
+      "fork hoe",
+      "harrow",
+      "rake"
+    ],
+    "g_th": [
+      "อเนกประสงค์",
+      "การใช้งาน",
+      "สากล",
+      "ทรงพลานุภาพทุกประการ",
+      "ทรงอำนาจสูงสุด",
+      "มีอำนาจไม่จำกัด",
+      "รอบด้าน (เช่น นักกีฬา)",
+      "จอบง่าม",
+      "คราด",
+      "คราด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "harrow; rake",
+      "fork hoe"
+    ],
+    "xr_th": [
+      "คราด",
+      "จอบง่าม"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 353,
+    "entry_key": "万能",
+    "term": "万能",
+    "reading": "まんのう",
+    "seq": 1584530,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "all-purpose",
+        "context": {
+          "term": "万能",
+          "reading": "まんのう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "utility",
+        "context": {
+          "term": "万能",
+          "reading": "まんのう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "universal",
+        "context": {
+          "term": "万能",
+          "reading": "まんのう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "almighty",
+        "context": {
+          "term": "万能",
+          "reading": "まんのう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "omnipotent",
+        "context": {
+          "term": "万能",
+          "reading": "まんのう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "fork hoe",
+        "context": {
+          "term": "万能",
+          "reading": "まんのう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "harrow",
+        "context": {
+          "term": "万能",
+          "reading": "まんのう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "rake",
+        "context": {
+          "term": "万能",
+          "reading": "まんのう"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "harrow; rake",
+        "context": {
+          "term": "万能",
+          "reading": "まんのう"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "fork hoe",
+        "context": {
+          "term": "万能",
+          "reading": "まんのう"
+        }
+      }
+    ],
+    "g": [
+      "all-purpose",
+      "utility",
+      "universal",
+      "all-powerful",
+      "almighty",
+      "omnipotent",
+      "all-round (e.g. athlete)",
+      "fork hoe",
+      "harrow",
+      "rake"
+    ],
+    "g_th": [
+      "อเนกประสงค์",
+      "การใช้งาน",
+      "สากล",
+      "ทรงพลานุภาพทุกประการ",
+      "ทรงอำนาจสูงสุด",
+      "มีอำนาจไม่จำกัด",
+      "รอบด้าน (เช่น นักกีฬา)",
+      "จอบง่าม",
+      "คราด",
+      "คราด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "harrow; rake",
+      "fork hoe"
+    ],
+    "xr_th": [
+      "คราด",
+      "จอบง่าม"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 498,
+    "entry_key": "螺旋",
+    "term": "螺旋",
+    "reading": "らせん",
+    "seq": 1585015,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "spiral",
+        "context": {
+          "term": "螺旋",
+          "reading": "らせん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "helix",
+        "context": {
+          "term": "螺旋",
+          "reading": "らせん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "screw",
+        "context": {
+          "term": "螺旋",
+          "reading": "らせん"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① screw",
+        "context": {
+          "term": "螺旋",
+          "reading": "らせん"
+        }
+      }
+    ],
+    "g": [
+      "spiral",
+      "helix",
+      "screw"
+    ],
+    "g_th": [
+      "เกลียว",
+      "เกลียวขด",
+      "สกรู"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① screw"
+    ],
+    "xr_th": [
+      "① สกรู"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 499,
+    "entry_key": "ラセン",
+    "term": "ラセン",
+    "reading": "ラセン",
+    "seq": 1585015,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "spiral",
+        "context": {
+          "term": "ラセン",
+          "reading": "ラセン"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "helix",
+        "context": {
+          "term": "ラセン",
+          "reading": "ラセン"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "screw",
+        "context": {
+          "term": "ラセン",
+          "reading": "ラセン"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① screw",
+        "context": {
+          "term": "ラセン",
+          "reading": "ラセン"
+        }
+      }
+    ],
+    "g": [
+      "spiral",
+      "helix",
+      "screw"
+    ],
+    "g_th": [
+      "เกลียว",
+      "เกลียวขด",
+      "สกรู"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① screw"
+    ],
+    "xr_th": [
+      "① สกรู"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 845,
+    "entry_key": "愛欲",
+    "term": "愛欲",
+    "reading": "あいよく",
+    "seq": 1586140,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "passion",
+        "context": {
+          "term": "愛欲",
+          "reading": "あいよく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "sexual desire",
+        "context": {
+          "term": "愛欲",
+          "reading": "あいよく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "lust",
+        "context": {
+          "term": "愛欲",
+          "reading": "あいよく"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "When she was at university, Yuriko abandoned herself to sexual passion.",
+        "context": {
+          "term": "愛欲",
+          "reading": "あいよく",
+          "japanese_example": "大学生の時、有理子が愛欲に身を委ねた。"
+        }
+      }
+    ],
+    "g": [
+      "passion",
+      "sexual desire",
+      "lust",
+      "attachment (esp. to one's family or a member of the opposite sex)"
+    ],
+    "g_th": [
+      "ความหลงใหล",
+      "ความปรารถนาทางเพศ",
+      "ตัณหาราคะ",
+      "ความผูกพันยึดติด (โดยเฉพาะต่อครอบครัวหรือเพศตรงข้าม)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "大学生の時、有理子が愛欲に身を委ねた。",
+        "en": "When she was at university, Yuriko abandoned herself to sexual passion."
+      }
+    ],
+    "ex_th": [
+      "ตอนเรียนมหาวิทยาลัย ยุริโกะปล่อยตัวไปตามแรงปรารถนาทางเพศ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 846,
+    "entry_key": "愛慾",
+    "term": "愛慾",
+    "reading": "あいよく",
+    "seq": 1586140,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "passion",
+        "context": {
+          "term": "愛慾",
+          "reading": "あいよく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "sexual desire",
+        "context": {
+          "term": "愛慾",
+          "reading": "あいよく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "lust",
+        "context": {
+          "term": "愛慾",
+          "reading": "あいよく"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "When she was at university, Yuriko abandoned herself to sexual passion.",
+        "context": {
+          "term": "愛慾",
+          "reading": "あいよく",
+          "japanese_example": "大学生の時、有理子が愛欲に身を委ねた。"
+        }
+      }
+    ],
+    "g": [
+      "passion",
+      "sexual desire",
+      "lust",
+      "attachment (esp. to one's family or a member of the opposite sex)"
+    ],
+    "g_th": [
+      "ความหลงใหล",
+      "ความปรารถนาทางเพศ",
+      "ตัณหาราคะ",
+      "ความผูกพันยึดติด (โดยเฉพาะต่อครอบครัวหรือเพศตรงข้าม)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "大学生の時、有理子が愛欲に身を委ねた。",
+        "en": "When she was at university, Yuriko abandoned herself to sexual passion."
+      }
+    ],
+    "ex_th": [
+      "ตอนเรียนมหาวิทยาลัย ยุริโกะปล่อยตัวไปตามแรงปรารถนาทางเพศ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 1300,
+    "entry_key": "痛み",
+    "term": "痛み",
+    "reading": "いたみ",
+    "seq": 1587300,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "pain",
+        "context": {
+          "term": "痛み",
+          "reading": "いたみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "ache",
+        "context": {
+          "term": "痛み",
+          "reading": "いたみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "grief",
+        "context": {
+          "term": "痛み",
+          "reading": "いたみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "distress",
+        "context": {
+          "term": "痛み",
+          "reading": "いたみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "damage",
+        "context": {
+          "term": "痛み",
+          "reading": "いたみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "injury",
+        "context": {
+          "term": "痛み",
+          "reading": "いたみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "wear",
+        "context": {
+          "term": "痛み",
+          "reading": "いたみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "bruise",
+        "context": {
+          "term": "痛み",
+          "reading": "いたみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "break",
+        "context": {
+          "term": "痛み",
+          "reading": "いたみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "spoilage",
+        "context": {
+          "term": "痛み",
+          "reading": "いたみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 11,
+        "source": "going bad (of food)",
+        "context": {
+          "term": "痛み",
+          "reading": "いたみ"
+        }
+      }
+    ],
+    "g": [
+      "pain",
+      "ache",
+      "soreness",
+      "grief",
+      "distress",
+      "damage",
+      "injury",
+      "wear",
+      "bruise",
+      "break",
+      "spoilage",
+      "going bad (of food)",
+      "rotting"
+    ],
+    "g_th": [
+      "ความเจ็บปวด",
+      "อาการปวด",
+      "ความระบม",
+      "ความโศกเศร้า",
+      "ความทุกข์ใจ",
+      "ความเสียหาย",
+      "การบาดเจ็บ",
+      "การสึกหรอ",
+      "รอยฟกช้ำ",
+      "การแตกหัก",
+      "การเน่าเสีย",
+      "(อาหาร) กำลังเสีย",
+      "การเน่าเปื่อย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "esp. 痛み",
+      "esp. 傷み"
+    ],
+    "n_th": [
+      "โดยเฉพาะ 痛み",
+      "โดยเฉพาะ 傷み"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 1301,
+    "entry_key": "傷み",
+    "term": "傷み",
+    "reading": "いたみ",
+    "seq": 1587300,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "pain",
+        "context": {
+          "term": "傷み",
+          "reading": "いたみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "ache",
+        "context": {
+          "term": "傷み",
+          "reading": "いたみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "grief",
+        "context": {
+          "term": "傷み",
+          "reading": "いたみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "distress",
+        "context": {
+          "term": "傷み",
+          "reading": "いたみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "damage",
+        "context": {
+          "term": "傷み",
+          "reading": "いたみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "injury",
+        "context": {
+          "term": "傷み",
+          "reading": "いたみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "wear",
+        "context": {
+          "term": "傷み",
+          "reading": "いたみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "bruise",
+        "context": {
+          "term": "傷み",
+          "reading": "いたみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "break",
+        "context": {
+          "term": "傷み",
+          "reading": "いたみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "spoilage",
+        "context": {
+          "term": "傷み",
+          "reading": "いたみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 11,
+        "source": "going bad (of food)",
+        "context": {
+          "term": "傷み",
+          "reading": "いたみ"
+        }
+      }
+    ],
+    "g": [
+      "pain",
+      "ache",
+      "soreness",
+      "grief",
+      "distress",
+      "damage",
+      "injury",
+      "wear",
+      "bruise",
+      "break",
+      "spoilage",
+      "going bad (of food)",
+      "rotting"
+    ],
+    "g_th": [
+      "ความเจ็บปวด",
+      "อาการปวด",
+      "ความระบม",
+      "ความโศกเศร้า",
+      "ความทุกข์ใจ",
+      "ความเสียหาย",
+      "การบาดเจ็บ",
+      "การสึกหรอ",
+      "รอยฟกช้ำ",
+      "การแตกหัก",
+      "การเน่าเสีย",
+      "(อาหาร) กำลังเสีย",
+      "การเน่าเปื่อย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "esp. 痛み",
+      "esp. 傷み"
+    ],
+    "n_th": [
+      "โดยเฉพาะ 痛み",
+      "โดยเฉพาะ 傷み"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 1659,
+    "entry_key": "うっ血",
+    "term": "うっ血",
+    "reading": "うっけつ",
+    "seq": 1588270,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "engorgement",
+        "context": {
+          "term": "うっ血",
+          "reading": "うっけつ"
+        }
+      }
+    ],
+    "g": [
+      "congestion (of blood)",
+      "engorgement"
+    ],
+    "g_th": [
+      "ภาวะเลือดคั่ง",
+      "การคั่งของเลือด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 1660,
+    "entry_key": "鬱血",
+    "term": "鬱血",
+    "reading": "うっけつ",
+    "seq": 1588270,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "engorgement",
+        "context": {
+          "term": "鬱血",
+          "reading": "うっけつ"
+        }
+      }
+    ],
+    "g": [
+      "congestion (of blood)",
+      "engorgement"
+    ],
+    "g_th": [
+      "ภาวะเลือดคั่ง",
+      "การคั่งของเลือด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 1974,
+    "entry_key": "押し込める",
+    "term": "押し込める",
+    "reading": "おしこめる",
+    "seq": 1589140,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to shut up",
+        "context": {
+          "term": "押し込める",
+          "reading": "おしこめる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to imprison",
+        "context": {
+          "term": "押し込める",
+          "reading": "おしこめる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to stuff into",
+        "context": {
+          "term": "押し込める",
+          "reading": "おしこめる"
+        }
+      }
+    ],
+    "g": [
+      "to shut up",
+      "to imprison",
+      "to force into",
+      "to stuff into",
+      "to cram into"
+    ],
+    "g_th": [
+      "ขังไว้",
+      "จำคุก",
+      "ใช้กำลังบุกเข้าไป",
+      "ยัดใส่",
+      "ยัดเยียดเข้าไป"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "我々は込んだ列車に押し込められた。",
+        "en": "We were crushed into the crowded train."
+      }
+    ],
+    "ex_th": [
+      "พวกเราถูกยัดเข้าไปในรถไฟที่แออัด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 1986,
+    "entry_key": "雄",
+    "term": "雄",
+    "reading": "おす",
+    "seq": 1589190,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "male (connector, part, etc.)",
+        "context": {
+          "term": "雄",
+          "reading": "おす"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① female (animal, plant)",
+        "context": {
+          "term": "雄",
+          "reading": "おす"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "The male peacock has colorful tail feathers.",
+        "context": {
+          "term": "雄",
+          "reading": "おす",
+          "japanese_example": "雄のくじゃくは尾の羽毛が色彩豊かである。"
+        }
+      }
+    ],
+    "g": [
+      "male (animal, plant)",
+      "male (connector, part, etc.)"
+    ],
+    "g_th": [
+      "เพศผู้ (สัตว์ พืช)",
+      "ตัวผู้ (ขั้วต่อ ชิ้นส่วน เป็นต้น)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① female (animal, plant)"
+    ],
+    "xr_th": [
+      "① ตัวเมีย (สัตว์ พืช)"
+    ],
+    "ex": [
+      {
+        "ja": "雄のくじゃくは尾の羽毛が色彩豊かである。",
+        "en": "The male peacock has colorful tail feathers."
+      }
+    ],
+    "ex_th": [
+      "นกยูงตัวผู้มีขนหางสีสันสดใส"
+    ]
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 1987,
+    "entry_key": "牡",
+    "term": "牡",
+    "reading": "おす",
+    "seq": 1589190,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "male (connector, part, etc.)",
+        "context": {
+          "term": "牡",
+          "reading": "おす"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① female (animal, plant)",
+        "context": {
+          "term": "牡",
+          "reading": "おす"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "The male peacock has colorful tail feathers.",
+        "context": {
+          "term": "牡",
+          "reading": "おす",
+          "japanese_example": "雄のくじゃくは尾の羽毛が色彩豊かである。"
+        }
+      }
+    ],
+    "g": [
+      "male (animal, plant)",
+      "male (connector, part, etc.)"
+    ],
+    "g_th": [
+      "เพศผู้ (สัตว์ พืช)",
+      "ตัวผู้ (ขั้วต่อ ชิ้นส่วน เป็นต้น)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① female (animal, plant)"
+    ],
+    "xr_th": [
+      "① ตัวเมีย (สัตว์ พืช)"
+    ],
+    "ex": [
+      {
+        "ja": "雄のくじゃくは尾の羽毛が色彩豊かである。",
+        "en": "The male peacock has colorful tail feathers."
+      }
+    ],
+    "ex_th": [
+      "นกยูงตัวผู้มีขนหางสีสันสดใส"
+    ]
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 1988,
+    "entry_key": "雄",
+    "term": "雄",
+    "reading": "おん",
+    "seq": 1589190,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "male (connector, part, etc.)",
+        "context": {
+          "term": "雄",
+          "reading": "おん"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① female (animal, plant)",
+        "context": {
+          "term": "雄",
+          "reading": "おん"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "The male peacock has colorful tail feathers.",
+        "context": {
+          "term": "雄",
+          "reading": "おん",
+          "japanese_example": "雄のくじゃくは尾の羽毛が色彩豊かである。"
+        }
+      }
+    ],
+    "g": [
+      "male (animal, plant)",
+      "male (connector, part, etc.)"
+    ],
+    "g_th": [
+      "เพศผู้ (สัตว์ พืช)",
+      "ตัวผู้ (ขั้วต่อ ชิ้นส่วน เป็นต้น)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① female (animal, plant)"
+    ],
+    "xr_th": [
+      "① ตัวเมีย (สัตว์ พืช)"
+    ],
+    "ex": [
+      {
+        "ja": "雄のくじゃくは尾の羽毛が色彩豊かである。",
+        "en": "The male peacock has colorful tail feathers."
+      }
+    ],
+    "ex_th": [
+      "นกยูงตัวผู้มีขนหางสีสันสดใส"
+    ]
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 1989,
+    "entry_key": "牡",
+    "term": "牡",
+    "reading": "おん",
+    "seq": 1589190,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "male (connector, part, etc.)",
+        "context": {
+          "term": "牡",
+          "reading": "おん"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① female (animal, plant)",
+        "context": {
+          "term": "牡",
+          "reading": "おん"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "The male peacock has colorful tail feathers.",
+        "context": {
+          "term": "牡",
+          "reading": "おん",
+          "japanese_example": "雄のくじゃくは尾の羽毛が色彩豊かである。"
+        }
+      }
+    ],
+    "g": [
+      "male (animal, plant)",
+      "male (connector, part, etc.)"
+    ],
+    "g_th": [
+      "เพศผู้ (สัตว์ พืช)",
+      "ตัวผู้ (ขั้วต่อ ชิ้นส่วน เป็นต้น)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① female (animal, plant)"
+    ],
+    "xr_th": [
+      "① ตัวเมีย (สัตว์ พืช)"
+    ],
+    "ex": [
+      {
+        "ja": "雄のくじゃくは尾の羽毛が色彩豊かである。",
+        "en": "The male peacock has colorful tail feathers."
+      }
+    ],
+    "ex_th": [
+      "นกยูงตัวผู้มีขนหางสีสันสดใส"
+    ]
+  },
+  {
+    "bank_file": "term_bank_55.json",
+    "bank_index": 1990,
+    "entry_key": "オス",
+    "term": "オス",
+    "reading": "オス",
+    "seq": 1589190,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "male (connector, part, etc.)",
+        "context": {
+          "term": "オス",
+          "reading": "オス"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① female (animal, plant)",
+        "context": {
+          "term": "オス",
+          "reading": "オス"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "The male peacock has colorful tail feathers.",
+        "context": {
+          "term": "オス",
+          "reading": "オス",
+          "japanese_example": "雄のくじゃくは尾の羽毛が色彩豊かである。"
+        }
+      }
+    ],
+    "g": [
+      "male (animal, plant)",
+      "male (connector, part, etc.)"
+    ],
+    "g_th": [
+      "เพศผู้ (สัตว์ พืช)",
+      "ตัวผู้ (ขั้วต่อ ชิ้นส่วน เป็นต้น)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① female (animal, plant)"
+    ],
+    "xr_th": [
+      "① ตัวเมีย (สัตว์ พืช)"
+    ],
+    "ex": [
+      {
+        "ja": "雄のくじゃくは尾の羽毛が色彩豊かである。",
+        "en": "The male peacock has colorful tail feathers."
+      }
+    ],
+    "ex_th": [
+      "นกยูงตัวผู้มีขนหางสีสันสดใส"
+    ]
+  }
+]

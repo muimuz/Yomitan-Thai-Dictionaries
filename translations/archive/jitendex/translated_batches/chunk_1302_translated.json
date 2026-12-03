@@ -1,0 +1,3300 @@
+[
+  {
+    "bank_file": "term_bank_179.json",
+    "bank_index": 48,
+    "entry_key": "忠犬ハチ公",
+    "term": "忠犬ハチ公",
+    "reading": "ちゅうけんハチこう",
+    "seq": 2830985,
+    "needs": [
+      {
+        "field": "ig_th",
+        "index": 0,
+        "source": "Akita dog that waited every day at Shibuya station for the return of his owner (1923-1935)",
+        "context": {
+          "term": "忠犬ハチ公",
+          "reading": "ちゅうけんハチこう"
+        }
+      }
+    ],
+    "g": [
+      "faithful dog Hachikō"
+    ],
+    "g_th": [
+      "ฮาจิโก สุนัขผู้ซื่อสัตย์"
+    ],
+    "ig": [
+      "Akita dog that waited every day at Shibuya station for the return of his owner (1923-1935)"
+    ],
+    "ig_th": [
+      "สุนัขพันธุ์อากิตะที่มารอเจ้าของกลับทุกวันที่สถานีชิบูยะ (ค.ศ. 1923–1935)"
+    ],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_179.json",
+    "bank_index": 56,
+    "entry_key": "甲板いす",
+    "term": "甲板いす",
+    "reading": "かんぱんいす",
+    "seq": 2830991,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "deck chair",
+        "context": {
+          "term": "甲板いす",
+          "reading": "かんぱんいす"
+        }
+      }
+    ],
+    "g": [
+      "deck chair"
+    ],
+    "g_th": [
+      "เก้าอี้ผ้าใบ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "deck chair"
+    ],
+    "xr_th": [
+      "เก้าอี้ผ้าใบ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_179.json",
+    "bank_index": 57,
+    "entry_key": "甲板椅子",
+    "term": "甲板椅子",
+    "reading": "かんぱんいす",
+    "seq": 2830991,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "deck chair",
+        "context": {
+          "term": "甲板椅子",
+          "reading": "かんぱんいす"
+        }
+      }
+    ],
+    "g": [
+      "deck chair"
+    ],
+    "g_th": [
+      "เก้าอี้ผ้าใบ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "deck chair"
+    ],
+    "xr_th": [
+      "เก้าอี้ผ้าใบ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_179.json",
+    "bank_index": 67,
+    "entry_key": "点滴静注",
+    "term": "点滴静注",
+    "reading": "てんてきじょうちゅう",
+    "seq": 2830997,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "intravenous drip infusion",
+        "context": {
+          "term": "点滴静注",
+          "reading": "てんてきじょうちゅう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "intravenous drip",
+        "context": {
+          "term": "点滴静注",
+          "reading": "てんてきじょうちゅう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "drip infusion",
+        "context": {
+          "term": "点滴静注",
+          "reading": "てんてきじょうちゅう"
+        }
+      }
+    ],
+    "g": [
+      "intravenous drip infusion",
+      "intravenous drip",
+      "drip infusion"
+    ],
+    "g_th": [
+      "การให้ยาหรือสารน้ำทางหลอดเลือดดำ",
+      "การให้สารน้ำทางหลอดเลือดดำ",
+      "การให้สารน้ำแบบหยด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "intravenous drip infusion; intravenous drip; drip infusion"
+    ],
+    "xr_th": [
+      "การให้สารน้ำทางหลอดเลือด"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_179.json",
+    "bank_index": 72,
+    "entry_key": "防寒帽",
+    "term": "防寒帽",
+    "reading": "ぼうかんぼう",
+    "seq": 2830999,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "watch cap",
+        "context": {
+          "term": "防寒帽",
+          "reading": "ぼうかんぼう"
+        }
+      }
+    ],
+    "g": [
+      "arctic cap",
+      "watch cap"
+    ],
+    "g_th": [
+      "หมวกไหมพรมกันหนาว",
+      "หมวกไหมพรม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_179.json",
+    "bank_index": 75,
+    "entry_key": "瞬く",
+    "term": "瞬く",
+    "reading": "めたたく",
+    "seq": 2831001,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to bat",
+        "context": {
+          "term": "瞬く",
+          "reading": "めたたく"
+        }
+      }
+    ],
+    "g": [
+      "to blink (one's eyes)",
+      "to wink",
+      "to bat"
+    ],
+    "g_th": [
+      "กะพริบตา",
+      "ขยิบตา",
+      "กระพือขนตา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_179.json",
+    "bank_index": 76,
+    "entry_key": "目叩く",
+    "term": "目叩く",
+    "reading": "めたたく",
+    "seq": 2831001,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to bat",
+        "context": {
+          "term": "目叩く",
+          "reading": "めたたく"
+        }
+      }
+    ],
+    "g": [
+      "to blink (one's eyes)",
+      "to wink",
+      "to bat"
+    ],
+    "g_th": [
+      "กะพริบตา",
+      "ขยิบตา",
+      "กระพือขนตา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_179.json",
+    "bank_index": 77,
+    "entry_key": "瞬く",
+    "term": "瞬く",
+    "reading": "めばたく",
+    "seq": 2831001,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to bat",
+        "context": {
+          "term": "瞬く",
+          "reading": "めばたく"
+        }
+      }
+    ],
+    "g": [
+      "to blink (one's eyes)",
+      "to wink",
+      "to bat"
+    ],
+    "g_th": [
+      "กะพริบตา",
+      "ขยิบตา",
+      "กระพือขนตา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_179.json",
+    "bank_index": 78,
+    "entry_key": "瞬く",
+    "term": "瞬く",
+    "reading": "しばたたく",
+    "seq": 2831002,
+    "needs": [
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "In the blink of an eye, the tennis-ball-sized dumpling had disappeared.",
+        "context": {
+          "term": "瞬く",
+          "reading": "しばたたく",
+          "japanese_example": "瞬くうちにテニスボール大の団子が消え去った。"
+        }
+      }
+    ],
+    "g": [
+      "to blink (one's eyes) repeatedly"
+    ],
+    "g_th": [
+      "กะพริบตาถี่ ๆ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "瞬くうちにテニスボール大の団子が消え去った。",
+        "en": "In the blink of an eye, the tennis-ball-sized dumpling had disappeared."
+      }
+    ],
+    "ex_th": [
+      "เพียงพริบตาเดียว ดังโงะขนาดเท่าลูกเทนนิสก็หายวับไป"
+    ]
+  },
+  {
+    "bank_file": "term_bank_179.json",
+    "bank_index": 79,
+    "entry_key": "屡叩く",
+    "term": "屡叩く",
+    "reading": "しばたたく",
+    "seq": 2831002,
+    "needs": [
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "In the blink of an eye, the tennis-ball-sized dumpling had disappeared.",
+        "context": {
+          "term": "屡叩く",
+          "reading": "しばたたく",
+          "japanese_example": "瞬くうちにテニスボール大の団子が消え去った。"
+        }
+      }
+    ],
+    "g": [
+      "to blink (one's eyes) repeatedly"
+    ],
+    "g_th": [
+      "กะพริบตาถี่ ๆ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "瞬くうちにテニスボール大の団子が消え去った。",
+        "en": "In the blink of an eye, the tennis-ball-sized dumpling had disappeared."
+      }
+    ],
+    "ex_th": [
+      "เพียงพริบตาเดียว ดังโงะขนาดเท่าลูกเทนนิสก็หายวับไป"
+    ]
+  },
+  {
+    "bank_file": "term_bank_179.json",
+    "bank_index": 80,
+    "entry_key": "屢叩く",
+    "term": "屢叩く",
+    "reading": "しばたたく",
+    "seq": 2831002,
+    "needs": [
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "In the blink of an eye, the tennis-ball-sized dumpling had disappeared.",
+        "context": {
+          "term": "屢叩く",
+          "reading": "しばたたく",
+          "japanese_example": "瞬くうちにテニスボール大の団子が消え去った。"
+        }
+      }
+    ],
+    "g": [
+      "to blink (one's eyes) repeatedly"
+    ],
+    "g_th": [
+      "กะพริบตาถี่ ๆ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "瞬くうちにテニスボール大の団子が消え去った。",
+        "en": "In the blink of an eye, the tennis-ball-sized dumpling had disappeared."
+      }
+    ],
+    "ex_th": [
+      "เพียงพริบตาเดียว ดังโงะขนาดเท่าลูกเทนนิสก็หายวับไป"
+    ]
+  },
+  {
+    "bank_file": "term_bank_179.json",
+    "bank_index": 81,
+    "entry_key": "瞬く",
+    "term": "瞬く",
+    "reading": "しばたく",
+    "seq": 2831002,
+    "needs": [
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "In the blink of an eye, the tennis-ball-sized dumpling had disappeared.",
+        "context": {
+          "term": "瞬く",
+          "reading": "しばたく",
+          "japanese_example": "瞬くうちにテニスボール大の団子が消え去った。"
+        }
+      }
+    ],
+    "g": [
+      "to blink (one's eyes) repeatedly"
+    ],
+    "g_th": [
+      "กะพริบตาถี่ ๆ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "瞬くうちにテニスボール大の団子が消え去った。",
+        "en": "In the blink of an eye, the tennis-ball-sized dumpling had disappeared."
+      }
+    ],
+    "ex_th": [
+      "เพียงพริบตาเดียว ดังโงะขนาดเท่าลูกเทนนิสก็หายวับไป"
+    ]
+  },
+  {
+    "bank_file": "term_bank_179.json",
+    "bank_index": 82,
+    "entry_key": "屡叩く",
+    "term": "屡叩く",
+    "reading": "しばたく",
+    "seq": 2831002,
+    "needs": [
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "In the blink of an eye, the tennis-ball-sized dumpling had disappeared.",
+        "context": {
+          "term": "屡叩く",
+          "reading": "しばたく",
+          "japanese_example": "瞬くうちにテニスボール大の団子が消え去った。"
+        }
+      }
+    ],
+    "g": [
+      "to blink (one's eyes) repeatedly"
+    ],
+    "g_th": [
+      "กะพริบตาถี่ ๆ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "瞬くうちにテニスボール大の団子が消え去った。",
+        "en": "In the blink of an eye, the tennis-ball-sized dumpling had disappeared."
+      }
+    ],
+    "ex_th": [
+      "เพียงพริบตาเดียว ดังโงะขนาดเท่าลูกเทนนิสก็หายวับไป"
+    ]
+  },
+  {
+    "bank_file": "term_bank_179.json",
+    "bank_index": 83,
+    "entry_key": "屢叩く",
+    "term": "屢叩く",
+    "reading": "しばたく",
+    "seq": 2831002,
+    "needs": [
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "In the blink of an eye, the tennis-ball-sized dumpling had disappeared.",
+        "context": {
+          "term": "屢叩く",
+          "reading": "しばたく",
+          "japanese_example": "瞬くうちにテニスボール大の団子が消え去った。"
+        }
+      }
+    ],
+    "g": [
+      "to blink (one's eyes) repeatedly"
+    ],
+    "g_th": [
+      "กะพริบตาถี่ ๆ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "瞬くうちにテニスボール大の団子が消え去った。",
+        "en": "In the blink of an eye, the tennis-ball-sized dumpling had disappeared."
+      }
+    ],
+    "ex_th": [
+      "เพียงพริบตาเดียว ดังโงะขนาดเท่าลูกเทนนิสก็หายวับไป"
+    ]
+  },
+  {
+    "bank_file": "term_bank_179.json",
+    "bank_index": 84,
+    "entry_key": "瞬く",
+    "term": "瞬く",
+    "reading": "しばだたく",
+    "seq": 2831002,
+    "needs": [
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "In the blink of an eye, the tennis-ball-sized dumpling had disappeared.",
+        "context": {
+          "term": "瞬く",
+          "reading": "しばだたく",
+          "japanese_example": "瞬くうちにテニスボール大の団子が消え去った。"
+        }
+      }
+    ],
+    "g": [
+      "to blink (one's eyes) repeatedly"
+    ],
+    "g_th": [
+      "กะพริบตาถี่ ๆ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "瞬くうちにテニスボール大の団子が消え去った。",
+        "en": "In the blink of an eye, the tennis-ball-sized dumpling had disappeared."
+      }
+    ],
+    "ex_th": [
+      "เพียงพริบตาเดียว ดังโงะขนาดเท่าลูกเทนนิสก็หายวับไป"
+    ]
+  },
+  {
+    "bank_file": "term_bank_179.json",
+    "bank_index": 85,
+    "entry_key": "屡叩く",
+    "term": "屡叩く",
+    "reading": "しばだたく",
+    "seq": 2831002,
+    "needs": [
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "In the blink of an eye, the tennis-ball-sized dumpling had disappeared.",
+        "context": {
+          "term": "屡叩く",
+          "reading": "しばだたく",
+          "japanese_example": "瞬くうちにテニスボール大の団子が消え去った。"
+        }
+      }
+    ],
+    "g": [
+      "to blink (one's eyes) repeatedly"
+    ],
+    "g_th": [
+      "กะพริบตาถี่ ๆ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "瞬くうちにテニスボール大の団子が消え去った。",
+        "en": "In the blink of an eye, the tennis-ball-sized dumpling had disappeared."
+      }
+    ],
+    "ex_th": [
+      "เพียงพริบตาเดียว ดังโงะขนาดเท่าลูกเทนนิสก็หายวับไป"
+    ]
+  },
+  {
+    "bank_file": "term_bank_179.json",
+    "bank_index": 86,
+    "entry_key": "屢叩く",
+    "term": "屢叩く",
+    "reading": "しばだたく",
+    "seq": 2831002,
+    "needs": [
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "In the blink of an eye, the tennis-ball-sized dumpling had disappeared.",
+        "context": {
+          "term": "屢叩く",
+          "reading": "しばだたく",
+          "japanese_example": "瞬くうちにテニスボール大の団子が消え去った。"
+        }
+      }
+    ],
+    "g": [
+      "to blink (one's eyes) repeatedly"
+    ],
+    "g_th": [
+      "กะพริบตาถี่ ๆ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "瞬くうちにテニスボール大の団子が消え去った。",
+        "en": "In the blink of an eye, the tennis-ball-sized dumpling had disappeared."
+      }
+    ],
+    "ex_th": [
+      "เพียงพริบตาเดียว ดังโงะขนาดเท่าลูกเทนนิสก็หายวับไป"
+    ]
+  },
+  {
+    "bank_file": "term_bank_179.json",
+    "bank_index": 91,
+    "entry_key": "すぼらしい",
+    "term": "すぼらしい",
+    "reading": "すぼらしい",
+    "seq": 2831005,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "paltry",
+        "context": {
+          "term": "すぼらしい",
+          "reading": "すぼらしい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "deplorable",
+        "context": {
+          "term": "すぼらしい",
+          "reading": "すぼらしい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "execrable",
+        "context": {
+          "term": "すぼらしい",
+          "reading": "すぼらしい"
+        }
+      }
+    ],
+    "g": [
+      "measly",
+      "paltry",
+      "deplorable",
+      "execrable"
+    ],
+    "g_th": [
+      "น้อยนิด; น่าสมเพช",
+      "เล็กน้อยจนน่าดูแคลน",
+      "น่าเวทนา",
+      "เลวร้ายจนรับไม่ได้"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_179.json",
+    "bank_index": 1009,
+    "entry_key": "フィメール",
+    "term": "フィメール",
+    "reading": "フィメール",
+    "seq": 2831488,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "female",
+        "context": {
+          "term": "フィメール",
+          "reading": "フィメール"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① woman; female",
+        "context": {
+          "term": "フィメール",
+          "reading": "フィメール"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "① female (animal, plant)",
+        "context": {
+          "term": "フィメール",
+          "reading": "フィメール"
+        }
+      }
+    ],
+    "g": [
+      "female"
+    ],
+    "g_th": [
+      "เพศหญิง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① woman; female",
+      "① female (animal, plant)"
+    ],
+    "xr_th": [
+      "① ผู้หญิง; เพศหญิง",
+      "① เพศเมีย (สัตว์หรือพืช)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_179.json",
+    "bank_index": 1010,
+    "entry_key": "フィーメール",
+    "term": "フィーメール",
+    "reading": "フィーメール",
+    "seq": 2831488,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "female",
+        "context": {
+          "term": "フィーメール",
+          "reading": "フィーメール"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① woman; female",
+        "context": {
+          "term": "フィーメール",
+          "reading": "フィーメール"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "① female (animal, plant)",
+        "context": {
+          "term": "フィーメール",
+          "reading": "フィーメール"
+        }
+      }
+    ],
+    "g": [
+      "female"
+    ],
+    "g_th": [
+      "เพศหญิง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① woman; female",
+      "① female (animal, plant)"
+    ],
+    "xr_th": [
+      "① ผู้หญิง; เพศหญิง",
+      "① เพศเมีย (สัตว์หรือพืช)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_179.json",
+    "bank_index": 1011,
+    "entry_key": "フィーメイル",
+    "term": "フィーメイル",
+    "reading": "フィーメイル",
+    "seq": 2831488,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "female",
+        "context": {
+          "term": "フィーメイル",
+          "reading": "フィーメイル"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① woman; female",
+        "context": {
+          "term": "フィーメイル",
+          "reading": "フィーメイル"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "① female (animal, plant)",
+        "context": {
+          "term": "フィーメイル",
+          "reading": "フィーメイル"
+        }
+      }
+    ],
+    "g": [
+      "female"
+    ],
+    "g_th": [
+      "เพศหญิง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① woman; female",
+      "① female (animal, plant)"
+    ],
+    "xr_th": [
+      "① ผู้หญิง; เพศหญิง",
+      "① เพศเมีย (สัตว์หรือพืช)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_179.json",
+    "bank_index": 1012,
+    "entry_key": "フィーメル",
+    "term": "フィーメル",
+    "reading": "フィーメル",
+    "seq": 2831488,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "female",
+        "context": {
+          "term": "フィーメル",
+          "reading": "フィーメル"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① woman; female",
+        "context": {
+          "term": "フィーメル",
+          "reading": "フィーメル"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "① female (animal, plant)",
+        "context": {
+          "term": "フィーメル",
+          "reading": "フィーメル"
+        }
+      }
+    ],
+    "g": [
+      "female"
+    ],
+    "g_th": [
+      "เพศหญิง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① woman; female",
+      "① female (animal, plant)"
+    ],
+    "xr_th": [
+      "① ผู้หญิง; เพศหญิง",
+      "① เพศเมีย (สัตว์หรือพืช)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_179.json",
+    "bank_index": 1013,
+    "entry_key": "フィメイル",
+    "term": "フィメイル",
+    "reading": "フィメイル",
+    "seq": 2831488,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "female",
+        "context": {
+          "term": "フィメイル",
+          "reading": "フィメイル"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① woman; female",
+        "context": {
+          "term": "フィメイル",
+          "reading": "フィメイル"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "① female (animal, plant)",
+        "context": {
+          "term": "フィメイル",
+          "reading": "フィメイル"
+        }
+      }
+    ],
+    "g": [
+      "female"
+    ],
+    "g_th": [
+      "เพศหญิง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① woman; female",
+      "① female (animal, plant)"
+    ],
+    "xr_th": [
+      "① ผู้หญิง; เพศหญิง",
+      "① เพศเมีย (สัตว์หรือพืช)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_179.json",
+    "bank_index": 1342,
+    "entry_key": "笑わせる",
+    "term": "笑わせる",
+    "reading": "わらわせる",
+    "seq": 2831669,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to make (someone) laugh",
+        "context": {
+          "term": "笑わせる",
+          "reading": "わらわせる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to invite ridicule",
+        "context": {
+          "term": "笑わせる",
+          "reading": "わらわせる"
+        }
+      }
+    ],
+    "g": [
+      "to make (someone) laugh",
+      "to set to laughing",
+      "to invite ridicule",
+      "to be laughable"
+    ],
+    "g_th": [
+      "ทำให้ (ใครบางคน) หัวเราะ",
+      "ทำให้เริ่มหัวเราะ",
+      "ชวนให้ถูกหัวเราะเยาะ",
+      "น่าหัวเราะ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_179.json",
+    "bank_index": 1873,
+    "entry_key": "チャイニーズタイペイ",
+    "term": "チャイニーズタイペイ",
+    "reading": "チャイニーズタイペイ",
+    "seq": 2831919,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "Chinese Taipei (designation for Taiwan in international sports and certain international organizations)",
+        "context": {
+          "term": "チャイニーズタイペイ",
+          "reading": "チャイニーズタイペイ"
+        }
+      }
+    ],
+    "g": [
+      "Chinese Taipei (designation for Taiwan in international sports and certain international organizations)"
+    ],
+    "g_th": [
+      "ไชนีสไทเป (ชื่อเรียกไต้หวันในการแข่งขันกีฬาและองค์การระหว่างประเทศบางแห่ง)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_179.json",
+    "bank_index": 1874,
+    "entry_key": "チャイニーズ・タイペイ",
+    "term": "チャイニーズ・タイペイ",
+    "reading": "チャイニーズ・タイペイ",
+    "seq": 2831919,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "Chinese Taipei (designation for Taiwan in international sports and certain international organizations)",
+        "context": {
+          "term": "チャイニーズ・タイペイ",
+          "reading": "チャイニーズ・タイペイ"
+        }
+      }
+    ],
+    "g": [
+      "Chinese Taipei (designation for Taiwan in international sports and certain international organizations)"
+    ],
+    "g_th": [
+      "ไชนีสไทเป (ชื่อเรียกไต้หวันในการแข่งขันกีฬาและองค์การระหว่างประเทศบางแห่ง)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_18.json",
+    "bank_index": 0,
+    "entry_key": "外交的",
+    "term": "外交的",
+    "reading": "がいこうてき",
+    "seq": 1203580,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "diplomatic",
+        "context": {
+          "term": "外交的",
+          "reading": "がいこうてき"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "Diplomatic dialogue helped put an end to the conflict.",
+        "context": {
+          "term": "外交的",
+          "reading": "がいこうてき",
+          "japanese_example": "外交的な対話によって、その紛争に終止符を打つことができた。"
+        }
+      }
+    ],
+    "g": [
+      "diplomatic"
+    ],
+    "g_th": [
+      "ทางการทูต"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "外交的な対話によって、その紛争に終止符を打つことができた。",
+        "en": "Diplomatic dialogue helped put an end to the conflict."
+      }
+    ],
+    "ex_th": [
+      "การเจรจาทางการทูตช่วยยุติความขัดแย้ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_18.json",
+    "bank_index": 1,
+    "entry_key": "外交問題",
+    "term": "外交問題",
+    "reading": "がいこうもんだい",
+    "seq": 1203590,
+    "needs": [
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "According to a survey, three in five people today are indifferent to foreign affairs.",
+        "context": {
+          "term": "外交問題",
+          "reading": "がいこうもんだい",
+          "japanese_example": "ある調査によると、今日では５人中３人が外交問題には無関心のようだ。"
+        }
+      }
+    ],
+    "g": [
+      "diplomatic issue"
+    ],
+    "g_th": [
+      "ประเด็นทางการทูต (หรือปัญหาการต่างประเทศ)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "ある調査によると、今日では５人中３人が外交問題には無関心のようだ。",
+        "en": "According to a survey, three in five people today are indifferent to foreign affairs."
+      }
+    ],
+    "ex_th": [
+      "จากผลสำรวจ คนในปัจจุบันสามในห้าคนไม่สนใจเรื่องการต่างประเทศ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_18.json",
+    "bank_index": 2,
+    "entry_key": "外向",
+    "term": "外向",
+    "reading": "がいこう",
+    "seq": 1203600,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "extroversion",
+        "context": {
+          "term": "外向",
+          "reading": "がいこう"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "Do introverts not live as long as extroverts?",
+        "context": {
+          "term": "外向",
+          "reading": "がいこう",
+          "japanese_example": "内気な人は外向的な人より短命？"
+        }
+      }
+    ],
+    "g": [
+      "extroversion"
+    ],
+    "g_th": [
+      "การเป็นคนเปิดเผยและชอบเข้าสังคม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "内気な人は外向的な人より短命？",
+        "en": "Do introverts not live as long as extroverts?"
+      }
+    ],
+    "ex_th": [
+      "คนเก็บตัวมีอายุสั้นกว่าคนชอบเข้าสังคมหรือ?"
+    ]
+  },
+  {
+    "bank_file": "term_bank_18.json",
+    "bank_index": 3,
+    "entry_key": "外向性",
+    "term": "外向性",
+    "reading": "がいこうせい",
+    "seq": 1203610,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "extroversion",
+        "context": {
+          "term": "外向性",
+          "reading": "がいこうせい"
+        }
+      }
+    ],
+    "g": [
+      "extroversion"
+    ],
+    "g_th": [
+      "การเป็นคนเปิดเผยและชอบเข้าสังคม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_18.json",
+    "bank_index": 4,
+    "entry_key": "外国",
+    "term": "外国",
+    "reading": "がいこく",
+    "seq": 1203620,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "foreign country",
+        "context": {
+          "term": "外国",
+          "reading": "がいこく"
+        }
+      }
+    ],
+    "g": [
+      "foreign country"
+    ],
+    "g_th": [
+      "ต่างประเทศ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "あなたは外国の本を持っていますか。",
+        "en": "Do you have any foreign books?"
+      }
+    ],
+    "ex_th": [
+      "คุณมีหนังสือต่างประเทศบ้างไหม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_18.json",
+    "bank_index": 13,
+    "entry_key": "外国人",
+    "term": "外国人",
+    "reading": "がいこくじん",
+    "seq": 1203650,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "foreigner",
+        "context": {
+          "term": "外国人",
+          "reading": "がいこくじん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "alien",
+        "context": {
+          "term": "外国人",
+          "reading": "がいこくじん"
+        }
+      }
+    ],
+    "g": [
+      "foreigner",
+      "foreign citizen",
+      "foreign national",
+      "alien",
+      "non-Japanese"
+    ],
+    "g_th": [
+      "ชาวต่างชาติ",
+      "พลเมืองต่างชาติ",
+      "คนสัญชาติอื่น",
+      "คนต่างด้าว",
+      "คนที่ไม่ใช่ชาวญี่ปุ่น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "national; citizen; native"
+    ],
+    "xr_th": [
+      "คนในชาติ; พลเมือง; ชาวพื้นเมือง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_18.json",
+    "bank_index": 49,
+    "entry_key": "外人",
+    "term": "外人",
+    "reading": "がいじん",
+    "seq": 1203850,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "foreigner (esp. a Westerner)",
+        "context": {
+          "term": "外人",
+          "reading": "がいじん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "outsider",
+        "context": {
+          "term": "外人",
+          "reading": "がいじん"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "foreigner; foreign citizen; foreign national; alien; non-Japanese",
+        "context": {
+          "term": "外人",
+          "reading": "がいじん"
+        }
+      }
+    ],
+    "g": [
+      "foreigner (esp. a Westerner)",
+      "gaijin",
+      "outsider"
+    ],
+    "g_th": [
+      "ชาวต่างชาติ (โดยเฉพาะชาวตะวันตก)",
+      "ไกจิน (คำเรียกชาวต่างชาติในภาษาญี่ปุ่น)",
+      "คนนอก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "orig. meaning"
+    ],
+    "n_th": [
+      "ความหมายดั้งเดิม"
+    ],
+    "xr": [
+      "foreigner; foreign citizen; foreign national; alien; non-Japanese"
+    ],
+    "xr_th": [
+      "ชาวต่างชาติ; พลเมืองต่างชาติ; คนสัญชาติอื่น; คนต่างด้าว; ผู้ที่ไม่ใช่ชาวญี่ปุ่น"
+    ],
+    "ex": [
+      {
+        "ja": "その外人はスコットランド出身だ。",
+        "en": "The foreigner comes from Scotland."
+      }
+    ],
+    "ex_th": [
+      "ชาวต่างชาติคนนั้นมาจากสกอตแลนด์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_18.json",
+    "bank_index": 181,
+    "entry_key": "蓋し",
+    "term": "蓋し",
+    "reading": "けだし",
+    "seq": 1204550,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "certainly",
+        "context": {
+          "term": "蓋し",
+          "reading": "けだし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "really",
+        "context": {
+          "term": "蓋し",
+          "reading": "けだし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "truly",
+        "context": {
+          "term": "蓋し",
+          "reading": "けだし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "indeed",
+        "context": {
+          "term": "蓋し",
+          "reading": "けだし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "possibly",
+        "context": {
+          "term": "蓋し",
+          "reading": "けだし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "maybe",
+        "context": {
+          "term": "蓋し",
+          "reading": "けだし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "perhaps",
+        "context": {
+          "term": "蓋し",
+          "reading": "けだし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "probably",
+        "context": {
+          "term": "蓋し",
+          "reading": "けだし"
+        }
+      }
+    ],
+    "g": [
+      "certainly",
+      "really",
+      "truly",
+      "indeed",
+      "possibly",
+      "maybe",
+      "perhaps",
+      "probably"
+    ],
+    "g_th": [
+      "แน่นอน",
+      "จริง ๆ",
+      "อย่างแท้จริง",
+      "ทีเดียว",
+      "อาจจะ",
+      "บางที",
+      "บางที",
+      "น่าจะ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_18.json",
+    "bank_index": 453,
+    "entry_key": "覚え",
+    "term": "覚え",
+    "reading": "おぼえ",
+    "seq": 1206040,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "memory",
+        "context": {
+          "term": "覚え",
+          "reading": "おぼえ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "sense",
+        "context": {
+          "term": "覚え",
+          "reading": "おぼえ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "experience",
+        "context": {
+          "term": "覚え",
+          "reading": "おぼえ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "confidence in one's skill or ability",
+        "context": {
+          "term": "覚え",
+          "reading": "おぼえ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "favour",
+        "context": {
+          "term": "覚え",
+          "reading": "おぼえ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "trust",
+        "context": {
+          "term": "覚え",
+          "reading": "おぼえ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "confidence (of a superior)",
+        "context": {
+          "term": "覚え",
+          "reading": "おぼえ"
+        }
+      }
+    ],
+    "g": [
+      "memory",
+      "sense",
+      "experience",
+      "confidence in one's skill or ability",
+      "favour",
+      "trust",
+      "confidence (of a superior)"
+    ],
+    "g_th": [
+      "ความทรงจำ",
+      "ความรู้สึก",
+      "ประสบการณ์",
+      "ความมั่นใจในทักษะหรือความสามารถของตน",
+      "ความโปรดปราน",
+      "ความไว้วางใจ",
+      "ความเชื่อมั่น (ที่ผู้บังคับบัญชามีให้)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "どこかであなたにお会いした覚えがあります。",
+        "en": "I remember seeing you somewhere."
+      }
+    ],
+    "ex_th": [
+      "ฉันจำได้ว่าเคยพบคุณที่ไหนสักแห่ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_18.json",
+    "bank_index": 814,
+    "entry_key": "掛かる",
+    "term": "掛かる",
+    "reading": "かかる",
+    "seq": 1207590,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to hang",
+        "context": {
+          "term": "掛かる",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to arrive",
+        "context": {
+          "term": "掛かる",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "to attend",
+        "context": {
+          "term": "掛かる",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "to deal with",
+        "context": {
+          "term": "掛かる",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "to handle",
+        "context": {
+          "term": "掛かる",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "to be on the verge of",
+        "context": {
+          "term": "掛かる",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 12,
+        "source": "to cover",
+        "context": {
+          "term": "掛かる",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 14,
+        "source": "to be fastened",
+        "context": {
+          "term": "掛かる",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 16,
+        "source": "to be caught in",
+        "context": {
+          "term": "掛かる",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 18,
+        "source": "to depend on",
+        "context": {
+          "term": "掛かる",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 22,
+        "source": "to befall someone (inconvenience, trouble, etc.)",
+        "context": {
+          "term": "掛かる",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 24,
+        "source": "to be imposed on",
+        "context": {
+          "term": "掛かる",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 1,
+        "source": "as in 迷惑がかかる",
+        "context": {
+          "term": "掛かる",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "② to be recognized (esp. by someone of higher status); to be visible; to be seen; to be noticed",
+        "context": {
+          "term": "掛かる",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 2,
+        "source": "to become locked; to lock",
+        "context": {
+          "term": "掛かる",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 4,
+        "source": "to get a phone call",
+        "context": {
+          "term": "掛かる",
+          "reading": "かかる"
+        }
+      }
+    ],
+    "g": [
+      "to take (a resource, e.g. time or money)",
+      "to hang",
+      "to come into view",
+      "to arrive",
+      "to come under (a contract, a tax)",
+      "to start (engines, motors)",
+      "to attend",
+      "to deal with",
+      "to handle",
+      "to have started to",
+      "to be on the verge of",
+      "to overlap (e.g. information in a manual)",
+      "to cover",
+      "to (come) at",
+      "to be fastened",
+      "to be covered (e.g. with dust, a table-cloth, etc.)",
+      "to be caught in",
+      "to get a call",
+      "to depend on",
+      "to begin (a task)",
+      "to set about (doing)",
+      "to get down to",
+      "to befall someone (inconvenience, trouble, etc.)",
+      "to be burdened with",
+      "to be imposed on"
+    ],
+    "g_th": [
+      "ใช้ (ทรัพยากร เช่น เวลาหรือเงิน)",
+      "แขวนอยู่",
+      "ปรากฏแก่สายตา",
+      "มาถึง",
+      "อยู่ภายใต้บังคับ (สัญญา ภาษี)",
+      "สตาร์ตติด (เครื่องยนต์ มอเตอร์)",
+      "เข้าร่วม",
+      "รับมือกับ",
+      "จัดการ",
+      "เริ่มที่จะ...",
+      "ใกล้จะ...",
+      "ซ้อนทับกัน (เช่น ข้อมูลในคู่มือ)",
+      "ปกคลุม",
+      "พุ่งเข้าใส่",
+      "ติดอยู่",
+      "ถูกปกคลุม (เช่น ด้วยฝุ่น ผ้าปูโต๊ะ ฯลฯ)",
+      "ติดอยู่ใน",
+      "มีสายโทรศัพท์เรียกเข้า",
+      "ขึ้นอยู่กับ",
+      "เริ่มลงมือ (ทำงาน)",
+      "เริ่มต้น (ทำบางสิ่ง)",
+      "ลงมือทำอย่างจริงจัง",
+      "เกิดเรื่องเดือดร้อนขึ้นกับใครบางคน",
+      "แบกรับภาระ",
+      "ถูกเรียกเก็บ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "usu. ～にかかる",
+      "as in 迷惑がかかる"
+    ],
+    "n_th": [
+      "มักใช้ในรูป ～にかかる",
+      "เช่น ทำให้ผู้อื่นเดือดร้อน"
+    ],
+    "xr": [
+      "to take time",
+      "② to be recognized (esp. by someone of higher status); to be visible; to be seen; to be noticed",
+      "to become locked; to lock",
+      "① to be caught in a trap (snare, etc.)",
+      "to get a phone call"
+    ],
+    "xr_th": [
+      "ใช้เวลา",
+      "② เป็นที่รู้จัก (โดยเฉพาะในสายตาผู้มีสถานะสูงกว่า); มองเห็นได้; สังเกตเห็น",
+      "ล็อก; ติดล็อก",
+      "① ติดกับดัก (บ่วงแร้ว ฯลฯ)",
+      "ได้รับสายโทรศัพท์"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_18.json",
+    "bank_index": 815,
+    "entry_key": "掛る",
+    "term": "掛る",
+    "reading": "かかる",
+    "seq": 1207590,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to hang",
+        "context": {
+          "term": "掛る",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to arrive",
+        "context": {
+          "term": "掛る",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "to attend",
+        "context": {
+          "term": "掛る",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "to deal with",
+        "context": {
+          "term": "掛る",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "to handle",
+        "context": {
+          "term": "掛る",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "to be on the verge of",
+        "context": {
+          "term": "掛る",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 12,
+        "source": "to cover",
+        "context": {
+          "term": "掛る",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 14,
+        "source": "to be fastened",
+        "context": {
+          "term": "掛る",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 16,
+        "source": "to be caught in",
+        "context": {
+          "term": "掛る",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 18,
+        "source": "to depend on",
+        "context": {
+          "term": "掛る",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 22,
+        "source": "to befall someone (inconvenience, trouble, etc.)",
+        "context": {
+          "term": "掛る",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 24,
+        "source": "to be imposed on",
+        "context": {
+          "term": "掛る",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 1,
+        "source": "as in 迷惑がかかる",
+        "context": {
+          "term": "掛る",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "② to be recognized (esp. by someone of higher status); to be visible; to be seen; to be noticed",
+        "context": {
+          "term": "掛る",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 2,
+        "source": "to become locked; to lock",
+        "context": {
+          "term": "掛る",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 4,
+        "source": "to get a phone call",
+        "context": {
+          "term": "掛る",
+          "reading": "かかる"
+        }
+      }
+    ],
+    "g": [
+      "to take (a resource, e.g. time or money)",
+      "to hang",
+      "to come into view",
+      "to arrive",
+      "to come under (a contract, a tax)",
+      "to start (engines, motors)",
+      "to attend",
+      "to deal with",
+      "to handle",
+      "to have started to",
+      "to be on the verge of",
+      "to overlap (e.g. information in a manual)",
+      "to cover",
+      "to (come) at",
+      "to be fastened",
+      "to be covered (e.g. with dust, a table-cloth, etc.)",
+      "to be caught in",
+      "to get a call",
+      "to depend on",
+      "to begin (a task)",
+      "to set about (doing)",
+      "to get down to",
+      "to befall someone (inconvenience, trouble, etc.)",
+      "to be burdened with",
+      "to be imposed on"
+    ],
+    "g_th": [
+      "ใช้ (ทรัพยากร เช่น เวลาหรือเงิน)",
+      "แขวนอยู่",
+      "ปรากฏแก่สายตา",
+      "มาถึง",
+      "อยู่ภายใต้บังคับ (สัญญา ภาษี)",
+      "สตาร์ตติด (เครื่องยนต์ มอเตอร์)",
+      "เข้าร่วม",
+      "รับมือกับ",
+      "จัดการ",
+      "เริ่มที่จะ...",
+      "ใกล้จะ...",
+      "ซ้อนทับกัน (เช่น ข้อมูลในคู่มือ)",
+      "ปกคลุม",
+      "พุ่งเข้าใส่",
+      "ติดอยู่",
+      "ถูกปกคลุม (เช่น ด้วยฝุ่น ผ้าปูโต๊ะ ฯลฯ)",
+      "ติดอยู่ใน",
+      "มีสายโทรศัพท์เรียกเข้า",
+      "ขึ้นอยู่กับ",
+      "เริ่มลงมือ (ทำงาน)",
+      "เริ่มต้น (ทำบางสิ่ง)",
+      "ลงมือทำอย่างจริงจัง",
+      "เกิดเรื่องเดือดร้อนขึ้นกับใครบางคน",
+      "แบกรับภาระ",
+      "ถูกเรียกเก็บ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "usu. ～にかかる",
+      "as in 迷惑がかかる"
+    ],
+    "n_th": [
+      "มักใช้ในรูป ～にかかる",
+      "เช่น ทำให้ผู้อื่นเดือดร้อน"
+    ],
+    "xr": [
+      "to take time",
+      "② to be recognized (esp. by someone of higher status); to be visible; to be seen; to be noticed",
+      "to become locked; to lock",
+      "① to be caught in a trap (snare, etc.)",
+      "to get a phone call"
+    ],
+    "xr_th": [
+      "ใช้เวลา",
+      "② เป็นที่รู้จัก (โดยเฉพาะในสายตาผู้มีสถานะสูงกว่า); มองเห็นได้; สังเกตเห็น",
+      "ล็อก; ติดล็อก",
+      "① ติดกับดัก (บ่วงแร้ว ฯลฯ)",
+      "ได้รับสายโทรศัพท์"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_18.json",
+    "bank_index": 816,
+    "entry_key": "懸かる",
+    "term": "懸かる",
+    "reading": "かかる",
+    "seq": 1207590,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to hang",
+        "context": {
+          "term": "懸かる",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to arrive",
+        "context": {
+          "term": "懸かる",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "to attend",
+        "context": {
+          "term": "懸かる",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "to deal with",
+        "context": {
+          "term": "懸かる",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "to handle",
+        "context": {
+          "term": "懸かる",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "to be on the verge of",
+        "context": {
+          "term": "懸かる",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 12,
+        "source": "to cover",
+        "context": {
+          "term": "懸かる",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 14,
+        "source": "to be fastened",
+        "context": {
+          "term": "懸かる",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 16,
+        "source": "to be caught in",
+        "context": {
+          "term": "懸かる",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 18,
+        "source": "to depend on",
+        "context": {
+          "term": "懸かる",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 22,
+        "source": "to befall someone (inconvenience, trouble, etc.)",
+        "context": {
+          "term": "懸かる",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 24,
+        "source": "to be imposed on",
+        "context": {
+          "term": "懸かる",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 1,
+        "source": "as in 迷惑がかかる",
+        "context": {
+          "term": "懸かる",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "② to be recognized (esp. by someone of higher status); to be visible; to be seen; to be noticed",
+        "context": {
+          "term": "懸かる",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 2,
+        "source": "to become locked; to lock",
+        "context": {
+          "term": "懸かる",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 4,
+        "source": "to get a phone call",
+        "context": {
+          "term": "懸かる",
+          "reading": "かかる"
+        }
+      }
+    ],
+    "g": [
+      "to take (a resource, e.g. time or money)",
+      "to hang",
+      "to come into view",
+      "to arrive",
+      "to come under (a contract, a tax)",
+      "to start (engines, motors)",
+      "to attend",
+      "to deal with",
+      "to handle",
+      "to have started to",
+      "to be on the verge of",
+      "to overlap (e.g. information in a manual)",
+      "to cover",
+      "to (come) at",
+      "to be fastened",
+      "to be covered (e.g. with dust, a table-cloth, etc.)",
+      "to be caught in",
+      "to get a call",
+      "to depend on",
+      "to begin (a task)",
+      "to set about (doing)",
+      "to get down to",
+      "to befall someone (inconvenience, trouble, etc.)",
+      "to be burdened with",
+      "to be imposed on"
+    ],
+    "g_th": [
+      "ใช้ (ทรัพยากร เช่น เวลาหรือเงิน)",
+      "แขวนอยู่",
+      "ปรากฏแก่สายตา",
+      "มาถึง",
+      "อยู่ภายใต้บังคับ (สัญญา ภาษี)",
+      "สตาร์ตติด (เครื่องยนต์ มอเตอร์)",
+      "เข้าร่วม",
+      "รับมือกับ",
+      "จัดการ",
+      "เริ่มที่จะ...",
+      "ใกล้จะ...",
+      "ซ้อนทับกัน (เช่น ข้อมูลในคู่มือ)",
+      "ปกคลุม",
+      "พุ่งเข้าใส่",
+      "ติดอยู่",
+      "ถูกปกคลุม (เช่น ด้วยฝุ่น ผ้าปูโต๊ะ ฯลฯ)",
+      "ติดอยู่ใน",
+      "มีสายโทรศัพท์เรียกเข้า",
+      "ขึ้นอยู่กับ",
+      "เริ่มลงมือ (ทำงาน)",
+      "เริ่มต้น (ทำบางสิ่ง)",
+      "ลงมือทำอย่างจริงจัง",
+      "เกิดเรื่องเดือดร้อนขึ้นกับใครบางคน",
+      "แบกรับภาระ",
+      "ถูกเรียกเก็บ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "usu. ～にかかる",
+      "as in 迷惑がかかる"
+    ],
+    "n_th": [
+      "มักใช้ในรูป ～にかかる",
+      "เช่น ทำให้ผู้อื่นเดือดร้อน"
+    ],
+    "xr": [
+      "to take time",
+      "② to be recognized (esp. by someone of higher status); to be visible; to be seen; to be noticed",
+      "to become locked; to lock",
+      "① to be caught in a trap (snare, etc.)",
+      "to get a phone call"
+    ],
+    "xr_th": [
+      "ใช้เวลา",
+      "② เป็นที่รู้จัก (โดยเฉพาะในสายตาผู้มีสถานะสูงกว่า); มองเห็นได้; สังเกตเห็น",
+      "ล็อก; ติดล็อก",
+      "① ติดกับดัก (บ่วงแร้ว ฯลฯ)",
+      "ได้รับสายโทรศัพท์"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_18.json",
+    "bank_index": 817,
+    "entry_key": "懸る",
+    "term": "懸る",
+    "reading": "かかる",
+    "seq": 1207590,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to hang",
+        "context": {
+          "term": "懸る",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to arrive",
+        "context": {
+          "term": "懸る",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "to attend",
+        "context": {
+          "term": "懸る",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "to deal with",
+        "context": {
+          "term": "懸る",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "to handle",
+        "context": {
+          "term": "懸る",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "to be on the verge of",
+        "context": {
+          "term": "懸る",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 12,
+        "source": "to cover",
+        "context": {
+          "term": "懸る",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 14,
+        "source": "to be fastened",
+        "context": {
+          "term": "懸る",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 16,
+        "source": "to be caught in",
+        "context": {
+          "term": "懸る",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 18,
+        "source": "to depend on",
+        "context": {
+          "term": "懸る",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 22,
+        "source": "to befall someone (inconvenience, trouble, etc.)",
+        "context": {
+          "term": "懸る",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 24,
+        "source": "to be imposed on",
+        "context": {
+          "term": "懸る",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 1,
+        "source": "as in 迷惑がかかる",
+        "context": {
+          "term": "懸る",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "② to be recognized (esp. by someone of higher status); to be visible; to be seen; to be noticed",
+        "context": {
+          "term": "懸る",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 2,
+        "source": "to become locked; to lock",
+        "context": {
+          "term": "懸る",
+          "reading": "かかる"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 4,
+        "source": "to get a phone call",
+        "context": {
+          "term": "懸る",
+          "reading": "かかる"
+        }
+      }
+    ],
+    "g": [
+      "to take (a resource, e.g. time or money)",
+      "to hang",
+      "to come into view",
+      "to arrive",
+      "to come under (a contract, a tax)",
+      "to start (engines, motors)",
+      "to attend",
+      "to deal with",
+      "to handle",
+      "to have started to",
+      "to be on the verge of",
+      "to overlap (e.g. information in a manual)",
+      "to cover",
+      "to (come) at",
+      "to be fastened",
+      "to be covered (e.g. with dust, a table-cloth, etc.)",
+      "to be caught in",
+      "to get a call",
+      "to depend on",
+      "to begin (a task)",
+      "to set about (doing)",
+      "to get down to",
+      "to befall someone (inconvenience, trouble, etc.)",
+      "to be burdened with",
+      "to be imposed on"
+    ],
+    "g_th": [
+      "ใช้ (ทรัพยากร เช่น เวลาหรือเงิน)",
+      "แขวนอยู่",
+      "ปรากฏแก่สายตา",
+      "มาถึง",
+      "อยู่ภายใต้บังคับ (สัญญา ภาษี)",
+      "สตาร์ตติด (เครื่องยนต์ มอเตอร์)",
+      "เข้าร่วม",
+      "รับมือกับ",
+      "จัดการ",
+      "เริ่มที่จะ...",
+      "ใกล้จะ...",
+      "ซ้อนทับกัน (เช่น ข้อมูลในคู่มือ)",
+      "ปกคลุม",
+      "พุ่งเข้าใส่",
+      "ติดอยู่",
+      "ถูกปกคลุม (เช่น ด้วยฝุ่น ผ้าปูโต๊ะ ฯลฯ)",
+      "ติดอยู่ใน",
+      "มีสายโทรศัพท์เรียกเข้า",
+      "ขึ้นอยู่กับ",
+      "เริ่มลงมือ (ทำงาน)",
+      "เริ่มต้น (ทำบางสิ่ง)",
+      "ลงมือทำอย่างจริงจัง",
+      "เกิดเรื่องเดือดร้อนขึ้นกับใครบางคน",
+      "แบกรับภาระ",
+      "ถูกเรียกเก็บ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "usu. ～にかかる",
+      "as in 迷惑がかかる"
+    ],
+    "n_th": [
+      "มักใช้ในรูป ～にかかる",
+      "เช่น ทำให้ผู้อื่นเดือดร้อน"
+    ],
+    "xr": [
+      "to take time",
+      "② to be recognized (esp. by someone of higher status); to be visible; to be seen; to be noticed",
+      "to become locked; to lock",
+      "① to be caught in a trap (snare, etc.)",
+      "to get a phone call"
+    ],
+    "xr_th": [
+      "ใช้เวลา",
+      "② เป็นที่รู้จัก (โดยเฉพาะในสายตาผู้มีสถานะสูงกว่า); มองเห็นได้; สังเกตเห็น",
+      "ล็อก; ติดล็อก",
+      "① ติดกับดัก (บ่วงแร้ว ฯลฯ)",
+      "ได้รับสายโทรศัพท์"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_18.json",
+    "bank_index": 894,
+    "entry_key": "割前勘定",
+    "term": "割前勘定",
+    "reading": "わりまえかんじょう",
+    "seq": 1207850,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "splitting the bill (usu. evenly)",
+        "context": {
+          "term": "割前勘定",
+          "reading": "わりまえかんじょう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "splitting the check",
+        "context": {
+          "term": "割前勘定",
+          "reading": "わりまえかんじょう"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① splitting the bill (usu. evenly); splitting the check",
+        "context": {
+          "term": "割前勘定",
+          "reading": "わりまえかんじょう"
+        }
+      }
+    ],
+    "g": [
+      "splitting the bill (usu. evenly)",
+      "splitting the check"
+    ],
+    "g_th": [
+      "หารค่าอาหาร (โดยปกติหารเท่ากัน)",
+      "หารบิล"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① splitting the bill (usu. evenly); splitting the check"
+    ],
+    "xr_th": [
+      "① หารค่าอาหาร (โดยปกติหารเท่ากัน); หารบิล"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_18.json",
+    "bank_index": 895,
+    "entry_key": "割り前勘定",
+    "term": "割り前勘定",
+    "reading": "わりまえかんじょう",
+    "seq": 1207850,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "splitting the bill (usu. evenly)",
+        "context": {
+          "term": "割り前勘定",
+          "reading": "わりまえかんじょう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "splitting the check",
+        "context": {
+          "term": "割り前勘定",
+          "reading": "わりまえかんじょう"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① splitting the bill (usu. evenly); splitting the check",
+        "context": {
+          "term": "割り前勘定",
+          "reading": "わりまえかんじょう"
+        }
+      }
+    ],
+    "g": [
+      "splitting the bill (usu. evenly)",
+      "splitting the check"
+    ],
+    "g_th": [
+      "หารค่าอาหาร (โดยปกติหารเท่ากัน)",
+      "หารบิล"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① splitting the bill (usu. evenly); splitting the check"
+    ],
+    "xr_th": [
+      "① หารค่าอาหาร (โดยปกติหารเท่ากัน); หารบิล"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_18.json",
+    "bank_index": 1024,
+    "entry_key": "滑らか",
+    "term": "滑らか",
+    "reading": "なめらか",
+    "seq": 1208560,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "glassy",
+        "context": {
+          "term": "滑らか",
+          "reading": "なめらか"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "velvety",
+        "context": {
+          "term": "滑らか",
+          "reading": "なめらか"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "soft",
+        "context": {
+          "term": "滑らか",
+          "reading": "なめらか"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "fluent (speech)",
+        "context": {
+          "term": "滑らか",
+          "reading": "なめらか"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "fluid",
+        "context": {
+          "term": "滑らか",
+          "reading": "なめらか"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "trouble-free",
+        "context": {
+          "term": "滑らか",
+          "reading": "なめらか"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "The sea looks calm and smooth.",
+        "context": {
+          "term": "滑らか",
+          "reading": "なめらか",
+          "japanese_example": "海は穏やかに、そしてなめらかに見える。"
+        }
+      }
+    ],
+    "g": [
+      "smooth (of a surface)",
+      "glassy",
+      "velvety",
+      "soft",
+      "smooth (of an action, proceedings, etc.)",
+      "fluent (speech)",
+      "fluid",
+      "trouble-free",
+      "continuously differentiable"
+    ],
+    "g_th": [
+      "เรียบลื่น (พื้นผิว)",
+      "เรียบเป็นมันเหมือนแก้ว",
+      "นุ่มละมุนเหมือนกำมะหยี่",
+      "นุ่ม",
+      "ราบรื่น (การกระทำ การดำเนินงาน ฯลฯ)",
+      "พูดคล่อง",
+      "ลื่นไหล",
+      "ไม่มีสะดุด",
+      "ที่หาอนุพันธ์ได้อย่างต่อเนื่อง (ทางคณิตศาสตร์)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "海は穏やかに、そしてなめらかに見える。",
+        "en": "The sea looks calm and smooth."
+      }
+    ],
+    "ex_th": [
+      "ทะเลดูสงบและเรียบเนียน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_18.json",
+    "bank_index": 1193,
+    "entry_key": "噛み締める",
+    "term": "噛み締める",
+    "reading": "かみしめる",
+    "seq": 1209210,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to savor an experience",
+        "context": {
+          "term": "噛み締める",
+          "reading": "かみしめる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to digest",
+        "context": {
+          "term": "噛み締める",
+          "reading": "かみしめる"
+        }
+      }
+    ],
+    "g": [
+      "to chew thoroughly",
+      "to bite (e.g. one's lip)",
+      "to reflect upon",
+      "to savor an experience",
+      "to digest"
+    ],
+    "g_th": [
+      "เคี้ยวให้ละเอียด",
+      "กัด (เช่น ริมฝีปาก)",
+      "ซาบซึ้งดื่มด่ำกับ",
+      "ดื่มด่ำกับประสบการณ์",
+      "ย่อย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "成功の喜びをかみしめる。",
+        "en": "I wish you success."
+      }
+    ],
+    "ex_th": [
+      "ดื่มด่ำกับความปีติยินดีในความสำเร็จ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_18.json",
+    "bank_index": 1194,
+    "entry_key": "噛みしめる",
+    "term": "噛みしめる",
+    "reading": "かみしめる",
+    "seq": 1209210,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to savor an experience",
+        "context": {
+          "term": "噛みしめる",
+          "reading": "かみしめる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to digest",
+        "context": {
+          "term": "噛みしめる",
+          "reading": "かみしめる"
+        }
+      }
+    ],
+    "g": [
+      "to chew thoroughly",
+      "to bite (e.g. one's lip)",
+      "to reflect upon",
+      "to savor an experience",
+      "to digest"
+    ],
+    "g_th": [
+      "เคี้ยวให้ละเอียด",
+      "กัด (เช่น ริมฝีปาก)",
+      "ซาบซึ้งดื่มด่ำกับ",
+      "ดื่มด่ำกับประสบการณ์",
+      "ย่อย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "成功の喜びをかみしめる。",
+        "en": "I wish you success."
+      }
+    ],
+    "ex_th": [
+      "ดื่มด่ำกับความปีติยินดีในความสำเร็จ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_18.json",
+    "bank_index": 1195,
+    "entry_key": "嚙み締める",
+    "term": "嚙み締める",
+    "reading": "かみしめる",
+    "seq": 1209210,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to savor an experience",
+        "context": {
+          "term": "嚙み締める",
+          "reading": "かみしめる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to digest",
+        "context": {
+          "term": "嚙み締める",
+          "reading": "かみしめる"
+        }
+      }
+    ],
+    "g": [
+      "to chew thoroughly",
+      "to bite (e.g. one's lip)",
+      "to reflect upon",
+      "to savor an experience",
+      "to digest"
+    ],
+    "g_th": [
+      "เคี้ยวให้ละเอียด",
+      "กัด (เช่น ริมฝีปาก)",
+      "ซาบซึ้งดื่มด่ำกับ",
+      "ดื่มด่ำกับประสบการณ์",
+      "ย่อย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "成功の喜びをかみしめる。",
+        "en": "I wish you success."
+      }
+    ],
+    "ex_th": [
+      "ดื่มด่ำกับความปีติยินดีในความสำเร็จ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_18.json",
+    "bank_index": 1196,
+    "entry_key": "嚙みしめる",
+    "term": "嚙みしめる",
+    "reading": "かみしめる",
+    "seq": 1209210,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to savor an experience",
+        "context": {
+          "term": "嚙みしめる",
+          "reading": "かみしめる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to digest",
+        "context": {
+          "term": "嚙みしめる",
+          "reading": "かみしめる"
+        }
+      }
+    ],
+    "g": [
+      "to chew thoroughly",
+      "to bite (e.g. one's lip)",
+      "to reflect upon",
+      "to savor an experience",
+      "to digest"
+    ],
+    "g_th": [
+      "เคี้ยวให้ละเอียด",
+      "กัด (เช่น ริมฝีปาก)",
+      "ซาบซึ้งดื่มด่ำกับ",
+      "ดื่มด่ำกับประสบการณ์",
+      "ย่อย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "成功の喜びをかみしめる。",
+        "en": "I wish you success."
+      }
+    ],
+    "ex_th": [
+      "ดื่มด่ำกับความปีติยินดีในความสำเร็จ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_180.json",
+    "bank_index": 10,
+    "entry_key": "敗肉",
+    "term": "敗肉",
+    "reading": "はいにく",
+    "seq": 2831986,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "carrion",
+        "context": {
+          "term": "敗肉",
+          "reading": "はいにく"
+        }
+      }
+    ],
+    "g": [
+      "carrion",
+      "rotten meat"
+    ],
+    "g_th": [
+      "ซากสัตว์",
+      "เนื้อเน่า"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_180.json",
+    "bank_index": 30,
+    "entry_key": "ガス入り",
+    "term": "ガス入り",
+    "reading": "ガスいり",
+    "seq": 2831997,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "carbonated water",
+        "context": {
+          "term": "ガス入り",
+          "reading": "ガスいり"
+        }
+      }
+    ],
+    "g": [
+      "gas-filled (lamp, tube, counter, etc.)",
+      "carbonated water"
+    ],
+    "g_th": [
+      "บรรจุก๊าซ (หลอดไฟ ท่อ เครื่องนับ ฯลฯ)",
+      "น้ำอัดลม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_180.json",
+    "bank_index": 33,
+    "entry_key": "トンツー",
+    "term": "トンツー",
+    "reading": "トンツー",
+    "seq": 2832000,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "radio telegraphy",
+        "context": {
+          "term": "トンツー",
+          "reading": "トンツー"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "Morse code (esp. the code)",
+        "context": {
+          "term": "トンツー",
+          "reading": "トンツー"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "dot (in Morse code)",
+        "context": {
+          "term": "トンツー",
+          "reading": "トンツー"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 2,
+        "source": "radio telegraphy",
+        "context": {
+          "term": "トンツー",
+          "reading": "トンツー"
+        }
+      }
+    ],
+    "g": [
+      "dots and dashes",
+      "Morse code",
+      "radio telegraphy"
+    ],
+    "g_th": [
+      "จุดและขีด",
+      "รหัสมอร์ส",
+      "โทรเลขวิทยุ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "Morse code (esp. the code)",
+      "dot (in Morse code)",
+      "radio telegraphy"
+    ],
+    "xr_th": [
+      "รหัสมอร์ส (โดยเฉพาะตัวรหัส)",
+      "จุด (ในรหัสมอร์ส)",
+      "โทรเลขวิทยุ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_180.json",
+    "bank_index": 34,
+    "entry_key": "トン・ツー",
+    "term": "トン・ツー",
+    "reading": "トン・ツー",
+    "seq": 2832000,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "radio telegraphy",
+        "context": {
+          "term": "トン・ツー",
+          "reading": "トン・ツー"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "Morse code (esp. the code)",
+        "context": {
+          "term": "トン・ツー",
+          "reading": "トン・ツー"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "dot (in Morse code)",
+        "context": {
+          "term": "トン・ツー",
+          "reading": "トン・ツー"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 2,
+        "source": "radio telegraphy",
+        "context": {
+          "term": "トン・ツー",
+          "reading": "トン・ツー"
+        }
+      }
+    ],
+    "g": [
+      "dots and dashes",
+      "Morse code",
+      "radio telegraphy"
+    ],
+    "g_th": [
+      "จุดและขีด",
+      "รหัสมอร์ส",
+      "โทรเลขวิทยุ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "Morse code (esp. the code)",
+      "dot (in Morse code)",
+      "radio telegraphy"
+    ],
+    "xr_th": [
+      "รหัสมอร์ส (โดยเฉพาะตัวรหัส)",
+      "จุด (ในรหัสมอร์ส)",
+      "โทรเลขวิทยุ"
+    ],
+    "ex": [],
+    "ex_th": []
+  }
+]

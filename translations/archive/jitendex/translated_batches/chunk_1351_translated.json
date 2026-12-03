@@ -1,0 +1,3201 @@
+[
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1196,
+    "entry_key": "溶け落ちる",
+    "term": "溶け落ちる",
+    "reading": "とけおちる",
+    "seq": 2873384,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to melt and trickle down",
+        "context": {
+          "term": "溶け落ちる",
+          "reading": "とけおちる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to melt away",
+        "context": {
+          "term": "溶け落ちる",
+          "reading": "とけおちる"
+        }
+      }
+    ],
+    "g": [
+      "to melt and trickle down",
+      "to melt away",
+      "to melt down"
+    ],
+    "g_th": [
+      "ละลายไหลลงมา",
+      "ละลายหายไป",
+      "หลอมละลาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1197,
+    "entry_key": "揉み潰す",
+    "term": "揉み潰す",
+    "reading": "もみつぶす",
+    "seq": 2873385,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to crush",
+        "context": {
+          "term": "揉み潰す",
+          "reading": "もみつぶす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to squeeze",
+        "context": {
+          "term": "揉み潰す",
+          "reading": "もみつぶす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to overwhelm by force",
+        "context": {
+          "term": "揉み潰す",
+          "reading": "もみつぶす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to suppress forcibly",
+        "context": {
+          "term": "揉み潰す",
+          "reading": "もみつぶす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to hush up",
+        "context": {
+          "term": "揉み潰す",
+          "reading": "もみつぶす"
+        }
+      }
+    ],
+    "g": [
+      "to crush",
+      "to squeeze",
+      "to overwhelm by force",
+      "to suppress forcibly",
+      "to hush up"
+    ],
+    "g_th": [
+      "บดขยี้",
+      "บีบอัด",
+      "เอาชนะด้วยกำลัง",
+      "ปราบปรามอย่างรุนแรง",
+      "ปิดข่าว; กลบเกลื่อน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1198,
+    "entry_key": "無くし物",
+    "term": "無くし物",
+    "reading": "なくしもの",
+    "seq": 2873386,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "lost item",
+        "context": {
+          "term": "無くし物",
+          "reading": "なくしもの"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "lost property",
+        "context": {
+          "term": "無くし物",
+          "reading": "なくしもの"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "lost article",
+        "context": {
+          "term": "無くし物",
+          "reading": "なくしもの"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "lost good",
+        "context": {
+          "term": "無くし物",
+          "reading": "なくしもの"
+        }
+      }
+    ],
+    "g": [
+      "lost item",
+      "lost property",
+      "lost article",
+      "lost good"
+    ],
+    "g_th": [
+      "ของที่ทำหาย",
+      "ทรัพย์สินที่สูญหาย",
+      "สิ่งของที่หายไป",
+      "ของหาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1199,
+    "entry_key": "なくし物",
+    "term": "なくし物",
+    "reading": "なくしもの",
+    "seq": 2873386,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "lost item",
+        "context": {
+          "term": "なくし物",
+          "reading": "なくしもの"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "lost property",
+        "context": {
+          "term": "なくし物",
+          "reading": "なくしもの"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "lost article",
+        "context": {
+          "term": "なくし物",
+          "reading": "なくしもの"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "lost good",
+        "context": {
+          "term": "なくし物",
+          "reading": "なくしもの"
+        }
+      }
+    ],
+    "g": [
+      "lost item",
+      "lost property",
+      "lost article",
+      "lost good"
+    ],
+    "g_th": [
+      "ของที่ทำหาย",
+      "ทรัพย์สินที่สูญหาย",
+      "สิ่งของที่หายไป",
+      "ของหาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1200,
+    "entry_key": "失くし物",
+    "term": "失くし物",
+    "reading": "なくしもの",
+    "seq": 2873386,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "lost item",
+        "context": {
+          "term": "失くし物",
+          "reading": "なくしもの"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "lost property",
+        "context": {
+          "term": "失くし物",
+          "reading": "なくしもの"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "lost article",
+        "context": {
+          "term": "失くし物",
+          "reading": "なくしもの"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "lost good",
+        "context": {
+          "term": "失くし物",
+          "reading": "なくしもの"
+        }
+      }
+    ],
+    "g": [
+      "lost item",
+      "lost property",
+      "lost article",
+      "lost good"
+    ],
+    "g_th": [
+      "ของที่ทำหาย",
+      "ทรัพย์สินที่สูญหาย",
+      "สิ่งของที่หายไป",
+      "ของหาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1203,
+    "entry_key": "逆回し",
+    "term": "逆回し",
+    "reading": "ぎゃくまわし",
+    "seq": 2873387,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "rotating in the opposite direction",
+        "context": {
+          "term": "逆回し",
+          "reading": "ぎゃくまわし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "turning in reverse",
+        "context": {
+          "term": "逆回し",
+          "reading": "ぎゃくまわし"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "spinning the opposite way; backspin (tennis, baseball); counter",
+        "context": {
+          "term": "逆回し",
+          "reading": "ぎゃくまわし"
+        }
+      }
+    ],
+    "g": [
+      "rotating in the opposite direction",
+      "turning in reverse",
+      "reverse playback (of audio or video)"
+    ],
+    "g_th": [
+      "หมุนไปในทิศทางตรงกันข้าม",
+      "หมุนย้อนกลับ",
+      "การเล่นเสียงหรือวิดีโอย้อนกลับ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "spinning the opposite way; backspin (tennis, baseball); counter"
+    ],
+    "xr_th": [
+      "เล่นย้อนกลับ (เสียงหรือวิดีโอ); หมุนสวนทาง; หมุนย้อน"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1204,
+    "entry_key": "知ったか",
+    "term": "知ったか",
+    "reading": "しったか",
+    "seq": 2873388,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "pretending to know",
+        "context": {
+          "term": "知ったか",
+          "reading": "しったか"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "acting like a know-it-all",
+        "context": {
+          "term": "知ったか",
+          "reading": "しったか"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① pretending to know; acting like a know-it-all",
+        "context": {
+          "term": "知ったか",
+          "reading": "しったか"
+        }
+      }
+    ],
+    "g": [
+      "pretending to know",
+      "acting like a know-it-all"
+    ],
+    "g_th": [
+      "แสร้งทำเป็นรู้",
+      "วางท่ารู้ดี"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① pretending to know; acting like a know-it-all"
+    ],
+    "xr_th": [
+      "① แสร้งทำเป็นรู้; วางท่ารู้ดี"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1205,
+    "entry_key": "声出し",
+    "term": "声出し",
+    "reading": "こえだし",
+    "seq": 2873390,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "calling out loudly",
+        "context": {
+          "term": "声出し",
+          "reading": "こえだし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "cheering",
+        "context": {
+          "term": "声出し",
+          "reading": "こえだし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "raising voices",
+        "context": {
+          "term": "声出し",
+          "reading": "こえだし"
+        }
+      }
+    ],
+    "g": [
+      "calling out loudly",
+      "shouting",
+      "cheering",
+      "raising voices"
+    ],
+    "g_th": [
+      "เปล่งเสียงเรียกดัง ๆ",
+      "การตะโกน",
+      "ตะโกน",
+      "ส่งเสียงเชียร์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1206,
+    "entry_key": "声だし",
+    "term": "声だし",
+    "reading": "こえだし",
+    "seq": 2873390,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "calling out loudly",
+        "context": {
+          "term": "声だし",
+          "reading": "こえだし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "cheering",
+        "context": {
+          "term": "声だし",
+          "reading": "こえだし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "raising voices",
+        "context": {
+          "term": "声だし",
+          "reading": "こえだし"
+        }
+      }
+    ],
+    "g": [
+      "calling out loudly",
+      "shouting",
+      "cheering",
+      "raising voices"
+    ],
+    "g_th": [
+      "เปล่งเสียงเรียกดัง ๆ",
+      "การตะโกน",
+      "ตะโกน",
+      "ส่งเสียงเชียร์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1209,
+    "entry_key": "振れ",
+    "term": "振れ",
+    "reading": "ふれ",
+    "seq": 2873391,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "swinging",
+        "context": {
+          "term": "振れ",
+          "reading": "ふれ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "deflection (of a needle, etc.)",
+        "context": {
+          "term": "振れ",
+          "reading": "ふれ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "deviation (from a reference value, position or direction)",
+        "context": {
+          "term": "振れ",
+          "reading": "ふれ"
+        }
+      }
+    ],
+    "g": [
+      "swinging",
+      "deflection (of a needle, etc.)",
+      "yaw",
+      "deviation (from a reference value, position or direction)"
+    ],
+    "g_th": [
+      "การแกว่ง",
+      "การเบี่ยงเบน (เช่น เข็ม)",
+      "การหันเห",
+      "ความคลาดเคลื่อน (จากค่าตำแหน่งหรือทิศทางอ้างอิง)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1210,
+    "entry_key": "聞き捨て",
+    "term": "聞き捨て",
+    "reading": "ききずて",
+    "seq": 2873392,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "ignoring (what one hears)",
+        "context": {
+          "term": "聞き捨て",
+          "reading": "ききずて"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "letting (a remark) pass",
+        "context": {
+          "term": "聞き捨て",
+          "reading": "ききずて"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "usu. as ～ならない",
+        "context": {
+          "term": "聞き捨て",
+          "reading": "ききずて"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "inexcusable; unpardonable; can't be allowed to pass (without comment)",
+        "context": {
+          "term": "聞き捨て",
+          "reading": "ききずて"
+        }
+      }
+    ],
+    "g": [
+      "ignoring (what one hears)",
+      "letting (a remark) pass"
+    ],
+    "g_th": [
+      "เพิกเฉยต่อสิ่งที่ได้ยิน",
+      "ปล่อยผ่านคำพูด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "usu. as ～ならない"
+    ],
+    "n_th": [
+      "มักใช้ในรูป ～ならない"
+    ],
+    "xr": [
+      "inexcusable; unpardonable; can't be allowed to pass (without comment)"
+    ],
+    "xr_th": [
+      "ยอมไม่ได้; ให้อภัยไม่ได้; ปล่อยผ่านโดยไม่ทักท้วงไม่ได้"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1211,
+    "entry_key": "聞き捨て",
+    "term": "聞き捨て",
+    "reading": "ききすて",
+    "seq": 2873392,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "ignoring (what one hears)",
+        "context": {
+          "term": "聞き捨て",
+          "reading": "ききすて"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "letting (a remark) pass",
+        "context": {
+          "term": "聞き捨て",
+          "reading": "ききすて"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "usu. as ～ならない",
+        "context": {
+          "term": "聞き捨て",
+          "reading": "ききすて"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "inexcusable; unpardonable; can't be allowed to pass (without comment)",
+        "context": {
+          "term": "聞き捨て",
+          "reading": "ききすて"
+        }
+      }
+    ],
+    "g": [
+      "ignoring (what one hears)",
+      "letting (a remark) pass"
+    ],
+    "g_th": [
+      "เพิกเฉยต่อสิ่งที่ได้ยิน",
+      "ปล่อยผ่านคำพูด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "usu. as ～ならない"
+    ],
+    "n_th": [
+      "มักใช้ในรูป ～ならない"
+    ],
+    "xr": [
+      "inexcusable; unpardonable; can't be allowed to pass (without comment)"
+    ],
+    "xr_th": [
+      "ยอมไม่ได้; ให้อภัยไม่ได้; ปล่อยผ่านโดยไม่ทักท้วงไม่ได้"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1214,
+    "entry_key": "定価販売",
+    "term": "定価販売",
+    "reading": "ていかはんばい",
+    "seq": 2873393,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "sales at suggested prices",
+        "context": {
+          "term": "定価販売",
+          "reading": "ていかはんばい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "selling at recommended retail price",
+        "context": {
+          "term": "定価販売",
+          "reading": "ていかはんばい"
+        }
+      }
+    ],
+    "g": [
+      "sales at suggested prices",
+      "selling at recommended retail price"
+    ],
+    "g_th": [
+      "การขายตามราคาขายปลีกที่แนะนำ",
+      "การขายในราคาขายปลีกที่กำหนด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1218,
+    "entry_key": "ポコン",
+    "term": "ポコン",
+    "reading": "ポコン",
+    "seq": 2873394,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "with a light thump",
+        "context": {
+          "term": "ポコン",
+          "reading": "ポコン"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "with a tap",
+        "context": {
+          "term": "ポコン",
+          "reading": "ポコン"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "bump",
+        "context": {
+          "term": "ポコン",
+          "reading": "ポコン"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "with a pop (e.g. a bubble bursting)",
+        "context": {
+          "term": "ポコン",
+          "reading": "ポコン"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "with a plop",
+        "context": {
+          "term": "ポコン",
+          "reading": "ポコン"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "poof",
+        "context": {
+          "term": "ポコン",
+          "reading": "ポコン"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "(to go) phut",
+        "context": {
+          "term": "ポコン",
+          "reading": "ポコン"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "popping out (e.g. a belly)",
+        "context": {
+          "term": "ポコン",
+          "reading": "ポコン"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "springing back (into shape)",
+        "context": {
+          "term": "ポコン",
+          "reading": "ポコン"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "with a pop",
+        "context": {
+          "term": "ポコン",
+          "reading": "ポコン"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 11,
+        "source": "denting in",
+        "context": {
+          "term": "ポコン",
+          "reading": "ポコン"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 12,
+        "source": "suddenly (e.g. appearing)",
+        "context": {
+          "term": "ポコン",
+          "reading": "ポコン"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 13,
+        "source": "popping up (out of nowhere)",
+        "context": {
+          "term": "ポコン",
+          "reading": "ポコン"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 14,
+        "source": "plonking down",
+        "context": {
+          "term": "ポコン",
+          "reading": "ポコン"
+        }
+      }
+    ],
+    "g": [
+      "with a light thump",
+      "with a tap",
+      "bump",
+      "bop",
+      "with a pop (e.g. a bubble bursting)",
+      "with a plop",
+      "poof",
+      "(to go) phut",
+      "popping out (e.g. a belly)",
+      "springing back (into shape)",
+      "with a pop",
+      "denting in",
+      "suddenly (e.g. appearing)",
+      "popping up (out of nowhere)",
+      "plonking down"
+    ],
+    "g_th": [
+      "ตุบเบา ๆ",
+      "แตะเบา ๆ",
+      "กระแทกเบา ๆ; ตุบ",
+      "บ็อป",
+      "เสียงป๊อป (เช่น ฟองสบู่แตก)",
+      "เสียงปุ๊บ",
+      "เสียงพลุบ",
+      "ฟุ่บ",
+      "โผล่ออกมา (เช่น พุง)",
+      "เด้งกลับเข้ารูป",
+      "เสียงป๊อป",
+      "บุ๋มลง",
+      "ปรากฏขึ้นอย่างกะทันหัน",
+      "โผล่พรวดขึ้นมา",
+      "ทิ้งตัวลงนั่งปุ้ก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1219,
+    "entry_key": "ぽこん",
+    "term": "ぽこん",
+    "reading": "ぽこん",
+    "seq": 2873394,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "with a light thump",
+        "context": {
+          "term": "ぽこん",
+          "reading": "ぽこん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "with a tap",
+        "context": {
+          "term": "ぽこん",
+          "reading": "ぽこん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "bump",
+        "context": {
+          "term": "ぽこん",
+          "reading": "ぽこん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "with a pop (e.g. a bubble bursting)",
+        "context": {
+          "term": "ぽこん",
+          "reading": "ぽこん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "with a plop",
+        "context": {
+          "term": "ぽこん",
+          "reading": "ぽこん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "poof",
+        "context": {
+          "term": "ぽこん",
+          "reading": "ぽこん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "(to go) phut",
+        "context": {
+          "term": "ぽこん",
+          "reading": "ぽこん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "popping out (e.g. a belly)",
+        "context": {
+          "term": "ぽこん",
+          "reading": "ぽこん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "springing back (into shape)",
+        "context": {
+          "term": "ぽこん",
+          "reading": "ぽこん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "with a pop",
+        "context": {
+          "term": "ぽこん",
+          "reading": "ぽこん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 11,
+        "source": "denting in",
+        "context": {
+          "term": "ぽこん",
+          "reading": "ぽこん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 12,
+        "source": "suddenly (e.g. appearing)",
+        "context": {
+          "term": "ぽこん",
+          "reading": "ぽこん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 13,
+        "source": "popping up (out of nowhere)",
+        "context": {
+          "term": "ぽこん",
+          "reading": "ぽこん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 14,
+        "source": "plonking down",
+        "context": {
+          "term": "ぽこん",
+          "reading": "ぽこん"
+        }
+      }
+    ],
+    "g": [
+      "with a light thump",
+      "with a tap",
+      "bump",
+      "bop",
+      "with a pop (e.g. a bubble bursting)",
+      "with a plop",
+      "poof",
+      "(to go) phut",
+      "popping out (e.g. a belly)",
+      "springing back (into shape)",
+      "with a pop",
+      "denting in",
+      "suddenly (e.g. appearing)",
+      "popping up (out of nowhere)",
+      "plonking down"
+    ],
+    "g_th": [
+      "ตุบเบา ๆ",
+      "แตะเบา ๆ",
+      "กระแทกเบา ๆ; ตุบ",
+      "บ็อป",
+      "เสียงป๊อป (เช่น ฟองสบู่แตก)",
+      "เสียงปุ๊บ",
+      "เสียงพลุบ",
+      "ฟุ่บ",
+      "โผล่ออกมา (เช่น พุง)",
+      "เด้งกลับเข้ารูป",
+      "เสียงป๊อป",
+      "บุ๋มลง",
+      "ปรากฏขึ้นอย่างกะทันหัน",
+      "โผล่พรวดขึ้นมา",
+      "ทิ้งตัวลงนั่งปุ้ก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1220,
+    "entry_key": "楽器編成",
+    "term": "楽器編成",
+    "reading": "がっきへんせい",
+    "seq": 2873395,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "instrumentation",
+        "context": {
+          "term": "楽器編成",
+          "reading": "がっきへんせい"
+        }
+      }
+    ],
+    "g": [
+      "instrumentation"
+    ],
+    "g_th": [
+      "การจัดเครื่องดนตรี"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1224,
+    "entry_key": "明日明後日",
+    "term": "明日明後日",
+    "reading": "あすあさって",
+    "seq": 2873396,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "tomorrow or the day after",
+        "context": {
+          "term": "明日明後日",
+          "reading": "あすあさって"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "within the next day or two",
+        "context": {
+          "term": "明日明後日",
+          "reading": "あすあさって"
+        }
+      }
+    ],
+    "g": [
+      "tomorrow or the day after",
+      "within the next day or two"
+    ],
+    "g_th": [
+      "พรุ่งนี้หรือมะรืน",
+      "ภายในวันสองวันนี้"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1225,
+    "entry_key": "コッペ",
+    "term": "コッペ",
+    "reading": "コッペ",
+    "seq": 2873399,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "bread roll; hot dog bun",
+        "context": {
+          "term": "コッペ",
+          "reading": "コッペ"
+        }
+      }
+    ],
+    "g": [
+      "bread roll",
+      "hot dog bun"
+    ],
+    "g_th": [
+      "ขนมปังโรล",
+      "ขนมปังสำหรับฮอตดอก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "bread roll; hot dog bun"
+    ],
+    "xr_th": [
+      "ขนมปังโรล; ขนมปังฮอตดอก"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1226,
+    "entry_key": "コペ",
+    "term": "コペ",
+    "reading": "コペ",
+    "seq": 2873399,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "bread roll; hot dog bun",
+        "context": {
+          "term": "コペ",
+          "reading": "コペ"
+        }
+      }
+    ],
+    "g": [
+      "bread roll",
+      "hot dog bun"
+    ],
+    "g_th": [
+      "ขนมปังโรล",
+      "ขนมปังสำหรับฮอตดอก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "bread roll; hot dog bun"
+    ],
+    "xr_th": [
+      "ขนมปังโรล; ขนมปังฮอตดอก"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1227,
+    "entry_key": "秒刻み",
+    "term": "秒刻み",
+    "reading": "びょうきざみ",
+    "seq": 2873400,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "division into one-second intervals",
+        "context": {
+          "term": "秒刻み",
+          "reading": "びょうきざみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "tightly scheduled",
+        "context": {
+          "term": "秒刻み",
+          "reading": "びょうきざみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "planned down to the second",
+        "context": {
+          "term": "秒刻み",
+          "reading": "びょうきざみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "split-second",
+        "context": {
+          "term": "秒刻み",
+          "reading": "びょうきざみ"
+        }
+      }
+    ],
+    "g": [
+      "division into one-second intervals",
+      "tightly scheduled",
+      "planned down to the second",
+      "split-second"
+    ],
+    "g_th": [
+      "การแบ่งเป็นช่วงละหนึ่งวินาที",
+      "มีตารางแน่นเอี้ยด",
+      "วางแผนละเอียดเป็นวินาที",
+      "เสี้ยววินาที"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1228,
+    "entry_key": "指通り",
+    "term": "指通り",
+    "reading": "ゆびどおり",
+    "seq": 2873401,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "feel of running one's fingers through or over something (hair, cloth, etc.)",
+        "context": {
+          "term": "指通り",
+          "reading": "ゆびどおり"
+        }
+      }
+    ],
+    "g": [
+      "feel of running one's fingers through or over something (hair, cloth, etc.)"
+    ],
+    "g_th": [
+      "สัมผัสขณะใช้นิ้วลูบผ่านสิ่งใดสิ่งหนึ่ง (เช่น ผม ผ้า)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1229,
+    "entry_key": "透かし見る",
+    "term": "透かし見る",
+    "reading": "すかしみる",
+    "seq": 2873402,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to look through (e.g. glass)",
+        "context": {
+          "term": "透かし見る",
+          "reading": "すかしみる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to see through",
+        "context": {
+          "term": "透かし見る",
+          "reading": "すかしみる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to peer through (e.g. a gap)",
+        "context": {
+          "term": "透かし見る",
+          "reading": "すかしみる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to peep through",
+        "context": {
+          "term": "透かし見る",
+          "reading": "すかしみる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to peer at (e.g. the dark, mist)",
+        "context": {
+          "term": "透かし見る",
+          "reading": "すかしみる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "to strain (one's eyes) to see",
+        "context": {
+          "term": "透かし見る",
+          "reading": "すかしみる"
+        }
+      }
+    ],
+    "g": [
+      "to look through (e.g. glass)",
+      "to see through",
+      "to peer through (e.g. a gap)",
+      "to peep through",
+      "to peer at (e.g. the dark, mist)",
+      "to strain (one's eyes) to see",
+      "to peer into"
+    ],
+    "g_th": [
+      "มองทะลุ (เช่น กระจก)",
+      "มองเห็นทะลุ",
+      "มองลอดผ่าน (เช่น ช่องว่าง)",
+      "แอบมองผ่าน",
+      "เพ่งมอง (เช่น ความมืดหรือหมอก)",
+      "เพ่งสายตาเพื่อให้มองเห็น",
+      "ก้มมองดูข้างใน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1232,
+    "entry_key": "乱痴気",
+    "term": "乱痴気",
+    "reading": "らんちき",
+    "seq": 2873403,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "wild revelry",
+        "context": {
+          "term": "乱痴気",
+          "reading": "らんちき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "riotous behaviour",
+        "context": {
+          "term": "乱痴気",
+          "reading": "らんちき"
+        }
+      }
+    ],
+    "g": [
+      "wild revelry",
+      "riotous behaviour"
+    ],
+    "g_th": [
+      "การสังสรรค์อย่างสุดเหวี่ยง",
+      "พฤติกรรมอึกทึกครึกโครม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1240,
+    "entry_key": "結わく",
+    "term": "結わく",
+    "reading": "ゆわく",
+    "seq": 2873404,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to tie",
+        "context": {
+          "term": "結わく",
+          "reading": "ゆわく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to bind",
+        "context": {
+          "term": "結わく",
+          "reading": "ゆわく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to fasten",
+        "context": {
+          "term": "結わく",
+          "reading": "ゆわく"
+        }
+      }
+    ],
+    "g": [
+      "to tie",
+      "to bind",
+      "to fasten"
+    ],
+    "g_th": [
+      "ผูก",
+      "มัด",
+      "ยึดติด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1241,
+    "entry_key": "欠け落ちる",
+    "term": "欠け落ちる",
+    "reading": "かけおちる",
+    "seq": 2873405,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to break off and fall away",
+        "context": {
+          "term": "欠け落ちる",
+          "reading": "かけおちる"
+        }
+      }
+    ],
+    "g": [
+      "to break off and fall away",
+      "to go missing"
+    ],
+    "g_th": [
+      "แตกหลุดร่วง",
+      "หายตัวไป"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1243,
+    "entry_key": "おちゃらけ",
+    "term": "おちゃらけ",
+    "reading": "おちゃらけ",
+    "seq": 2873406,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "facetiousness",
+        "context": {
+          "term": "おちゃらけ",
+          "reading": "おちゃらけ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "silliness",
+        "context": {
+          "term": "おちゃらけ",
+          "reading": "おちゃらけ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "flippant words or behaviour",
+        "context": {
+          "term": "おちゃらけ",
+          "reading": "おちゃらけ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "fooling around",
+        "context": {
+          "term": "おちゃらけ",
+          "reading": "おちゃらけ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "frivolousness",
+        "context": {
+          "term": "おちゃらけ",
+          "reading": "おちゃらけ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "frivolity",
+        "context": {
+          "term": "おちゃらけ",
+          "reading": "おちゃらけ"
+        }
+      }
+    ],
+    "g": [
+      "facetiousness",
+      "silliness",
+      "flippant words or behaviour",
+      "fooling around",
+      "frivolousness",
+      "frivolity"
+    ],
+    "g_th": [
+      "ความขี้เล่น",
+      "ความไร้สาระ",
+      "คำพูดหรือพฤติกรรมที่ไม่จริงจัง",
+      "เล่นหัว; ทำตัวเหลวไหล",
+      "ความไม่เอาจริงเอาจัง",
+      "ความเหลวไหล"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1244,
+    "entry_key": "ピシピシ",
+    "term": "ピシピシ",
+    "reading": "ピシピシ",
+    "seq": 2873407,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "with a crack",
+        "context": {
+          "term": "ピシピシ",
+          "reading": "ピシピシ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "with a snap",
+        "context": {
+          "term": "ピシピシ",
+          "reading": "ピシピシ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "firmly",
+        "context": {
+          "term": "ピシピシ",
+          "reading": "ピシピシ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "sharply",
+        "context": {
+          "term": "ピシピシ",
+          "reading": "ピシピシ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "sternly",
+        "context": {
+          "term": "ピシピシ",
+          "reading": "ピシピシ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "precisely",
+        "context": {
+          "term": "ピシピシ",
+          "reading": "ピシピシ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "properly",
+        "context": {
+          "term": "ピシピシ",
+          "reading": "ピシピシ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "neatly",
+        "context": {
+          "term": "ピシピシ",
+          "reading": "ピシピシ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "tidily",
+        "context": {
+          "term": "ピシピシ",
+          "reading": "ピシピシ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① with a crack; with a snap; with a slam",
+        "context": {
+          "term": "ピシピシ",
+          "reading": "ピシピシ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "② firmly; sharply; sternly",
+        "context": {
+          "term": "ピシピシ",
+          "reading": "ピシピシ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 2,
+        "source": "③ precisely; properly; neatly; tidily",
+        "context": {
+          "term": "ピシピシ",
+          "reading": "ピシピシ"
+        }
+      }
+    ],
+    "g": [
+      "with a crack",
+      "with a snap",
+      "with a slam",
+      "firmly",
+      "sharply",
+      "sternly",
+      "precisely",
+      "properly",
+      "neatly",
+      "tidily"
+    ],
+    "g_th": [
+      "เสียงแคร็ก",
+      "เสียงเป๊าะ",
+      "ดังโครม",
+      "อย่างหนักแน่น",
+      "อย่างเฉียบขาด",
+      "อย่างเข้มงวด",
+      "อย่างแม่นยำ",
+      "อย่างถูกต้อง",
+      "อย่างเรียบร้อย",
+      "อย่างเป็นระเบียบ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① with a crack; with a snap; with a slam",
+      "② firmly; sharply; sternly",
+      "③ precisely; properly; neatly; tidily"
+    ],
+    "xr_th": [
+      "① เสียงแคร็ก; เสียงเป๊าะ; เสียงปัง",
+      "② อย่างหนักแน่น; เฉียบขาด; เข้มงวด",
+      "③ อย่างแม่นยำ; ถูกต้อง; เรียบร้อย; เป็นระเบียบ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1245,
+    "entry_key": "ぴしぴし",
+    "term": "ぴしぴし",
+    "reading": "ぴしぴし",
+    "seq": 2873407,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "with a crack",
+        "context": {
+          "term": "ぴしぴし",
+          "reading": "ぴしぴし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "with a snap",
+        "context": {
+          "term": "ぴしぴし",
+          "reading": "ぴしぴし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "firmly",
+        "context": {
+          "term": "ぴしぴし",
+          "reading": "ぴしぴし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "sharply",
+        "context": {
+          "term": "ぴしぴし",
+          "reading": "ぴしぴし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "sternly",
+        "context": {
+          "term": "ぴしぴし",
+          "reading": "ぴしぴし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "precisely",
+        "context": {
+          "term": "ぴしぴし",
+          "reading": "ぴしぴし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "properly",
+        "context": {
+          "term": "ぴしぴし",
+          "reading": "ぴしぴし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "neatly",
+        "context": {
+          "term": "ぴしぴし",
+          "reading": "ぴしぴし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "tidily",
+        "context": {
+          "term": "ぴしぴし",
+          "reading": "ぴしぴし"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① with a crack; with a snap; with a slam",
+        "context": {
+          "term": "ぴしぴし",
+          "reading": "ぴしぴし"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "② firmly; sharply; sternly",
+        "context": {
+          "term": "ぴしぴし",
+          "reading": "ぴしぴし"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 2,
+        "source": "③ precisely; properly; neatly; tidily",
+        "context": {
+          "term": "ぴしぴし",
+          "reading": "ぴしぴし"
+        }
+      }
+    ],
+    "g": [
+      "with a crack",
+      "with a snap",
+      "with a slam",
+      "firmly",
+      "sharply",
+      "sternly",
+      "precisely",
+      "properly",
+      "neatly",
+      "tidily"
+    ],
+    "g_th": [
+      "เสียงแคร็ก",
+      "เสียงเป๊าะ",
+      "ดังโครม",
+      "อย่างหนักแน่น",
+      "อย่างเฉียบขาด",
+      "อย่างเข้มงวด",
+      "อย่างแม่นยำ",
+      "อย่างถูกต้อง",
+      "อย่างเรียบร้อย",
+      "อย่างเป็นระเบียบ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① with a crack; with a snap; with a slam",
+      "② firmly; sharply; sternly",
+      "③ precisely; properly; neatly; tidily"
+    ],
+    "xr_th": [
+      "① เสียงแคร็ก; เสียงเป๊าะ; เสียงปัง",
+      "② อย่างหนักแน่น; เฉียบขาด; เข้มงวด",
+      "③ อย่างแม่นยำ; ถูกต้อง; เรียบร้อย; เป็นระเบียบ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1246,
+    "entry_key": "飛び下がる",
+    "term": "飛び下がる",
+    "reading": "とびさがる",
+    "seq": 2873408,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to leap back",
+        "context": {
+          "term": "飛び下がる",
+          "reading": "とびさがる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to jump backwards to avoid something",
+        "context": {
+          "term": "飛び下がる",
+          "reading": "とびさがる"
+        }
+      }
+    ],
+    "g": [
+      "to leap back",
+      "to jump backwards to avoid something",
+      "to jump off"
+    ],
+    "g_th": [
+      "กระโดดถอยหลัง",
+      "กระโดดถอยเพื่อหลบสิ่งใดสิ่งหนึ่ง",
+      "กระโดดลงจาก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1247,
+    "entry_key": "耳心地",
+    "term": "耳心地",
+    "reading": "みみごこち",
+    "seq": 2873409,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "sound",
+        "context": {
+          "term": "耳心地",
+          "reading": "みみごこち"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "how something sounds (to the ear)",
+        "context": {
+          "term": "耳心地",
+          "reading": "みみごこち"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "(auditory) feel",
+        "context": {
+          "term": "耳心地",
+          "reading": "みみごこち"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "ring",
+        "context": {
+          "term": "耳心地",
+          "reading": "みみごこち"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "feel (on or in the ears; e.g. of headphones)",
+        "context": {
+          "term": "耳心地",
+          "reading": "みみごこち"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "ear comfort",
+        "context": {
+          "term": "耳心地",
+          "reading": "みみごこち"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "fit",
+        "context": {
+          "term": "耳心地",
+          "reading": "みみごこち"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "sound; how something sounds (to the ear); (auditory) feel; ring",
+        "context": {
+          "term": "耳心地",
+          "reading": "みみごこち"
+        }
+      }
+    ],
+    "g": [
+      "sound",
+      "how something sounds (to the ear)",
+      "(auditory) feel",
+      "ring",
+      "feel (on or in the ears; e.g. of headphones)",
+      "ear comfort",
+      "fit"
+    ],
+    "g_th": [
+      "เสียง",
+      "ลักษณะเสียงที่ได้ยิน",
+      "สัมผัสทางการได้ยิน",
+      "เสียงกังวาน",
+      "ความรู้สึกที่หู (เช่น จากหูฟัง)",
+      "ความสบายหู",
+      "ความพอดีกับหู"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "sound; how something sounds (to the ear); (auditory) feel; ring"
+    ],
+    "xr_th": [
+      "เสียง; ลักษณะเสียงที่ได้ยิน; สัมผัสทางการได้ยิน; เสียงกังวาน"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1248,
+    "entry_key": "稿を起こす",
+    "term": "稿を起こす",
+    "reading": "こうをおこす",
+    "seq": 2873410,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to start writing a draft",
+        "context": {
+          "term": "稿を起こす",
+          "reading": "こうをおこす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to begin writing a manuscript",
+        "context": {
+          "term": "稿を起こす",
+          "reading": "こうをおこす"
+        }
+      }
+    ],
+    "g": [
+      "to start writing a draft",
+      "to begin writing a manuscript"
+    ],
+    "g_th": [
+      "เริ่มเขียนร่าง",
+      "เริ่มเขียนต้นฉบับ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1249,
+    "entry_key": "刃風",
+    "term": "刃風",
+    "reading": "はかぜ",
+    "seq": 2873411,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "rush of air produced by a swinging sword",
+        "context": {
+          "term": "刃風",
+          "reading": "はかぜ"
+        }
+      }
+    ],
+    "g": [
+      "rush of air produced by a swinging sword"
+    ],
+    "g_th": [
+      "กระแสลมที่เกิดจากการเหวี่ยงดาบ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1250,
+    "entry_key": "ねとつく",
+    "term": "ねとつく",
+    "reading": "ねとつく",
+    "seq": 2873412,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to be sticky",
+        "context": {
+          "term": "ねとつく",
+          "reading": "ねとつく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to cling stickily",
+        "context": {
+          "term": "ねとつく",
+          "reading": "ねとつく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to be gummy",
+        "context": {
+          "term": "ねとつく",
+          "reading": "ねとつく"
+        }
+      }
+    ],
+    "g": [
+      "to be sticky",
+      "to cling stickily",
+      "to be gummy"
+    ],
+    "g_th": [
+      "เหนียวเหนอะหนะ",
+      "เกาะติดอย่างเหนียวหนึบ",
+      "เป็นก้อนเหนียว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1251,
+    "entry_key": "白鞘",
+    "term": "白鞘",
+    "reading": "しらさや",
+    "seq": 2873413,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "plain wooden sword scabbard",
+        "context": {
+          "term": "白鞘",
+          "reading": "しらさや"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "unvarnished scabbard",
+        "context": {
+          "term": "白鞘",
+          "reading": "しらさや"
+        }
+      }
+    ],
+    "g": [
+      "plain wooden sword scabbard",
+      "unvarnished scabbard"
+    ],
+    "g_th": [
+      "ฝักดาบไม้เรียบ ๆ ที่ไม่ลงรัก",
+      "ฝักดาบที่ไม่เคลือบเงา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1252,
+    "entry_key": "白鞘",
+    "term": "白鞘",
+    "reading": "しらざや",
+    "seq": 2873413,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "plain wooden sword scabbard",
+        "context": {
+          "term": "白鞘",
+          "reading": "しらざや"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "unvarnished scabbard",
+        "context": {
+          "term": "白鞘",
+          "reading": "しらざや"
+        }
+      }
+    ],
+    "g": [
+      "plain wooden sword scabbard",
+      "unvarnished scabbard"
+    ],
+    "g_th": [
+      "ฝักดาบไม้เรียบ ๆ ที่ไม่ลงรัก",
+      "ฝักดาบที่ไม่เคลือบเงา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1253,
+    "entry_key": "奸雄",
+    "term": "奸雄",
+    "reading": "かんゆう",
+    "seq": 2873414,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "villainous hero",
+        "context": {
+          "term": "奸雄",
+          "reading": "かんゆう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "crafty, unscrupulous hero",
+        "context": {
+          "term": "奸雄",
+          "reading": "かんゆう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "Mephistophelian hero",
+        "context": {
+          "term": "奸雄",
+          "reading": "かんゆう"
+        }
+      }
+    ],
+    "g": [
+      "villainous hero",
+      "crafty, unscrupulous hero",
+      "Mephistophelian hero"
+    ],
+    "g_th": [
+      "วีรบุรุษผู้ชั่วร้าย",
+      "วีรบุรุษเจ้าเล่ห์ไร้จรรยาบรรณ",
+      "วีรบุรุษแบบเมฟิสโตเฟเลส"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1254,
+    "entry_key": "姦雄",
+    "term": "姦雄",
+    "reading": "かんゆう",
+    "seq": 2873414,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "villainous hero",
+        "context": {
+          "term": "姦雄",
+          "reading": "かんゆう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "crafty, unscrupulous hero",
+        "context": {
+          "term": "姦雄",
+          "reading": "かんゆう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "Mephistophelian hero",
+        "context": {
+          "term": "姦雄",
+          "reading": "かんゆう"
+        }
+      }
+    ],
+    "g": [
+      "villainous hero",
+      "crafty, unscrupulous hero",
+      "Mephistophelian hero"
+    ],
+    "g_th": [
+      "วีรบุรุษผู้ชั่วร้าย",
+      "วีรบุรุษเจ้าเล่ห์ไร้จรรยาบรรณ",
+      "วีรบุรุษแบบเมฟิสโตเฟเลส"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1255,
+    "entry_key": "安息香の木",
+    "term": "安息香の木",
+    "reading": "あんそくこうのき",
+    "seq": 2873415,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "gum benjamin tree (Styrax benzoin)",
+        "context": {
+          "term": "安息香の木",
+          "reading": "あんそくこうのき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "benzoin tree",
+        "context": {
+          "term": "安息香の木",
+          "reading": "あんそくこうのき"
+        }
+      }
+    ],
+    "g": [
+      "gum benjamin tree (Styrax benzoin)",
+      "benzoin tree"
+    ],
+    "g_th": [
+      "ต้นกำยานสไตแร็กซ์ (Styrax benzoin)",
+      "ต้นเบนโซอิน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1256,
+    "entry_key": "安息香の木",
+    "term": "安息香の木",
+    "reading": "あんそっこうのき",
+    "seq": 2873415,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "gum benjamin tree (Styrax benzoin)",
+        "context": {
+          "term": "安息香の木",
+          "reading": "あんそっこうのき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "benzoin tree",
+        "context": {
+          "term": "安息香の木",
+          "reading": "あんそっこうのき"
+        }
+      }
+    ],
+    "g": [
+      "gum benjamin tree (Styrax benzoin)",
+      "benzoin tree"
+    ],
+    "g_th": [
+      "ต้นกำยานสไตแร็กซ์ (Styrax benzoin)",
+      "ต้นเบนโซอิน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1257,
+    "entry_key": "アンソクコウノキ",
+    "term": "アンソクコウノキ",
+    "reading": "アンソクコウノキ",
+    "seq": 2873415,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "gum benjamin tree (Styrax benzoin)",
+        "context": {
+          "term": "アンソクコウノキ",
+          "reading": "アンソクコウノキ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "benzoin tree",
+        "context": {
+          "term": "アンソクコウノキ",
+          "reading": "アンソクコウノキ"
+        }
+      }
+    ],
+    "g": [
+      "gum benjamin tree (Styrax benzoin)",
+      "benzoin tree"
+    ],
+    "g_th": [
+      "ต้นกำยานสไตแร็กซ์ (Styrax benzoin)",
+      "ต้นเบนโซอิน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1258,
+    "entry_key": "ＲＩＦ",
+    "term": "ＲＩＦ",
+    "reading": "リフ",
+    "seq": 2873416,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "reduction in force",
+        "context": {
+          "term": "ＲＩＦ",
+          "reading": "リフ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "RIF",
+        "context": {
+          "term": "ＲＩＦ",
+          "reading": "リフ"
+        }
+      }
+    ],
+    "g": [
+      "reduction in force",
+      "RIF"
+    ],
+    "g_th": [
+      "การลดจำนวนพนักงาน",
+      "RIF (การลดจำนวนพนักงาน)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1259,
+    "entry_key": "クッキングペーパー",
+    "term": "クッキングペーパー",
+    "reading": "クッキングペーパー",
+    "seq": 2873417,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "cooking paper",
+        "context": {
+          "term": "クッキングペーパー",
+          "reading": "クッキングペーパー"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "cooking sheet",
+        "context": {
+          "term": "クッキングペーパー",
+          "reading": "クッキングペーパー"
+        }
+      }
+    ],
+    "g": [
+      "cooking paper",
+      "baking paper",
+      "cooking sheet"
+    ],
+    "g_th": [
+      "กระดาษทำอาหาร",
+      "กระดาษรองอบ",
+      "กระดาษรองอบ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1260,
+    "entry_key": "クッキング・ペーパー",
+    "term": "クッキング・ペーパー",
+    "reading": "クッキング・ペーパー",
+    "seq": 2873417,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "cooking paper",
+        "context": {
+          "term": "クッキング・ペーパー",
+          "reading": "クッキング・ペーパー"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "cooking sheet",
+        "context": {
+          "term": "クッキング・ペーパー",
+          "reading": "クッキング・ペーパー"
+        }
+      }
+    ],
+    "g": [
+      "cooking paper",
+      "baking paper",
+      "cooking sheet"
+    ],
+    "g_th": [
+      "กระดาษทำอาหาร",
+      "กระดาษรองอบ",
+      "กระดาษรองอบ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1261,
+    "entry_key": "デカーボナイゼーション",
+    "term": "デカーボナイゼーション",
+    "reading": "デカーボナイゼーション",
+    "seq": 2873418,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "decarbonization",
+        "context": {
+          "term": "デカーボナイゼーション",
+          "reading": "デカーボナイゼーション"
+        }
+      }
+    ],
+    "g": [
+      "decarbonization"
+    ],
+    "g_th": [
+      "การลดการปล่อยคาร์บอน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "decarbonization"
+    ],
+    "xr_th": [
+      "การลดการปล่อยคาร์บอน"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1262,
+    "entry_key": "デカボ",
+    "term": "デカボ",
+    "reading": "デカボ",
+    "seq": 2873419,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "decarbonization",
+        "context": {
+          "term": "デカボ",
+          "reading": "デカボ"
+        }
+      }
+    ],
+    "g": [
+      "decarbonization"
+    ],
+    "g_th": [
+      "การลดการปล่อยคาร์บอน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "decarbonization"
+    ],
+    "xr_th": [
+      "การลดการปล่อยคาร์บอน"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1263,
+    "entry_key": "縞源五郎",
+    "term": "縞源五郎",
+    "reading": "しまげんごろう",
+    "seq": 2873420,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "Hydaticus (genus of predatory water beetle)",
+        "context": {
+          "term": "縞源五郎",
+          "reading": "しまげんごろう"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① diving beetle",
+        "context": {
+          "term": "縞源五郎",
+          "reading": "しまげんごろう"
+        }
+      }
+    ],
+    "g": [
+      "Hydaticus (genus of predatory water beetle)"
+    ],
+    "g_th": [
+      "ด้วงน้ำสกุล Hydaticus"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① diving beetle"
+    ],
+    "xr_th": [
+      "① ด้วงดำน้ำ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1264,
+    "entry_key": "シマゲンゴロウ",
+    "term": "シマゲンゴロウ",
+    "reading": "シマゲンゴロウ",
+    "seq": 2873420,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "Hydaticus (genus of predatory water beetle)",
+        "context": {
+          "term": "シマゲンゴロウ",
+          "reading": "シマゲンゴロウ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① diving beetle",
+        "context": {
+          "term": "シマゲンゴロウ",
+          "reading": "シマゲンゴロウ"
+        }
+      }
+    ],
+    "g": [
+      "Hydaticus (genus of predatory water beetle)"
+    ],
+    "g_th": [
+      "ด้วงน้ำสกุล Hydaticus"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① diving beetle"
+    ],
+    "xr_th": [
+      "① ด้วงดำน้ำ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1266,
+    "entry_key": "潰し",
+    "term": "潰し",
+    "reading": "つぶし",
+    "seq": 2873422,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "crushing",
+        "context": {
+          "term": "潰し",
+          "reading": "つぶし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "smashing",
+        "context": {
+          "term": "潰し",
+          "reading": "つぶし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "melting down (a metal object)",
+        "context": {
+          "term": "潰し",
+          "reading": "つぶし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "metal from a melted-down object",
+        "context": {
+          "term": "潰し",
+          "reading": "つぶし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "wasting time",
+        "context": {
+          "term": "潰し",
+          "reading": "つぶし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "killing time",
+        "context": {
+          "term": "潰し",
+          "reading": "つぶし"
+        }
+      }
+    ],
+    "g": [
+      "crushing",
+      "smashing",
+      "melting down (a metal object)",
+      "metal from a melted-down object",
+      "wasting time",
+      "killing time"
+    ],
+    "g_th": [
+      "การบดขยี้",
+      "การทุบให้แตก",
+      "การหลอมวัตถุโลหะ",
+      "โลหะที่ได้จากการหลอมวัตถุเดิม",
+      "การฆ่าเวลา",
+      "การใช้เวลาให้หมดไป"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① killing time; keeping oneself occupied; time killer"
+    ],
+    "xr_th": [
+      "ฆ่าเวลา; ทำให้ตนมีอะไรทำ; สิ่งที่ใช้ฆ่าเวลา"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1267,
+    "entry_key": "取り越す",
+    "term": "取り越す",
+    "reading": "とりこす",
+    "seq": 2873423,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to anticipate",
+        "context": {
+          "term": "取り越す",
+          "reading": "とりこす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to do ahead of time",
+        "context": {
+          "term": "取り越す",
+          "reading": "とりこす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to perform ahead of schedule",
+        "context": {
+          "term": "取り越す",
+          "reading": "とりこす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to bring forward (e.g. a ceremony)",
+        "context": {
+          "term": "取り越す",
+          "reading": "とりこす"
+        }
+      }
+    ],
+    "g": [
+      "to anticipate",
+      "to do ahead of time",
+      "to perform ahead of schedule",
+      "to bring forward (e.g. a ceremony)"
+    ],
+    "g_th": [
+      "คาดการณ์ล่วงหน้า",
+      "ทำล่วงหน้า",
+      "ดำเนินการก่อนกำหนด",
+      "เลื่อนมาให้เร็วขึ้น (เช่น พิธี)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1269,
+    "entry_key": "掴ます",
+    "term": "掴ます",
+    "reading": "つかます",
+    "seq": 2873424,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to pass off (e.g. an inferior article)",
+        "context": {
+          "term": "掴ます",
+          "reading": "つかます"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "to palm off",
+        "context": {
+          "term": "掴ます",
+          "reading": "つかます"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① to let someone hold; to make someone grasp",
+        "context": {
+          "term": "掴ます",
+          "reading": "つかます"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "② to bribe; to slip money to; to pay off",
+        "context": {
+          "term": "掴ます",
+          "reading": "つかます"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 2,
+        "source": "③ to pass off; to foist on; to palm off",
+        "context": {
+          "term": "掴ます",
+          "reading": "つかます"
+        }
+      }
+    ],
+    "g": [
+      "to let someone hold",
+      "to make someone grasp",
+      "to bribe",
+      "to slip money to",
+      "to pass off (e.g. an inferior article)",
+      "to foist on",
+      "to palm off"
+    ],
+    "g_th": [
+      "ให้ใครสักคนถือ",
+      "ทำให้ใครสักคนจับไว้",
+      "ติดสินบน",
+      "แอบยัดเงินให้",
+      "ยัดเยียดของ (เช่น ของด้อยคุณภาพ)",
+      "ยัดเยียดให้",
+      "ยัดเยียดให้"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① to let someone hold; to make someone grasp",
+      "② to bribe; to slip money to; to pay off",
+      "③ to pass off; to foist on; to palm off"
+    ],
+    "xr_th": [
+      "① ให้ถือ; ทำให้คว้าไว้",
+      "② ติดสินบน; ยัดเงินให้; จ่ายใต้โต๊ะ",
+      "③ ยัดเยียดขาย; ยัดเยียดให้; หลอกขายของ"
+    ],
+    "ex": [],
+    "ex_th": []
+  }
+]

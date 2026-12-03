@@ -1,0 +1,2102 @@
+[
+  {
+    "bank_file": "term_bank_117.json",
+    "bank_index": 28,
+    "entry_key": "悼み悲しむ",
+    "term": "悼み悲しむ",
+    "reading": "いたみかなしむ",
+    "seq": 2213240,
+    "g": [
+      "to mourn",
+      "to grieve"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to mourn",
+        "context": {
+          "term": "悼み悲しむ",
+          "reading": "いたみかなしむ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to grieve",
+        "context": {
+          "term": "悼み悲しむ",
+          "reading": "いたみかなしむ"
+        }
+      }
+    ],
+    "g_th": [
+      "โศกเศร้าอาลัย",
+      "เศร้าโศกเสียใจ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "近所の人々はみな彼の死をいたみ悲しんだ。",
+        "en": "The whole neighborhood mourned his death."
+      }
+    ],
+    "ex_th": [
+      "คนทั้งละแวกต่างโศกเศร้ากับการเสียชีวิตของเขา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_117.json",
+    "bank_index": 29,
+    "entry_key": "いたみ悲しむ",
+    "term": "いたみ悲しむ",
+    "reading": "いたみかなしむ",
+    "seq": 2213240,
+    "g": [
+      "to mourn",
+      "to grieve"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to mourn",
+        "context": {
+          "term": "いたみ悲しむ",
+          "reading": "いたみかなしむ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to grieve",
+        "context": {
+          "term": "いたみ悲しむ",
+          "reading": "いたみかなしむ"
+        }
+      }
+    ],
+    "g_th": [
+      "โศกเศร้าอาลัย",
+      "เศร้าโศกเสียใจ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "近所の人々はみな彼の死をいたみ悲しんだ。",
+        "en": "The whole neighborhood mourned his death."
+      }
+    ],
+    "ex_th": [
+      "คนทั้งละแวกต่างโศกเศร้ากับการเสียชีวิตของเขา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_117.json",
+    "bank_index": 32,
+    "entry_key": "レセプションルーム",
+    "term": "レセプションルーム",
+    "reading": "レセプションルーム",
+    "seq": 2213260,
+    "g": [
+      "reception room"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "reception room",
+        "context": {
+          "term": "レセプションルーム",
+          "reading": "レセプションルーム"
+        }
+      }
+    ],
+    "g_th": [
+      "ห้องรับรอง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_117.json",
+    "bank_index": 33,
+    "entry_key": "レセプション・ルーム",
+    "term": "レセプション・ルーム",
+    "reading": "レセプション・ルーム",
+    "seq": 2213260,
+    "g": [
+      "reception room"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "reception room",
+        "context": {
+          "term": "レセプション・ルーム",
+          "reading": "レセプション・ルーム"
+        }
+      }
+    ],
+    "g_th": [
+      "ห้องรับรอง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_117.json",
+    "bank_index": 40,
+    "entry_key": "どうせなら",
+    "term": "どうせなら",
+    "reading": "どうせなら",
+    "seq": 2213310,
+    "g": [
+      "if it's going to be that way, then ...",
+      "if given the choice",
+      "if possible",
+      "if anything"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "if possible",
+        "context": {
+          "term": "どうせなら",
+          "reading": "どうせなら"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "if anything",
+        "context": {
+          "term": "どうせなら",
+          "reading": "どうせなら"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "Right, while we're taking a walk anyway, we could like go along the woodland path and enjoy a little stroll through the forest...",
+        "context": {
+          "term": "どうせなら",
+          "reading": "どうせなら",
+          "japanese_example": "そうだ、どうせなら散歩がてらに、林道に行ってプチ森林浴でも・・・。"
+        }
+      }
+    ],
+    "g_th": [
+      "ถ้าเป็นอย่างนั้นแล้ว...",
+      "ถ้าเลือกได้",
+      "ถ้าเป็นไปได้",
+      "ถ้าจะว่าไปแล้ว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "そうだ、どうせなら散歩がてらに、林道に行ってプチ森林浴でも・・・。",
+        "en": "Right, while we're taking a walk anyway, we could like go along the woodland path and enjoy a little stroll through the forest..."
+      }
+    ],
+    "ex_th": [
+      "จริงด้วย ไหนๆ ก็ออกมาเดินเล่นแล้ว เราเดินไปตามทางในป่า แล้วเดินเล่นชมป่าสักหน่อยก็ได้นะ..."
+    ]
+  },
+  {
+    "bank_file": "term_bank_117.json",
+    "bank_index": 49,
+    "entry_key": "ビスクドール",
+    "term": "ビスクドール",
+    "reading": "ビスクドール",
+    "seq": 2213330,
+    "g": [
+      "bisque doll"
+    ],
+    "g_th": [
+      "ตุ๊กตาบิสก์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "「うん、ビスクドールの様なエリカさん」「そ、その表現は少し気恥ずかしいから止めてくれない？」",
+        "en": "\"Yes, the bisque-doll-like Erika\" \"Th-that expression is a little embarrassing, could you stop using it?\""
+      }
+    ],
+    "needs": [
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "\"Yes, the bisque-doll-like Erika\" \"Th-that expression is a little embarrassing, could you stop using it?\"",
+        "context": {
+          "term": "ビスクドール",
+          "reading": "ビスクドール",
+          "japanese_example": "「うん、ビスクドールの様なエリカさん」「そ、その表現は少し気恥ずかしいから止めてくれない？」"
+        }
+      }
+    ],
+    "ex_th": [
+      "\"ใช่แล้ว เอริกะที่เหมือนตุ๊กตากระเบื้องเคลือบ\" \"คะ-คำเรียกแบบนั้นมันน่าอายนิดหน่อย ช่วยเลิกใช้ได้ไหม?\""
+    ]
+  },
+  {
+    "bank_file": "term_bank_117.json",
+    "bank_index": 50,
+    "entry_key": "ビスク・ドール",
+    "term": "ビスク・ドール",
+    "reading": "ビスク・ドール",
+    "seq": 2213330,
+    "g": [
+      "bisque doll"
+    ],
+    "g_th": [
+      "ตุ๊กตาบิสก์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "「うん、ビスクドールの様なエリカさん」「そ、その表現は少し気恥ずかしいから止めてくれない？」",
+        "en": "\"Yes, the bisque-doll-like Erika\" \"Th-that expression is a little embarrassing, could you stop using it?\""
+      }
+    ],
+    "needs": [
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "\"Yes, the bisque-doll-like Erika\" \"Th-that expression is a little embarrassing, could you stop using it?\"",
+        "context": {
+          "term": "ビスク・ドール",
+          "reading": "ビスク・ドール",
+          "japanese_example": "「うん、ビスクドールの様なエリカさん」「そ、その表現は少し気恥ずかしいから止めてくれない？」"
+        }
+      }
+    ],
+    "ex_th": [
+      "\"ใช่แล้ว เอริกะที่เหมือนตุ๊กตากระเบื้องเคลือบ\" \"คะ-คำเรียกแบบนั้นมันน่าอายนิดหน่อย ช่วยเลิกใช้ได้ไหม?\""
+    ]
+  },
+  {
+    "bank_file": "term_bank_117.json",
+    "bank_index": 53,
+    "entry_key": "くの字点",
+    "term": "くの字点",
+    "reading": "くのじてん",
+    "seq": 2213350,
+    "g": [
+      "iteration mark shaped like the hiragana \"ku\" (used in vertical writing to represent repetition of two or more characters)"
+    ],
+    "g_th": [
+      "เครื่องหมายซ้ำรูปฮิรางานะ “คุ” ใช้ในงานเขียนแนวตั้งแทนอักษรตั้งแต่สองตัวขึ้นไป"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "iteration mark (used to represent repetition of the previous character); repetition sign; ditto mark"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "iteration mark (used to represent repetition of the previous character); repetition sign; ditto mark",
+        "context": {
+          "term": "くの字点",
+          "reading": "くのじてん"
+        }
+      }
+    ],
+    "xr_th": [
+      "เครื่องหมายซ้ำ (ใช้แทนอักษรก่อนหน้าที่ซ้ำกัน); เครื่องหมายซ้ำ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_117.json",
+    "bank_index": 55,
+    "entry_key": "二の字点",
+    "term": "二の字点",
+    "reading": "にのじてん",
+    "seq": 2213360,
+    "g": [
+      "iteration mark used to represent repetition of the previous kanji (to be read using its kun'yomi)"
+    ],
+    "g_th": [
+      "เครื่องหมายซ้ำที่ใช้แทนคันจิตัวก่อนหน้า (ให้อ่านด้วยเสียงคุน)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "(vertical) iteration mark used to represent repetition of the previous kanji (to be read using its kun'yomi)",
+      "iteration mark (used to represent repetition of the previous character); repetition sign; ditto mark"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "(vertical) iteration mark used to represent repetition of the previous kanji (to be read using its kun'yomi)",
+        "context": {
+          "term": "二の字点",
+          "reading": "にのじてん"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "iteration mark (used to represent repetition of the previous character); repetition sign; ditto mark",
+        "context": {
+          "term": "二の字点",
+          "reading": "にのじてん"
+        }
+      }
+    ],
+    "xr_th": [
+      "เครื่องหมายซ้ำแนวตั้ง ใช้แทนคันจิตัวก่อนหน้าที่ซ้ำกัน (ให้อ่านด้วยเสียงคุนโยมิ)",
+      "เครื่องหมายซ้ำ (ใช้แทนอักษรก่อนหน้าที่ซ้ำกัน); เครื่องหมายซ้ำ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_117.json",
+    "bank_index": 61,
+    "entry_key": "ＲＣ造",
+    "term": "ＲＣ造",
+    "reading": "アールシーぞう",
+    "seq": 2213390,
+    "g": [
+      "reinforced concrete construction"
+    ],
+    "g_th": [
+      "โครงสร้างคอนกรีตเสริมเหล็ก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "reinforced concrete; ferroconcrete"
+    ],
+    "xr_th": [
+      "คอนกรีตเสริมเหล็ก"
+    ],
+    "ex": [
+      {
+        "ja": "「とすると石造り？」「一般的なＲＣ造よ」",
+        "en": "\"So it's built from stone?\" \"It's ordinary reinforced concrete.\""
+      }
+    ],
+    "needs": [
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "\"So it's built from stone?\" \"It's ordinary reinforced concrete.\"",
+        "context": {
+          "term": "ＲＣ造",
+          "reading": "アールシーぞう",
+          "japanese_example": "「とすると石造り？」「一般的なＲＣ造よ」"
+        }
+      }
+    ],
+    "ex_th": [
+      "\"งั้นสร้างจากหินเหรอ?\" \"เป็นคอนกรีตเสริมเหล็กธรรมดาน่ะ\""
+    ]
+  },
+  {
+    "bank_file": "term_bank_117.json",
+    "bank_index": 62,
+    "entry_key": "尻餅をつく",
+    "term": "尻餅をつく",
+    "reading": "しりもちをつく",
+    "seq": 2213400,
+    "g": [
+      "to fall on one's backside",
+      "to land on one's rear"
+    ],
+    "g_th": [
+      "หงายหลังล้ม",
+      "ล้มก้นกระแทกพื้น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "彼女はアイススケートをしていてしりもちをついた。",
+        "en": "While skating at the ice rink she fell on her rear."
+      }
+    ],
+    "needs": [
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "While skating at the ice rink she fell on her rear.",
+        "context": {
+          "term": "尻餅をつく",
+          "reading": "しりもちをつく",
+          "japanese_example": "彼女はアイススケートをしていてしりもちをついた。"
+        }
+      }
+    ],
+    "ex_th": [
+      "ระหว่างเล่นสเกตที่ลานน้ำแข็ง เธอล้มก้นกระแทกพื้น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_117.json",
+    "bank_index": 79,
+    "entry_key": "ごく一部",
+    "term": "ごく一部",
+    "reading": "ごくいちぶ",
+    "seq": 2213420,
+    "g": [
+      "very small fraction (of)",
+      "very small proportion",
+      "very small part",
+      "tiny bit"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "tiny bit",
+        "context": {
+          "term": "ごく一部",
+          "reading": "ごくいちぶ"
+        }
+      }
+    ],
+    "g_th": [
+      "ส่วนน้อยมาก (ของ)",
+      "สัดส่วนที่น้อยมาก",
+      "ส่วนเล็กน้อยมาก",
+      "เพียงเล็กน้อย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "マラソン競技に初めには、何十人もの選手が出発するが、ゴールまでくるのはごく一部の選手であり、優勝するのはたった一人である。",
+        "en": "At the beginning of a marathon race, scores of runners start, but only a few finish and just one takes the cake."
+      }
+    ],
+    "ex_th": [
+      "ช่วงเริ่มการแข่งขันมาราธอน มีนักวิ่งหลายสิบคนออกตัว แต่มีเพียงไม่กี่คนที่เข้าเส้นชัย และมีเพียงคนเดียวที่ชนะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_117.json",
+    "bank_index": 80,
+    "entry_key": "極一部",
+    "term": "極一部",
+    "reading": "ごくいちぶ",
+    "seq": 2213420,
+    "g": [
+      "very small fraction (of)",
+      "very small proportion",
+      "very small part",
+      "tiny bit"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "tiny bit",
+        "context": {
+          "term": "極一部",
+          "reading": "ごくいちぶ"
+        }
+      }
+    ],
+    "g_th": [
+      "ส่วนน้อยมาก (ของ)",
+      "สัดส่วนที่น้อยมาก",
+      "ส่วนเล็กน้อยมาก",
+      "เพียงเล็กน้อย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "マラソン競技に初めには、何十人もの選手が出発するが、ゴールまでくるのはごく一部の選手であり、優勝するのはたった一人である。",
+        "en": "At the beginning of a marathon race, scores of runners start, but only a few finish and just one takes the cake."
+      }
+    ],
+    "ex_th": [
+      "ช่วงเริ่มการแข่งขันมาราธอน มีนักวิ่งหลายสิบคนออกตัว แต่มีเพียงไม่กี่คนที่เข้าเส้นชัย และมีเพียงคนเดียวที่ชนะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_117.json",
+    "bank_index": 84,
+    "entry_key": "何処にも彼処にも",
+    "term": "何処にも彼処にも",
+    "reading": "どこにもかしこにも",
+    "seq": 2213440,
+    "g": [
+      "all over",
+      "everywhere"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "all over",
+        "context": {
+          "term": "何処にも彼処にも",
+          "reading": "どこにもかしこにも"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "everywhere",
+        "context": {
+          "term": "何処にも彼処にも",
+          "reading": "どこにもかしこにも"
+        }
+      }
+    ],
+    "g_th": [
+      "ทั่วทุกแห่ง",
+      "ทุกที่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "all over; all over the place; everywhere"
+    ],
+    "xr_th": [
+      "ทั่วทุกแห่ง; ทุกที่; ทุกหนทุกแห่ง"
+    ],
+    "ex": [
+      {
+        "ja": "そして、つい先日迄、暗い感じだったのに、どこにもかしこにも花、花、花。",
+        "en": "Then, although it was dreary up to the other day, everywhere were flowers, flowers, flowers."
+      }
+    ],
+    "ex_th": [
+      "แล้วแม้จนถึงเมื่อไม่กี่วันก่อนบรรยากาศจะหม่นหมอง แต่ตอนนี้ทุกหนแห่งกลับเต็มไปด้วยดอกไม้"
+    ]
+  },
+  {
+    "bank_file": "term_bank_117.json",
+    "bank_index": 88,
+    "entry_key": "べ",
+    "term": "べ",
+    "reading": "べ",
+    "seq": 2213460,
+    "g": [
+      "word used at sentence-end (like a particle) to indicate speculation, volition or invitation",
+      "familiar suffix used after a personal name"
+    ],
+    "g_th": [
+      "คำลงท้ายประโยค (คล้ายคำช่วย) เพื่อแสดงการคาดเดา ความตั้งใจ หรือการชักชวน",
+      "คำลงท้ายชื่อบุคคลที่ใช้เรียกอย่างสนิทสนม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① word used at sentence-end (like a particle) to indicate speculation, volition or invitation"
+    ],
+    "xr_th": [
+      "① คำลงท้ายประโยคคล้ายคำช่วย ใช้แสดงการคาดเดา ความตั้งใจ หรือการชักชวน"
+    ],
+    "ex": [
+      {
+        "ja": "オラ気分が良くなったで。でもよ、おとうさんに滅茶苦茶怒られちまうと思うべさ。",
+        "en": "I feel a lot better now, but I know Dad's going to be real upset."
+      }
+    ],
+    "needs": [
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "I feel a lot better now, but I know Dad's going to be real upset.",
+        "context": {
+          "term": "べ",
+          "reading": "べ",
+          "japanese_example": "オラ気分が良くなったで。でもよ、おとうさんに滅茶苦茶怒られちまうと思うべさ。"
+        }
+      }
+    ],
+    "ex_th": [
+      "ตอนนี้ฉันรู้สึกดีขึ้นมากแล้ว แต่รู้ว่าพ่อคงจะเสียใจมากแน่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_117.json",
+    "bank_index": 89,
+    "entry_key": "ぺ",
+    "term": "ぺ",
+    "reading": "ぺ",
+    "seq": 2213460,
+    "g": [
+      "word used at sentence-end (like a particle) to indicate speculation, volition or invitation",
+      "familiar suffix used after a personal name"
+    ],
+    "g_th": [
+      "คำลงท้ายประโยค (คล้ายคำช่วย) เพื่อแสดงการคาดเดา ความตั้งใจ หรือการชักชวน",
+      "คำลงท้ายชื่อบุคคลที่ใช้เรียกอย่างสนิทสนม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① word used at sentence-end (like a particle) to indicate speculation, volition or invitation"
+    ],
+    "xr_th": [
+      "① คำลงท้ายประโยคคล้ายคำช่วย ใช้แสดงการคาดเดา ความตั้งใจ หรือการชักชวน"
+    ],
+    "ex": [
+      {
+        "ja": "オラ気分が良くなったで。でもよ、おとうさんに滅茶苦茶怒られちまうと思うべさ。",
+        "en": "I feel a lot better now, but I know Dad's going to be real upset."
+      }
+    ],
+    "needs": [
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "I feel a lot better now, but I know Dad's going to be real upset.",
+        "context": {
+          "term": "ぺ",
+          "reading": "ぺ",
+          "japanese_example": "オラ気分が良くなったで。でもよ、おとうさんに滅茶苦茶怒られちまうと思うべさ。"
+        }
+      }
+    ],
+    "ex_th": [
+      "ตอนนี้ฉันรู้สึกดีขึ้นมากแล้ว แต่รู้ว่าพ่อคงจะเสียใจมากแน่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_117.json",
+    "bank_index": 90,
+    "entry_key": "べえ",
+    "term": "べえ",
+    "reading": "べえ",
+    "seq": 2213460,
+    "g": [
+      "word used at sentence-end (like a particle) to indicate speculation, volition or invitation",
+      "familiar suffix used after a personal name"
+    ],
+    "g_th": [
+      "คำลงท้ายประโยค (คล้ายคำช่วย) เพื่อแสดงการคาดเดา ความตั้งใจ หรือการชักชวน",
+      "คำลงท้ายชื่อบุคคลที่ใช้เรียกอย่างสนิทสนม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① word used at sentence-end (like a particle) to indicate speculation, volition or invitation"
+    ],
+    "xr_th": [
+      "① คำลงท้ายประโยคคล้ายคำช่วย ใช้แสดงการคาดเดา ความตั้งใจ หรือการชักชวน"
+    ],
+    "ex": [
+      {
+        "ja": "オラ気分が良くなったで。でもよ、おとうさんに滅茶苦茶怒られちまうと思うべさ。",
+        "en": "I feel a lot better now, but I know Dad's going to be real upset."
+      }
+    ],
+    "needs": [
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "I feel a lot better now, but I know Dad's going to be real upset.",
+        "context": {
+          "term": "べえ",
+          "reading": "べえ",
+          "japanese_example": "オラ気分が良くなったで。でもよ、おとうさんに滅茶苦茶怒られちまうと思うべさ。"
+        }
+      }
+    ],
+    "ex_th": [
+      "ตอนนี้ฉันรู้สึกดีขึ้นมากแล้ว แต่รู้ว่าพ่อคงจะเสียใจมากแน่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_117.json",
+    "bank_index": 91,
+    "entry_key": "っぺ",
+    "term": "っぺ",
+    "reading": "っぺ",
+    "seq": 2213460,
+    "g": [
+      "word used at sentence-end (like a particle) to indicate speculation, volition or invitation",
+      "familiar suffix used after a personal name"
+    ],
+    "g_th": [
+      "คำลงท้ายประโยค (คล้ายคำช่วย) เพื่อแสดงการคาดเดา ความตั้งใจ หรือการชักชวน",
+      "คำลงท้ายชื่อบุคคลที่ใช้เรียกอย่างสนิทสนม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① word used at sentence-end (like a particle) to indicate speculation, volition or invitation"
+    ],
+    "xr_th": [
+      "① คำลงท้ายประโยคคล้ายคำช่วย ใช้แสดงการคาดเดา ความตั้งใจ หรือการชักชวน"
+    ],
+    "ex": [
+      {
+        "ja": "オラ気分が良くなったで。でもよ、おとうさんに滅茶苦茶怒られちまうと思うべさ。",
+        "en": "I feel a lot better now, but I know Dad's going to be real upset."
+      }
+    ],
+    "needs": [
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "I feel a lot better now, but I know Dad's going to be real upset.",
+        "context": {
+          "term": "っぺ",
+          "reading": "っぺ",
+          "japanese_example": "オラ気分が良くなったで。でもよ、おとうさんに滅茶苦茶怒られちまうと思うべさ。"
+        }
+      }
+    ],
+    "ex_th": [
+      "ตอนนี้ฉันรู้สึกดีขึ้นมากแล้ว แต่รู้ว่าพ่อคงจะเสียใจมากแน่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_117.json",
+    "bank_index": 1369,
+    "entry_key": "非ず",
+    "term": "非ず",
+    "reading": "あらず",
+    "seq": 2218020,
+    "g": [
+      "not",
+      "does not exist"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "not",
+        "context": {
+          "term": "非ず",
+          "reading": "あらず"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "It says in the Bible, \"Man shall not live on bread alone.\"",
+        "context": {
+          "term": "非ず",
+          "reading": "あらず",
+          "japanese_example": "人はパンのみにて生きるにあらず、と聖書に書いてある。"
+        }
+      }
+    ],
+    "g_th": [
+      "ไม่",
+      "ไม่มีอยู่จริง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "人はパンのみにて生きるにあらず、と聖書に書いてある。",
+        "en": "It says in the Bible, \"Man shall not live on bread alone.\""
+      }
+    ],
+    "ex_th": [
+      "ในคัมภีร์ไบเบิลกล่าวไว้ว่า \"มนุษย์จะดำรงชีวิตด้วยขนมปังเพียงอย่างเดียวไม่ได้\""
+    ]
+  },
+  {
+    "bank_file": "term_bank_117.json",
+    "bank_index": 1370,
+    "entry_key": "有らず",
+    "term": "有らず",
+    "reading": "あらず",
+    "seq": 2218020,
+    "g": [
+      "not",
+      "does not exist"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "not",
+        "context": {
+          "term": "有らず",
+          "reading": "あらず"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "It says in the Bible, \"Man shall not live on bread alone.\"",
+        "context": {
+          "term": "有らず",
+          "reading": "あらず",
+          "japanese_example": "人はパンのみにて生きるにあらず、と聖書に書いてある。"
+        }
+      }
+    ],
+    "g_th": [
+      "ไม่",
+      "ไม่มีอยู่จริง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "人はパンのみにて生きるにあらず、と聖書に書いてある。",
+        "en": "It says in the Bible, \"Man shall not live on bread alone.\""
+      }
+    ],
+    "ex_th": [
+      "ในคัมภีร์ไบเบิลกล่าวไว้ว่า \"มนุษย์จะดำรงชีวิตด้วยขนมปังเพียงอย่างเดียวไม่ได้\""
+    ]
+  },
+  {
+    "bank_file": "term_bank_118.json",
+    "bank_index": 0,
+    "entry_key": "８千",
+    "term": "８千",
+    "reading": "はっせん",
+    "seq": 2220420,
+    "g": [
+      "8000",
+      "eight thousand",
+      "many"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "many",
+        "context": {
+          "term": "８千",
+          "reading": "はっせん"
+        }
+      }
+    ],
+    "g_th": [
+      "แปดพัน",
+      "แปดพัน",
+      "มากมาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_118.json",
+    "bank_index": 1,
+    "entry_key": "八〇〇〇",
+    "term": "八〇〇〇",
+    "reading": "はっせん",
+    "seq": 2220420,
+    "g": [
+      "8000",
+      "eight thousand",
+      "many"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "many",
+        "context": {
+          "term": "八〇〇〇",
+          "reading": "はっせん"
+        }
+      }
+    ],
+    "g_th": [
+      "แปดพัน",
+      "แปดพัน",
+      "มากมาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_118.json",
+    "bank_index": 2,
+    "entry_key": "八千",
+    "term": "八千",
+    "reading": "やち",
+    "seq": 2220420,
+    "g": [
+      "8000",
+      "eight thousand",
+      "many"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "many",
+        "context": {
+          "term": "八千",
+          "reading": "やち"
+        }
+      }
+    ],
+    "g_th": [
+      "แปดพัน",
+      "แปดพัน",
+      "มากมาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_118.json",
+    "bank_index": 3,
+    "entry_key": "八万",
+    "term": "八万",
+    "reading": "はちまん",
+    "seq": 2220430,
+    "g": [
+      "80000",
+      "many"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "many",
+        "context": {
+          "term": "八万",
+          "reading": "はちまん"
+        }
+      }
+    ],
+    "g_th": [
+      "แปดหมื่น",
+      "มากมาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_118.json",
+    "bank_index": 4,
+    "entry_key": "八万",
+    "term": "八万",
+    "reading": "やよろず",
+    "seq": 2220430,
+    "g": [
+      "80000",
+      "many"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "many",
+        "context": {
+          "term": "八万",
+          "reading": "やよろず"
+        }
+      }
+    ],
+    "g_th": [
+      "แปดหมื่น",
+      "มากมาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_118.json",
+    "bank_index": 6,
+    "entry_key": "八万四千",
+    "term": "八万四千",
+    "reading": "はちまんよんせん",
+    "seq": 2220440,
+    "g": [
+      "many",
+      "84,000"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "many",
+        "context": {
+          "term": "八万四千",
+          "reading": "はちまんよんせん"
+        }
+      }
+    ],
+    "g_th": [
+      "มากมาย",
+      "แปดหมื่นสี่พัน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_118.json",
+    "bank_index": 7,
+    "entry_key": "８万４千",
+    "term": "８万４千",
+    "reading": "はちまんよんせん",
+    "seq": 2220440,
+    "g": [
+      "many",
+      "84,000"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "many",
+        "context": {
+          "term": "８万４千",
+          "reading": "はちまんよんせん"
+        }
+      }
+    ],
+    "g_th": [
+      "มากมาย",
+      "แปดหมื่นสี่พัน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_118.json",
+    "bank_index": 8,
+    "entry_key": "８４０００",
+    "term": "８４０００",
+    "reading": "はちまんよんせん",
+    "seq": 2220440,
+    "g": [
+      "many",
+      "84,000"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "many",
+        "context": {
+          "term": "８４０００",
+          "reading": "はちまんよんせん"
+        }
+      }
+    ],
+    "g_th": [
+      "มากมาย",
+      "แปดหมื่นสี่พัน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_118.json",
+    "bank_index": 9,
+    "entry_key": "八万四千",
+    "term": "八万四千",
+    "reading": "はちまんしせん",
+    "seq": 2220440,
+    "g": [
+      "many",
+      "84,000"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "many",
+        "context": {
+          "term": "八万四千",
+          "reading": "はちまんしせん"
+        }
+      }
+    ],
+    "g_th": [
+      "มากมาย",
+      "แปดหมื่นสี่พัน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_118.json",
+    "bank_index": 10,
+    "entry_key": "８万４千",
+    "term": "８万４千",
+    "reading": "はちまんしせん",
+    "seq": 2220440,
+    "g": [
+      "many",
+      "84,000"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "many",
+        "context": {
+          "term": "８万４千",
+          "reading": "はちまんしせん"
+        }
+      }
+    ],
+    "g_th": [
+      "มากมาย",
+      "แปดหมื่นสี่พัน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_118.json",
+    "bank_index": 11,
+    "entry_key": "８４０００",
+    "term": "８４０００",
+    "reading": "はちまんしせん",
+    "seq": 2220440,
+    "g": [
+      "many",
+      "84,000"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "many",
+        "context": {
+          "term": "８４０００",
+          "reading": "はちまんしせん"
+        }
+      }
+    ],
+    "g_th": [
+      "มากมาย",
+      "แปดหมื่นสี่พัน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_118.json",
+    "bank_index": 20,
+    "entry_key": "５００万",
+    "term": "５００万",
+    "reading": "ごひゃくまん",
+    "seq": 2220460,
+    "g": [
+      "5,000,000",
+      "five million",
+      "many"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "many",
+        "context": {
+          "term": "５００万",
+          "reading": "ごひゃくまん"
+        }
+      }
+    ],
+    "g_th": [
+      "ห้าล้าน",
+      "ห้าล้าน",
+      "มากมาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_118.json",
+    "bank_index": 21,
+    "entry_key": "五百万",
+    "term": "五百万",
+    "reading": "ごひゃくまん",
+    "seq": 2220460,
+    "g": [
+      "5,000,000",
+      "five million",
+      "many"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "many",
+        "context": {
+          "term": "五百万",
+          "reading": "ごひゃくまん"
+        }
+      }
+    ],
+    "g_th": [
+      "ห้าล้าน",
+      "ห้าล้าน",
+      "มากมาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_118.json",
+    "bank_index": 22,
+    "entry_key": "５００００００",
+    "term": "５００００００",
+    "reading": "ごひゃくまん",
+    "seq": 2220460,
+    "g": [
+      "5,000,000",
+      "five million",
+      "many"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "many",
+        "context": {
+          "term": "５００００００",
+          "reading": "ごひゃくまん"
+        }
+      }
+    ],
+    "g_th": [
+      "ห้าล้าน",
+      "ห้าล้าน",
+      "มากมาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_118.json",
+    "bank_index": 23,
+    "entry_key": "五〇〇〇〇〇〇",
+    "term": "五〇〇〇〇〇〇",
+    "reading": "ごひゃくまん",
+    "seq": 2220460,
+    "g": [
+      "5,000,000",
+      "five million",
+      "many"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "many",
+        "context": {
+          "term": "五〇〇〇〇〇〇",
+          "reading": "ごひゃくまん"
+        }
+      }
+    ],
+    "g_th": [
+      "ห้าล้าน",
+      "ห้าล้าน",
+      "มากมาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_118.json",
+    "bank_index": 24,
+    "entry_key": "五百万",
+    "term": "五百万",
+    "reading": "いおよろず",
+    "seq": 2220460,
+    "g": [
+      "5,000,000",
+      "five million",
+      "many"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "many",
+        "context": {
+          "term": "五百万",
+          "reading": "いおよろず"
+        }
+      }
+    ],
+    "g_th": [
+      "ห้าล้าน",
+      "ห้าล้าน",
+      "มากมาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_118.json",
+    "bank_index": 27,
+    "entry_key": "路",
+    "term": "路",
+    "reading": "じ",
+    "seq": 2220470,
+    "g": [
+      "route",
+      "road",
+      "distance travelled in a day",
+      "one's ... (age, e.g. 40s, 60s)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "route",
+        "context": {
+          "term": "路",
+          "reading": "じ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "road",
+        "context": {
+          "term": "路",
+          "reading": "じ"
+        }
+      }
+    ],
+    "g_th": [
+      "เส้นทาง",
+      "ถนน",
+      "ระยะทางที่เดินทางได้ในหนึ่งวัน",
+      "ช่วงอายุ...ของตน (เช่น วัยสี่สิบ หกสิบ)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "age seventy; one's seventies"
+    ],
+    "xr_th": [
+      "อายุเจ็ดสิบปี; ช่วงวัยเจ็ดสิบ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_118.json",
+    "bank_index": 28,
+    "entry_key": "二度寝",
+    "term": "二度寝",
+    "reading": "にどね",
+    "seq": 2220480,
+    "g": [
+      "going back to sleep",
+      "sleeping in"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "sleeping in",
+        "context": {
+          "term": "二度寝",
+          "reading": "にどね"
+        }
+      }
+    ],
+    "g_th": [
+      "การนอนต่อหลังจากตื่นแล้ว",
+      "การนอนตื่นสาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "二度寝しないのっ！",
+        "en": "Don't go back to sleep!"
+      }
+    ],
+    "ex_th": [
+      "อย่านอนต่อนะ!"
+    ]
+  },
+  {
+    "bank_file": "term_bank_118.json",
+    "bank_index": 29,
+    "entry_key": "２度寝",
+    "term": "２度寝",
+    "reading": "にどね",
+    "seq": 2220480,
+    "g": [
+      "going back to sleep",
+      "sleeping in"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "sleeping in",
+        "context": {
+          "term": "２度寝",
+          "reading": "にどね"
+        }
+      }
+    ],
+    "g_th": [
+      "การนอนต่อหลังจากตื่นแล้ว",
+      "การนอนตื่นสาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "二度寝しないのっ！",
+        "en": "Don't go back to sleep!"
+      }
+    ],
+    "ex_th": [
+      "อย่านอนต่อนะ!"
+    ]
+  },
+  {
+    "bank_file": "term_bank_118.json",
+    "bank_index": 37,
+    "entry_key": "スピードボート",
+    "term": "スピードボート",
+    "reading": "スピードボート",
+    "seq": 2220520,
+    "g": [
+      "speedboat"
+    ],
+    "g_th": [
+      "เรือเร็ว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "最新の報告書には、全世界で密輸されているコカインの９０％が海路で運ばれており、そのほとんどがスピードボートによるものだと記されている。",
+        "en": "In the latest report, it is written that 90% of all the cocaine smuggled in the world is transported by sea, and most of that by speedboat."
+      }
+    ],
+    "needs": [
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "In the latest report, it is written that 90% of all the cocaine smuggled in the world is transported by sea, and most of that by speedboat.",
+        "context": {
+          "term": "スピードボート",
+          "reading": "スピードボート",
+          "japanese_example": "最新の報告書には、全世界で密輸されているコカインの９０％が海路で運ばれており、そのほとんどがスピードボートによるものだと記されている。"
+        }
+      }
+    ],
+    "ex_th": [
+      "รายงานล่าสุดระบุว่า โคเคนที่ลักลอบขนส่งทั่วโลกถึง 90% ถูกขนส่งทางทะเล และส่วนใหญ่ขนส่งด้วยเรือเร็ว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_118.json",
+    "bank_index": 38,
+    "entry_key": "スラスト",
+    "term": "スラスト",
+    "reading": "スラスト",
+    "seq": 2220530,
+    "g": [
+      "thrust"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "thrust",
+        "context": {
+          "term": "スラスト",
+          "reading": "スラスト"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "The front-roller thrust angle is 2 degrees, probably there were plans to strengthen that angle a little when racing.",
+        "context": {
+          "term": "スラスト",
+          "reading": "スラスト",
+          "japanese_example": "フロントローラーのスラスト角は２度、多分レース時にはもう少し角度を強める予定です。"
+        }
+      }
+    ],
+    "g_th": [
+      "แรงขับ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "thrust; driving force; propulsion"
+    ],
+    "xr_th": [
+      "แรงขับ; แรงผลักดัน"
+    ],
+    "ex": [
+      {
+        "ja": "フロントローラーのスラスト角は２度、多分レース時にはもう少し角度を強める予定です。",
+        "en": "The front-roller thrust angle is 2 degrees, probably there were plans to strengthen that angle a little when racing."
+      }
+    ],
+    "ex_th": [
+      "มุมแรงขับของลูกกลิ้งด้านหน้าอยู่ที่ 2 องศา คงตั้งใจจะเพิ่มมุมนั้นอีกเล็กน้อยตอนแข่ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_118.json",
+    "bank_index": 42,
+    "entry_key": "状況報告",
+    "term": "状況報告",
+    "reading": "じょうきょうほうこく",
+    "seq": 2220550,
+    "g": [
+      "situation report",
+      "status report",
+      "progress report"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "status report",
+        "context": {
+          "term": "状況報告",
+          "reading": "じょうきょうほうこく"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "\"Situation report.\" \"At present 4 in sight. At most probably 7. Holding small calibre arms.\"",
+        "context": {
+          "term": "状況報告",
+          "reading": "じょうきょうほうこく",
+          "japanese_example": "「状況報告を」「現在目標は目視４。最大７か。小口径火器を所有」"
+        }
+      }
+    ],
+    "g_th": [
+      "รายงานสถานการณ์",
+      "รายงานสถานการณ์",
+      "รายงานความคืบหน้า"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "「状況報告を」「現在目標は目視４。最大７か。小口径火器を所有」",
+        "en": "\"Situation report.\" \"At present 4 in sight. At most probably 7. Holding small calibre arms.\""
+      }
+    ],
+    "ex_th": [
+      "\"รายงานสถานการณ์\" \"ขณะนี้พบ 4 คน คาดว่ามากสุด 7 คน มีอาวุธปืนขนาดเล็ก\""
+    ]
+  },
+  {
+    "bank_file": "term_bank_118.json",
+    "bank_index": 46,
+    "entry_key": "小口径",
+    "term": "小口径",
+    "reading": "しょうこうけい",
+    "seq": 2220560,
+    "g": [
+      "small calibre",
+      "small caliber"
+    ],
+    "g_th": [
+      "ขนาดลำกล้องเล็ก",
+      "ขนาดลำกล้องเล็ก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "「状況報告を」「現在目標は目視４。最大７か。小口径火器を所有」",
+        "en": "\"Situation report.\" \"At present 4 in sight. At most probably 7. Holding small calibre arms.\""
+      }
+    ],
+    "needs": [
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "\"Situation report.\" \"At present 4 in sight. At most probably 7. Holding small calibre arms.\"",
+        "context": {
+          "term": "小口径",
+          "reading": "しょうこうけい",
+          "japanese_example": "「状況報告を」「現在目標は目視４。最大７か。小口径火器を所有」"
+        }
+      }
+    ],
+    "ex_th": [
+      "\"รายงานสถานการณ์\" \"ขณะนี้พบ 4 คน คาดว่ามากสุด 7 คน มีอาวุธปืนขนาดเล็ก\""
+    ]
+  },
+  {
+    "bank_file": "term_bank_118.json",
+    "bank_index": 48,
+    "entry_key": "身につまされる",
+    "term": "身につまされる",
+    "reading": "みにつまされる",
+    "seq": 2220570,
+    "g": [
+      "to sympathize deeply with",
+      "to strike a chord of sympathy"
+    ],
+    "g_th": [
+      "เห็นอกเห็นใจอย่างลึกซึ้ง",
+      "กระทบใจให้เห็นอกเห็นใจ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "sometimes incorrectly as 身につままれる"
+    ],
+    "n_th": [
+      "บางครั้งใช้ผิดเป็น 身につままれる"
+    ],
+    "xr": [
+      "to be deeply moved; to feel an emotional pull; to be touched (by)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "to be deeply moved; to feel an emotional pull; to be touched (by)",
+        "context": {
+          "term": "身につまされる",
+          "reading": "みにつまされる"
+        }
+      }
+    ],
+    "xr_th": [
+      "สะเทือนใจอย่างลึกซึ้ง; รู้สึกซาบซึ้ง; ประทับใจ (กับ)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_118.json",
+    "bank_index": 51,
+    "entry_key": "お風呂",
+    "term": "お風呂",
+    "reading": "おふろ",
+    "seq": 2220600,
+    "g": [
+      "bath"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "bath",
+        "context": {
+          "term": "お風呂",
+          "reading": "おふろ"
+        }
+      }
+    ],
+    "g_th": [
+      "อ่างอาบน้ำ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① bath; bathing; bathtub; bathroom"
+    ],
+    "xr_th": [
+      "① การอาบน้ำ; อ่างอาบน้ำ; ห้องอาบน้ำ"
+    ],
+    "ex": [
+      {
+        "ja": "私はほとんど毎日お風呂に入ります。",
+        "en": "I take a bath almost every day."
+      }
+    ],
+    "ex_th": [
+      "ฉันแช่น้ำอาบน้ำแทบจะทุกวัน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_118.json",
+    "bank_index": 61,
+    "entry_key": "普通課程",
+    "term": "普通課程",
+    "reading": "ふつうかてい",
+    "seq": 2220680,
+    "g": [
+      "general education curriculum"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "general education curriculum",
+        "context": {
+          "term": "普通課程",
+          "reading": "ふつうかてい"
+        }
+      }
+    ],
+    "g_th": [
+      "หลักสูตรการศึกษาทั่วไป"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_118.json",
+    "bank_index": 65,
+    "entry_key": "提案書",
+    "term": "提案書",
+    "reading": "ていあんしょ",
+    "seq": 2220710,
+    "g": [
+      "(written) proposal"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "(written) proposal",
+        "context": {
+          "term": "提案書",
+          "reading": "ていあんしょ"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "He said he dashed this proposal off in one sitting. It's pretty sloppy.",
+        "context": {
+          "term": "提案書",
+          "reading": "ていあんしょ",
+          "japanese_example": "彼、一気呵成に書き上げたと言ってたけど、この提案書、少し雑だね。"
+        }
+      }
+    ],
+    "g_th": [
+      "ข้อเสนอ (เป็นลายลักษณ์อักษร)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "彼、一気呵成に書き上げたと言ってたけど、この提案書、少し雑だね。",
+        "en": "He said he dashed this proposal off in one sitting. It's pretty sloppy."
+      }
+    ],
+    "ex_th": [
+      "เขาบอกว่าเขาเขียนข้อเสนอนี้รวดเดียวจบ ดูลวกๆ อยู่เหมือนกัน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_118.json",
+    "bank_index": 66,
+    "entry_key": "カメラオブスキュラ",
+    "term": "カメラオブスキュラ",
+    "reading": "カメラオブスキュラ",
+    "seq": 2220720,
+    "g": [
+      "camera obscura"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "camera obscura",
+        "context": {
+          "term": "カメラオブスキュラ",
+          "reading": "カメラオブスキュラ"
+        }
+      }
+    ],
+    "g_th": [
+      "กล้องออบสคิวรา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_118.json",
+    "bank_index": 67,
+    "entry_key": "カメラオブスクーラ",
+    "term": "カメラオブスクーラ",
+    "reading": "カメラオブスクーラ",
+    "seq": 2220720,
+    "g": [
+      "camera obscura"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "camera obscura",
+        "context": {
+          "term": "カメラオブスクーラ",
+          "reading": "カメラオブスクーラ"
+        }
+      }
+    ],
+    "g_th": [
+      "กล้องออบสคิวรา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_118.json",
+    "bank_index": 68,
+    "entry_key": "カメラ・オブスキュラ",
+    "term": "カメラ・オブスキュラ",
+    "reading": "カメラ・オブスキュラ",
+    "seq": 2220720,
+    "g": [
+      "camera obscura"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "camera obscura",
+        "context": {
+          "term": "カメラ・オブスキュラ",
+          "reading": "カメラ・オブスキュラ"
+        }
+      }
+    ],
+    "g_th": [
+      "กล้องออบสคิวรา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  }
+]

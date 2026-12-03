@@ -1,0 +1,91 @@
+name: Release Thai dictionaries
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "dictionaries/thai/dojg-consolidated-thai.zip"
+      - "dictionaries/thai/KANJIDIC_thai.zip"
+      - "dictionaries/thai/jitendex-thai.zip"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: thai-dictionary-release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Configure Git for the repository's SHA-256 object format
+        run: git config --global init.defaultObjectFormat sha256
+
+      - uses: actions/checkout@v4
+
+      - name: Prepare release assets
+        id: prepare
+        shell: bash
+        run: |
+          python - <<'PY'
+          import hashlib
+          import json
+          import os
+          import re
+          import shutil
+          import zipfile
+          from pathlib import Path
+
+          root = Path.cwd()
+          assets = root / "release-assets"
+          assets.mkdir()
+          dictionaries = {
+              "dojg": ("dojg-consolidated-thai.zip", "dojg-thai-index.json"),
+              "kanjidic": ("KANJIDIC_thai.zip", "kanjidic-thai-index.json"),
+              "jitendex": ("jitendex-thai.zip", "jitendex-thai-index.json"),
+          }
+          revisions = []
+          for name, (archive, index_asset) in dictionaries.items():
+              source = root / "dictionaries" / "thai" / archive
+              if not source.is_file():
+                  raise SystemExit(f"Missing dictionary archive: {source}")
+              with zipfile.ZipFile(source) as package:
+                  index = json.loads(package.read("index.json"))
+              if index.get("isUpdatable") is not True:
+                  raise SystemExit(f"{archive} is not marked updatable")
+              revision = str(index.get("revision", ""))
+              if not re.fullmatch(r"\d+\.\d+\.\d+", revision):
+                  raise SystemExit(f"{archive} must have a numeric semantic revision (X.Y.Z)")
+              revisions.append(tuple(int(part) for part in revision.split(".")))
+              if not index.get("indexUrl") or not index.get("downloadUrl"):
+                  raise SystemExit(f"{archive} has incomplete update metadata")
+              shutil.copy2(source, assets / archive)
+              (assets / index_asset).write_text(
+                  json.dumps(index, ensure_ascii=False, indent=2) + "\n",
+                  encoding="utf-8",
+              )
+
+          lines = []
+          for path in sorted(assets.iterdir()):
+              digest = hashlib.sha256(path.read_bytes()).hexdigest()
+              lines.append(f"{digest}  {path.name}")
+          (assets / "SHA256SUMS").write_text("\n".join(lines) + "\n", encoding="utf-8")
+          version = ".".join(str(part) for part in max(revisions))
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+              output.write(f"version={version}\n")
+          PY
+
+      - name: Publish latest dictionary release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          tag="thai-dictionaries-${GITHUB_RUN_ID}"
+          version="${{ steps.prepare.outputs.version }}"
+          gh release create "$tag" release-assets/* \
+            --title "$version" \
+            --notes "Automated release of the latest Thai Yomitan dictionaries. Each archive includes its update channel metadata." \
+            --latest

@@ -1,0 +1,2583 @@
+[
+  {
+    "seq": 1928000,
+    "term": "社会経済",
+    "reading": "しゃかいけいざい",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "g": [
+      "socio-economics",
+      "social economy"
+    ]
+  },
+  {
+    "seq": 1928010,
+    "term": "地方行財政",
+    "reading": "ちほうぎょうざいせい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "local economy",
+      "local financial affairs"
+    ]
+  },
+  {
+    "seq": 1928020,
+    "term": "沈砂",
+    "reading": "ちんさ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "grit"
+    ]
+  },
+  {
+    "seq": 1928030,
+    "term": "米市場",
+    "reading": "べいいちば",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "the rice market"
+    ],
+    "ex": [
+      {
+        "ja": "日本の米市場は輸入に対し閉ざされている。",
+        "en": "Japan's rice market is closed to imports."
+      }
+    ]
+  },
+  {
+    "seq": 1928040,
+    "term": "和英辞書",
+    "reading": "わえいじしょ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Japanese-English dictionary"
+    ],
+    "ex": [
+      {
+        "ja": "私は和英辞書が必要だ。",
+        "en": "I need a Japanese-English dictionary."
+      }
+    ]
+  },
+  {
+    "seq": 1928050,
+    "term": "朔風",
+    "reading": "さくふう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "north wind"
+    ]
+  },
+  {
+    "seq": 1928060,
+    "term": "平和協力",
+    "reading": "へいわきょうりょく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "peace collaboration"
+    ]
+  },
+  {
+    "seq": 1928070,
+    "term": "政労",
+    "reading": "せいろう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "government-labour (e.g. liaison meeting)",
+      "government-labor"
+    ]
+  },
+  {
+    "seq": 1928080,
+    "term": "少子",
+    "reading": "しょうし",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "small number of children (per family)",
+      "bearing few children",
+      "youngest child (in the family)"
+    ],
+    "xr": [
+      "declining birth rate; decline in the number of children; sub-replacement fertility"
+    ]
+  },
+  {
+    "seq": 1928090,
+    "term": "竈",
+    "reading": "かまど",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "kamado",
+      "household",
+      "family"
+    ],
+    "ig": [
+      "traditional Japanese wood or charcoal-fueled cook stove"
+    ]
+  },
+  {
+    "seq": 1928110,
+    "term": "都市再生",
+    "reading": "としさいせい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "urban regeneration"
+    ]
+  },
+  {
+    "seq": 1928130,
+    "term": "検非違使",
+    "reading": "けびいし",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "police and judicial chief (Heian and Kamakura periods)"
+    ]
+  },
+  {
+    "seq": 1928150,
+    "term": "舟盛り",
+    "reading": "ふなもり",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "boat-wrap sushi"
+    ]
+  },
+  {
+    "seq": 1928160,
+    "term": "太巻き",
+    "reading": "ふとまき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "futomaki",
+      "thick roll of makizushi",
+      "rolling something thickly",
+      "something rolled thickly (a cigar, etc.)"
+    ],
+    "xr": [
+      "rolling something thinly; something rolled thinly (a thin roll of makizushi, a cigarette, etc.)"
+    ]
+  },
+  {
+    "seq": 1928170,
+    "term": "軍艦巻き",
+    "reading": "ぐんかんまき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "battleship sushi",
+      "gunkan maki"
+    ],
+    "ig": [
+      "sushi made by wrapping a strip of nori around a rice ball with a topping"
+    ]
+  },
+  {
+    "seq": 1928180,
+    "term": "鰺のたたき",
+    "reading": "あじのたたき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "fresh scad"
+    ]
+  },
+  {
+    "seq": 1928190,
+    "term": "あん肝",
+    "reading": "あんきも",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "monkfish liver",
+      "goosefish liver"
+    ]
+  },
+  {
+    "seq": 1928200,
+    "term": "小豆鱒",
+    "reading": "あずきます",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "rock cod",
+      "black-saddled grouper"
+    ]
+  },
+  {
+    "seq": 1928210,
+    "term": "バイ貝",
+    "reading": "バイがい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Japanese ivory shell",
+      "Japanese Babylon"
+    ],
+    "xr": [
+      "① Japanese Babylon (Babylonia japonica); Japanese ivory shell"
+    ]
+  },
+  {
+    "seq": 1928220,
+    "term": "牡丹海老",
+    "reading": "ぼたんえび",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "botan shrimp (Pandalus nipponensis)"
+    ]
+  },
+  {
+    "seq": 1928230,
+    "term": "四七抜き",
+    "reading": "よなぬき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "pentatonic scale"
+    ]
+  },
+  {
+    "seq": 1928240,
+    "term": "フリーウェイト",
+    "reading": "フリーウェイト",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "free weights (strength training using barbells, etc.)"
+    ]
+  },
+  {
+    "seq": 1928250,
+    "term": "アベックホームラン",
+    "reading": "アベックホームラン",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "back-to-back home runs"
+    ]
+  },
+  {
+    "seq": 1928260,
+    "term": "イージーフライ",
+    "reading": "イージーフライ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "routine fly ball"
+    ]
+  },
+  {
+    "seq": 1928270,
+    "term": "荒れ球",
+    "reading": "あれだま",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "wild ball",
+      "uncontrolled pitch"
+    ]
+  },
+  {
+    "seq": 1928280,
+    "term": "インスラ",
+    "reading": "インスラ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "insula",
+      "inside slider"
+    ],
+    "ig": [
+      "ancient Roman apartment building"
+    ]
+  },
+  {
+    "seq": 1928290,
+    "term": "エンドラン",
+    "reading": "エンドラン",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "hit-and-run play",
+      "end run (American football)"
+    ],
+    "xr": [
+      "hit-and-run (play)"
+    ]
+  },
+  {
+    "seq": 1928300,
+    "term": "壁役",
+    "reading": "かべやく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "catchers who warm up pitchers in the bullpen",
+      "tank (character that soaks up damage for the rest of the party in an MMORPG)"
+    ]
+  },
+  {
+    "seq": 1928310,
+    "term": "クリーンアップ",
+    "reading": "クリーンアップ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "heart of the batting order (3rd, 4th and 5th batters)",
+      "3-4-5 hitters",
+      "cleanup",
+      "cleaning up"
+    ],
+    "xr": [
+      "third, fourth, and fifth batters"
+    ]
+  },
+  {
+    "seq": 1928320,
+    "term": "ゲーム差",
+    "reading": "ゲームさ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "distance in the standings between two teams expressed as the difference in number of games won or lost"
+    ]
+  },
+  {
+    "seq": 1928340,
+    "term": "好ゲーム",
+    "reading": "こうゲーム",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "good game"
+    ]
+  },
+  {
+    "seq": 1928350,
+    "term": "好プレー",
+    "reading": "こうプレー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "good play"
+    ]
+  },
+  {
+    "seq": 1928370,
+    "term": "首位攻防戦",
+    "reading": "しゅいこうぼうせん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "game or series of games between the first and second place teams"
+    ]
+  },
+  {
+    "seq": 1928380,
+    "term": "出塁率",
+    "reading": "しゅつるいりつ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "on-base percentage"
+    ]
+  },
+  {
+    "seq": 1928390,
+    "term": "守備固め",
+    "reading": "しゅびがため",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "making replacements for defensive purposes in the late inning of a game"
+    ]
+  },
+  {
+    "seq": 1928400,
+    "term": "ショートライナー",
+    "reading": "ショートライナー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "line drive to the shortstop"
+    ]
+  },
+  {
+    "seq": 1928430,
+    "term": "セットポジション",
+    "reading": "セットポジション",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "set position"
+    ]
+  },
+  {
+    "seq": 1928440,
+    "term": "タイムリエラー",
+    "reading": "タイムリエラー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "error which directly allows a run to score"
+    ]
+  },
+  {
+    "seq": 1928460,
+    "term": "チェンジアップ",
+    "reading": "チェンジアップ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "changeup (pitch)"
+    ]
+  },
+  {
+    "seq": 1928470,
+    "term": "長打コース",
+    "reading": "ちょうだコース",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "ball hit toward the gap between outfielders"
+    ]
+  },
+  {
+    "seq": 1928480,
+    "term": "珍プレー",
+    "reading": "ちんプレー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "unusual play"
+    ]
+  },
+  {
+    "seq": 1928490,
+    "term": "ツーベース",
+    "reading": "ツーベース",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "double"
+    ]
+  },
+  {
+    "seq": 1928500,
+    "term": "得点圏",
+    "reading": "とくてんけん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "scoring position"
+    ]
+  },
+  {
+    "seq": 1928510,
+    "term": "内安打",
+    "reading": "ないあんだ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "infield hit"
+    ]
+  },
+  {
+    "seq": 1928520,
+    "term": "ピッチャーマウンド",
+    "reading": "ピッチャーマウンド",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "pitcher's mound"
+    ]
+  },
+  {
+    "seq": 1928540,
+    "term": "ボールカウント",
+    "reading": "ボールカウント",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "count of balls and strikes"
+    ]
+  },
+  {
+    "seq": 1928550,
+    "term": "満塁ホームラン",
+    "reading": "まんるいホームラン",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "grand slam"
+    ]
+  },
+  {
+    "seq": 1928560,
+    "term": "両バッテリー",
+    "reading": "りょうバッテリー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "pitcher and catcher"
+    ]
+  },
+  {
+    "seq": 1928580,
+    "term": "シャコタン",
+    "reading": "シャコタン",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "lowered car",
+      "car with lowered suspension"
+    ],
+    "xr": [
+      "lowered car; car with lowered suspension"
+    ]
+  },
+  {
+    "seq": 1928590,
+    "term": "進ぜる",
+    "reading": "しんぜる",
+    "pos": [
+      "v1",
+      "vt",
+      "aux-v"
+    ],
+    "g": [
+      "to give",
+      "to present",
+      "to offer",
+      "to do for someone's sake"
+    ],
+    "n": [
+      "after -te form of verb"
+    ],
+    "xr": [
+      "① to give; to present; to offer"
+    ]
+  },
+  {
+    "seq": 1928600,
+    "term": "進ずる",
+    "reading": "しんずる",
+    "pos": [
+      "vz",
+      "vt",
+      "aux-v"
+    ],
+    "g": [
+      "to give",
+      "to present",
+      "to offer",
+      "to do for someone's sake"
+    ],
+    "n": [
+      "after -te form of verb"
+    ],
+    "xr": [
+      "① to give; to present; to offer",
+      "② to do for someone's sake"
+    ]
+  },
+  {
+    "seq": 1928610,
+    "term": "カットソー",
+    "reading": "カットソー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "clothes made from jersey cloth",
+      "cutsew"
+    ]
+  },
+  {
+    "seq": 1928620,
+    "term": "空穴",
+    "reading": "からけつ",
+    "pos": [
+      "adj-na",
+      "n"
+    ],
+    "g": [
+      "flat or stone broke"
+    ]
+  },
+  {
+    "seq": 1928630,
+    "term": "左のような理由",
+    "reading": "ひだりのようなりゆう",
+    "pos": [
+      "exp"
+    ],
+    "g": [
+      "the reason(s) is (are) as follows"
+    ]
+  },
+  {
+    "seq": 1928640,
+    "term": "左のような訳",
+    "reading": "ひだりのようなわけ",
+    "pos": [
+      "exp"
+    ],
+    "g": [
+      "the reason(s) is (are) as follows"
+    ]
+  },
+  {
+    "seq": 1928650,
+    "term": "使いっ走り",
+    "reading": "つかいっぱしり",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "gofer",
+      "dogsbody",
+      "person who is made to do things or get things for someone else"
+    ]
+  },
+  {
+    "seq": 1928660,
+    "term": "パシリ",
+    "reading": "パシリ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "gofer",
+      "dogsbody",
+      "person who is made to do things or get things for someone else"
+    ],
+    "xr": [
+      "gofer; dogsbody; person who is made to do things or get things for someone else"
+    ]
+  },
+  {
+    "seq": 1928680,
+    "term": "食感",
+    "reading": "しょっかん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "food texture",
+      "mouthfeel"
+    ]
+  },
+  {
+    "seq": 1928690,
+    "term": "からっきし",
+    "reading": "からっきし",
+    "pos": [
+      "adv"
+    ],
+    "g": [
+      "quite",
+      "utterly",
+      "(not) at all",
+      "completely",
+      "wholly",
+      "entirely",
+      "totally",
+      "altogether"
+    ],
+    "n": [
+      "with neg. sentence"
+    ],
+    "ex": [
+      {
+        "ja": "ちなみに私は英語がからきし駄目なんです。",
+        "en": "By the way, my English is absolutely hopeless."
+      }
+    ]
+  },
+  {
+    "seq": 1928720,
+    "term": "関説",
+    "reading": "かんせつ",
+    "pos": [
+      "n",
+      "vs"
+    ],
+    "g": [
+      "allusion",
+      "alluding",
+      "related explanation"
+    ]
+  },
+  {
+    "seq": 1928740,
+    "term": "組織改革",
+    "reading": "そしきかいかく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "organizational change",
+      "organisational change",
+      "organizational reform"
+    ]
+  },
+  {
+    "seq": 1928770,
+    "term": "組織の硬直化",
+    "reading": "そしきのこうちょくか",
+    "pos": [
+      "n",
+      "vs"
+    ],
+    "g": [
+      "organizational inertia",
+      "organisational inertia"
+    ]
+  },
+  {
+    "seq": 1928790,
+    "term": "蕗の薹",
+    "reading": "ふきのとう",
+    "pos": [
+      "exp",
+      "n"
+    ],
+    "g": [
+      "edible flower bud of a giant butterbur plant"
+    ],
+    "xr": [
+      "giant butterbur (Petasites japonicus); Japanese sweet coltsfoot"
+    ]
+  },
+  {
+    "seq": 1928800,
+    "term": "強がる",
+    "reading": "つよがる",
+    "pos": [
+      "v5r",
+      "vi"
+    ],
+    "g": [
+      "to pretend to be tough",
+      "to put on a brave front",
+      "to whistle in the dark",
+      "to bluff"
+    ]
+  },
+  {
+    "seq": 1928810,
+    "term": "得意がる",
+    "reading": "とくいがる",
+    "pos": [
+      "v5r",
+      "vi"
+    ],
+    "g": [
+      "to seem (very) proud",
+      "to be inflated with pride"
+    ]
+  },
+  {
+    "seq": 1928820,
+    "term": "後釜に座る",
+    "reading": "あとがまにすわる",
+    "pos": [
+      "exp",
+      "v5r"
+    ],
+    "g": [
+      "to succeed to someone's post",
+      "to take someone's place",
+      "to take over someone's position",
+      "to step into someone's shoes"
+    ]
+  },
+  {
+    "seq": 1928830,
+    "term": "茶を濁す",
+    "reading": "ちゃをにごす",
+    "pos": [
+      "exp",
+      "v5s"
+    ],
+    "g": [
+      "to evade (questions)",
+      "to reply evasively",
+      "to beat around the bush",
+      "to throw up a smoke screen"
+    ]
+  },
+  {
+    "seq": 1928840,
+    "term": "どさくさ",
+    "reading": "どさくさ",
+    "pos": [
+      "n",
+      "vs",
+      "adv"
+    ],
+    "g": [
+      "confusion",
+      "bustle",
+      "turmoil",
+      "trouble",
+      "to rush around",
+      "to act frantically"
+    ],
+    "ex": [
+      {
+        "ja": "彼はどさくさにまぎれて行方をくらました。",
+        "en": "He disappeared, taking advantage of the confusion."
+      }
+    ]
+  },
+  {
+    "seq": 1928850,
+    "term": "ボロを出す",
+    "reading": "ボロをだす",
+    "pos": [
+      "exp",
+      "v5s"
+    ],
+    "g": [
+      "to expose one's faults",
+      "to have one's defects exposed",
+      "to show oneself up"
+    ],
+    "ex": [
+      {
+        "ja": "あいつでかいことばかり言ってるけど、そのうちぼろを出すよ。",
+        "en": "He's always talking like a big shot, but it won't be long before all his faults are exposed."
+      }
+    ]
+  },
+  {
+    "seq": 1928870,
+    "term": "馬脚を現す",
+    "reading": "ばきゃくをあらわす",
+    "pos": [
+      "exp",
+      "v5s"
+    ],
+    "g": [
+      "to reveal one's true nature",
+      "to show one's true colours",
+      "to give oneself away",
+      "to be exposed (of a lie, etc.)"
+    ],
+    "ex": [
+      {
+        "ja": "彼もついに馬脚を露わした。",
+        "en": "He has finally shown his true colors."
+      }
+    ]
+  },
+  {
+    "seq": 1928890,
+    "term": "亜鉛華軟膏",
+    "reading": "あえんかなんこう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "zinc oxide ointment"
+    ]
+  },
+  {
+    "seq": 1928900,
+    "term": "亜鉛中毒",
+    "reading": "あえんちゅうどく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "zinc poisoning"
+    ]
+  },
+  {
+    "seq": 1928910,
+    "term": "亜鉛鉄板",
+    "reading": "あえんてっぱん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "galvanized sheet iron",
+      "galvanised sheet iron",
+      "galvanized sheet metal"
+    ],
+    "xr": [
+      "corrugated iron; corrugated sheet metal; galvanised sheet iron"
+    ]
+  },
+  {
+    "seq": 1928920,
+    "term": "亜鉛鉄",
+    "reading": "あえんてつ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "galvanized iron",
+      "galvanised iron"
+    ]
+  },
+  {
+    "seq": 1928930,
+    "term": "亜音速",
+    "reading": "あおんそく",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "g": [
+      "subsonic speed"
+    ]
+  },
+  {
+    "seq": 1928940,
+    "term": "亜寒帯気候",
+    "reading": "あかんたいきこう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "subarctic climate"
+    ]
+  },
+  {
+    "seq": 1928950,
+    "term": "亜急性",
+    "reading": "あきゅうせい",
+    "pos": [
+      "adj-no",
+      "n"
+    ],
+    "g": [
+      "subacute"
+    ]
+  },
+  {
+    "seq": 1928960,
+    "term": "亜酸化窒素",
+    "reading": "あさんかちっそ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "nitrous oxide (N2O)"
+    ],
+    "xr": [
+      "laughing gas; nitrous oxide"
+    ]
+  },
+  {
+    "seq": 1928970,
+    "term": "亜大陸",
+    "reading": "あたいりく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "subcontinent"
+    ]
+  },
+  {
+    "seq": 1928980,
+    "term": "亜脱臼",
+    "reading": "あだっきゅう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "subluxation"
+    ]
+  },
+  {
+    "seq": 1928990,
+    "term": "亜熱帯気候",
+    "reading": "あねったいきこう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "subtropical climate"
+    ]
+  },
+  {
+    "seq": 1929000,
+    "term": "亜熱帯高気圧",
+    "reading": "あねったいこうきあつ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "subtropical high",
+      "subtropical anticyclone"
+    ]
+  },
+  {
+    "seq": 1929010,
+    "term": "亜熱帯植物",
+    "reading": "あねったいしょくぶつ",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "g": [
+      "subtropical plants"
+    ]
+  },
+  {
+    "seq": 1929020,
+    "term": "亜熱帯林",
+    "reading": "あねったいりん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "subtropical forest"
+    ]
+  },
+  {
+    "seq": 1929040,
+    "term": "亜硫酸ガス",
+    "reading": "ありゅうさんガス",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "sulphurous acid gas",
+      "sulfurous acid gas",
+      "sulphur dioxide gas",
+      "sulfur dioxide gas"
+    ]
+  },
+  {
+    "seq": 1929070,
+    "term": "婀娜っぽい",
+    "reading": "あだっぽい",
+    "pos": [
+      "adj-i"
+    ],
+    "g": [
+      "seductive",
+      "sensual",
+      "coquettish"
+    ]
+  },
+  {
+    "seq": 1929080,
+    "term": "婀娜めく",
+    "reading": "あだめく",
+    "pos": [
+      "v5k"
+    ],
+    "g": [
+      "to be bewitching",
+      "to look coquettish",
+      "to behave in an alluring manner",
+      "to behave in a seductive manner"
+    ],
+    "xr": [
+      "seductive; sensual; coquettish"
+    ]
+  },
+  {
+    "seq": 1929090,
+    "term": "阿媽港",
+    "reading": "あまこう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Macao",
+      "Macau"
+    ],
+    "xr": [
+      "Macao (China); Macau",
+      "Macao; Macau"
+    ]
+  },
+  {
+    "seq": 1929100,
+    "term": "愛の神",
+    "reading": "あいのかみ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Amor",
+      "Eros",
+      "Venus",
+      "god of love"
+    ]
+  },
+  {
+    "seq": 1929110,
+    "term": "愛の巣",
+    "reading": "あいのす",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "love nest"
+    ]
+  },
+  {
+    "seq": 1929120,
+    "term": "愛校心",
+    "reading": "あいこうしん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "love for one's school or alma mater"
+    ],
+    "ex": [
+      {
+        "ja": "彼らは愛校心が足りない。",
+        "en": "They don't love their school enough."
+      }
+    ]
+  },
+  {
+    "seq": 1929140,
+    "term": "愛国運動",
+    "reading": "あいこくうんどう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "patriotic movement"
+    ]
+  },
+  {
+    "seq": 1929150,
+    "term": "愛国団体",
+    "reading": "あいこくだんたい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "patriotic group or organization (organisation)"
+    ]
+  },
+  {
+    "seq": 1929160,
+    "term": "愛他主義者",
+    "reading": "あいたしゅぎしゃ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "altruist"
+    ]
+  },
+  {
+    "seq": 1929170,
+    "term": "愛党心",
+    "reading": "あいとうしん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "party loyalty"
+    ]
+  },
+  {
+    "seq": 1929180,
+    "term": "愛用者",
+    "reading": "あいようしゃ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "regular user",
+      "person who favors (favours) (something)"
+    ],
+    "ex": [
+      {
+        "ja": "ホームズさんはパイプの大の愛用者で、名探偵です。",
+        "en": "Holmes is a great pipe man as well as a great detective."
+      }
+    ]
+  },
+  {
+    "seq": 1929200,
+    "term": "悪貨は良貨を駆逐する",
+    "reading": "あっかはりょうかをくちくする",
+    "pos": [
+      "exp",
+      "vs-i"
+    ],
+    "g": [
+      "when there is a legal tender currency, bad money drives out good money (Gresham's Law)"
+    ],
+    "xr": [
+      "Gresham's Law (\"when there is a legal tender currency, bad money drives good money out of circulation\")"
+    ]
+  },
+  {
+    "seq": 1929210,
+    "term": "悪玉化",
+    "reading": "あくだまか",
+    "pos": [
+      "n",
+      "vs"
+    ],
+    "g": [
+      "scapegoating"
+    ]
+  },
+  {
+    "seq": 1929220,
+    "term": "悪性水腫",
+    "reading": "あくせいすいしゅ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "malignant edema",
+      "malignant oedema"
+    ]
+  },
+  {
+    "seq": 1929230,
+    "term": "悪性貧血",
+    "reading": "あくせいひんけつ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "pernicious anemia",
+      "pernicious anaemia"
+    ]
+  },
+  {
+    "seq": 1929240,
+    "term": "悪宣伝",
+    "reading": "あくせんでん",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "g": [
+      "negative campaign",
+      "smear campaign",
+      "malicious propaganda"
+    ],
+    "xr": [
+      "negative campaign"
+    ]
+  },
+  {
+    "seq": 1929250,
+    "term": "悪徳政治家",
+    "reading": "あくとくせいじか",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "corrupt politician"
+    ]
+  },
+  {
+    "seq": 1929260,
+    "term": "悪訳",
+    "reading": "あくやく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "bad translation"
+    ]
+  },
+  {
+    "seq": 1929270,
+    "term": "圧搾ポンプ",
+    "reading": "あっさくポンプ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "compression pump"
+    ]
+  },
+  {
+    "seq": 1929280,
+    "term": "圧縮効率",
+    "reading": "あっしゅくこうりつ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "compression efficiency"
+    ]
+  },
+  {
+    "seq": 1929290,
+    "term": "圧縮酸素",
+    "reading": "あっしゅくさんそ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "compressed oxygen"
+    ]
+  },
+  {
+    "seq": 1929300,
+    "term": "圧迫包帯",
+    "reading": "あっぱくほうたい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "pressure bandage"
+    ]
+  },
+  {
+    "seq": 1929310,
+    "term": "圧力釜",
+    "reading": "あつりょくがま",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "pressure cooker"
+    ]
+  },
+  {
+    "seq": 1929320,
+    "term": "圧力容器",
+    "reading": "あつりょくようき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "pressure vessel"
+    ]
+  },
+  {
+    "seq": 1929350,
+    "term": "晦ます",
+    "reading": "くらます",
+    "pos": [
+      "v5s",
+      "vt"
+    ],
+    "g": [
+      "to conceal (oneself)",
+      "to hide",
+      "to abscond",
+      "to deceive",
+      "to dissemble",
+      "to fool"
+    ]
+  },
+  {
+    "seq": 1929370,
+    "term": "暗号帳",
+    "reading": "あんごうちょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "codebook"
+    ]
+  },
+  {
+    "seq": 1929380,
+    "term": "暗視装置",
+    "reading": "あんしそうち",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "night-vision device"
+    ]
+  },
+  {
+    "seq": 1929390,
+    "term": "暗視",
+    "reading": "あんし",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "night vision"
+    ]
+  },
+  {
+    "seq": 1929400,
+    "term": "暗点",
+    "reading": "あんてん",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "g": [
+      "scotoma",
+      "scotomatous"
+    ]
+  },
+  {
+    "seq": 1929410,
+    "term": "暗幕",
+    "reading": "あんまく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "blackout curtain"
+    ]
+  },
+  {
+    "seq": 1929420,
+    "term": "暗鬱",
+    "reading": "あんうつ",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "g": [
+      "gloom",
+      "melancholy"
+    ]
+  },
+  {
+    "seq": 1929430,
+    "term": "闇市場",
+    "reading": "やみいちば",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "black market"
+    ]
+  },
+  {
+    "seq": 1929440,
+    "term": "闇夜に鉄砲",
+    "reading": "やみよにてっぽう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "aimless attempt",
+      "shot in the dark"
+    ],
+    "ex": [
+      {
+        "ja": "闇夜に鉄砲じゃあるまいし、そんな場当たり的なやり方でうまくいくとは思えないよ。",
+        "en": "That's just a shot in the dark. How do you think you'll succeed by just acting on the spur of the moment like that?"
+      }
+    ]
+  },
+  {
+    "seq": 1929450,
+    "term": "位相差",
+    "reading": "いそうさ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "phase contrast"
+    ]
+  },
+  {
+    "seq": 1929490,
+    "term": "エクスカリバー",
+    "reading": "エクスカリバー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Excalibur"
+    ]
+  },
+  {
+    "seq": 1929500,
+    "term": "ヴァルキリー",
+    "reading": "ヴァルキリー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Valkyrie"
+    ],
+    "xr": [
+      "Valkyrie"
+    ]
+  },
+  {
+    "seq": 1929520,
+    "term": "ユミル",
+    "reading": "ユミル",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Ymir (giant in Norse mythology)"
+    ]
+  },
+  {
+    "seq": 1929530,
+    "term": "モレキュラー",
+    "reading": "モレキュラー",
+    "pos": [
+      "adj-f"
+    ],
+    "g": [
+      "molecular"
+    ]
+  },
+  {
+    "seq": 1929540,
+    "term": "ロアー",
+    "reading": "ロアー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "lore"
+    ]
+  },
+  {
+    "seq": 1929550,
+    "term": "エルヴン",
+    "reading": "エルヴン",
+    "pos": [
+      "adj-f"
+    ],
+    "g": [
+      "elven"
+    ]
+  },
+  {
+    "seq": 1929560,
+    "term": "プライマル",
+    "reading": "プライマル",
+    "pos": [
+      "adj-f"
+    ],
+    "g": [
+      "primal"
+    ]
+  },
+  {
+    "seq": 1929570,
+    "term": "ドワーフ",
+    "reading": "ドワーフ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "dwarf (esp. in folklore or fantasy literature)"
+    ]
+  },
+  {
+    "seq": 1929580,
+    "term": "ホーネット",
+    "reading": "ホーネット",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "hornet"
+    ]
+  },
+  {
+    "seq": 1929590,
+    "term": "オーブ",
+    "reading": "オーブ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "orb"
+    ]
+  },
+  {
+    "seq": 1929610,
+    "term": "ワイヴァーン",
+    "reading": "ワイヴァーン",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "wyvern (two-legged dragon)",
+      "wivern"
+    ]
+  },
+  {
+    "seq": 1929620,
+    "term": "ターコイズ",
+    "reading": "ターコイズ",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "g": [
+      "turquoise (mineral)",
+      "turquoise blue"
+    ],
+    "xr": [
+      "turquoise (mineral)",
+      "turquoise blue"
+    ]
+  },
+  {
+    "seq": 1929630,
+    "term": "バシリスク",
+    "reading": "バシリスク",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "basilisk"
+    ]
+  },
+  {
+    "seq": 1929640,
+    "term": "アデプト",
+    "reading": "アデプト",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "adept"
+    ]
+  },
+  {
+    "seq": 1929650,
+    "term": "クレリック",
+    "reading": "クレリック",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cleric"
+    ]
+  },
+  {
+    "seq": 1929660,
+    "term": "スクイッド",
+    "reading": "スクイッド",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "squid"
+    ]
+  },
+  {
+    "seq": 1929670,
+    "term": "バグベア",
+    "reading": "バグベア",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "bugbear"
+    ]
+  },
+  {
+    "seq": 1929680,
+    "term": "ビー",
+    "reading": "ビー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "bee",
+      "honey bee"
+    ],
+    "xr": [
+      "honeybee (Apis sp.); honey bee"
+    ]
+  },
+  {
+    "seq": 1929690,
+    "term": "スラッグ",
+    "reading": "スラッグ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "slug"
+    ]
+  },
+  {
+    "seq": 1929700,
+    "term": "トード",
+    "reading": "トード",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "toad"
+    ]
+  },
+  {
+    "seq": 1929710,
+    "term": "コープス",
+    "reading": "コープス",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "corpse"
+    ]
+  },
+  {
+    "seq": 1929720,
+    "term": "バンシー",
+    "reading": "バンシー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "banshee"
+    ]
+  },
+  {
+    "seq": 1929730,
+    "term": "イービル",
+    "reading": "イービル",
+    "pos": [
+      "adj-na",
+      "n"
+    ],
+    "g": [
+      "evil"
+    ]
+  },
+  {
+    "seq": 1929740,
+    "term": "ポルターガイスト",
+    "reading": "ポルターガイスト",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "poltergeist"
+    ]
+  },
+  {
+    "seq": 1929750,
+    "term": "驢馬の橋",
+    "reading": "ろばのはし",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "pons asinorum (hurdle to learning)"
+    ]
+  },
+  {
+    "seq": 1929770,
+    "term": "藍染め",
+    "reading": "あいぞめ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "indigo dye"
+    ]
+  },
+  {
+    "seq": 1929790,
+    "term": "上布",
+    "reading": "じょうふ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "high-quality plain-woven hemp cloth"
+    ]
+  },
+  {
+    "seq": 1929800,
+    "term": "修了証",
+    "reading": "しゅうりょうしょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "evidence of course completion (e.g. diploma)"
+    ]
+  },
+  {
+    "seq": 1929810,
+    "term": "絣",
+    "reading": "かすり",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "splash pattern (e.g. on a kimono)",
+      "dye pattern",
+      "kasuri"
+    ]
+  },
+  {
+    "seq": 1929850,
+    "term": "副鼻腔",
+    "reading": "ふくびこう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "paranasal sinus",
+      "paranasal cavity",
+      "sinus paranasales"
+    ],
+    "n": [
+      "ふくびくう is used by medical professionals"
+    ]
+  },
+  {
+    "seq": 1929860,
+    "term": "副鼻腔炎",
+    "reading": "ふくびこうえん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "sinusitis"
+    ]
+  },
+  {
+    "seq": 1929870,
+    "term": "館",
+    "reading": "かん",
+    "pos": [
+      "n",
+      "n-suf"
+    ],
+    "g": [
+      "(large) building",
+      "public building",
+      "hall"
+    ],
+    "ex": [
+      {
+        "ja": "タッソーろう人形館へ行く道を教えて頂けませんか。",
+        "en": "Could you tell me the way to Madame Tussaud's?"
+      }
+    ]
+  },
+  {
+    "seq": 1929880,
+    "term": "ソリューション",
+    "reading": "ソリューション",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "solution (to a problem)",
+      "solution (mixture)"
+    ]
+  },
+  {
+    "seq": 1929890,
+    "term": "変換済み",
+    "reading": "へんかんずみ",
+    "pos": [
+      "exp"
+    ],
+    "g": [
+      "(something) converted"
+    ]
+  },
+  {
+    "seq": 1929900,
+    "term": "トラクタトラック",
+    "reading": "トラクタトラック",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "tractor-trailer",
+      "semi-trailer",
+      "18-wheeler",
+      "articulated lorry"
+    ]
+  },
+  {
+    "seq": 1929910,
+    "term": "ダンプトラック",
+    "reading": "ダンプトラック",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "dump truck"
+    ]
+  },
+  {
+    "seq": 1929930,
+    "term": "心が込められた",
+    "reading": "こころがこめられた",
+    "pos": [
+      "exp"
+    ],
+    "g": [
+      "wholehearted"
+    ]
+  },
+  {
+    "seq": 1929960,
+    "term": "気が弱い",
+    "reading": "きがよわい",
+    "pos": [
+      "exp",
+      "adj-i"
+    ],
+    "g": [
+      "timid",
+      "faint of heart"
+    ]
+  },
+  {
+    "seq": 1929970,
+    "term": "山側",
+    "reading": "やまがわ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "mountain-side"
+    ]
+  },
+  {
+    "seq": 1929980,
+    "term": "山川",
+    "reading": "やまがわ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "mountain river",
+      "mountain stream"
+    ]
+  },
+  {
+    "seq": 1929990,
+    "term": "ハートフル",
+    "reading": "ハートフル",
+    "pos": [
+      "adj-na"
+    ],
+    "g": [
+      "heart-warming",
+      "kind-hearted",
+      "warm-hearted",
+      "considerate",
+      "kind",
+      "heartfelt"
+    ]
+  },
+  {
+    "seq": 1930000,
+    "term": "ハートビル法",
+    "reading": "ハートビルほう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Building Access Act"
+    ],
+    "n": [
+      "from \"heartful building\""
+    ]
+  },
+  {
+    "seq": 1930010,
+    "term": "のんどり",
+    "reading": "のんどり",
+    "pos": [
+      "adv",
+      "adv-to",
+      "vs"
+    ],
+    "g": [
+      "tranquil",
+      "leisurely",
+      "relaxed"
+    ]
+  },
+  {
+    "seq": 1930020,
+    "term": "ご注文",
+    "reading": "ごちゅうもん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "g": [
+      "order",
+      "request"
+    ],
+    "ex": [
+      {
+        "ja": "ご注文を下記の通り確認します。",
+        "en": "We will confirm your order as follows."
+      }
+    ]
+  },
+  {
+    "seq": 1930030,
+    "term": "振り漢字",
+    "reading": "ふりかんじ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "kanji printed as ruby, usually to explain kana"
+    ]
+  },
+  {
+    "seq": 1930040,
+    "term": "パイイツ",
+    "reading": "パイイツ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "full cup"
+    ],
+    "n": [
+      "from いっぱい read backwards"
+    ]
+  },
+  {
+    "seq": 1930060,
+    "term": "意識下",
+    "reading": "いしきか",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "g": [
+      "subconscious"
+    ]
+  },
+  {
+    "seq": 1930080,
+    "term": "委託研究",
+    "reading": "いたくけんきゅう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "contract research"
+    ]
+  },
+  {
+    "seq": 1930090,
+    "term": "委託販売",
+    "reading": "いたくはんばい",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "g": [
+      "consignment sale"
+    ],
+    "ex": [
+      {
+        "ja": "当店では品物の委託販売をしています。",
+        "en": "We sell goods on commission."
+      }
+    ]
+  },
+  {
+    "seq": 1930100,
+    "term": "意見広告",
+    "reading": "いけんこうこく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "protest advertising (on an issue by a pressure group)"
+    ]
+  },
+  {
+    "seq": 1930120,
+    "term": "意匠権",
+    "reading": "いしょうけん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "design right",
+      "right(s) to a design"
+    ]
+  },
+  {
+    "seq": 1930130,
+    "term": "意匠登録",
+    "reading": "いしょうとうろく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "registration of a design"
+    ]
+  },
+  {
+    "seq": 1930140,
+    "term": "意味内容",
+    "reading": "いみないよう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "semantic content (of a term)",
+      "meaning (of a sentence)"
+    ]
+  },
+  {
+    "seq": 1930150,
+    "term": "慰安旅行",
+    "reading": "いあんりょこう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "pleasure trip",
+      "company (office) trip"
+    ],
+    "ex": [
+      {
+        "ja": "会社の慰安旅行で箱根に行きます。",
+        "en": "My company is sending us all to Hakone this year."
+      }
+    ]
+  },
+  {
+    "seq": 1930160,
+    "term": "慰労金",
+    "reading": "いろうきん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "bonus",
+      "reward for one's services"
+    ]
+  },
+  {
+    "seq": 1930170,
+    "term": "異常気象",
+    "reading": "いじょうきしょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "abnormal weather"
+    ],
+    "ex": [
+      {
+        "ja": "ここ何年か異常気象がつづいている。",
+        "en": "We've been having strange weather the past few years."
+      }
+    ]
+  },
+  {
+    "seq": 1930180,
+    "term": "異性関係",
+    "reading": "いせいかんけい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "relationships with the opposite sex"
+    ]
+  },
+  {
+    "seq": 1930190,
+    "term": "移行期間",
+    "reading": "いこうきかん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "period of transition (e.g. from old to new system)"
+    ]
+  },
+  {
+    "seq": 1930200,
+    "term": "移転先",
+    "reading": "いてんさき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "one's new address"
+    ]
+  },
+  {
+    "seq": 1930220,
+    "term": "衣料品店",
+    "reading": "いりょうひんてん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "clothing store"
+    ]
+  },
+  {
+    "seq": 1930230,
+    "term": "違憲性",
+    "reading": "いけんせい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "unconstitutionality"
+    ]
+  },
+  {
+    "seq": 1930240,
+    "term": "医学雑誌",
+    "reading": "いがくざっし",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "medical journal"
+    ]
+  },
+  {
+    "seq": 1930250,
+    "term": "医学者",
+    "reading": "いがくしゃ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "medical scientist"
+    ]
+  },
+  {
+    "seq": 1930260,
+    "term": "医師国家試験",
+    "reading": "いしこっかしけん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "National Medical Practitioners Qualifying Examination"
+    ]
+  },
+  {
+    "seq": 1930270,
+    "term": "医療技術",
+    "reading": "いりょうぎじゅつ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "medical technology"
+    ],
+    "ex": [
+      {
+        "ja": "改良された医療技術は、宇宙開発計画の副産物として派生したものの一つである。",
+        "en": "Improved medical technology has been one of the spin-offs of the space program."
+      }
+    ]
+  },
+  {
+    "seq": 1930280,
+    "term": "医療費",
+    "reading": "いりょうひ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "medical expenses",
+      "doctor's bill"
+    ],
+    "ex": [
+      {
+        "ja": "医療費・年金給付の抑制策の決め手はないといえよう。",
+        "en": "We can say that there's not a clear winner in terms of a policy to curtail medical expenses and benefits."
+      }
+    ]
+  },
+  {
+    "seq": 1930290,
+    "term": "育児書",
+    "reading": "いくじしょ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "book on child-rearing"
+    ]
+  },
+  {
+    "seq": 1930300,
+    "term": "一人部屋",
+    "reading": "ひとりべや",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "single room",
+      "own room"
+    ],
+    "ex": [
+      {
+        "ja": "浴室付きの一人部屋ですね。",
+        "en": "Single with bath, right?"
+      }
+    ]
+  },
+  {
+    "seq": 1930310,
+    "term": "一体感",
+    "reading": "いったいかん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "(feeling of) identification",
+      "sense of unity"
+    ],
+    "ex": [
+      {
+        "ja": "私たちはだれでも、他者との一体感を切望する何かをうちに秘めている。",
+        "en": "Each of us has something in us that longs for a sense of oneness with others."
+      }
+    ]
+  },
+  {
+    "seq": 1930320,
+    "term": "一致団結",
+    "reading": "いっちだんけつ",
+    "pos": [
+      "n",
+      "vs"
+    ],
+    "g": [
+      "solidarity",
+      "banding together and working as one for a common cause"
+    ]
+  },
+  {
+    "seq": 1930330,
+    "term": "一党独裁",
+    "reading": "いっとうどくさい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "one-party rule"
+    ]
+  },
+  {
+    "seq": 1930340,
+    "term": "一等地",
+    "reading": "いっとうち",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "prime location (for offices, housing, etc.)",
+      "best district (in town)",
+      "excellent piece of land"
+    ]
+  },
+  {
+    "seq": 1930350,
+    "term": "一般教育",
+    "reading": "いっぱんきょういく",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "g": [
+      "general education"
+    ]
+  },
+  {
+    "seq": 1930360,
+    "term": "一般大衆",
+    "reading": "いっぱんたいしゅう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "ordinary people",
+      "general public",
+      "public at large"
+    ],
+    "ex": [
+      {
+        "ja": "あの歌手は、一般大衆に人気がある。",
+        "en": "That singer is very popular with people in general."
+      }
+    ]
+  },
+  {
+    "seq": 1930370,
+    "term": "芋ようかん",
+    "reading": "いもようかん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "(bar of) sweet-potato paste"
+    ]
+  },
+  {
+    "seq": 1930380,
+    "term": "印刷屋",
+    "reading": "いんさつや",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "printer"
+    ]
+  },
+  {
+    "seq": 1930390,
+    "term": "印刷技術",
+    "reading": "いんさつぎじゅつ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "printing technique"
+    ]
+  },
+  {
+    "seq": 1930410,
+    "term": "印刷用紙",
+    "reading": "いんさつようし",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "printing paper"
+    ]
+  },
+  {
+    "seq": 1930420,
+    "term": "引力圏",
+    "reading": "いんりょくけん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "gravitational field (of a celestial body)",
+      "sphere of gravitation",
+      "gravisphere"
+    ],
+    "xr": [
+      "gravitational field"
+    ]
+  },
+  {
+    "seq": 1930430,
+    "term": "陰極管",
+    "reading": "いんきょくかん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cathode(-ray) tube"
+    ]
+  },
+  {
+    "seq": 1930440,
+    "term": "宇宙開発計画",
+    "reading": "うちゅうかいはつけいかく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "space development project (program, programme)"
+    ],
+    "ex": [
+      {
+        "ja": "改良された医療技術は、宇宙開発計画の副産物として派生したものの一つである。",
+        "en": "Improved medical technology has been one of the spin-offs of the space program."
+      }
+    ]
+  }
+]

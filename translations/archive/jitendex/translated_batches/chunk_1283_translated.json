@@ -1,0 +1,3241 @@
+[
+  {
+    "bank_file": "term_bank_1.json",
+    "bank_index": 95,
+    "entry_key": "あれ",
+    "term": "あれ",
+    "reading": "あれ",
+    "seq": 1000580,
+    "g": [
+      "that",
+      "that thing",
+      "that person",
+      "then",
+      "that time",
+      "that place (over there)",
+      "down there (i.e. one's genitals)",
+      "period",
+      "menses"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "that",
+        "context": {
+          "term": "あれ",
+          "reading": "あれ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "that thing",
+        "context": {
+          "term": "あれ",
+          "reading": "あれ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "that person",
+        "context": {
+          "term": "あれ",
+          "reading": "あれ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "then",
+        "context": {
+          "term": "あれ",
+          "reading": "あれ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "that time",
+        "context": {
+          "term": "あれ",
+          "reading": "あれ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "period",
+        "context": {
+          "term": "あれ",
+          "reading": "あれ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "menses",
+        "context": {
+          "term": "あれ",
+          "reading": "あれ"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 1,
+        "source": "used to refer to one's equals or inferiors",
+        "context": {
+          "term": "あれ",
+          "reading": "あれ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① this; this one",
+        "context": {
+          "term": "あれ",
+          "reading": "あれ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "① that; it",
+        "context": {
+          "term": "あれ",
+          "reading": "あれ"
+        }
+      }
+    ],
+    "g_th": [
+      "นั่น",
+      "สิ่งนั้น",
+      "คนนั้น",
+      "ตอนนั้น",
+      "เวลานั้น",
+      "ที่โน่น (ตรงโน้น)",
+      "รอบเดือน",
+      "ประจำเดือน",
+      "ประจำเดือน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "indicating something distant from both speaker and listener (in space, time or psychologically), or something understood without naming it directly",
+      "used to refer to one's equals or inferiors",
+      "oft. written as アレ",
+      "oft. written as アレ"
+    ],
+    "n_th": [
+      "บ่งชี้สิ่งที่อยู่ห่างไกลจากทั้งผู้พูดและผู้ฟัง (ทั้งในแง่พื้นที่ เวลา หรือความรู้สึก) หรือสิ่งที่เข้าใจตรงกันโดยไม่ต้องระบุชื่อโดยตรง",
+      "ใช้เรียกผู้ที่มีฐานะเท่ากันหรือต่ำกว่า",
+      "มักเขียนเป็น アレ",
+      "มักเขียนเป็น アレ"
+    ],
+    "xr": [
+      "① this; this one",
+      "① that; it",
+      "① which (of three or more)"
+    ],
+    "xr_th": [
+      "① นี่; สิ่งนี้",
+      "① นั่น; สิ่งนั้น",
+      "① อันไหน (จากสามสิ่งขึ้นไป)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_1.json",
+    "bank_index": 96,
+    "entry_key": "彼",
+    "term": "彼",
+    "reading": "あれ",
+    "seq": 1000580,
+    "g": [
+      "that",
+      "that thing",
+      "that person",
+      "then",
+      "that time",
+      "that place (over there)",
+      "down there (i.e. one's genitals)",
+      "period",
+      "menses"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "that",
+        "context": {
+          "term": "彼",
+          "reading": "あれ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "that thing",
+        "context": {
+          "term": "彼",
+          "reading": "あれ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "that person",
+        "context": {
+          "term": "彼",
+          "reading": "あれ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "then",
+        "context": {
+          "term": "彼",
+          "reading": "あれ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "that time",
+        "context": {
+          "term": "彼",
+          "reading": "あれ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "period",
+        "context": {
+          "term": "彼",
+          "reading": "あれ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "menses",
+        "context": {
+          "term": "彼",
+          "reading": "あれ"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 1,
+        "source": "used to refer to one's equals or inferiors",
+        "context": {
+          "term": "彼",
+          "reading": "あれ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① this; this one",
+        "context": {
+          "term": "彼",
+          "reading": "あれ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "① that; it",
+        "context": {
+          "term": "彼",
+          "reading": "あれ"
+        }
+      }
+    ],
+    "g_th": [
+      "นั่น",
+      "สิ่งนั้น",
+      "คนนั้น",
+      "ตอนนั้น",
+      "เวลานั้น",
+      "ที่โน่น (ตรงโน้น)",
+      "รอบเดือน",
+      "ประจำเดือน",
+      "ประจำเดือน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "indicating something distant from both speaker and listener (in space, time or psychologically), or something understood without naming it directly",
+      "used to refer to one's equals or inferiors",
+      "oft. written as アレ",
+      "oft. written as アレ"
+    ],
+    "n_th": [
+      "บ่งชี้สิ่งที่อยู่ห่างไกลจากทั้งผู้พูดและผู้ฟัง (ทั้งในแง่พื้นที่ เวลา หรือความรู้สึก) หรือสิ่งที่เข้าใจตรงกันโดยไม่ต้องระบุชื่อโดยตรง",
+      "ใช้เรียกผู้ที่มีฐานะเท่ากันหรือต่ำกว่า",
+      "มักเขียนเป็น アレ",
+      "มักเขียนเป็น アレ"
+    ],
+    "xr": [
+      "① this; this one",
+      "① that; it",
+      "① which (of three or more)"
+    ],
+    "xr_th": [
+      "① นี่; สิ่งนี้",
+      "① นั่น; สิ่งนั้น",
+      "① อันไหน (จากสามสิ่งขึ้นไป)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_1.json",
+    "bank_index": 97,
+    "entry_key": "彼れ",
+    "term": "彼れ",
+    "reading": "あれ",
+    "seq": 1000580,
+    "g": [
+      "that",
+      "that thing",
+      "that person",
+      "then",
+      "that time",
+      "that place (over there)",
+      "down there (i.e. one's genitals)",
+      "period",
+      "menses"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "that",
+        "context": {
+          "term": "彼れ",
+          "reading": "あれ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "that thing",
+        "context": {
+          "term": "彼れ",
+          "reading": "あれ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "that person",
+        "context": {
+          "term": "彼れ",
+          "reading": "あれ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "then",
+        "context": {
+          "term": "彼れ",
+          "reading": "あれ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "that time",
+        "context": {
+          "term": "彼れ",
+          "reading": "あれ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "period",
+        "context": {
+          "term": "彼れ",
+          "reading": "あれ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "menses",
+        "context": {
+          "term": "彼れ",
+          "reading": "あれ"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 1,
+        "source": "used to refer to one's equals or inferiors",
+        "context": {
+          "term": "彼れ",
+          "reading": "あれ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① this; this one",
+        "context": {
+          "term": "彼れ",
+          "reading": "あれ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "① that; it",
+        "context": {
+          "term": "彼れ",
+          "reading": "あれ"
+        }
+      }
+    ],
+    "g_th": [
+      "นั่น",
+      "สิ่งนั้น",
+      "คนนั้น",
+      "ตอนนั้น",
+      "เวลานั้น",
+      "ที่โน่น (ตรงโน้น)",
+      "รอบเดือน",
+      "ประจำเดือน",
+      "ประจำเดือน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "indicating something distant from both speaker and listener (in space, time or psychologically), or something understood without naming it directly",
+      "used to refer to one's equals or inferiors",
+      "oft. written as アレ",
+      "oft. written as アレ"
+    ],
+    "n_th": [
+      "บ่งชี้สิ่งที่อยู่ห่างไกลจากทั้งผู้พูดและผู้ฟัง (ทั้งในแง่พื้นที่ เวลา หรือความรู้สึก) หรือสิ่งที่เข้าใจตรงกันโดยไม่ต้องระบุชื่อโดยตรง",
+      "ใช้เรียกผู้ที่มีฐานะเท่ากันหรือต่ำกว่า",
+      "มักเขียนเป็น アレ",
+      "มักเขียนเป็น アレ"
+    ],
+    "xr": [
+      "① this; this one",
+      "① that; it",
+      "① which (of three or more)"
+    ],
+    "xr_th": [
+      "① นี่; สิ่งนี้",
+      "① นั่น; สิ่งนั้น",
+      "① อันไหน (จากสามสิ่งขึ้นไป)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_1.json",
+    "bank_index": 119,
+    "entry_key": "いざ",
+    "term": "いざ",
+    "reading": "いざ",
+    "seq": 1000750,
+    "g": [
+      "now",
+      "come (now)",
+      "well",
+      "when it comes to",
+      "when actually",
+      "when the time comes"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "now",
+        "context": {
+          "term": "いざ",
+          "reading": "いざ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "well",
+        "context": {
+          "term": "いざ",
+          "reading": "いざ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "when it comes to",
+        "context": {
+          "term": "いざ",
+          "reading": "いざ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "when actually",
+        "context": {
+          "term": "いざ",
+          "reading": "いざ"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "when actually facing or undertaking something",
+        "context": {
+          "term": "いざ",
+          "reading": "いざ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "case that something major happens; event of an emergency; when it comes to the crunch",
+        "context": {
+          "term": "いざ",
+          "reading": "いざ"
+        }
+      }
+    ],
+    "g_th": [
+      "ตอนนี้; เอาละ",
+      "เอาล่ะ",
+      "เอาละ; ทีนี้",
+      "เมื่อถึงคราว; พอพูดถึง",
+      "เมื่อเผชิญจริง; เมื่อลงมือจริง",
+      "เมื่อถึงเวลา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "when actually facing or undertaking something"
+    ],
+    "n_th": [
+      "เมื่อเผชิญหน้าหรือลงมือทำบางอย่างจริง ๆ"
+    ],
+    "xr": [
+      "case that something major happens; event of an emergency; when it comes to the crunch"
+    ],
+    "xr_th": [
+      "กรณีเกิดเรื่องสำคัญ; เหตุฉุกเฉิน; เมื่อถึงคราวคับขัน"
+    ],
+    "ex": [
+      {
+        "ja": "あなたから離れようと思っているのにいざそうしようとしてもうまくいかない。",
+        "en": "I want to split up, but I know I couldn't even if I tried."
+      }
+    ],
+    "ex_th": [
+      "ทั้งที่คิดอยากจะแยกทางจากเธอ แต่พอถึงเวลาจะทำจริงๆ กลับทำไม่ลง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_1.json",
+    "bank_index": 214,
+    "entry_key": "お出でになる",
+    "term": "お出でになる",
+    "reading": "おいでになる",
+    "seq": 1001180,
+    "g": [
+      "to be",
+      "to come",
+      "to go"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to be",
+        "context": {
+          "term": "お出でになる",
+          "reading": "おいでになる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to come",
+        "context": {
+          "term": "お出でになる",
+          "reading": "おいでになる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to go",
+        "context": {
+          "term": "お出でになる",
+          "reading": "おいでになる"
+        }
+      }
+    ],
+    "g_th": [
+      "อยู่; เป็น",
+      "มา",
+      "ไป"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① coming; going; being (somewhere)"
+    ],
+    "xr_th": [
+      "① การมา; การไป; การอยู่ที่ใดที่หนึ่ง (คำยกย่อง)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_1.json",
+    "bank_index": 838,
+    "entry_key": "きっと",
+    "term": "きっと",
+    "reading": "きっと",
+    "seq": 1003430,
+    "g": [
+      "surely",
+      "undoubtedly",
+      "almost certainly",
+      "most likely (e.g. 90 percent)",
+      "sternly",
+      "severely",
+      "having no slack",
+      "rigid",
+      "stiff",
+      "tight",
+      "suddenly",
+      "abruptly",
+      "instantly"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "surely",
+        "context": {
+          "term": "きっと",
+          "reading": "きっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "undoubtedly",
+        "context": {
+          "term": "きっと",
+          "reading": "きっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "almost certainly",
+        "context": {
+          "term": "きっと",
+          "reading": "きっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "sternly",
+        "context": {
+          "term": "きっと",
+          "reading": "きっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "severely",
+        "context": {
+          "term": "きっと",
+          "reading": "きっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "rigid",
+        "context": {
+          "term": "きっと",
+          "reading": "きっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "stiff",
+        "context": {
+          "term": "きっと",
+          "reading": "きっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "tight",
+        "context": {
+          "term": "きっと",
+          "reading": "きっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "suddenly",
+        "context": {
+          "term": "きっと",
+          "reading": "きっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 11,
+        "source": "abruptly",
+        "context": {
+          "term": "きっと",
+          "reading": "きっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 12,
+        "source": "instantly",
+        "context": {
+          "term": "きっと",
+          "reading": "きっと"
+        }
+      }
+    ],
+    "g_th": [
+      "อย่างแน่นอน",
+      "โดยไม่มีข้อสงสัย",
+      "แทบจะแน่นอน",
+      "มีความเป็นไปได้สูงมาก (เช่น 90 เปอร์เซ็นต์)",
+      "อย่างเคร่งขรึม",
+      "อย่างรุนแรง; อย่างเข้มงวด",
+      "ตึงแน่นไม่หย่อนคล้อย",
+      "แข็งทื่อ",
+      "แข็ง; เกร็ง",
+      "แน่น; ตึง",
+      "ทันทีทันใด",
+      "อย่างกะทันหัน",
+      "ในทันที"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "esp. キッと"
+    ],
+    "n_th": [
+      "โดยเฉพาะเมื่อเขียนเป็น キッと"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "でもよー、オラのおとうさんは良い気しねーよ、きっと。",
+        "en": "But I don't think Dad would like me to."
+      }
+    ],
+    "ex_th": [
+      "แต่ว่านะ พ่อของฉันต้องไม่พอใจแน่ ๆ เลยล่ะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_1.json",
+    "bank_index": 839,
+    "entry_key": "屹度",
+    "term": "屹度",
+    "reading": "きっと",
+    "seq": 1003430,
+    "g": [
+      "surely",
+      "undoubtedly",
+      "almost certainly",
+      "most likely (e.g. 90 percent)",
+      "sternly",
+      "severely",
+      "having no slack",
+      "rigid",
+      "stiff",
+      "tight",
+      "suddenly",
+      "abruptly",
+      "instantly"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "surely",
+        "context": {
+          "term": "屹度",
+          "reading": "きっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "undoubtedly",
+        "context": {
+          "term": "屹度",
+          "reading": "きっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "almost certainly",
+        "context": {
+          "term": "屹度",
+          "reading": "きっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "sternly",
+        "context": {
+          "term": "屹度",
+          "reading": "きっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "severely",
+        "context": {
+          "term": "屹度",
+          "reading": "きっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "rigid",
+        "context": {
+          "term": "屹度",
+          "reading": "きっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "stiff",
+        "context": {
+          "term": "屹度",
+          "reading": "きっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "tight",
+        "context": {
+          "term": "屹度",
+          "reading": "きっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "suddenly",
+        "context": {
+          "term": "屹度",
+          "reading": "きっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 11,
+        "source": "abruptly",
+        "context": {
+          "term": "屹度",
+          "reading": "きっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 12,
+        "source": "instantly",
+        "context": {
+          "term": "屹度",
+          "reading": "きっと"
+        }
+      }
+    ],
+    "g_th": [
+      "อย่างแน่นอน",
+      "โดยไม่มีข้อสงสัย",
+      "แทบจะแน่นอน",
+      "มีความเป็นไปได้สูงมาก (เช่น 90 เปอร์เซ็นต์)",
+      "อย่างเคร่งขรึม",
+      "อย่างรุนแรง; อย่างเข้มงวด",
+      "ตึงแน่นไม่หย่อนคล้อย",
+      "แข็งทื่อ",
+      "แข็ง; เกร็ง",
+      "แน่น; ตึง",
+      "ทันทีทันใด",
+      "อย่างกะทันหัน",
+      "ในทันที"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "esp. キッと"
+    ],
+    "n_th": [
+      "โดยเฉพาะเมื่อเขียนเป็น キッと"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "でもよー、オラのおとうさんは良い気しねーよ、きっと。",
+        "en": "But I don't think Dad would like me to."
+      }
+    ],
+    "ex_th": [
+      "แต่ว่านะ พ่อของฉันต้องไม่พอใจแน่ ๆ เลยล่ะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_1.json",
+    "bank_index": 840,
+    "entry_key": "急度",
+    "term": "急度",
+    "reading": "きっと",
+    "seq": 1003430,
+    "g": [
+      "surely",
+      "undoubtedly",
+      "almost certainly",
+      "most likely (e.g. 90 percent)",
+      "sternly",
+      "severely",
+      "having no slack",
+      "rigid",
+      "stiff",
+      "tight",
+      "suddenly",
+      "abruptly",
+      "instantly"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "surely",
+        "context": {
+          "term": "急度",
+          "reading": "きっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "undoubtedly",
+        "context": {
+          "term": "急度",
+          "reading": "きっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "almost certainly",
+        "context": {
+          "term": "急度",
+          "reading": "きっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "sternly",
+        "context": {
+          "term": "急度",
+          "reading": "きっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "severely",
+        "context": {
+          "term": "急度",
+          "reading": "きっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "rigid",
+        "context": {
+          "term": "急度",
+          "reading": "きっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "stiff",
+        "context": {
+          "term": "急度",
+          "reading": "きっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "tight",
+        "context": {
+          "term": "急度",
+          "reading": "きっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "suddenly",
+        "context": {
+          "term": "急度",
+          "reading": "きっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 11,
+        "source": "abruptly",
+        "context": {
+          "term": "急度",
+          "reading": "きっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 12,
+        "source": "instantly",
+        "context": {
+          "term": "急度",
+          "reading": "きっと"
+        }
+      }
+    ],
+    "g_th": [
+      "อย่างแน่นอน",
+      "โดยไม่มีข้อสงสัย",
+      "แทบจะแน่นอน",
+      "มีความเป็นไปได้สูงมาก (เช่น 90 เปอร์เซ็นต์)",
+      "อย่างเคร่งขรึม",
+      "อย่างรุนแรง; อย่างเข้มงวด",
+      "ตึงแน่นไม่หย่อนคล้อย",
+      "แข็งทื่อ",
+      "แข็ง; เกร็ง",
+      "แน่น; ตึง",
+      "ทันทีทันใด",
+      "อย่างกะทันหัน",
+      "ในทันที"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "esp. キッと"
+    ],
+    "n_th": [
+      "โดยเฉพาะเมื่อเขียนเป็น キッと"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "でもよー、オラのおとうさんは良い気しねーよ、きっと。",
+        "en": "But I don't think Dad would like me to."
+      }
+    ],
+    "ex_th": [
+      "แต่ว่านะ พ่อของฉันต้องไม่พอใจแน่ ๆ เลยล่ะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_1.json",
+    "bank_index": 841,
+    "entry_key": "キッと",
+    "term": "キッと",
+    "reading": "キッと",
+    "seq": 1003430,
+    "g": [
+      "surely",
+      "undoubtedly",
+      "almost certainly",
+      "most likely (e.g. 90 percent)",
+      "sternly",
+      "severely",
+      "having no slack",
+      "rigid",
+      "stiff",
+      "tight",
+      "suddenly",
+      "abruptly",
+      "instantly"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "surely",
+        "context": {
+          "term": "キッと",
+          "reading": "キッと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "undoubtedly",
+        "context": {
+          "term": "キッと",
+          "reading": "キッと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "almost certainly",
+        "context": {
+          "term": "キッと",
+          "reading": "キッと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "sternly",
+        "context": {
+          "term": "キッと",
+          "reading": "キッと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "severely",
+        "context": {
+          "term": "キッと",
+          "reading": "キッと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "rigid",
+        "context": {
+          "term": "キッと",
+          "reading": "キッと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "stiff",
+        "context": {
+          "term": "キッと",
+          "reading": "キッと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "tight",
+        "context": {
+          "term": "キッと",
+          "reading": "キッと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "suddenly",
+        "context": {
+          "term": "キッと",
+          "reading": "キッと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 11,
+        "source": "abruptly",
+        "context": {
+          "term": "キッと",
+          "reading": "キッと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 12,
+        "source": "instantly",
+        "context": {
+          "term": "キッと",
+          "reading": "キッと"
+        }
+      }
+    ],
+    "g_th": [
+      "อย่างแน่นอน",
+      "โดยไม่มีข้อสงสัย",
+      "แทบจะแน่นอน",
+      "มีความเป็นไปได้สูงมาก (เช่น 90 เปอร์เซ็นต์)",
+      "อย่างเคร่งขรึม",
+      "อย่างรุนแรง; อย่างเข้มงวด",
+      "ตึงแน่นไม่หย่อนคล้อย",
+      "แข็งทื่อ",
+      "แข็ง; เกร็ง",
+      "แน่น; ตึง",
+      "ทันทีทันใด",
+      "อย่างกะทันหัน",
+      "ในทันที"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "esp. キッと"
+    ],
+    "n_th": [
+      "โดยเฉพาะเมื่อเขียนเป็น キッと"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "でもよー、オラのおとうさんは良い気しねーよ、きっと。",
+        "en": "But I don't think Dad would like me to."
+      }
+    ],
+    "ex_th": [
+      "แต่ว่านะ พ่อของฉันต้องไม่พอใจแน่ ๆ เลยล่ะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_1.json",
+    "bank_index": 1321,
+    "entry_key": "しみじみ",
+    "term": "しみじみ",
+    "reading": "しみじみ",
+    "seq": 1005610,
+    "g": [
+      "keenly",
+      "deeply",
+      "fully",
+      "heartily",
+      "seriously",
+      "earnestly",
+      "calmly",
+      "quietly",
+      "softly",
+      "fixedly (gazing, staring)",
+      "intently"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "keenly",
+        "context": {
+          "term": "しみじみ",
+          "reading": "しみじみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "deeply",
+        "context": {
+          "term": "しみじみ",
+          "reading": "しみじみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "fully",
+        "context": {
+          "term": "しみじみ",
+          "reading": "しみじみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "heartily",
+        "context": {
+          "term": "しみじみ",
+          "reading": "しみじみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "seriously",
+        "context": {
+          "term": "しみじみ",
+          "reading": "しみじみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "earnestly",
+        "context": {
+          "term": "しみじみ",
+          "reading": "しみじみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "calmly",
+        "context": {
+          "term": "しみじみ",
+          "reading": "しみじみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "quietly",
+        "context": {
+          "term": "しみじみ",
+          "reading": "しみじみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "softly",
+        "context": {
+          "term": "しみじみ",
+          "reading": "しみじみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "intently",
+        "context": {
+          "term": "しみじみ",
+          "reading": "しみじみ"
+        }
+      }
+    ],
+    "g_th": [
+      "อย่างลึกซึ้ง",
+      "อย่างลึกซึ้ง",
+      "อย่างเต็มที่",
+      "จากใจ; อย่างเต็มใจ",
+      "อย่างจริงจัง",
+      "อย่างจริงใจ; อย่างมุ่งมั่น",
+      "อย่างสงบ",
+      "อย่างเงียบ ๆ",
+      "อย่างนุ่มนวล",
+      "อย่างแน่วแน่ (การจ้องมอง การเพ่งมอง)",
+      "อย่างตั้งใจ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "その悲しい話は彼女にしみじみと感じられた。",
+        "en": "The sad story came home to her."
+      }
+    ],
+    "ex_th": [
+      "เรื่องราวอันน่าเศร้านั้นซาบซึ้งเข้าไปถึงหัวใจของเธอ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_1.json",
+    "bank_index": 1322,
+    "entry_key": "沁み沁み",
+    "term": "沁み沁み",
+    "reading": "しみじみ",
+    "seq": 1005610,
+    "g": [
+      "keenly",
+      "deeply",
+      "fully",
+      "heartily",
+      "seriously",
+      "earnestly",
+      "calmly",
+      "quietly",
+      "softly",
+      "fixedly (gazing, staring)",
+      "intently"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "keenly",
+        "context": {
+          "term": "沁み沁み",
+          "reading": "しみじみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "deeply",
+        "context": {
+          "term": "沁み沁み",
+          "reading": "しみじみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "fully",
+        "context": {
+          "term": "沁み沁み",
+          "reading": "しみじみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "heartily",
+        "context": {
+          "term": "沁み沁み",
+          "reading": "しみじみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "seriously",
+        "context": {
+          "term": "沁み沁み",
+          "reading": "しみじみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "earnestly",
+        "context": {
+          "term": "沁み沁み",
+          "reading": "しみじみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "calmly",
+        "context": {
+          "term": "沁み沁み",
+          "reading": "しみじみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "quietly",
+        "context": {
+          "term": "沁み沁み",
+          "reading": "しみじみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "softly",
+        "context": {
+          "term": "沁み沁み",
+          "reading": "しみじみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "intently",
+        "context": {
+          "term": "沁み沁み",
+          "reading": "しみじみ"
+        }
+      }
+    ],
+    "g_th": [
+      "อย่างลึกซึ้ง",
+      "อย่างลึกซึ้ง",
+      "อย่างเต็มที่",
+      "จากใจ; อย่างเต็มใจ",
+      "อย่างจริงจัง",
+      "อย่างจริงใจ; อย่างมุ่งมั่น",
+      "อย่างสงบ",
+      "อย่างเงียบ ๆ",
+      "อย่างนุ่มนวล",
+      "อย่างแน่วแน่ (การจ้องมอง การเพ่งมอง)",
+      "อย่างตั้งใจ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "その悲しい話は彼女にしみじみと感じられた。",
+        "en": "The sad story came home to her."
+      }
+    ],
+    "ex_th": [
+      "เรื่องราวอันน่าเศร้านั้นซาบซึ้งเข้าไปถึงหัวใจของเธอ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_1.json",
+    "bank_index": 1323,
+    "entry_key": "染み染み",
+    "term": "染み染み",
+    "reading": "しみじみ",
+    "seq": 1005610,
+    "g": [
+      "keenly",
+      "deeply",
+      "fully",
+      "heartily",
+      "seriously",
+      "earnestly",
+      "calmly",
+      "quietly",
+      "softly",
+      "fixedly (gazing, staring)",
+      "intently"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "keenly",
+        "context": {
+          "term": "染み染み",
+          "reading": "しみじみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "deeply",
+        "context": {
+          "term": "染み染み",
+          "reading": "しみじみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "fully",
+        "context": {
+          "term": "染み染み",
+          "reading": "しみじみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "heartily",
+        "context": {
+          "term": "染み染み",
+          "reading": "しみじみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "seriously",
+        "context": {
+          "term": "染み染み",
+          "reading": "しみじみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "earnestly",
+        "context": {
+          "term": "染み染み",
+          "reading": "しみじみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "calmly",
+        "context": {
+          "term": "染み染み",
+          "reading": "しみじみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "quietly",
+        "context": {
+          "term": "染み染み",
+          "reading": "しみじみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "softly",
+        "context": {
+          "term": "染み染み",
+          "reading": "しみじみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "intently",
+        "context": {
+          "term": "染み染み",
+          "reading": "しみじみ"
+        }
+      }
+    ],
+    "g_th": [
+      "อย่างลึกซึ้ง",
+      "อย่างลึกซึ้ง",
+      "อย่างเต็มที่",
+      "จากใจ; อย่างเต็มใจ",
+      "อย่างจริงจัง",
+      "อย่างจริงใจ; อย่างมุ่งมั่น",
+      "อย่างสงบ",
+      "อย่างเงียบ ๆ",
+      "อย่างนุ่มนวล",
+      "อย่างแน่วแน่ (การจ้องมอง การเพ่งมอง)",
+      "อย่างตั้งใจ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "その悲しい話は彼女にしみじみと感じられた。",
+        "en": "The sad story came home to her."
+      }
+    ],
+    "ex_th": [
+      "เรื่องราวอันน่าเศร้านั้นซาบซึ้งเข้าไปถึงหัวใจของเธอ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_1.json",
+    "bank_index": 1324,
+    "entry_key": "沁沁",
+    "term": "沁沁",
+    "reading": "しみじみ",
+    "seq": 1005610,
+    "g": [
+      "keenly",
+      "deeply",
+      "fully",
+      "heartily",
+      "seriously",
+      "earnestly",
+      "calmly",
+      "quietly",
+      "softly",
+      "fixedly (gazing, staring)",
+      "intently"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "keenly",
+        "context": {
+          "term": "沁沁",
+          "reading": "しみじみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "deeply",
+        "context": {
+          "term": "沁沁",
+          "reading": "しみじみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "fully",
+        "context": {
+          "term": "沁沁",
+          "reading": "しみじみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "heartily",
+        "context": {
+          "term": "沁沁",
+          "reading": "しみじみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "seriously",
+        "context": {
+          "term": "沁沁",
+          "reading": "しみじみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "earnestly",
+        "context": {
+          "term": "沁沁",
+          "reading": "しみじみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "calmly",
+        "context": {
+          "term": "沁沁",
+          "reading": "しみじみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "quietly",
+        "context": {
+          "term": "沁沁",
+          "reading": "しみじみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "softly",
+        "context": {
+          "term": "沁沁",
+          "reading": "しみじみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "intently",
+        "context": {
+          "term": "沁沁",
+          "reading": "しみじみ"
+        }
+      }
+    ],
+    "g_th": [
+      "อย่างลึกซึ้ง",
+      "อย่างลึกซึ้ง",
+      "อย่างเต็มที่",
+      "จากใจ; อย่างเต็มใจ",
+      "อย่างจริงจัง",
+      "อย่างจริงใจ; อย่างมุ่งมั่น",
+      "อย่างสงบ",
+      "อย่างเงียบ ๆ",
+      "อย่างนุ่มนวล",
+      "อย่างแน่วแน่ (การจ้องมอง การเพ่งมอง)",
+      "อย่างตั้งใจ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "その悲しい話は彼女にしみじみと感じられた。",
+        "en": "The sad story came home to her."
+      }
+    ],
+    "ex_th": [
+      "เรื่องราวอันน่าเศร้านั้นซาบซึ้งเข้าไปถึงหัวใจของเธอ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_1.json",
+    "bank_index": 1325,
+    "entry_key": "沁々",
+    "term": "沁々",
+    "reading": "しみじみ",
+    "seq": 1005610,
+    "g": [
+      "keenly",
+      "deeply",
+      "fully",
+      "heartily",
+      "seriously",
+      "earnestly",
+      "calmly",
+      "quietly",
+      "softly",
+      "fixedly (gazing, staring)",
+      "intently"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "keenly",
+        "context": {
+          "term": "沁々",
+          "reading": "しみじみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "deeply",
+        "context": {
+          "term": "沁々",
+          "reading": "しみじみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "fully",
+        "context": {
+          "term": "沁々",
+          "reading": "しみじみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "heartily",
+        "context": {
+          "term": "沁々",
+          "reading": "しみじみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "seriously",
+        "context": {
+          "term": "沁々",
+          "reading": "しみじみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "earnestly",
+        "context": {
+          "term": "沁々",
+          "reading": "しみじみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "calmly",
+        "context": {
+          "term": "沁々",
+          "reading": "しみじみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "quietly",
+        "context": {
+          "term": "沁々",
+          "reading": "しみじみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "softly",
+        "context": {
+          "term": "沁々",
+          "reading": "しみじみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "intently",
+        "context": {
+          "term": "沁々",
+          "reading": "しみじみ"
+        }
+      }
+    ],
+    "g_th": [
+      "อย่างลึกซึ้ง",
+      "อย่างลึกซึ้ง",
+      "อย่างเต็มที่",
+      "จากใจ; อย่างเต็มใจ",
+      "อย่างจริงจัง",
+      "อย่างจริงใจ; อย่างมุ่งมั่น",
+      "อย่างสงบ",
+      "อย่างเงียบ ๆ",
+      "อย่างนุ่มนวล",
+      "อย่างแน่วแน่ (การจ้องมอง การเพ่งมอง)",
+      "อย่างตั้งใจ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "その悲しい話は彼女にしみじみと感じられた。",
+        "en": "The sad story came home to her."
+      }
+    ],
+    "ex_th": [
+      "เรื่องราวอันน่าเศร้านั้นซาบซึ้งเข้าไปถึงหัวใจของเธอ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_1.json",
+    "bank_index": 1367,
+    "entry_key": "じっと",
+    "term": "じっと",
+    "reading": "じっと",
+    "seq": 1005870,
+    "g": [
+      "motionlessly (e.g. stand, wait)",
+      "(be) still",
+      "fixedly (e.g. gaze, stare)",
+      "intently (e.g. listen, think)",
+      "patiently (e.g. endure)",
+      "stoically",
+      "firmly (e.g. hold)",
+      "restrained"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "patiently (e.g. endure)",
+        "context": {
+          "term": "じっと",
+          "reading": "じっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "restrained",
+        "context": {
+          "term": "じっと",
+          "reading": "じっと"
+        }
+      }
+    ],
+    "g_th": [
+      "อย่างอยู่นิ่งๆ (เช่น ยืน รอ)",
+      "(อยู่) เฉยๆ ไม่ไหวติง",
+      "อย่างเขม็ง (เช่น เพ่งมอง จ้องมอง)",
+      "อย่างจดจ่อ (เช่น ฟัง คิด)",
+      "อย่างอดทน (เช่น อดกลั้น)",
+      "อย่างไม่ปริปากบ่น",
+      "อย่างแน่นหนา (เช่น จับ กุม)",
+      "สำรวม; ยับยั้งไว้"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_1.json",
+    "bank_index": 1368,
+    "entry_key": "じーっと",
+    "term": "じーっと",
+    "reading": "じーっと",
+    "seq": 1005870,
+    "g": [
+      "motionlessly (e.g. stand, wait)",
+      "(be) still",
+      "fixedly (e.g. gaze, stare)",
+      "intently (e.g. listen, think)",
+      "patiently (e.g. endure)",
+      "stoically",
+      "firmly (e.g. hold)",
+      "restrained"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "patiently (e.g. endure)",
+        "context": {
+          "term": "じーっと",
+          "reading": "じーっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "restrained",
+        "context": {
+          "term": "じーっと",
+          "reading": "じーっと"
+        }
+      }
+    ],
+    "g_th": [
+      "อย่างอยู่นิ่งๆ (เช่น ยืน รอ)",
+      "(อยู่) เฉยๆ ไม่ไหวติง",
+      "อย่างเขม็ง (เช่น เพ่งมอง จ้องมอง)",
+      "อย่างจดจ่อ (เช่น ฟัง คิด)",
+      "อย่างอดทน (เช่น อดกลั้น)",
+      "อย่างไม่ปริปากบ่น",
+      "อย่างแน่นหนา (เช่น จับ กุม)",
+      "สำรวม; ยับยั้งไว้"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_1.json",
+    "bank_index": 1376,
+    "entry_key": "じゃあ",
+    "term": "じゃあ",
+    "reading": "じゃあ",
+    "seq": 1005900,
+    "g": [
+      "then",
+      "well",
+      "so",
+      "well then",
+      "bye then",
+      "see you"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "then",
+        "context": {
+          "term": "じゃあ",
+          "reading": "じゃあ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "well",
+        "context": {
+          "term": "じゃあ",
+          "reading": "じゃあ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "so",
+        "context": {
+          "term": "じゃあ",
+          "reading": "じゃあ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "well then",
+        "context": {
+          "term": "じゃあ",
+          "reading": "じゃあ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "bye then",
+        "context": {
+          "term": "じゃあ",
+          "reading": "じゃあ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "see you",
+        "context": {
+          "term": "じゃあ",
+          "reading": "じゃあ"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 1,
+        "source": "when parting",
+        "context": {
+          "term": "じゃあ",
+          "reading": "じゃあ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① then; well; so; well then",
+        "context": {
+          "term": "じゃあ",
+          "reading": "じゃあ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "see you later; goodbye; sincerely",
+        "context": {
+          "term": "じゃあ",
+          "reading": "じゃあ"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "\"That's cheap. I'll take ten yards,\" the girl answered.",
+        "context": {
+          "term": "じゃあ",
+          "reading": "じゃあ",
+          "japanese_example": "「安いですね。じゃあ10ヤードください」小娘が答えた。"
+        }
+      }
+    ],
+    "g_th": [
+      "ถ้าอย่างนั้น; แล้ว",
+      "เอาละ; ทีนี้",
+      "ถ้าอย่างนั้น; ดังนั้น",
+      "ถ้าอย่างนั้น",
+      "งั้นลาก่อน",
+      "แล้วพบกัน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "from では",
+      "when parting"
+    ],
+    "n_th": [
+      "มาจาก では",
+      "ใช้เมื่อกล่าวลา"
+    ],
+    "xr": [
+      "① then; well; so; well then",
+      "see you later; goodbye; sincerely"
+    ],
+    "xr_th": [
+      "① ถ้าอย่างนั้น; เอาละ; ดังนั้น",
+      "แล้วพบกัน; ลาก่อน; ด้วยความจริงใจ"
+    ],
+    "ex": [
+      {
+        "ja": "「安いですね。じゃあ10ヤードください」小娘が答えた。",
+        "en": "\"That's cheap. I'll take ten yards,\" the girl answered."
+      }
+    ],
+    "ex_th": [
+      "“ถูกจังเลย งั้นเอาสิบหลานะ” เด็กสาวตอบ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_1.json",
+    "bank_index": 1377,
+    "entry_key": "じゃ",
+    "term": "じゃ",
+    "reading": "じゃ",
+    "seq": 1005900,
+    "g": [
+      "then",
+      "well",
+      "so",
+      "well then",
+      "bye then",
+      "see you"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "then",
+        "context": {
+          "term": "じゃ",
+          "reading": "じゃ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "well",
+        "context": {
+          "term": "じゃ",
+          "reading": "じゃ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "so",
+        "context": {
+          "term": "じゃ",
+          "reading": "じゃ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "well then",
+        "context": {
+          "term": "じゃ",
+          "reading": "じゃ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "bye then",
+        "context": {
+          "term": "じゃ",
+          "reading": "じゃ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "see you",
+        "context": {
+          "term": "じゃ",
+          "reading": "じゃ"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 1,
+        "source": "when parting",
+        "context": {
+          "term": "じゃ",
+          "reading": "じゃ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① then; well; so; well then",
+        "context": {
+          "term": "じゃ",
+          "reading": "じゃ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "see you later; goodbye; sincerely",
+        "context": {
+          "term": "じゃ",
+          "reading": "じゃ"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "\"That's cheap. I'll take ten yards,\" the girl answered.",
+        "context": {
+          "term": "じゃ",
+          "reading": "じゃ",
+          "japanese_example": "「安いですね。じゃあ10ヤードください」小娘が答えた。"
+        }
+      }
+    ],
+    "g_th": [
+      "ถ้าอย่างนั้น; แล้ว",
+      "เอาละ; ทีนี้",
+      "ถ้าอย่างนั้น; ดังนั้น",
+      "ถ้าอย่างนั้น",
+      "งั้นลาก่อน",
+      "แล้วพบกัน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "from では",
+      "when parting"
+    ],
+    "n_th": [
+      "มาจาก では",
+      "ใช้เมื่อกล่าวลา"
+    ],
+    "xr": [
+      "① then; well; so; well then",
+      "see you later; goodbye; sincerely"
+    ],
+    "xr_th": [
+      "① ถ้าอย่างนั้น; เอาละ; ดังนั้น",
+      "แล้วพบกัน; ลาก่อน; ด้วยความจริงใจ"
+    ],
+    "ex": [
+      {
+        "ja": "「安いですね。じゃあ10ヤードください」小娘が答えた。",
+        "en": "\"That's cheap. I'll take ten yards,\" the girl answered."
+      }
+    ],
+    "ex_th": [
+      "“ถูกจังเลย งั้นเอาสิบหลานะ” เด็กสาวตอบ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_1.json",
+    "bank_index": 1822,
+    "entry_key": "つくづく",
+    "term": "つくづく",
+    "reading": "つくづく",
+    "seq": 1008110,
+    "g": [
+      "deeply",
+      "keenly",
+      "severely",
+      "completely",
+      "utterly",
+      "intently",
+      "carefully",
+      "closely",
+      "attentively"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "deeply",
+        "context": {
+          "term": "つくづく",
+          "reading": "つくづく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "keenly",
+        "context": {
+          "term": "つくづく",
+          "reading": "つくづく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "severely",
+        "context": {
+          "term": "つくづく",
+          "reading": "つくづく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "completely",
+        "context": {
+          "term": "つくづく",
+          "reading": "つくづく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "utterly",
+        "context": {
+          "term": "つくづく",
+          "reading": "つくづく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "intently",
+        "context": {
+          "term": "つくづく",
+          "reading": "つくづく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "carefully",
+        "context": {
+          "term": "つくづく",
+          "reading": "つくづく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "closely",
+        "context": {
+          "term": "つくづく",
+          "reading": "つくづく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "attentively",
+        "context": {
+          "term": "つくづく",
+          "reading": "つくづく"
+        }
+      }
+    ],
+    "g_th": [
+      "อย่างลึกซึ้ง",
+      "อย่างลึกซึ้ง",
+      "อย่างรุนแรง; อย่างเข้มงวด",
+      "อย่างสิ้นเชิง",
+      "อย่างหมดจด",
+      "อย่างตั้งใจ",
+      "อย่างระมัดระวัง",
+      "อย่างใกล้ชิด; อย่างละเอียด",
+      "อย่างใส่ใจ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "彼は、自分の不幸をつくづく考えた。",
+        "en": "He brooded over his misfortunes."
+      }
+    ],
+    "ex_th": [
+      "เขาครุ่นคิดถึงความโชคร้ายของตนเองอย่างลึกซึ้ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_1.json",
+    "bank_index": 1823,
+    "entry_key": "熟",
+    "term": "熟",
+    "reading": "つくづく",
+    "seq": 1008110,
+    "g": [
+      "deeply",
+      "keenly",
+      "severely",
+      "completely",
+      "utterly",
+      "intently",
+      "carefully",
+      "closely",
+      "attentively"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "deeply",
+        "context": {
+          "term": "熟",
+          "reading": "つくづく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "keenly",
+        "context": {
+          "term": "熟",
+          "reading": "つくづく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "severely",
+        "context": {
+          "term": "熟",
+          "reading": "つくづく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "completely",
+        "context": {
+          "term": "熟",
+          "reading": "つくづく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "utterly",
+        "context": {
+          "term": "熟",
+          "reading": "つくづく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "intently",
+        "context": {
+          "term": "熟",
+          "reading": "つくづく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "carefully",
+        "context": {
+          "term": "熟",
+          "reading": "つくづく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "closely",
+        "context": {
+          "term": "熟",
+          "reading": "つくづく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "attentively",
+        "context": {
+          "term": "熟",
+          "reading": "つくづく"
+        }
+      }
+    ],
+    "g_th": [
+      "อย่างลึกซึ้ง",
+      "อย่างลึกซึ้ง",
+      "อย่างรุนแรง; อย่างเข้มงวด",
+      "อย่างสิ้นเชิง",
+      "อย่างหมดจด",
+      "อย่างตั้งใจ",
+      "อย่างระมัดระวัง",
+      "อย่างใกล้ชิด; อย่างละเอียด",
+      "อย่างใส่ใจ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "彼は、自分の不幸をつくづく考えた。",
+        "en": "He brooded over his misfortunes."
+      }
+    ],
+    "ex_th": [
+      "เขาครุ่นคิดถึงความโชคร้ายของตนเองอย่างลึกซึ้ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_1.json",
+    "bank_index": 1824,
+    "entry_key": "熟熟",
+    "term": "熟熟",
+    "reading": "つくづく",
+    "seq": 1008110,
+    "g": [
+      "deeply",
+      "keenly",
+      "severely",
+      "completely",
+      "utterly",
+      "intently",
+      "carefully",
+      "closely",
+      "attentively"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "deeply",
+        "context": {
+          "term": "熟熟",
+          "reading": "つくづく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "keenly",
+        "context": {
+          "term": "熟熟",
+          "reading": "つくづく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "severely",
+        "context": {
+          "term": "熟熟",
+          "reading": "つくづく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "completely",
+        "context": {
+          "term": "熟熟",
+          "reading": "つくづく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "utterly",
+        "context": {
+          "term": "熟熟",
+          "reading": "つくづく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "intently",
+        "context": {
+          "term": "熟熟",
+          "reading": "つくづく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "carefully",
+        "context": {
+          "term": "熟熟",
+          "reading": "つくづく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "closely",
+        "context": {
+          "term": "熟熟",
+          "reading": "つくづく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "attentively",
+        "context": {
+          "term": "熟熟",
+          "reading": "つくづく"
+        }
+      }
+    ],
+    "g_th": [
+      "อย่างลึกซึ้ง",
+      "อย่างลึกซึ้ง",
+      "อย่างรุนแรง; อย่างเข้มงวด",
+      "อย่างสิ้นเชิง",
+      "อย่างหมดจด",
+      "อย่างตั้งใจ",
+      "อย่างระมัดระวัง",
+      "อย่างใกล้ชิด; อย่างละเอียด",
+      "อย่างใส่ใจ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "彼は、自分の不幸をつくづく考えた。",
+        "en": "He brooded over his misfortunes."
+      }
+    ],
+    "ex_th": [
+      "เขาครุ่นคิดถึงความโชคร้ายของตนเองอย่างลึกซึ้ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_1.json",
+    "bank_index": 1825,
+    "entry_key": "熟々",
+    "term": "熟々",
+    "reading": "つくづく",
+    "seq": 1008110,
+    "g": [
+      "deeply",
+      "keenly",
+      "severely",
+      "completely",
+      "utterly",
+      "intently",
+      "carefully",
+      "closely",
+      "attentively"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "deeply",
+        "context": {
+          "term": "熟々",
+          "reading": "つくづく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "keenly",
+        "context": {
+          "term": "熟々",
+          "reading": "つくづく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "severely",
+        "context": {
+          "term": "熟々",
+          "reading": "つくづく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "completely",
+        "context": {
+          "term": "熟々",
+          "reading": "つくづく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "utterly",
+        "context": {
+          "term": "熟々",
+          "reading": "つくづく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "intently",
+        "context": {
+          "term": "熟々",
+          "reading": "つくづく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "carefully",
+        "context": {
+          "term": "熟々",
+          "reading": "つくづく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "closely",
+        "context": {
+          "term": "熟々",
+          "reading": "つくづく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "attentively",
+        "context": {
+          "term": "熟々",
+          "reading": "つくづく"
+        }
+      }
+    ],
+    "g_th": [
+      "อย่างลึกซึ้ง",
+      "อย่างลึกซึ้ง",
+      "อย่างรุนแรง; อย่างเข้มงวด",
+      "อย่างสิ้นเชิง",
+      "อย่างหมดจด",
+      "อย่างตั้งใจ",
+      "อย่างระมัดระวัง",
+      "อย่างใกล้ชิด; อย่างละเอียด",
+      "อย่างใส่ใจ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "彼は、自分の不幸をつくづく考えた。",
+        "en": "He brooded over his misfortunes."
+      }
+    ],
+    "ex_th": [
+      "เขาครุ่นคิดถึงความโชคร้ายของตนเองอย่างลึกซึ้ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_1.json",
+    "bank_index": 1826,
+    "entry_key": "つくつく",
+    "term": "つくつく",
+    "reading": "つくつく",
+    "seq": 1008110,
+    "g": [
+      "deeply",
+      "keenly",
+      "severely",
+      "completely",
+      "utterly",
+      "intently",
+      "carefully",
+      "closely",
+      "attentively"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "deeply",
+        "context": {
+          "term": "つくつく",
+          "reading": "つくつく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "keenly",
+        "context": {
+          "term": "つくつく",
+          "reading": "つくつく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "severely",
+        "context": {
+          "term": "つくつく",
+          "reading": "つくつく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "completely",
+        "context": {
+          "term": "つくつく",
+          "reading": "つくつく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "utterly",
+        "context": {
+          "term": "つくつく",
+          "reading": "つくつく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "intently",
+        "context": {
+          "term": "つくつく",
+          "reading": "つくつく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "carefully",
+        "context": {
+          "term": "つくつく",
+          "reading": "つくつく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "closely",
+        "context": {
+          "term": "つくつく",
+          "reading": "つくつく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "attentively",
+        "context": {
+          "term": "つくつく",
+          "reading": "つくつく"
+        }
+      }
+    ],
+    "g_th": [
+      "อย่างลึกซึ้ง",
+      "อย่างลึกซึ้ง",
+      "อย่างรุนแรง; อย่างเข้มงวด",
+      "อย่างสิ้นเชิง",
+      "อย่างหมดจด",
+      "อย่างตั้งใจ",
+      "อย่างระมัดระวัง",
+      "อย่างใกล้ชิด; อย่างละเอียด",
+      "อย่างใส่ใจ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "彼は、自分の不幸をつくづく考えた。",
+        "en": "He brooded over his misfortunes."
+      }
+    ],
+    "ex_th": [
+      "เขาครุ่นคิดถึงความโชคร้ายของตนเองอย่างลึกซึ้ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_1.json",
+    "bank_index": 1827,
+    "entry_key": "熟",
+    "term": "熟",
+    "reading": "つくつく",
+    "seq": 1008110,
+    "g": [
+      "deeply",
+      "keenly",
+      "severely",
+      "completely",
+      "utterly",
+      "intently",
+      "carefully",
+      "closely",
+      "attentively"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "deeply",
+        "context": {
+          "term": "熟",
+          "reading": "つくつく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "keenly",
+        "context": {
+          "term": "熟",
+          "reading": "つくつく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "severely",
+        "context": {
+          "term": "熟",
+          "reading": "つくつく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "completely",
+        "context": {
+          "term": "熟",
+          "reading": "つくつく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "utterly",
+        "context": {
+          "term": "熟",
+          "reading": "つくつく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "intently",
+        "context": {
+          "term": "熟",
+          "reading": "つくつく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "carefully",
+        "context": {
+          "term": "熟",
+          "reading": "つくつく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "closely",
+        "context": {
+          "term": "熟",
+          "reading": "つくつく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "attentively",
+        "context": {
+          "term": "熟",
+          "reading": "つくつく"
+        }
+      }
+    ],
+    "g_th": [
+      "อย่างลึกซึ้ง",
+      "อย่างลึกซึ้ง",
+      "อย่างรุนแรง; อย่างเข้มงวด",
+      "อย่างสิ้นเชิง",
+      "อย่างหมดจด",
+      "อย่างตั้งใจ",
+      "อย่างระมัดระวัง",
+      "อย่างใกล้ชิด; อย่างละเอียด",
+      "อย่างใส่ใจ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "彼は、自分の不幸をつくづく考えた。",
+        "en": "He brooded over his misfortunes."
+      }
+    ],
+    "ex_th": [
+      "เขาครุ่นคิดถึงความโชคร้ายของตนเองอย่างลึกซึ้ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_1.json",
+    "bank_index": 1828,
+    "entry_key": "熟熟",
+    "term": "熟熟",
+    "reading": "つくつく",
+    "seq": 1008110,
+    "g": [
+      "deeply",
+      "keenly",
+      "severely",
+      "completely",
+      "utterly",
+      "intently",
+      "carefully",
+      "closely",
+      "attentively"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "deeply",
+        "context": {
+          "term": "熟熟",
+          "reading": "つくつく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "keenly",
+        "context": {
+          "term": "熟熟",
+          "reading": "つくつく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "severely",
+        "context": {
+          "term": "熟熟",
+          "reading": "つくつく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "completely",
+        "context": {
+          "term": "熟熟",
+          "reading": "つくつく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "utterly",
+        "context": {
+          "term": "熟熟",
+          "reading": "つくつく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "intently",
+        "context": {
+          "term": "熟熟",
+          "reading": "つくつく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "carefully",
+        "context": {
+          "term": "熟熟",
+          "reading": "つくつく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "closely",
+        "context": {
+          "term": "熟熟",
+          "reading": "つくつく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "attentively",
+        "context": {
+          "term": "熟熟",
+          "reading": "つくつく"
+        }
+      }
+    ],
+    "g_th": [
+      "อย่างลึกซึ้ง",
+      "อย่างลึกซึ้ง",
+      "อย่างรุนแรง; อย่างเข้มงวด",
+      "อย่างสิ้นเชิง",
+      "อย่างหมดจด",
+      "อย่างตั้งใจ",
+      "อย่างระมัดระวัง",
+      "อย่างใกล้ชิด; อย่างละเอียด",
+      "อย่างใส่ใจ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "彼は、自分の不幸をつくづく考えた。",
+        "en": "He brooded over his misfortunes."
+      }
+    ],
+    "ex_th": [
+      "เขาครุ่นคิดถึงความโชคร้ายของตนเองอย่างลึกซึ้ง"
+    ]
+  }
+]

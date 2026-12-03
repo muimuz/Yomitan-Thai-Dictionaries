@@ -1,0 +1,2202 @@
+[
+  {
+    "bank_file": "term_bank_9.json",
+    "bank_index": 85,
+    "entry_key": "パウンド・ケーキ",
+    "term": "パウンド・ケーキ",
+    "reading": "パウンド・ケーキ",
+    "seq": 1101360,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "pound cake",
+        "context": {
+          "term": "パウンド・ケーキ",
+          "reading": "パウンド・ケーキ"
+        }
+      }
+    ],
+    "g": [
+      "pound cake"
+    ],
+    "g_th": [
+      "เค้กปอนด์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_9.json",
+    "bank_index": 1913,
+    "entry_key": "ブーメラン",
+    "term": "ブーメラン",
+    "reading": "ブーメラン",
+    "seq": 1113170,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "swim briefs",
+        "context": {
+          "term": "ブーメラン",
+          "reading": "ブーメラン"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "Speedos",
+        "context": {
+          "term": "ブーメラン",
+          "reading": "ブーメラン"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "something that rebounds on the originator (esp. criticism)",
+        "context": {
+          "term": "ブーメラン",
+          "reading": "ブーメラン"
+        }
+      }
+    ],
+    "g": [
+      "boomerang",
+      "swim briefs",
+      "Speedos",
+      "something that rebounds on the originator (esp. criticism)"
+    ],
+    "g_th": [
+      "บูมเมอแรง",
+      "กางเกงว่ายน้ำรัดรูป",
+      "กางเกงว่ายน้ำแบบสปีดโด",
+      "สิ่งที่ย้อนกลับไปส่งผลต่อผู้กระทำเอง (โดยเฉพาะคำวิจารณ์)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "swim briefs; Speedos"
+    ],
+    "xr_th": [
+      "กางเกงว่ายน้ำชายทรงบิกินี; กางเกงว่ายน้ำชายทรงเว้าสูง"
+    ],
+    "ex": [
+      {
+        "ja": "ブーメランは音を立てて空中を飛んだ。",
+        "en": "The boomerang hurtled whistling through the air."
+      }
+    ],
+    "ex_th": [
+      "บูมเมอแรงพุ่งแหวกอากาศไปพร้อมกับส่งเสียงหวีดหวิว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_90.json",
+    "bank_index": 17,
+    "entry_key": "食品工業",
+    "term": "食品工業",
+    "reading": "しょくひんこうぎょう",
+    "seq": 1938810,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "food industry",
+        "context": {
+          "term": "食品工業",
+          "reading": "しょくひんこうぎょう"
+        }
+      }
+    ],
+    "g": [
+      "food industry"
+    ],
+    "g_th": [
+      "อุตสาหกรรมอาหาร"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_90.json",
+    "bank_index": 18,
+    "entry_key": "食文化",
+    "term": "食文化",
+    "reading": "しょくぶんか",
+    "seq": 1938820,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "cuisine",
+        "context": {
+          "term": "食文化",
+          "reading": "しょくぶんか"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "India has a cuisine rich in regional flavour.",
+        "context": {
+          "term": "食文化",
+          "reading": "しょくぶんか",
+          "japanese_example": "インドは地域色豊かな食文化があります。"
+        }
+      }
+    ],
+    "g": [
+      "food culture",
+      "dietary culture",
+      "cuisine"
+    ],
+    "g_th": [
+      "วัฒนธรรมอาหาร",
+      "วัฒนธรรมการกิน",
+      "อาหาร; ศิลปะการปรุงอาหาร"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "インドは地域色豊かな食文化があります。",
+        "en": "India has a cuisine rich in regional flavour."
+      }
+    ],
+    "ex_th": [
+      "อินเดียมีวัฒนธรรมอาหารที่หลากหลายตามภูมิภาค"
+    ]
+  },
+  {
+    "bank_file": "term_bank_90.json",
+    "bank_index": 19,
+    "entry_key": "信仰心",
+    "term": "信仰心",
+    "reading": "しんこうしん",
+    "seq": 1938840,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "faith",
+        "context": {
+          "term": "信仰心",
+          "reading": "しんこうしん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "devotion",
+        "context": {
+          "term": "信仰心",
+          "reading": "しんこうしん"
+        }
+      }
+    ],
+    "g": [
+      "(religious) piety",
+      "faith",
+      "devotion"
+    ],
+    "g_th": [
+      "ความศรัทธาทางศาสนา",
+      "ศรัทธา",
+      "ความเลื่อมใส; ความทุ่มเท"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_90.json",
+    "bank_index": 34,
+    "entry_key": "心臓発作",
+    "term": "心臓発作",
+    "reading": "しんぞうほっさ",
+    "seq": 1938900,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "heart attack",
+        "context": {
+          "term": "心臓発作",
+          "reading": "しんぞうほっさ"
+        }
+      }
+    ],
+    "g": [
+      "heart attack",
+      "to have a heart attack"
+    ],
+    "g_th": [
+      "ภาวะหัวใจวาย",
+      "มีอาการหัวใจวาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "あの人心臓発作を起こすわよ。",
+        "en": "He's going to have a heart attack."
+      }
+    ],
+    "ex_th": [
+      "เขากำลังจะหัวใจวาย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_90.json",
+    "bank_index": 38,
+    "entry_key": "心拍数",
+    "term": "心拍数",
+    "reading": "しんぱくすう",
+    "seq": 1938910,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "pulse rate",
+        "context": {
+          "term": "心拍数",
+          "reading": "しんぱくすう"
+        }
+      }
+    ],
+    "g": [
+      "heart rate",
+      "pulse rate"
+    ],
+    "g_th": [
+      "อัตราการเต้นของหัวใจ",
+      "อัตราชีพจร"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_90.json",
+    "bank_index": 42,
+    "entry_key": "心理状態",
+    "term": "心理状態",
+    "reading": "しんりじょうたい",
+    "seq": 1938930,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "state of mind",
+        "context": {
+          "term": "心理状態",
+          "reading": "しんりじょうたい"
+        }
+      }
+    ],
+    "g": [
+      "state of mind",
+      "(one's) mental state"
+    ],
+    "g_th": [
+      "สภาพจิตใจ",
+      "สภาวะทางจิต"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_90.json",
+    "bank_index": 49,
+    "entry_key": "振動子",
+    "term": "振動子",
+    "reading": "しんどうし",
+    "seq": 1938970,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "oscillator",
+        "context": {
+          "term": "振動子",
+          "reading": "しんどうし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "vibrator",
+        "context": {
+          "term": "振動子",
+          "reading": "しんどうし"
+        }
+      }
+    ],
+    "g": [
+      "oscillator",
+      "vibrator"
+    ],
+    "g_th": [
+      "เครื่องกำเนิดการสั่น",
+      "เครื่องสั่น; เครื่องสั่นสะเทือน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_90.json",
+    "bank_index": 51,
+    "entry_key": "新刊書",
+    "term": "新刊書",
+    "reading": "しんかんしょ",
+    "seq": 1938990,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "new book",
+        "context": {
+          "term": "新刊書",
+          "reading": "しんかんしょ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "new publication",
+        "context": {
+          "term": "新刊書",
+          "reading": "しんかんしょ"
+        }
+      }
+    ],
+    "g": [
+      "new book",
+      "new publication"
+    ],
+    "g_th": [
+      "หนังสือออกใหม่",
+      "สิ่งพิมพ์ฉบับใหม่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "その新刊書のことは雑誌の広告で知った。",
+        "en": "I learned about the new book by the advertisement in the magazine."
+      }
+    ],
+    "ex_th": [
+      "ฉันรู้ข่าวหนังสือเล่มใหม่จากโฆษณาในนิตยสาร"
+    ]
+  },
+  {
+    "bank_file": "term_bank_90.json",
+    "bank_index": 52,
+    "entry_key": "新刊紹介",
+    "term": "新刊紹介",
+    "reading": "しんかんしょうかい",
+    "seq": 1939000,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "book review",
+        "context": {
+          "term": "新刊紹介",
+          "reading": "しんかんしょうかい"
+        }
+      }
+    ],
+    "g": [
+      "book review"
+    ],
+    "g_th": [
+      "บทวิจารณ์หนังสือ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_90.json",
+    "bank_index": 54,
+    "entry_key": "新進作家",
+    "term": "新進作家",
+    "reading": "しんしんさっか",
+    "seq": 1939020,
+    "needs": [
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "With the appearance of a promising new writer, the aging novelist fell from prominence.",
+        "context": {
+          "term": "新進作家",
+          "reading": "しんしんさっか",
+          "japanese_example": "新進作家の登場でその老作家は影の薄い存在となった。"
+        }
+      }
+    ],
+    "g": [
+      "rising novelist"
+    ],
+    "g_th": [
+      "นักเขียนนวนิยายดาวรุ่ง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "新進作家の登場でその老作家は影の薄い存在となった。",
+        "en": "With the appearance of a promising new writer, the aging novelist fell from prominence."
+      }
+    ],
+    "ex_th": [
+      "การปรากฏตัวของนักเขียนดาวรุ่งทำให้นักเขียนสูงวัยคนนั้นหมดรัศมี"
+    ]
+  },
+  {
+    "bank_file": "term_bank_90.json",
+    "bank_index": 57,
+    "entry_key": "新造船",
+    "term": "新造船",
+    "reading": "しんぞうせん",
+    "seq": 1939050,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "newly built ship",
+        "context": {
+          "term": "新造船",
+          "reading": "しんぞうせん"
+        }
+      }
+    ],
+    "g": [
+      "newly built ship",
+      "new boat"
+    ],
+    "g_th": [
+      "เรือที่สร้างใหม่",
+      "เรือลำใหม่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_90.json",
+    "bank_index": 658,
+    "entry_key": "大和民族",
+    "term": "大和民族",
+    "reading": "やまとみんぞく",
+    "seq": 1941970,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "Yamato people (majority ethnic group of Japan)",
+        "context": {
+          "term": "大和民族",
+          "reading": "やまとみんぞく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "Yamato ethnic group",
+        "context": {
+          "term": "大和民族",
+          "reading": "やまとみんぞく"
+        }
+      }
+    ],
+    "g": [
+      "Yamato people (majority ethnic group of Japan)",
+      "Yamato ethnic group"
+    ],
+    "g_th": [
+      "ชาวยามาโตะ (กลุ่มชาติพันธุ์ส่วนใหญ่ของญี่ปุ่น)",
+      "กลุ่มชาติพันธุ์ยามาโตะ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_91.json",
+    "bank_index": 1,
+    "entry_key": "振りかぶる",
+    "term": "振りかぶる",
+    "reading": "ふりかぶる",
+    "seq": 1949450,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to brandish",
+        "context": {
+          "term": "振りかぶる",
+          "reading": "ふりかぶる"
+        }
+      }
+    ],
+    "g": [
+      "to hold aloft (e.g. a sword)",
+      "to brandish"
+    ],
+    "g_th": [
+      "ชูขึ้นเหนือศีรษะ เช่น ดาบ",
+      "กวัดแกว่ง (อาวุธ)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_91.json",
+    "bank_index": 2,
+    "entry_key": "振り被る",
+    "term": "振り被る",
+    "reading": "ふりかぶる",
+    "seq": 1949450,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to brandish",
+        "context": {
+          "term": "振り被る",
+          "reading": "ふりかぶる"
+        }
+      }
+    ],
+    "g": [
+      "to hold aloft (e.g. a sword)",
+      "to brandish"
+    ],
+    "g_th": [
+      "ชูขึ้นเหนือศีรษะ เช่น ดาบ",
+      "กวัดแกว่ง (อาวุธ)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_91.json",
+    "bank_index": 12,
+    "entry_key": "保佐人",
+    "term": "保佐人",
+    "reading": "ほさにん",
+    "seq": 1949530,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "conservator",
+        "context": {
+          "term": "保佐人",
+          "reading": "ほさにん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "curator",
+        "context": {
+          "term": "保佐人",
+          "reading": "ほさにん"
+        }
+      }
+    ],
+    "g": [
+      "conservator",
+      "curator"
+    ],
+    "g_th": [
+      "ผู้พิทักษ์สิทธิ (ตามกฎหมาย)",
+      "ภัณฑารักษ์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_91.json",
+    "bank_index": 16,
+    "entry_key": "馳せる",
+    "term": "馳せる",
+    "reading": "はせる",
+    "seq": 1949560,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to run",
+        "context": {
+          "term": "馳せる",
+          "reading": "はせる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to win (fame)",
+        "context": {
+          "term": "馳せる",
+          "reading": "はせる"
+        }
+      }
+    ],
+    "g": [
+      "to run",
+      "to hurry (when going somewhere)",
+      "to drive (a car) quickly",
+      "to ride fast (on a horse)",
+      "to win (fame)"
+    ],
+    "g_th": [
+      "วิ่ง",
+      "รีบไป",
+      "ขับรถเร็ว",
+      "ขี่ม้าเร็ว",
+      "มีชื่อเสียงโด่งดัง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "to win fame; to become widely known; to make a name for oneself"
+    ],
+    "xr_th": [
+      "สร้างชื่อเสียง; เป็นที่รู้จักอย่างกว้างขวาง; ทำให้ตนมีชื่อเสียง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_91.json",
+    "bank_index": 19,
+    "entry_key": "テンプ",
+    "term": "テンプ",
+    "reading": "テンプ",
+    "seq": 1949580,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "temporary",
+        "context": {
+          "term": "テンプ",
+          "reading": "テンプ"
+        }
+      }
+    ],
+    "g": [
+      "temporary"
+    ],
+    "g_th": [
+      "ชั่วคราว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_91.json",
+    "bank_index": 22,
+    "entry_key": "条件づけ",
+    "term": "条件づけ",
+    "reading": "じょうけんづけ",
+    "seq": 1949600,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "conditioning",
+        "context": {
+          "term": "条件づけ",
+          "reading": "じょうけんづけ"
+        }
+      }
+    ],
+    "g": [
+      "conditioning"
+    ],
+    "g_th": [
+      "การวางเงื่อนไข"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_91.json",
+    "bank_index": 23,
+    "entry_key": "条件付け",
+    "term": "条件付け",
+    "reading": "じょうけんづけ",
+    "seq": 1949600,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "conditioning",
+        "context": {
+          "term": "条件付け",
+          "reading": "じょうけんづけ"
+        }
+      }
+    ],
+    "g": [
+      "conditioning"
+    ],
+    "g_th": [
+      "การวางเงื่อนไข"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_91.json",
+    "bank_index": 26,
+    "entry_key": "紹介文",
+    "term": "紹介文",
+    "reading": "しょうかいぶん",
+    "seq": 1949620,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "introductory text",
+        "context": {
+          "term": "紹介文",
+          "reading": "しょうかいぶん"
+        }
+      }
+    ],
+    "g": [
+      "introductory text",
+      "introductory essay"
+    ],
+    "g_th": [
+      "ข้อความแนะนำ",
+      "บทความแนะนำ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_91.json",
+    "bank_index": 28,
+    "entry_key": "もぎ取る",
+    "term": "もぎ取る",
+    "reading": "もぎとる",
+    "seq": 1949640,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to pick",
+        "context": {
+          "term": "もぎ取る",
+          "reading": "もぎとる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to break off",
+        "context": {
+          "term": "もぎ取る",
+          "reading": "もぎとる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to tear off",
+        "context": {
+          "term": "もぎ取る",
+          "reading": "もぎとる"
+        }
+      }
+    ],
+    "g": [
+      "to pluck off (esp. by twisting)",
+      "to pick",
+      "to break off",
+      "to tear off",
+      "to wrest (away from)",
+      "to wrench free",
+      "to snatch (away)"
+    ],
+    "g_th": [
+      "เด็ดออกโดยเฉพาะการบิด",
+      "เด็ด; เก็บ; เลือก",
+      "หักออก",
+      "ฉีกออก",
+      "แย่งชิง",
+      "กระชากให้หลุด",
+      "ฉกฉวย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "警官は殺人犯から拳銃をもぎ取った。",
+        "en": "The policeman wrested a gun from the murderer."
+      }
+    ],
+    "ex_th": [
+      "ตำรวจแย่งปืนมาจากฆาตกร"
+    ]
+  },
+  {
+    "bank_file": "term_bank_91.json",
+    "bank_index": 29,
+    "entry_key": "捥ぎ取る",
+    "term": "捥ぎ取る",
+    "reading": "もぎとる",
+    "seq": 1949640,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to pick",
+        "context": {
+          "term": "捥ぎ取る",
+          "reading": "もぎとる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to break off",
+        "context": {
+          "term": "捥ぎ取る",
+          "reading": "もぎとる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to tear off",
+        "context": {
+          "term": "捥ぎ取る",
+          "reading": "もぎとる"
+        }
+      }
+    ],
+    "g": [
+      "to pluck off (esp. by twisting)",
+      "to pick",
+      "to break off",
+      "to tear off",
+      "to wrest (away from)",
+      "to wrench free",
+      "to snatch (away)"
+    ],
+    "g_th": [
+      "เด็ดออกโดยเฉพาะการบิด",
+      "เด็ด; เก็บ; เลือก",
+      "หักออก",
+      "ฉีกออก",
+      "แย่งชิง",
+      "กระชากให้หลุด",
+      "ฉกฉวย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "警官は殺人犯から拳銃をもぎ取った。",
+        "en": "The policeman wrested a gun from the murderer."
+      }
+    ],
+    "ex_th": [
+      "ตำรวจแย่งปืนมาจากฆาตกร"
+    ]
+  },
+  {
+    "bank_file": "term_bank_91.json",
+    "bank_index": 30,
+    "entry_key": "頑張って",
+    "term": "頑張って",
+    "reading": "がんばって",
+    "seq": 1949660,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "do your best",
+        "context": {
+          "term": "頑張って",
+          "reading": "がんばって"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "go for it",
+        "context": {
+          "term": "頑張って",
+          "reading": "がんばって"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "hang in there",
+        "context": {
+          "term": "頑張って",
+          "reading": "がんばって"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "keep at it",
+        "context": {
+          "term": "頑張って",
+          "reading": "がんばって"
+        }
+      }
+    ],
+    "g": [
+      "do your best",
+      "go for it",
+      "hang in there",
+      "keep at it"
+    ],
+    "g_th": [
+      "พยายามให้เต็มที่",
+      "ลุยเลย; ทำให้เต็มที่",
+      "อดทนไว้นะ",
+      "ทำต่อไป; อย่าหยุดพยายาม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "新しい仕事がんばってください。",
+        "en": "Every success in your new job."
+      }
+    ],
+    "ex_th": [
+      "ขอให้พยายามอย่างเต็มที่กับงานใหม่นะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_91.json",
+    "bank_index": 44,
+    "entry_key": "三悪道",
+    "term": "三悪道",
+    "reading": "さんあくどう",
+    "seq": 1949720,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "the world of hungry spirits and the world of animals",
+        "context": {
+          "term": "三悪道",
+          "reading": "さんあくどう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "three evil worlds hell",
+        "context": {
+          "term": "三悪道",
+          "reading": "さんあくどう"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "the world of hungry spirits and the world of animals; three evil worlds hell",
+        "context": {
+          "term": "三悪道",
+          "reading": "さんあくどう"
+        }
+      }
+    ],
+    "g": [
+      "the world of hungry spirits and the world of animals",
+      "three evil worlds hell"
+    ],
+    "g_th": [
+      "ภพเปรตและภพเดรัจฉาน",
+      "สามอบายภูมิ: นรก เปรต และเดรัจฉาน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "the world of hungry spirits and the world of animals; three evil worlds hell",
+      "① the world of hungry spirits and the world of animals; three evil worlds hell"
+    ],
+    "xr_th": [
+      "ภพเปรตและภพเดรัจฉาน; สามอบายภูมิ: นรก เปรต และเดรัจฉาน",
+      "① โลกของเปรตและสัตว์เดรัจฉาน; สามภูมิอันชั่วร้าย ได้แก่ นรก เปรต และสัตว์เดรัจฉาน"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_91.json",
+    "bank_index": 45,
+    "entry_key": "三悪道",
+    "term": "三悪道",
+    "reading": "さんなくどう",
+    "seq": 1949720,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "the world of hungry spirits and the world of animals",
+        "context": {
+          "term": "三悪道",
+          "reading": "さんなくどう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "three evil worlds hell",
+        "context": {
+          "term": "三悪道",
+          "reading": "さんなくどう"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "the world of hungry spirits and the world of animals; three evil worlds hell",
+        "context": {
+          "term": "三悪道",
+          "reading": "さんなくどう"
+        }
+      }
+    ],
+    "g": [
+      "the world of hungry spirits and the world of animals",
+      "three evil worlds hell"
+    ],
+    "g_th": [
+      "ภพเปรตและภพเดรัจฉาน",
+      "สามอบายภูมิ: นรก เปรต และเดรัจฉาน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "the world of hungry spirits and the world of animals; three evil worlds hell",
+      "① the world of hungry spirits and the world of animals; three evil worlds hell"
+    ],
+    "xr_th": [
+      "ภพเปรตและภพเดรัจฉาน; สามอบายภูมิ: นรก เปรต และเดรัจฉาน",
+      "① โลกของเปรตและสัตว์เดรัจฉาน; สามภูมิอันชั่วร้าย ได้แก่ นรก เปรต และสัตว์เดรัจฉาน"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_91.json",
+    "bank_index": 46,
+    "entry_key": "三悪道",
+    "term": "三悪道",
+    "reading": "さんまくどう",
+    "seq": 1949720,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "the world of hungry spirits and the world of animals",
+        "context": {
+          "term": "三悪道",
+          "reading": "さんまくどう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "three evil worlds hell",
+        "context": {
+          "term": "三悪道",
+          "reading": "さんまくどう"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "the world of hungry spirits and the world of animals; three evil worlds hell",
+        "context": {
+          "term": "三悪道",
+          "reading": "さんまくどう"
+        }
+      }
+    ],
+    "g": [
+      "the world of hungry spirits and the world of animals",
+      "three evil worlds hell"
+    ],
+    "g_th": [
+      "ภพเปรตและภพเดรัจฉาน",
+      "สามอบายภูมิ: นรก เปรต และเดรัจฉาน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "the world of hungry spirits and the world of animals; three evil worlds hell",
+      "① the world of hungry spirits and the world of animals; three evil worlds hell"
+    ],
+    "xr_th": [
+      "ภพเปรตและภพเดรัจฉาน; สามอบายภูมิ: นรก เปรต และเดรัจฉาน",
+      "① โลกของเปรตและสัตว์เดรัจฉาน; สามภูมิอันชั่วร้าย ได้แก่ นรก เปรต และสัตว์เดรัจฉาน"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_91.json",
+    "bank_index": 50,
+    "entry_key": "ウザイ",
+    "term": "ウザイ",
+    "reading": "ウザイ",
+    "seq": 1949750,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "annoying",
+        "context": {
+          "term": "ウザイ",
+          "reading": "ウザイ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "noisy",
+        "context": {
+          "term": "ウザイ",
+          "reading": "ウザイ"
+        }
+      }
+    ],
+    "g": [
+      "annoying",
+      "noisy"
+    ],
+    "g_th": [
+      "น่ารำคาญ",
+      "เสียงดัง; หนวกหู"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "シンジってうざくねぇ？うぜーよね。",
+        "en": "Isn't Shinji a pain? He is, isn't he?"
+      }
+    ],
+    "ex_th": [
+      "ชินจิน่ารำคาญใช่ไหม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_91.json",
+    "bank_index": 51,
+    "entry_key": "うざい",
+    "term": "うざい",
+    "reading": "うざい",
+    "seq": 1949750,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "annoying",
+        "context": {
+          "term": "うざい",
+          "reading": "うざい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "noisy",
+        "context": {
+          "term": "うざい",
+          "reading": "うざい"
+        }
+      }
+    ],
+    "g": [
+      "annoying",
+      "noisy"
+    ],
+    "g_th": [
+      "น่ารำคาญ",
+      "เสียงดัง; หนวกหู"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "シンジってうざくねぇ？うぜーよね。",
+        "en": "Isn't Shinji a pain? He is, isn't he?"
+      }
+    ],
+    "ex_th": [
+      "ชินจิน่ารำคาญใช่ไหม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_91.json",
+    "bank_index": 52,
+    "entry_key": "ウザい",
+    "term": "ウザい",
+    "reading": "ウザい",
+    "seq": 1949750,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "annoying",
+        "context": {
+          "term": "ウザい",
+          "reading": "ウザい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "noisy",
+        "context": {
+          "term": "ウザい",
+          "reading": "ウザい"
+        }
+      }
+    ],
+    "g": [
+      "annoying",
+      "noisy"
+    ],
+    "g_th": [
+      "น่ารำคาญ",
+      "เสียงดัง; หนวกหู"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "シンジってうざくねぇ？うぜーよね。",
+        "en": "Isn't Shinji a pain? He is, isn't he?"
+      }
+    ],
+    "ex_th": [
+      "ชินจิน่ารำคาญใช่ไหม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_91.json",
+    "bank_index": 54,
+    "entry_key": "訴訟人",
+    "term": "訴訟人",
+    "reading": "そしょうにん",
+    "seq": 1949760,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "suitor",
+        "context": {
+          "term": "訴訟人",
+          "reading": "そしょうにん"
+        }
+      }
+    ],
+    "g": [
+      "litigant",
+      "plaintiff",
+      "suitor"
+    ],
+    "g_th": [
+      "คู่ความ",
+      "โจทก์",
+      "คู่ความ; ผู้ฟ้องคดี"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_92.json",
+    "bank_index": 0,
+    "entry_key": "インシュリン・ショック療法",
+    "term": "インシュリン・ショック療法",
+    "reading": "インシュリン・ショックりょうほう",
+    "seq": 1961830,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "insulin shock therapy",
+        "context": {
+          "term": "インシュリン・ショック療法",
+          "reading": "インシュリン・ショックりょうほう"
+        }
+      }
+    ],
+    "g": [
+      "insulin shock therapy"
+    ],
+    "g_th": [
+      "การรักษาด้วยภาวะช็อกจากอินซูลิน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_92.json",
+    "bank_index": 29,
+    "entry_key": "エキス剤",
+    "term": "エキス剤",
+    "reading": "エキスざい",
+    "seq": 1962050,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "extract",
+        "context": {
+          "term": "エキス剤",
+          "reading": "エキスざい"
+        }
+      }
+    ],
+    "g": [
+      "extract"
+    ],
+    "g_th": [
+      "สารสกัด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_92.json",
+    "bank_index": 34,
+    "entry_key": "エナメル質",
+    "term": "エナメル質",
+    "reading": "エナメルしつ",
+    "seq": 1962090,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "adamantine",
+        "context": {
+          "term": "エナメル質",
+          "reading": "エナメルしつ"
+        }
+      }
+    ],
+    "g": [
+      "(tooth) enamel",
+      "adamantine"
+    ],
+    "g_th": [
+      "เคลือบฟัน",
+      "แข็งดุจเพชร; เคลือบฟัน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_92.json",
+    "bank_index": 40,
+    "entry_key": "エネルギー準位",
+    "term": "エネルギー準位",
+    "reading": "エネルギーじゅんい",
+    "seq": 1962140,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "energy level",
+        "context": {
+          "term": "エネルギー準位",
+          "reading": "エネルギーじゅんい"
+        }
+      }
+    ],
+    "g": [
+      "energy level"
+    ],
+    "g_th": [
+      "ระดับพลังงาน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_92.json",
+    "bank_index": 43,
+    "entry_key": "エネルギー代謝",
+    "term": "エネルギー代謝",
+    "reading": "エネルギーたいしゃ",
+    "seq": 1962160,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "energy metabolism",
+        "context": {
+          "term": "エネルギー代謝",
+          "reading": "エネルギーたいしゃ"
+        }
+      }
+    ],
+    "g": [
+      "energy metabolism"
+    ],
+    "g_th": [
+      "กระบวนการเผาผลาญพลังงาน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_92.json",
+    "bank_index": 52,
+    "entry_key": "エリート意識",
+    "term": "エリート意識",
+    "reading": "エリートいしき",
+    "seq": 1962240,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "elitism",
+        "context": {
+          "term": "エリート意識",
+          "reading": "エリートいしき"
+        }
+      }
+    ],
+    "g": [
+      "elitism"
+    ],
+    "g_th": [
+      "ชนชั้นนำ; แนวคิดอภิสิทธิ์ชน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_92.json",
+    "bank_index": 53,
+    "entry_key": "エリキシル剤",
+    "term": "エリキシル剤",
+    "reading": "エリキシルざい",
+    "seq": 1962250,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "elixir",
+        "context": {
+          "term": "エリキシル剤",
+          "reading": "エリキシルざい"
+        }
+      }
+    ],
+    "g": [
+      "elixir"
+    ],
+    "g_th": [
+      "ยาอายุวัฒนะ; น้ำยา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_92.json",
+    "bank_index": 56,
+    "entry_key": "オートマチック車",
+    "term": "オートマチック車",
+    "reading": "オートマチックしゃ",
+    "seq": 1962270,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "automatic car",
+        "context": {
+          "term": "オートマチック車",
+          "reading": "オートマチックしゃ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "automatic transmission car",
+        "context": {
+          "term": "オートマチック車",
+          "reading": "オートマチックしゃ"
+        }
+      }
+    ],
+    "g": [
+      "automatic car",
+      "automatic transmission car"
+    ],
+    "g_th": [
+      "รถยนต์เกียร์อัตโนมัติ",
+      "รถยนต์เกียร์อัตโนมัติ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_92.json",
+    "bank_index": 58,
+    "entry_key": "オープン勘定",
+    "term": "オープン勘定",
+    "reading": "オープンかんじょう",
+    "seq": 1962290,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "open account",
+        "context": {
+          "term": "オープン勘定",
+          "reading": "オープンかんじょう"
+        }
+      }
+    ],
+    "g": [
+      "open account"
+    ],
+    "g_th": [
+      "บัญชีเครดิตแบบเปิด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_92.json",
+    "bank_index": 308,
+    "entry_key": "コーヒーの木",
+    "term": "コーヒーの木",
+    "reading": "コーヒーのき",
+    "seq": 1963890,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "Coffea",
+        "context": {
+          "term": "コーヒーの木",
+          "reading": "コーヒーのき"
+        }
+      }
+    ],
+    "g": [
+      "coffee tree",
+      "Coffea"
+    ],
+    "g_th": [
+      "ต้นกาแฟ",
+      "กาแฟสกุลคอฟเฟีย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_92.json",
+    "bank_index": 309,
+    "entry_key": "コーヒーの樹",
+    "term": "コーヒーの樹",
+    "reading": "コーヒーのき",
+    "seq": 1963890,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "Coffea",
+        "context": {
+          "term": "コーヒーの樹",
+          "reading": "コーヒーのき"
+        }
+      }
+    ],
+    "g": [
+      "coffee tree",
+      "Coffea"
+    ],
+    "g_th": [
+      "ต้นกาแฟ",
+      "กาแฟสกุลคอฟเฟีย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_93.json",
+    "bank_index": 6,
+    "entry_key": "黄色組合",
+    "term": "黄色組合",
+    "reading": "おうしょくくみあい",
+    "seq": 1973890,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "company union",
+        "context": {
+          "term": "黄色組合",
+          "reading": "おうしょくくみあい"
+        }
+      }
+    ],
+    "g": [
+      "company union",
+      "yellow union"
+    ],
+    "g_th": [
+      "สหภาพแรงงานที่นายจ้างจัดตั้ง",
+      "สหภาพแรงงานเหลือง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_93.json",
+    "bank_index": 7,
+    "entry_key": "黄色組合",
+    "term": "黄色組合",
+    "reading": "こうしょくくみあい",
+    "seq": 1973890,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "company union",
+        "context": {
+          "term": "黄色組合",
+          "reading": "こうしょくくみあい"
+        }
+      }
+    ],
+    "g": [
+      "company union",
+      "yellow union"
+    ],
+    "g_th": [
+      "สหภาพแรงงานที่นายจ้างจัดตั้ง",
+      "สหภาพแรงงานเหลือง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_93.json",
+    "bank_index": 32,
+    "entry_key": "卸売価格",
+    "term": "卸売価格",
+    "reading": "おろしうりかかく",
+    "seq": 1973970,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "wholesale price",
+        "context": {
+          "term": "卸売価格",
+          "reading": "おろしうりかかく"
+        }
+      }
+    ],
+    "g": [
+      "wholesale price"
+    ],
+    "g_th": [
+      "ราคาขายส่ง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_93.json",
+    "bank_index": 56,
+    "entry_key": "温風",
+    "term": "温風",
+    "reading": "おんぷう",
+    "seq": 1974040,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "spring breeze",
+        "context": {
+          "term": "温風",
+          "reading": "おんぷう"
+        }
+      }
+    ],
+    "g": [
+      "warm air (e.g. from a heater)",
+      "spring breeze"
+    ],
+    "g_th": [
+      "ลมอุ่นจากเครื่องทำความร้อน",
+      "ลมฤดูใบไม้ผลิ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_94.json",
+    "bank_index": 0,
+    "entry_key": "ない交ぜる",
+    "term": "ない交ぜる",
+    "reading": "ないまぜる",
+    "seq": 1984360,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to entwine",
+        "context": {
+          "term": "ない交ぜる",
+          "reading": "ないまぜる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to interweave",
+        "context": {
+          "term": "ない交ぜる",
+          "reading": "ないまぜる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to mix",
+        "context": {
+          "term": "ない交ぜる",
+          "reading": "ないまぜる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to combine",
+        "context": {
+          "term": "ない交ぜる",
+          "reading": "ないまぜる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "to interweave",
+        "context": {
+          "term": "ない交ぜる",
+          "reading": "ないまぜる"
+        }
+      }
+    ],
+    "g": [
+      "to twist (threads of different colours) together (into a string)",
+      "to entwine",
+      "to interweave",
+      "to mix",
+      "to combine",
+      "to weave together (e.g. fact and fiction)",
+      "to interweave"
+    ],
+    "g_th": [
+      "บิดเกลียว (เส้นด้ายต่างสี) เข้าด้วยกัน",
+      "พันเกี่ยวกัน",
+      "สอดประสาน; ทอประสาน",
+      "ผสม",
+      "รวมเข้าด้วยกัน",
+      "ถักทอเข้าด้วยกัน (เช่น เรื่องจริงกับเรื่องแต่ง)",
+      "สอดประสาน; ทอประสาน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_94.json",
+    "bank_index": 1,
+    "entry_key": "綯い交ぜる",
+    "term": "綯い交ぜる",
+    "reading": "ないまぜる",
+    "seq": 1984360,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to entwine",
+        "context": {
+          "term": "綯い交ぜる",
+          "reading": "ないまぜる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to interweave",
+        "context": {
+          "term": "綯い交ぜる",
+          "reading": "ないまぜる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to mix",
+        "context": {
+          "term": "綯い交ぜる",
+          "reading": "ないまぜる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to combine",
+        "context": {
+          "term": "綯い交ぜる",
+          "reading": "ないまぜる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "to interweave",
+        "context": {
+          "term": "綯い交ぜる",
+          "reading": "ないまぜる"
+        }
+      }
+    ],
+    "g": [
+      "to twist (threads of different colours) together (into a string)",
+      "to entwine",
+      "to interweave",
+      "to mix",
+      "to combine",
+      "to weave together (e.g. fact and fiction)",
+      "to interweave"
+    ],
+    "g_th": [
+      "บิดเกลียว (เส้นด้ายต่างสี) เข้าด้วยกัน",
+      "พันเกี่ยวกัน",
+      "สอดประสาน; ทอประสาน",
+      "ผสม",
+      "รวมเข้าด้วยกัน",
+      "ถักทอเข้าด้วยกัน (เช่น เรื่องจริงกับเรื่องแต่ง)",
+      "สอดประสาน; ทอประสาน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_94.json",
+    "bank_index": 2,
+    "entry_key": "オーエス",
+    "term": "オーエス",
+    "reading": "オーエス",
+    "seq": 1984370,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "heave!",
+        "context": {
+          "term": "オーエス",
+          "reading": "オーエス"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "heave-ho",
+        "context": {
+          "term": "オーエス",
+          "reading": "オーエス"
+        }
+      }
+    ],
+    "g": [
+      "heave!",
+      "heave-ho"
+    ],
+    "g_th": [
+      "ฮึบ! (คำออกแรงยกหรือดึง)",
+      "ฮึบโฮ! (คำออกแรงยกหรือดึง)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  }
+]

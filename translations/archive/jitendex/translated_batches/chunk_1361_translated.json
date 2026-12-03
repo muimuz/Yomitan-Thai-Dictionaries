@@ -1,0 +1,3518 @@
+[
+  {
+    "bank_file": "term_bank_48.json",
+    "bank_index": 9,
+    "entry_key": "包茎",
+    "term": "包茎",
+    "reading": "ほうきょう",
+    "seq": 1515490,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "phimosis",
+        "context": {
+          "term": "包茎",
+          "reading": "ほうきょう"
+        }
+      }
+    ],
+    "g": [
+      "phimosis"
+    ],
+    "g_th": [
+      "ภาวะหนังหุ้มปลายองคชาตตีบ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_48.json",
+    "bank_index": 11,
+    "entry_key": "包摂",
+    "term": "包摂",
+    "reading": "ほうせつ",
+    "seq": 1515500,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "inclusion",
+        "context": {
+          "term": "包摂",
+          "reading": "ほうせつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "encompassing",
+        "context": {
+          "term": "包摂",
+          "reading": "ほうせつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "connotation",
+        "context": {
+          "term": "包摂",
+          "reading": "ほうせつ"
+        }
+      }
+    ],
+    "g": [
+      "inclusion",
+      "encompassing",
+      "connotation",
+      "subsumption"
+    ],
+    "g_th": [
+      "การรวมเข้าไว้",
+      "ครอบคลุม",
+      "ความหมายแฝง",
+      "การจัดรวมอยู่ในหมวดหมู่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_48.json",
+    "bank_index": 13,
+    "entry_key": "包装",
+    "term": "包装",
+    "reading": "ほうそう",
+    "seq": 1515510,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "packing",
+        "context": {
+          "term": "包装",
+          "reading": "ほうそう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "wrapping",
+        "context": {
+          "term": "包装",
+          "reading": "ほうそう"
+        }
+      }
+    ],
+    "g": [
+      "packing",
+      "wrapping"
+    ],
+    "g_th": [
+      "การบรรจุหีบห่อ",
+      "การห่อ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "食品包装は腐敗を減らす。",
+        "en": "Food packaging reduces spoilage."
+      }
+    ],
+    "ex_th": [
+      "บรรจุภัณฑ์อาหารช่วยลดการเน่าเสีย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_48.json",
+    "bank_index": 15,
+    "entry_key": "包蔵",
+    "term": "包蔵",
+    "reading": "ほうぞう",
+    "seq": 1515520,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "containing",
+        "context": {
+          "term": "包蔵",
+          "reading": "ほうぞう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "keeping",
+        "context": {
+          "term": "包蔵",
+          "reading": "ほうぞう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "comprehending",
+        "context": {
+          "term": "包蔵",
+          "reading": "ほうぞう"
+        }
+      }
+    ],
+    "g": [
+      "containing",
+      "keeping",
+      "comprehending",
+      "entertaining (an idea)"
+    ],
+    "g_th": [
+      "การบรรจุ",
+      "การเก็บรักษา",
+      "การครอบคลุมความหมาย",
+      "การเก็บงำ (ความคิด)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_48.json",
+    "bank_index": 17,
+    "entry_key": "包丁",
+    "term": "包丁",
+    "reading": "ほうちょう",
+    "seq": 1515530,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "cooking",
+        "context": {
+          "term": "包丁",
+          "reading": "ほうちょう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "food",
+        "context": {
+          "term": "包丁",
+          "reading": "ほうちょう"
+        }
+      }
+    ],
+    "g": [
+      "kitchen knife",
+      "cooking",
+      "food"
+    ],
+    "g_th": [
+      "มีดทำครัว",
+      "การทำอาหาร",
+      "อาหาร"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "子供に包丁をいたずらさせてはダメだよ。",
+        "en": "Don't let your boy play with a knife."
+      }
+    ],
+    "ex_th": [
+      "อย่าปล่อยให้เด็กเล่นมีดทำครัวนะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_48.json",
+    "bank_index": 18,
+    "entry_key": "庖丁",
+    "term": "庖丁",
+    "reading": "ほうちょう",
+    "seq": 1515530,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "cooking",
+        "context": {
+          "term": "庖丁",
+          "reading": "ほうちょう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "food",
+        "context": {
+          "term": "庖丁",
+          "reading": "ほうちょう"
+        }
+      }
+    ],
+    "g": [
+      "kitchen knife",
+      "cooking",
+      "food"
+    ],
+    "g_th": [
+      "มีดทำครัว",
+      "การทำอาหาร",
+      "อาหาร"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "子供に包丁をいたずらさせてはダメだよ。",
+        "en": "Don't let your boy play with a knife."
+      }
+    ],
+    "ex_th": [
+      "อย่าปล่อยให้เด็กเล่นมีดทำครัวนะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_48.json",
+    "bank_index": 22,
+    "entry_key": "包容力",
+    "term": "包容力",
+    "reading": "ほうようりょく",
+    "seq": 1515560,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "tolerance",
+        "context": {
+          "term": "包容力",
+          "reading": "ほうようりょく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "broad-mindedness",
+        "context": {
+          "term": "包容力",
+          "reading": "ほうようりょく"
+        }
+      }
+    ],
+    "g": [
+      "tolerance",
+      "broad-mindedness"
+    ],
+    "g_th": [
+      "ความอดทนอดกลั้น",
+      "ใจกว้าง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "彼の魅力って、包容力があるところよね。",
+        "en": "He has a huge capacity for accepting other people. That's what makes him special."
+      }
+    ],
+    "ex_th": [
+      "เสน่ห์ของเขาก็คือความเป็นคนใจกว้างและโอบอ้อมอารีนะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_48.json",
+    "bank_index": 23,
+    "entry_key": "呆れる",
+    "term": "呆れる",
+    "reading": "あきれる",
+    "seq": 1515580,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to be amazed",
+        "context": {
+          "term": "呆れる",
+          "reading": "あきれる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to be shocked",
+        "context": {
+          "term": "呆れる",
+          "reading": "あきれる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to be astonished",
+        "context": {
+          "term": "呆れる",
+          "reading": "あきれる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to be astounded",
+        "context": {
+          "term": "呆れる",
+          "reading": "あきれる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to be disgusted",
+        "context": {
+          "term": "呆れる",
+          "reading": "あきれる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "to be exasperated",
+        "context": {
+          "term": "呆れる",
+          "reading": "あきれる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "to be fed up",
+        "context": {
+          "term": "呆れる",
+          "reading": "あきれる"
+        }
+      }
+    ],
+    "g": [
+      "to be amazed",
+      "to be shocked",
+      "to be astonished",
+      "to be astounded",
+      "to be disgusted",
+      "to be exasperated",
+      "to be fed up"
+    ],
+    "g_th": [
+      "ประหลาดใจ",
+      "ตกตะลึง",
+      "ตกใจ",
+      "ตะลึงงัน",
+      "รู้สึกรังเกียจ",
+      "หงุดหงิด",
+      "เอือมระอา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "君の厚かましいのには呆れたよ。",
+        "en": "I am amazed at your audacity."
+      }
+    ],
+    "ex_th": [
+      "ฉันละอึ้งกับความหน้าด้านของเธอจริงๆ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_48.json",
+    "bank_index": 24,
+    "entry_key": "惘れる",
+    "term": "惘れる",
+    "reading": "あきれる",
+    "seq": 1515580,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to be amazed",
+        "context": {
+          "term": "惘れる",
+          "reading": "あきれる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to be shocked",
+        "context": {
+          "term": "惘れる",
+          "reading": "あきれる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to be astonished",
+        "context": {
+          "term": "惘れる",
+          "reading": "あきれる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to be astounded",
+        "context": {
+          "term": "惘れる",
+          "reading": "あきれる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to be disgusted",
+        "context": {
+          "term": "惘れる",
+          "reading": "あきれる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "to be exasperated",
+        "context": {
+          "term": "惘れる",
+          "reading": "あきれる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "to be fed up",
+        "context": {
+          "term": "惘れる",
+          "reading": "あきれる"
+        }
+      }
+    ],
+    "g": [
+      "to be amazed",
+      "to be shocked",
+      "to be astonished",
+      "to be astounded",
+      "to be disgusted",
+      "to be exasperated",
+      "to be fed up"
+    ],
+    "g_th": [
+      "ประหลาดใจ",
+      "ตกตะลึง",
+      "ตกใจ",
+      "ตะลึงงัน",
+      "รู้สึกรังเกียจ",
+      "หงุดหงิด",
+      "เอือมระอา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "君の厚かましいのには呆れたよ。",
+        "en": "I am amazed at your audacity."
+      }
+    ],
+    "ex_th": [
+      "ฉันละอึ้งกับความหน้าด้านของเธอจริงๆ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_48.json",
+    "bank_index": 25,
+    "entry_key": "呆気",
+    "term": "呆気",
+    "reading": "あっけ",
+    "seq": 1515590,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "being taken aback",
+        "context": {
+          "term": "呆気",
+          "reading": "あっけ"
+        }
+      }
+    ],
+    "g": [
+      "being taken aback",
+      "state of shock",
+      "dumbfoundedness"
+    ],
+    "g_th": [
+      "การตกตะลึง",
+      "อาการตกตะลึง",
+      "ความอึ้งจนทำอะไรไม่ถูก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "私は呆気にとられた。",
+        "en": "When I heard it, I was dumbfounded."
+      }
+    ],
+    "ex_th": [
+      "ฉันยืนอึ้งตะลึงไปเลย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_48.json",
+    "bank_index": 26,
+    "entry_key": "あっ気",
+    "term": "あっ気",
+    "reading": "あっけ",
+    "seq": 1515590,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "being taken aback",
+        "context": {
+          "term": "あっ気",
+          "reading": "あっけ"
+        }
+      }
+    ],
+    "g": [
+      "being taken aback",
+      "state of shock",
+      "dumbfoundedness"
+    ],
+    "g_th": [
+      "การตกตะลึง",
+      "อาการตกตะลึง",
+      "ความอึ้งจนทำอะไรไม่ถูก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "私は呆気にとられた。",
+        "en": "When I heard it, I was dumbfounded."
+      }
+    ],
+    "ex_th": [
+      "ฉันยืนอึ้งตะลึงไปเลย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_48.json",
+    "bank_index": 29,
+    "entry_key": "呆気ない",
+    "term": "呆気ない",
+    "reading": "あっけない",
+    "seq": 1515600,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "unsatisfying",
+        "context": {
+          "term": "呆気ない",
+          "reading": "あっけない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "disappointing",
+        "context": {
+          "term": "呆気ない",
+          "reading": "あっけない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "abrupt",
+        "context": {
+          "term": "呆気ない",
+          "reading": "あっけない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "not enough",
+        "context": {
+          "term": "呆気ない",
+          "reading": "あっけない"
+        }
+      }
+    ],
+    "g": [
+      "unsatisfying",
+      "disappointing",
+      "abrupt",
+      "not enough",
+      "too quick",
+      "too short",
+      "over too soon"
+    ],
+    "g_th": [
+      "ไม่น่าพอใจ",
+      "น่าผิดหวัง",
+      "ฉับพลัน",
+      "ไม่เพียงพอ",
+      "เร็วเกินไป",
+      "สั้นเกินไป",
+      "จบลงเร็วกว่าที่คาด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "休暇はいつもあっけなく終わる。",
+        "en": "The holidays always end all too soon."
+      }
+    ],
+    "ex_th": [
+      "วันหยุดมักจะจบลงเร็วเกินไปเสมอ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_48.json",
+    "bank_index": 147,
+    "entry_key": "崩御",
+    "term": "崩御",
+    "reading": "ほうぎょ",
+    "seq": 1516290,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "death of a sovereign (emperor, empress, king, queen, etc.)",
+        "context": {
+          "term": "崩御",
+          "reading": "ほうぎょ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "demise",
+        "context": {
+          "term": "崩御",
+          "reading": "ほうぎょ"
+        }
+      }
+    ],
+    "g": [
+      "death of a sovereign (emperor, empress, king, queen, etc.)",
+      "demise"
+    ],
+    "g_th": [
+      "การสวรรคตของประมุข (จักรพรรดิ จักรพรรดินี กษัตริย์ ราชินี เป็นต้น)",
+      "การถึงแก่อสัญกรรม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_48.json",
+    "bank_index": 364,
+    "entry_key": "縫いぐるみ",
+    "term": "縫いぐるみ",
+    "reading": "ぬいぐるみ",
+    "seq": 1517690,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "full-body animal or character costume",
+        "context": {
+          "term": "縫いぐるみ",
+          "reading": "ぬいぐるみ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "cartoon-character costume",
+        "context": {
+          "term": "縫いぐるみ",
+          "reading": "ぬいぐるみ"
+        }
+      }
+    ],
+    "g": [
+      "stuffed toy",
+      "stuffed animal",
+      "plush toy",
+      "soft toy",
+      "cuddly toy",
+      "full-body animal or character costume"
+    ],
+    "g_th": [
+      "ตุ๊กตายัดนุ่น",
+      "ตุ๊กตาสัตว์ยัดนุ่น",
+      "ตุ๊กตาผ้าขนปุย",
+      "ตุ๊กตานุ่มนิ่ม",
+      "ตุ๊กตากอด",
+      "ชุดมาสคอตคลุมทั้งตัวรูปสัตว์หรือตัวละคร"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "cartoon-character costume"
+    ],
+    "xr_th": [
+      "ชุดมาสคอตตัวการ์ตูน"
+    ],
+    "ex": [
+      {
+        "ja": "その小さな女の子は泣いてクマのぬいぐるみを欲しがった。",
+        "en": "The little girl was crying for the teddy bear."
+      }
+    ],
+    "ex_th": [
+      "เด็กหญิงตัวน้อยร้องไห้งอแงอยากได้ตุ๊กตาหมี"
+    ]
+  },
+  {
+    "bank_file": "term_bank_48.json",
+    "bank_index": 365,
+    "entry_key": "縫い包み",
+    "term": "縫い包み",
+    "reading": "ぬいぐるみ",
+    "seq": 1517690,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "full-body animal or character costume",
+        "context": {
+          "term": "縫い包み",
+          "reading": "ぬいぐるみ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "cartoon-character costume",
+        "context": {
+          "term": "縫い包み",
+          "reading": "ぬいぐるみ"
+        }
+      }
+    ],
+    "g": [
+      "stuffed toy",
+      "stuffed animal",
+      "plush toy",
+      "soft toy",
+      "cuddly toy",
+      "full-body animal or character costume"
+    ],
+    "g_th": [
+      "ตุ๊กตายัดนุ่น",
+      "ตุ๊กตาสัตว์ยัดนุ่น",
+      "ตุ๊กตาผ้าขนปุย",
+      "ตุ๊กตานุ่มนิ่ม",
+      "ตุ๊กตากอด",
+      "ชุดมาสคอตคลุมทั้งตัวรูปสัตว์หรือตัวละคร"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "cartoon-character costume"
+    ],
+    "xr_th": [
+      "ชุดมาสคอตตัวการ์ตูน"
+    ],
+    "ex": [
+      {
+        "ja": "その小さな女の子は泣いてクマのぬいぐるみを欲しがった。",
+        "en": "The little girl was crying for the teddy bear."
+      }
+    ],
+    "ex_th": [
+      "เด็กหญิงตัวน้อยร้องไห้งอแงอยากได้ตุ๊กตาหมี"
+    ]
+  },
+  {
+    "bank_file": "term_bank_48.json",
+    "bank_index": 366,
+    "entry_key": "ヌイグルミ",
+    "term": "ヌイグルミ",
+    "reading": "ヌイグルミ",
+    "seq": 1517690,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "full-body animal or character costume",
+        "context": {
+          "term": "ヌイグルミ",
+          "reading": "ヌイグルミ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "cartoon-character costume",
+        "context": {
+          "term": "ヌイグルミ",
+          "reading": "ヌイグルミ"
+        }
+      }
+    ],
+    "g": [
+      "stuffed toy",
+      "stuffed animal",
+      "plush toy",
+      "soft toy",
+      "cuddly toy",
+      "full-body animal or character costume"
+    ],
+    "g_th": [
+      "ตุ๊กตายัดนุ่น",
+      "ตุ๊กตาสัตว์ยัดนุ่น",
+      "ตุ๊กตาผ้าขนปุย",
+      "ตุ๊กตานุ่มนิ่ม",
+      "ตุ๊กตากอด",
+      "ชุดมาสคอตคลุมทั้งตัวรูปสัตว์หรือตัวละคร"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "cartoon-character costume"
+    ],
+    "xr_th": [
+      "ชุดมาสคอตตัวการ์ตูน"
+    ],
+    "ex": [
+      {
+        "ja": "その小さな女の子は泣いてクマのぬいぐるみを欲しがった。",
+        "en": "The little girl was crying for the teddy bear."
+      }
+    ],
+    "ex_th": [
+      "เด็กหญิงตัวน้อยร้องไห้งอแงอยากได้ตุ๊กตาหมี"
+    ]
+  },
+  {
+    "bank_file": "term_bank_48.json",
+    "bank_index": 1014,
+    "entry_key": "北斗七星",
+    "term": "北斗七星",
+    "reading": "ほくとしちせい",
+    "seq": 1521220,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "the Big Dipper (asterism)",
+        "context": {
+          "term": "北斗七星",
+          "reading": "ほくとしちせい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "the Plough",
+        "context": {
+          "term": "北斗七星",
+          "reading": "ほくとしちせい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "the Plow",
+        "context": {
+          "term": "北斗七星",
+          "reading": "ほくとしちせい"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "the Big Dipper (asterism); the Plough; the Plow",
+        "context": {
+          "term": "北斗七星",
+          "reading": "ほくとしちせい"
+        }
+      }
+    ],
+    "g": [
+      "the Big Dipper (asterism)",
+      "the Plough",
+      "the Plow"
+    ],
+    "g_th": [
+      "กลุ่มดาวกระบวยใหญ่",
+      "กลุ่มดาวไถ",
+      "กลุ่มดาวไถ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "the Big Dipper (asterism); the Plough; the Plow"
+    ],
+    "xr_th": [
+      "กลุ่มดาวกระบวยใหญ่; กลุ่มดาวไถ"
+    ],
+    "ex": [
+      {
+        "ja": "北斗七星は簡単に見つかる。",
+        "en": "You can find the Big Dipper easily."
+      }
+    ],
+    "ex_th": [
+      "กลุ่มดาวกระบวยใหญ่สามารถมองหาได้ไม่ยาก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_48.json",
+    "bank_index": 1213,
+    "entry_key": "本気",
+    "term": "本気",
+    "reading": "ほんき",
+    "seq": 1522370,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "seriousness",
+        "context": {
+          "term": "本気",
+          "reading": "ほんき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "earnestness",
+        "context": {
+          "term": "本気",
+          "reading": "ほんき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "sincerity",
+        "context": {
+          "term": "本気",
+          "reading": "ほんき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "normal state of mind",
+        "context": {
+          "term": "本気",
+          "reading": "ほんき"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "Are you on the level, Ken?",
+        "context": {
+          "term": "本気",
+          "reading": "ほんき",
+          "japanese_example": "ケンさん、君は本気かい。"
+        }
+      }
+    ],
+    "g": [
+      "seriousness",
+      "earnestness",
+      "sincerity",
+      "sanity",
+      "normal state of mind"
+    ],
+    "g_th": [
+      "ความจริงจัง",
+      "ความเอาจริงเอาจัง",
+      "ความจริงใจ",
+      "สติสัมปชัญญะ",
+      "สภาพจิตใจตามปกติ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "usu. 本気で"
+    ],
+    "n_th": [
+      "มักใช้ในรูป 本気で"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "ケンさん、君は本気かい。",
+        "en": "Are you on the level, Ken?"
+      }
+    ],
+    "ex_th": [
+      "เคน คุณพูดจริงใช่ไหม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_48.json",
+    "bank_index": 1637,
+    "entry_key": "またとない",
+    "term": "またとない",
+    "reading": "またとない",
+    "seq": 1524960,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "unique",
+        "context": {
+          "term": "またとない",
+          "reading": "またとない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "matchless",
+        "context": {
+          "term": "またとない",
+          "reading": "またとない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "unparalleled",
+        "context": {
+          "term": "またとない",
+          "reading": "またとない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "unparallelled",
+        "context": {
+          "term": "またとない",
+          "reading": "またとない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "once-in-a-lifetime",
+        "context": {
+          "term": "またとない",
+          "reading": "またとない"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "He is as great a thinker as ever lived.",
+        "context": {
+          "term": "またとない",
+          "reading": "またとない",
+          "japanese_example": "彼はまたとない優れた思想家である。"
+        }
+      }
+    ],
+    "g": [
+      "unique",
+      "matchless",
+      "unparalleled",
+      "unparallelled",
+      "once-in-a-lifetime"
+    ],
+    "g_th": [
+      "มีเพียงหนึ่งเดียว",
+      "ไม่มีใครเทียบได้",
+      "ไม่มีใครเทียบได้",
+      "ไม่มีใครเทียบได้",
+      "ที่หาได้เพียงครั้งเดียวในชีวิต"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "彼はまたとない優れた思想家である。",
+        "en": "He is as great a thinker as ever lived."
+      }
+    ],
+    "ex_th": [
+      "เขาเป็นนักคิดผู้ยิ่งใหญ่ที่สุดคนหนึ่งเท่าที่เคยมีมา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_48.json",
+    "bank_index": 1638,
+    "entry_key": "又と無い",
+    "term": "又と無い",
+    "reading": "またとない",
+    "seq": 1524960,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "unique",
+        "context": {
+          "term": "又と無い",
+          "reading": "またとない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "matchless",
+        "context": {
+          "term": "又と無い",
+          "reading": "またとない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "unparalleled",
+        "context": {
+          "term": "又と無い",
+          "reading": "またとない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "unparallelled",
+        "context": {
+          "term": "又と無い",
+          "reading": "またとない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "once-in-a-lifetime",
+        "context": {
+          "term": "又と無い",
+          "reading": "またとない"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "He is as great a thinker as ever lived.",
+        "context": {
+          "term": "又と無い",
+          "reading": "またとない",
+          "japanese_example": "彼はまたとない優れた思想家である。"
+        }
+      }
+    ],
+    "g": [
+      "unique",
+      "matchless",
+      "unparalleled",
+      "unparallelled",
+      "once-in-a-lifetime"
+    ],
+    "g_th": [
+      "มีเพียงหนึ่งเดียว",
+      "ไม่มีใครเทียบได้",
+      "ไม่มีใครเทียบได้",
+      "ไม่มีใครเทียบได้",
+      "ที่หาได้เพียงครั้งเดียวในชีวิต"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "彼はまたとない優れた思想家である。",
+        "en": "He is as great a thinker as ever lived."
+      }
+    ],
+    "ex_th": [
+      "เขาเป็นนักคิดผู้ยิ่งใหญ่ที่สุดคนหนึ่งเท่าที่เคยมีมา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_49.json",
+    "bank_index": 0,
+    "entry_key": "万里",
+    "term": "万里",
+    "reading": "ばんり",
+    "seq": 1526580,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "great distance",
+        "context": {
+          "term": "万里",
+          "reading": "ばんり"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① Japanese league; ri",
+        "context": {
+          "term": "万里",
+          "reading": "ばんり"
+        }
+      }
+    ],
+    "g": [
+      "great distance",
+      "thousands of miles"
+    ],
+    "g_th": [
+      "ระยะทางไกลมาก",
+      "ทางไกลนับหมื่นลี้"
+    ],
+    "ig": [
+      "ten thousand ri"
+    ],
+    "ig_th": [
+      "หมื่นลี้ (หน่วยวัดระยะทางโบราณ)"
+    ],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① Japanese league; ri"
+    ],
+    "xr_th": [
+      "① หน่วยวัดระยะทางของญี่ปุ่น “ริ”"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_49.json",
+    "bank_index": 4,
+    "entry_key": "万力",
+    "term": "万力",
+    "reading": "まんりき",
+    "seq": 1526600,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "vice",
+        "context": {
+          "term": "万力",
+          "reading": "まんりき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "capstan",
+        "context": {
+          "term": "万力",
+          "reading": "まんりき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "windlass",
+        "context": {
+          "term": "万力",
+          "reading": "まんりき"
+        }
+      }
+    ],
+    "g": [
+      "vise",
+      "vice",
+      "capstan",
+      "windlass",
+      "cargo net"
+    ],
+    "g_th": [
+      "ปากกาจับชิ้นงาน",
+      "ปากกาจับชิ้นงาน",
+      "กว้านแนวตั้ง",
+      "กว้าน",
+      "ตาข่ายยกสินค้า"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_49.json",
+    "bank_index": 18,
+    "entry_key": "満たす",
+    "term": "満たす",
+    "reading": "みたす",
+    "seq": 1526670,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to fulfill",
+        "context": {
+          "term": "満たす",
+          "reading": "みたす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "to pack",
+        "context": {
+          "term": "満たす",
+          "reading": "みたす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "to supply",
+        "context": {
+          "term": "満たす",
+          "reading": "みたす"
+        }
+      }
+    ],
+    "g": [
+      "to satisfy (conditions, one's appetite, etc.)",
+      "to meet (e.g. demands)",
+      "to fulfill",
+      "to gratify",
+      "to fill (e.g. a cup)",
+      "to pack",
+      "to supply"
+    ],
+    "g_th": [
+      "ตอบสนอง (เงื่อนไข ความอยาก เป็นต้น)",
+      "เป็นไปตาม (เช่น ความต้องการ)",
+      "ทำให้เต็ม/บรรลุ",
+      "ทำให้พึงพอใจ",
+      "เติมให้เต็ม (เช่น ถ้วย)",
+      "บรรจุให้เต็ม",
+      "จัดหาให้"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_49.json",
+    "bank_index": 19,
+    "entry_key": "充たす",
+    "term": "充たす",
+    "reading": "みたす",
+    "seq": 1526670,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to fulfill",
+        "context": {
+          "term": "充たす",
+          "reading": "みたす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "to pack",
+        "context": {
+          "term": "充たす",
+          "reading": "みたす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "to supply",
+        "context": {
+          "term": "充たす",
+          "reading": "みたす"
+        }
+      }
+    ],
+    "g": [
+      "to satisfy (conditions, one's appetite, etc.)",
+      "to meet (e.g. demands)",
+      "to fulfill",
+      "to gratify",
+      "to fill (e.g. a cup)",
+      "to pack",
+      "to supply"
+    ],
+    "g_th": [
+      "ตอบสนอง (เงื่อนไข ความอยาก เป็นต้น)",
+      "เป็นไปตาม (เช่น ความต้องการ)",
+      "ทำให้เต็ม/บรรลุ",
+      "ทำให้พึงพอใจ",
+      "เติมให้เต็ม (เช่น ถ้วย)",
+      "บรรจุให้เต็ม",
+      "จัดหาให้"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_49.json",
+    "bank_index": 21,
+    "entry_key": "満ち干",
+    "term": "満ち干",
+    "reading": "みちひ",
+    "seq": 1526680,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "ebb and flow",
+        "context": {
+          "term": "満ち干",
+          "reading": "みちひ"
+        }
+      }
+    ],
+    "g": [
+      "ebb and flow"
+    ],
+    "g_th": [
+      "การขึ้นลงของน้ำ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "潮の満ち干は月の運行に左右される。",
+        "en": "The rise and fall of the sea is governed by the moon."
+      }
+    ],
+    "ex_th": [
+      "การขึ้นลงของน้ำทะเลขึ้นอยู่กับการโคจรของดวงจันทร์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_49.json",
+    "bank_index": 22,
+    "entry_key": "満干",
+    "term": "満干",
+    "reading": "みちひ",
+    "seq": 1526680,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "ebb and flow",
+        "context": {
+          "term": "満干",
+          "reading": "みちひ"
+        }
+      }
+    ],
+    "g": [
+      "ebb and flow"
+    ],
+    "g_th": [
+      "การขึ้นลงของน้ำ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "潮の満ち干は月の運行に左右される。",
+        "en": "The rise and fall of the sea is governed by the moon."
+      }
+    ],
+    "ex_th": [
+      "การขึ้นลงของน้ำทะเลขึ้นอยู่กับการโคจรของดวงจันทร์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_49.json",
+    "bank_index": 23,
+    "entry_key": "満干",
+    "term": "満干",
+    "reading": "まんかん",
+    "seq": 1526680,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "ebb and flow",
+        "context": {
+          "term": "満干",
+          "reading": "まんかん"
+        }
+      }
+    ],
+    "g": [
+      "ebb and flow"
+    ],
+    "g_th": [
+      "การขึ้นลงของน้ำ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "潮の満ち干は月の運行に左右される。",
+        "en": "The rise and fall of the sea is governed by the moon."
+      }
+    ],
+    "ex_th": [
+      "การขึ้นลงของน้ำทะเลขึ้นอยู่กับการโคจรของดวงจันทร์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_49.json",
+    "bank_index": 31,
+    "entry_key": "満員",
+    "term": "満員",
+    "reading": "まんいん",
+    "seq": 1526720,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "full house",
+        "context": {
+          "term": "満員",
+          "reading": "まんいん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "no vacancy",
+        "context": {
+          "term": "満員",
+          "reading": "まんいん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "sold out",
+        "context": {
+          "term": "満員",
+          "reading": "まんいん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "standing room only",
+        "context": {
+          "term": "満員",
+          "reading": "まんいん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "crowded",
+        "context": {
+          "term": "満員",
+          "reading": "まんいん"
+        }
+      }
+    ],
+    "g": [
+      "full house",
+      "no vacancy",
+      "sold out",
+      "standing room only",
+      "full (of people)",
+      "crowded"
+    ],
+    "g_th": [
+      "เต็มความจุ",
+      "ไม่มีที่ว่าง",
+      "ขายหมดแล้ว",
+      "เหลือแต่ที่ยืน",
+      "เต็มไปด้วยผู้คน",
+      "แออัด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "バスは満員だった。",
+        "en": "The bus was filled to capacity."
+      }
+    ],
+    "ex_th": [
+      "รถบัสคนแน่นเต็มคันเลย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_49.json",
+    "bank_index": 496,
+    "entry_key": "無い",
+    "term": "無い",
+    "reading": "ない",
+    "seq": 1529520,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "nonexistent",
+        "context": {
+          "term": "無い",
+          "reading": "ない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "not being (there)",
+        "context": {
+          "term": "無い",
+          "reading": "ない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "unowned",
+        "context": {
+          "term": "無い",
+          "reading": "ない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "unpossessed",
+        "context": {
+          "term": "無い",
+          "reading": "ない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "unique",
+        "context": {
+          "term": "無い",
+          "reading": "ない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "not",
+        "context": {
+          "term": "無い",
+          "reading": "ない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "impossible",
+        "context": {
+          "term": "無い",
+          "reading": "ない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "not",
+        "context": {
+          "term": "無い",
+          "reading": "ない"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 2,
+        "source": "after the -te form of a verb",
+        "context": {
+          "term": "無い",
+          "reading": "ない"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "unique; matchless; unparalleled; unparallelled; once-in-a-lifetime",
+        "context": {
+          "term": "無い",
+          "reading": "ない"
+        }
+      }
+    ],
+    "g": [
+      "nonexistent",
+      "not being (there)",
+      "unowned",
+      "not had",
+      "unpossessed",
+      "unique",
+      "not",
+      "impossible",
+      "won't happen",
+      "not",
+      "to not be",
+      "to have not"
+    ],
+    "g_th": [
+      "ไม่มีอยู่",
+      "ไม่มี (อยู่ที่นั่น)",
+      "ไม่มีเจ้าของ",
+      "ไม่มี",
+      "ไม่มีผู้ครอบครอง",
+      "มีเพียงหนึ่งเดียว",
+      "ไม่",
+      "เป็นไปไม่ได้",
+      "ไม่มีทางเกิดขึ้น",
+      "ไม่",
+      "ไม่มีอยู่",
+      "ไม่ได้มี"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "as ...ことがない, etc.; indicates negation, inexperience, unnecessariness or impossibility",
+      "after the conjunctive form of an adjective",
+      "after the -te form of a verb"
+    ],
+    "n_th": [
+      "ใช้ในรูป ...ことがない เป็นต้น เพื่อแสดงการปฏิเสธ การไม่เคยมีประสบการณ์ ความไม่จำเป็น หรือความเป็นไปไม่ได้",
+      "ใช้ต่อท้ายรูปเชื่อม (เร็นโยเค) ของคำคุณศัพท์",
+      "ใช้หลังคำกริยารูป -て"
+    ],
+    "xr": [
+      "unique; matchless; unparalleled; unparallelled; once-in-a-lifetime",
+      "not"
+    ],
+    "xr_th": [
+      "มีเพียงหนึ่งเดียว; ไม่มีใครเทียบได้; หาได้ยากยิ่ง",
+      "ไม่"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_49.json",
+    "bank_index": 1033,
+    "entry_key": "迷宮",
+    "term": "迷宮",
+    "reading": "めいきゅう",
+    "seq": 1532730,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "labyrinth",
+        "context": {
+          "term": "迷宮",
+          "reading": "めいきゅう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "maze",
+        "context": {
+          "term": "迷宮",
+          "reading": "めいきゅう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "mystery",
+        "context": {
+          "term": "迷宮",
+          "reading": "めいきゅう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "dungeon",
+        "context": {
+          "term": "迷宮",
+          "reading": "めいきゅう"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "going unsolved; going cold (of a case); remaining unanswered",
+        "context": {
+          "term": "迷宮",
+          "reading": "めいきゅう"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "I'd defeated the four sub-bosses and got through the damn long underground labyrinth.",
+        "context": {
+          "term": "迷宮",
+          "reading": "めいきゅう",
+          "japanese_example": "四天王も倒した、クソ長い地下迷宮もクリアした。"
+        }
+      }
+    ],
+    "g": [
+      "labyrinth",
+      "maze",
+      "mystery",
+      "dungeon"
+    ],
+    "g_th": [
+      "เขาวงกต",
+      "ทางวกวน",
+      "ปริศนา",
+      "ดันเจียน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "going unsolved; going cold (of a case); remaining unanswered"
+    ],
+    "xr_th": [
+      "ยังคลี่คลายไม่ได้; (คดี) เงียบหาย; ยังไม่มีคำตอบ"
+    ],
+    "ex": [
+      {
+        "ja": "四天王も倒した、クソ長い地下迷宮もクリアした。",
+        "en": "I'd defeated the four sub-bosses and got through the damn long underground labyrinth."
+      }
+    ],
+    "ex_th": [
+      "ฉันเอาชนะบอสย่อยทั้งสี่และฝ่าดันเจียนใต้ดินที่ยาวบ้าบอนั่นมาได้"
+    ]
+  },
+  {
+    "bank_file": "term_bank_49.json",
+    "bank_index": 1068,
+    "entry_key": "鳴る",
+    "term": "鳴る",
+    "reading": "なる",
+    "seq": 1532910,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to sound",
+        "context": {
+          "term": "鳴る",
+          "reading": "なる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to ring",
+        "context": {
+          "term": "鳴る",
+          "reading": "なる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to resound",
+        "context": {
+          "term": "鳴る",
+          "reading": "なる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to echo",
+        "context": {
+          "term": "鳴る",
+          "reading": "なる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to roar",
+        "context": {
+          "term": "鳴る",
+          "reading": "なる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "to rumble",
+        "context": {
+          "term": "鳴る",
+          "reading": "なる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "to be noted (for)",
+        "context": {
+          "term": "鳴る",
+          "reading": "なる"
+        }
+      }
+    ],
+    "g": [
+      "to sound",
+      "to ring",
+      "to resound",
+      "to echo",
+      "to roar",
+      "to rumble",
+      "to be widely known",
+      "to be renowned",
+      "to be noted (for)"
+    ],
+    "g_th": [
+      "ส่งเสียง",
+      "ดังขึ้น",
+      "ก้องกังวาน",
+      "สะท้อนก้อง",
+      "คำราม",
+      "ดังครืน",
+      "เป็นที่รู้จักอย่างกว้างขวาง",
+      "มีชื่อเสียงขจรขจาย",
+      "มีชื่อเสียง (ในเรื่อง)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_49.json",
+    "bank_index": 1248,
+    "entry_key": "茂る",
+    "term": "茂る",
+    "reading": "しげる",
+    "seq": 1533740,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to grow thickly",
+        "context": {
+          "term": "茂る",
+          "reading": "しげる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to be rampant",
+        "context": {
+          "term": "茂る",
+          "reading": "しげる"
+        }
+      }
+    ],
+    "g": [
+      "to grow thickly",
+      "to be in full leaf",
+      "to be rampant",
+      "to luxuriate",
+      "to be luxurious"
+    ],
+    "g_th": [
+      "เติบโตหนาแน่น",
+      "แตกใบเขียวชอุ่มเต็มต้น",
+      "ขึ้นอย่างรกชัฏ",
+      "เจริญงอกงาม",
+      "อุดมสมบูรณ์ (พืชพรรณ)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "丘には低い木がたくさん茂っている。",
+        "en": "Lots of low trees grow on the hill."
+      }
+    ],
+    "ex_th": [
+      "บนเนินเขามีต้นไม้เตี้ยๆ ขึ้นอยู่อย่างหนาแน่นมากมาย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_49.json",
+    "bank_index": 1249,
+    "entry_key": "繁る",
+    "term": "繁る",
+    "reading": "しげる",
+    "seq": 1533740,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to grow thickly",
+        "context": {
+          "term": "繁る",
+          "reading": "しげる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to be rampant",
+        "context": {
+          "term": "繁る",
+          "reading": "しげる"
+        }
+      }
+    ],
+    "g": [
+      "to grow thickly",
+      "to be in full leaf",
+      "to be rampant",
+      "to luxuriate",
+      "to be luxurious"
+    ],
+    "g_th": [
+      "เติบโตหนาแน่น",
+      "แตกใบเขียวชอุ่มเต็มต้น",
+      "ขึ้นอย่างรกชัฏ",
+      "เจริญงอกงาม",
+      "อุดมสมบูรณ์ (พืชพรรณ)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "丘には低い木がたくさん茂っている。",
+        "en": "Lots of low trees grow on the hill."
+      }
+    ],
+    "ex_th": [
+      "บนเนินเขามีต้นไม้เตี้ยๆ ขึ้นอยู่อย่างหนาแน่นมากมาย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_49.json",
+    "bank_index": 1250,
+    "entry_key": "滋る",
+    "term": "滋る",
+    "reading": "しげる",
+    "seq": 1533740,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to grow thickly",
+        "context": {
+          "term": "滋る",
+          "reading": "しげる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to be rampant",
+        "context": {
+          "term": "滋る",
+          "reading": "しげる"
+        }
+      }
+    ],
+    "g": [
+      "to grow thickly",
+      "to be in full leaf",
+      "to be rampant",
+      "to luxuriate",
+      "to be luxurious"
+    ],
+    "g_th": [
+      "เติบโตหนาแน่น",
+      "แตกใบเขียวชอุ่มเต็มต้น",
+      "ขึ้นอย่างรกชัฏ",
+      "เจริญงอกงาม",
+      "อุดมสมบูรณ์ (พืชพรรณ)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "丘には低い木がたくさん茂っている。",
+        "en": "Lots of low trees grow on the hill."
+      }
+    ],
+    "ex_th": [
+      "บนเนินเขามีต้นไม้เตี้ยๆ ขึ้นอยู่อย่างหนาแน่นมากมาย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_49.json",
+    "bank_index": 1531,
+    "entry_key": "お目にかかる",
+    "term": "お目にかかる",
+    "reading": "おめにかかる",
+    "seq": 1535140,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to meet (someone of higher status)",
+        "context": {
+          "term": "お目にかかる",
+          "reading": "おめにかかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to be recognized (esp. by someone of higher status)",
+        "context": {
+          "term": "お目にかかる",
+          "reading": "おめにかかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to be visible",
+        "context": {
+          "term": "お目にかかる",
+          "reading": "おめにかかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to be seen",
+        "context": {
+          "term": "お目にかかる",
+          "reading": "おめにかかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to be noticed",
+        "context": {
+          "term": "お目にかかる",
+          "reading": "おめにかかる"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① to meet; to encounter; to see; to come across; to run into",
+        "context": {
+          "term": "お目にかかる",
+          "reading": "おめにかかる"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "① to meet (someone of higher status)",
+        "context": {
+          "term": "お目にかかる",
+          "reading": "おめにかかる"
+        }
+      }
+    ],
+    "g": [
+      "to meet (someone of higher status)",
+      "to be recognized (esp. by someone of higher status)",
+      "to be visible",
+      "to be seen",
+      "to be noticed"
+    ],
+    "g_th": [
+      "เข้าพบ (ผู้มีสถานะสูงกว่า)",
+      "ได้รับการยอมรับ (โดยเฉพาะจากผู้มีสถานะสูงกว่า)",
+      "มองเห็นได้",
+      "ถูกพบเห็น",
+      "เป็นที่สังเกต"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① to meet; to encounter; to see; to come across; to run into",
+      "① to meet (someone of higher status)"
+    ],
+    "xr_th": [
+      "① พบ; เผชิญ; พบเห็น; พบเจอโดยบังเอิญ",
+      "① เข้าพบ (ผู้มีสถานะสูงกว่า)"
+    ],
+    "ex": [
+      {
+        "ja": "家内もお目にかかることを楽しみにしておりますから。",
+        "en": "My wife will be glad to see you, too."
+      }
+    ],
+    "ex_th": [
+      "ภรรยาของกระผมเองก็ตั้งตารอที่จะได้พบท่านเช่นกันครับ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_49.json",
+    "bank_index": 1532,
+    "entry_key": "お目に掛かる",
+    "term": "お目に掛かる",
+    "reading": "おめにかかる",
+    "seq": 1535140,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to meet (someone of higher status)",
+        "context": {
+          "term": "お目に掛かる",
+          "reading": "おめにかかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to be recognized (esp. by someone of higher status)",
+        "context": {
+          "term": "お目に掛かる",
+          "reading": "おめにかかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to be visible",
+        "context": {
+          "term": "お目に掛かる",
+          "reading": "おめにかかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to be seen",
+        "context": {
+          "term": "お目に掛かる",
+          "reading": "おめにかかる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to be noticed",
+        "context": {
+          "term": "お目に掛かる",
+          "reading": "おめにかかる"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① to meet; to encounter; to see; to come across; to run into",
+        "context": {
+          "term": "お目に掛かる",
+          "reading": "おめにかかる"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "① to meet (someone of higher status)",
+        "context": {
+          "term": "お目に掛かる",
+          "reading": "おめにかかる"
+        }
+      }
+    ],
+    "g": [
+      "to meet (someone of higher status)",
+      "to be recognized (esp. by someone of higher status)",
+      "to be visible",
+      "to be seen",
+      "to be noticed"
+    ],
+    "g_th": [
+      "เข้าพบ (ผู้มีสถานะสูงกว่า)",
+      "ได้รับการยอมรับ (โดยเฉพาะจากผู้มีสถานะสูงกว่า)",
+      "มองเห็นได้",
+      "ถูกพบเห็น",
+      "เป็นที่สังเกต"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① to meet; to encounter; to see; to come across; to run into",
+      "① to meet (someone of higher status)"
+    ],
+    "xr_th": [
+      "① พบ; เผชิญ; พบเห็น; พบเจอโดยบังเอิญ",
+      "① เข้าพบ (ผู้มีสถานะสูงกว่า)"
+    ],
+    "ex": [
+      {
+        "ja": "家内もお目にかかることを楽しみにしておりますから。",
+        "en": "My wife will be glad to see you, too."
+      }
+    ],
+    "ex_th": [
+      "ภรรยาของกระผมเองก็ตั้งตารอที่จะได้พบท่านเช่นกันครับ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_5.json",
+    "bank_index": 2,
+    "entry_key": "グラウンドゼロ",
+    "term": "グラウンドゼロ",
+    "reading": "グラウンドゼロ",
+    "seq": 1046370,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "ground zero",
+        "context": {
+          "term": "グラウンドゼロ",
+          "reading": "グラウンドゼロ"
+        }
+      }
+    ],
+    "g": [
+      "ground zero"
+    ],
+    "g_th": [
+      "จุดศูนย์กลางการระเบิด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_5.json",
+    "bank_index": 669,
+    "entry_key": "コピー",
+    "term": "コピー",
+    "reading": "コピー",
+    "seq": 1050590,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "copy",
+        "context": {
+          "term": "コピー",
+          "reading": "コピー"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "reproduction",
+        "context": {
+          "term": "コピー",
+          "reading": "コピー"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "photocopy",
+        "context": {
+          "term": "コピー",
+          "reading": "コピー"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "cover (of a song)",
+        "context": {
+          "term": "コピー",
+          "reading": "コピー"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "imitation",
+        "context": {
+          "term": "コピー",
+          "reading": "コピー"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "counterfeit",
+        "context": {
+          "term": "コピー",
+          "reading": "コピー"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "(advertising) slogan",
+        "context": {
+          "term": "コピー",
+          "reading": "コピー"
+        }
+      }
+    ],
+    "g": [
+      "copy",
+      "reproduction",
+      "photocopy",
+      "cover (of a song)",
+      "imitation",
+      "counterfeit",
+      "book jacket blurb",
+      "(advertising) slogan"
+    ],
+    "g_th": [
+      "สำเนา",
+      "การทำซ้ำ",
+      "สำเนาถ่ายเอกสาร",
+      "เพลงคัฟเวอร์",
+      "ของเลียนแบบ",
+      "ของปลอม",
+      "ข้อความโปรยปกหนังสือ",
+      "คำขวัญ (โฆษณา)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "(advertising) slogan; catchphrase; tagline"
+    ],
+    "xr_th": [
+      "สโลแกนโฆษณา; วลีติดหู; คำขวัญประจำสินค้า"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_50.json",
+    "bank_index": 2,
+    "entry_key": "弥生",
+    "term": "弥生",
+    "reading": "やよい",
+    "seq": 1537730,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "third month of the lunar calendar",
+        "context": {
+          "term": "弥生",
+          "reading": "やよい"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "Yayoi period (ca. 300 BCE-300 CE)",
+        "context": {
+          "term": "弥生",
+          "reading": "やよい"
+        }
+      }
+    ],
+    "g": [
+      "third month of the lunar calendar",
+      "Yayoi period (ca. 300 BCE-300 CE)",
+      "Yayoi culture",
+      "thick growth (of grass, etc.)"
+    ],
+    "g_th": [
+      "เดือนที่สามตามปฏิทินจันทรคติ",
+      "ยุคยาโยอิ (ประมาณ 300 ปีก่อนคริสตกาล - ค.ศ. 300)",
+      "วัฒนธรรมยาโยอิ",
+      "การขึ้นหนาแน่นเขียวชอุ่ม (ของต้นหญ้า เป็นต้น)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "Yayoi period (ca. 300 BCE-300 CE)"
+    ],
+    "xr_th": [
+      "สมัยยาโยอิ (ประมาณ 300 ปีก่อน ค.ศ.–ค.ศ. 300)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_50.json",
+    "bank_index": 3,
+    "entry_key": "弥生",
+    "term": "弥生",
+    "reading": "いやおい",
+    "seq": 1537730,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "third month of the lunar calendar",
+        "context": {
+          "term": "弥生",
+          "reading": "いやおい"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "Yayoi period (ca. 300 BCE-300 CE)",
+        "context": {
+          "term": "弥生",
+          "reading": "いやおい"
+        }
+      }
+    ],
+    "g": [
+      "third month of the lunar calendar",
+      "Yayoi period (ca. 300 BCE-300 CE)",
+      "Yayoi culture",
+      "thick growth (of grass, etc.)"
+    ],
+    "g_th": [
+      "เดือนที่สามตามปฏิทินจันทรคติ",
+      "ยุคยาโยอิ (ประมาณ 300 ปีก่อนคริสตกาล - ค.ศ. 300)",
+      "วัฒนธรรมยาโยอิ",
+      "การขึ้นหนาแน่นเขียวชอุ่ม (ของต้นหญ้า เป็นต้น)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "Yayoi period (ca. 300 BCE-300 CE)"
+    ],
+    "xr_th": [
+      "สมัยยาโยอิ (ประมาณ 300 ปีก่อน ค.ศ.–ค.ศ. 300)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_50.json",
+    "bank_index": 7,
+    "entry_key": "弥縫",
+    "term": "弥縫",
+    "reading": "びほう",
+    "seq": 1537750,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "patching up",
+        "context": {
+          "term": "弥縫",
+          "reading": "びほう"
+        }
+      }
+    ],
+    "g": [
+      "patching up"
+    ],
+    "g_th": [
+      "การปะซ่อม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_50.json",
+    "bank_index": 9,
+    "entry_key": "矢",
+    "term": "矢",
+    "reading": "や",
+    "seq": 1537760,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "arrow",
+        "context": {
+          "term": "矢",
+          "reading": "や"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "wedge",
+        "context": {
+          "term": "矢",
+          "reading": "や"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "chock",
+        "context": {
+          "term": "矢",
+          "reading": "や"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "I hit the mark with the arrow.",
+        "context": {
+          "term": "矢",
+          "reading": "や",
+          "japanese_example": "私は矢を的に当てた。"
+        }
+      }
+    ],
+    "g": [
+      "arrow",
+      "wedge",
+      "chock"
+    ],
+    "g_th": [
+      "ลูกธนู",
+      "ลิ่ม",
+      "ลิ่มหนุน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "私は矢を的に当てた。",
+        "en": "I hit the mark with the arrow."
+      }
+    ],
+    "ex_th": [
+      "ฉันยิงธนูเข้าเป้า"
+    ]
+  },
+  {
+    "bank_file": "term_bank_50.json",
+    "bank_index": 10,
+    "entry_key": "箭",
+    "term": "箭",
+    "reading": "や",
+    "seq": 1537760,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "arrow",
+        "context": {
+          "term": "箭",
+          "reading": "や"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "wedge",
+        "context": {
+          "term": "箭",
+          "reading": "や"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "chock",
+        "context": {
+          "term": "箭",
+          "reading": "や"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "I hit the mark with the arrow.",
+        "context": {
+          "term": "箭",
+          "reading": "や",
+          "japanese_example": "私は矢を的に当てた。"
+        }
+      }
+    ],
+    "g": [
+      "arrow",
+      "wedge",
+      "chock"
+    ],
+    "g_th": [
+      "ลูกธนู",
+      "ลิ่ม",
+      "ลิ่มหนุน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "私は矢を的に当てた。",
+        "en": "I hit the mark with the arrow."
+      }
+    ],
+    "ex_th": [
+      "ฉันยิงธนูเข้าเป้า"
+    ]
+  },
+  {
+    "bank_file": "term_bank_50.json",
+    "bank_index": 11,
+    "entry_key": "矢",
+    "term": "矢",
+    "reading": "さ",
+    "seq": 1537760,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "arrow",
+        "context": {
+          "term": "矢",
+          "reading": "さ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "wedge",
+        "context": {
+          "term": "矢",
+          "reading": "さ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "chock",
+        "context": {
+          "term": "矢",
+          "reading": "さ"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "I hit the mark with the arrow.",
+        "context": {
+          "term": "矢",
+          "reading": "さ",
+          "japanese_example": "私は矢を的に当てた。"
+        }
+      }
+    ],
+    "g": [
+      "arrow",
+      "wedge",
+      "chock"
+    ],
+    "g_th": [
+      "ลูกธนู",
+      "ลิ่ม",
+      "ลิ่มหนุน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "私は矢を的に当てた。",
+        "en": "I hit the mark with the arrow."
+      }
+    ],
+    "ex_th": [
+      "ฉันยิงธนูเข้าเป้า"
+    ]
+  },
+  {
+    "bank_file": "term_bank_50.json",
+    "bank_index": 12,
+    "entry_key": "箭",
+    "term": "箭",
+    "reading": "さ",
+    "seq": 1537760,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "arrow",
+        "context": {
+          "term": "箭",
+          "reading": "さ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "wedge",
+        "context": {
+          "term": "箭",
+          "reading": "さ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "chock",
+        "context": {
+          "term": "箭",
+          "reading": "さ"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "I hit the mark with the arrow.",
+        "context": {
+          "term": "箭",
+          "reading": "さ",
+          "japanese_example": "私は矢を的に当てた。"
+        }
+      }
+    ],
+    "g": [
+      "arrow",
+      "wedge",
+      "chock"
+    ],
+    "g_th": [
+      "ลูกธนู",
+      "ลิ่ม",
+      "ลิ่มหนุน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "私は矢を的に当てた。",
+        "en": "I hit the mark with the arrow."
+      }
+    ],
+    "ex_th": [
+      "ฉันยิงธนูเข้าเป้า"
+    ]
+  },
+  {
+    "bank_file": "term_bank_50.json",
+    "bank_index": 14,
+    "entry_key": "やたら",
+    "term": "やたら",
+    "reading": "やたら",
+    "seq": 1537780,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "indiscriminately",
+        "context": {
+          "term": "やたら",
+          "reading": "やたら"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "blindly",
+        "context": {
+          "term": "やたら",
+          "reading": "やたら"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "at random",
+        "context": {
+          "term": "やたら",
+          "reading": "やたら"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "recklessly",
+        "context": {
+          "term": "やたら",
+          "reading": "やたら"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "thoughtlessly",
+        "context": {
+          "term": "やたら",
+          "reading": "やたら"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "excessively",
+        "context": {
+          "term": "やたら",
+          "reading": "やたら"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "profusely",
+        "context": {
+          "term": "やたら",
+          "reading": "やたら"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "indiscriminate",
+        "context": {
+          "term": "やたら",
+          "reading": "やたら"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "random",
+        "context": {
+          "term": "やたら",
+          "reading": "やたら"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "excessive",
+        "context": {
+          "term": "やたら",
+          "reading": "やたら"
+        }
+      }
+    ],
+    "g": [
+      "indiscriminately",
+      "blindly",
+      "at random",
+      "recklessly",
+      "thoughtlessly",
+      "excessively",
+      "profusely",
+      "indiscriminate",
+      "random",
+      "excessive"
+    ],
+    "g_th": [
+      "อย่างไม่เลือกหน้า",
+      "อย่างไม่ไตร่ตรอง",
+      "อย่างสุ่ม",
+      "อย่างไม่ยั้งคิด",
+      "อย่างไม่คิดหน้าคิดหลัง",
+      "มากเกินไป",
+      "อย่างพรั่งพรู",
+      "ไม่เลือกหน้า",
+      "สุ่ม",
+      "มากเกินควร"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_50.json",
+    "bank_index": 15,
+    "entry_key": "矢鱈",
+    "term": "矢鱈",
+    "reading": "やたら",
+    "seq": 1537780,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "indiscriminately",
+        "context": {
+          "term": "矢鱈",
+          "reading": "やたら"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "blindly",
+        "context": {
+          "term": "矢鱈",
+          "reading": "やたら"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "at random",
+        "context": {
+          "term": "矢鱈",
+          "reading": "やたら"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "recklessly",
+        "context": {
+          "term": "矢鱈",
+          "reading": "やたら"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "thoughtlessly",
+        "context": {
+          "term": "矢鱈",
+          "reading": "やたら"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "excessively",
+        "context": {
+          "term": "矢鱈",
+          "reading": "やたら"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "profusely",
+        "context": {
+          "term": "矢鱈",
+          "reading": "やたら"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "indiscriminate",
+        "context": {
+          "term": "矢鱈",
+          "reading": "やたら"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "random",
+        "context": {
+          "term": "矢鱈",
+          "reading": "やたら"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "excessive",
+        "context": {
+          "term": "矢鱈",
+          "reading": "やたら"
+        }
+      }
+    ],
+    "g": [
+      "indiscriminately",
+      "blindly",
+      "at random",
+      "recklessly",
+      "thoughtlessly",
+      "excessively",
+      "profusely",
+      "indiscriminate",
+      "random",
+      "excessive"
+    ],
+    "g_th": [
+      "อย่างไม่เลือกหน้า",
+      "อย่างไม่ไตร่ตรอง",
+      "อย่างสุ่ม",
+      "อย่างไม่ยั้งคิด",
+      "อย่างไม่คิดหน้าคิดหลัง",
+      "มากเกินไป",
+      "อย่างพรั่งพรู",
+      "ไม่เลือกหน้า",
+      "สุ่ม",
+      "มากเกินควร"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_50.json",
+    "bank_index": 16,
+    "entry_key": "矢面",
+    "term": "矢面",
+    "reading": "やおもて",
+    "seq": 1537790,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "firing line",
+        "context": {
+          "term": "矢面",
+          "reading": "やおもて"
+        }
+      }
+    ],
+    "g": [
+      "firing line",
+      "position where one is subject to questioning, criticism, etc.",
+      "in front of a flying arrow (fired by the enemy)"
+    ],
+    "g_th": [
+      "แนวรับกระสุน",
+      "ตำแหน่งที่ต้องตกเป็นเป้าซักถามหรือวิพากษ์วิจารณ์",
+      "เบื้องหน้าลูกธนูที่พุ่งเข้ามา (ซึ่งยิงโดยข้าศึก)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "orig. meaning"
+    ],
+    "n_th": [
+      "ความหมายดั้งเดิม"
+    ],
+    "xr": [
+      "to be in the firing line; to bear the brunt of (an attack, criticism, etc.); to face (e.g. questioning)"
+    ],
+    "xr_th": [
+      "ตกเป็นเป้าโจมตี; แบกรับเสียงวิพากษ์วิจารณ์อย่างหนัก; เผชิญหน้า (เช่น การซักถาม)"
+    ],
+    "ex": [
+      {
+        "ja": "議長が批判の矢面に立った。",
+        "en": "The brunt of criticism was borne by the chairmen."
+      }
+    ],
+    "ex_th": [
+      "ประธานเป็นฝ่ายรับหน้าเสื่อต่อเสียงวิพากษ์วิจารณ์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_50.json",
+    "bank_index": 17,
+    "entry_key": "矢表",
+    "term": "矢表",
+    "reading": "やおもて",
+    "seq": 1537790,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "firing line",
+        "context": {
+          "term": "矢表",
+          "reading": "やおもて"
+        }
+      }
+    ],
+    "g": [
+      "firing line",
+      "position where one is subject to questioning, criticism, etc.",
+      "in front of a flying arrow (fired by the enemy)"
+    ],
+    "g_th": [
+      "แนวรับกระสุน",
+      "ตำแหน่งที่ต้องตกเป็นเป้าซักถามหรือวิพากษ์วิจารณ์",
+      "เบื้องหน้าลูกธนูที่พุ่งเข้ามา (ซึ่งยิงโดยข้าศึก)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "orig. meaning"
+    ],
+    "n_th": [
+      "ความหมายดั้งเดิม"
+    ],
+    "xr": [
+      "to be in the firing line; to bear the brunt of (an attack, criticism, etc.); to face (e.g. questioning)"
+    ],
+    "xr_th": [
+      "ตกเป็นเป้าโจมตี; แบกรับเสียงวิพากษ์วิจารณ์อย่างหนัก; เผชิญหน้า (เช่น การซักถาม)"
+    ],
+    "ex": [
+      {
+        "ja": "議長が批判の矢面に立った。",
+        "en": "The brunt of criticism was borne by the chairmen."
+      }
+    ],
+    "ex_th": [
+      "ประธานเป็นฝ่ายรับหน้าเสื่อต่อเสียงวิพากษ์วิจารณ์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_50.json",
+    "bank_index": 19,
+    "entry_key": "厄",
+    "term": "厄",
+    "reading": "やく",
+    "seq": 1537810,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "misfortune",
+        "context": {
+          "term": "厄",
+          "reading": "やく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "bad luck",
+        "context": {
+          "term": "厄",
+          "reading": "やく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "evil",
+        "context": {
+          "term": "厄",
+          "reading": "やく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "disaster",
+        "context": {
+          "term": "厄",
+          "reading": "やく"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① unlucky year; critical year",
+        "context": {
+          "term": "厄",
+          "reading": "やく"
+        }
+      }
+    ],
+    "g": [
+      "misfortune",
+      "bad luck",
+      "evil",
+      "disaster",
+      "unlucky year",
+      "critical year"
+    ],
+    "g_th": [
+      "เคราะห์ร้าย",
+      "โชคร้าย",
+      "ความชั่วร้าย",
+      "ภัยพิบัติ",
+      "ปีชง",
+      "ปีเคราะห์ร้ายที่ต้องระวังตัว"
+    ],
+    "ig": [
+      "year (esp. age 25 and 42 for men, 19 and 33 for women) that is considered unlucky"
+    ],
+    "ig_th": [
+      "ปีอายุที่เชื่อว่าเป็นปีแห่งความโชคร้าย (โดยเฉพาะอายุ 25 และ 42 ปีสำหรับผู้ชาย อายุ 19 และ 33 ปีสำหรับผู้หญิง)"
+    ],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① unlucky year; critical year"
+    ],
+    "xr_th": [
+      "① ปีชง; ปีวิกฤต"
+    ],
+    "ex": [],
+    "ex_th": []
+  }
+]

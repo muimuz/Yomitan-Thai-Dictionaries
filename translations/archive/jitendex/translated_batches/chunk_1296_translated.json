@@ -1,0 +1,2162 @@
+[
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 25,
+    "entry_key": "盤渉",
+    "term": "盤渉",
+    "reading": "ばんしき",
+    "seq": 2239760,
+    "g": [
+      "(in Japan) 10th note of the ancient chromatic scale (approx. B)"
+    ],
+    "g_th": [
+      "เสียงลำดับที่ 10 ในบันไดเสียงญี่ปุ่นโบราณ ประมาณที"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+      "① 10th note of the ancient chromatic scale (approx. B)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+        "context": {
+          "term": "盤渉",
+          "reading": "ばんしき"
+        }
+      }
+    ],
+    "xr_th": [
+      "เสียงหนึ่งในบันไดเสียงโครมาติกจีนโบราณ (ใช้เป็นหลักในญี่ปุ่นกับดนตรีกากาคุ ฯลฯ)",
+      "① เสียงลำดับที่ 10 ในบันไดเสียงโครมาติกโบราณ ประมาณที"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 27,
+    "entry_key": "南呂",
+    "term": "南呂",
+    "reading": "なんりょ",
+    "seq": 2239770,
+    "g": [
+      "10th note of the ancient chromatic scale (approx. B)",
+      "eighth month of the lunar calendar"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "eighth month of the lunar calendar",
+        "context": {
+          "term": "南呂",
+          "reading": "なんりょ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+        "context": {
+          "term": "南呂",
+          "reading": "なんりょ"
+        }
+      }
+    ],
+    "g_th": [
+      "เสียงลำดับที่ 10 ในบันไดเสียงโครมาติกโบราณ ประมาณที",
+      "เดือนที่แปดตามปฏิทินจันทรคติ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "in China"
+    ],
+    "n_th": [
+      "ในประเทศจีน"
+    ],
+    "xr": [
+      "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+      "(in Japan) 10th note of the ancient chromatic scale (approx. B)"
+    ],
+    "xr_th": [
+      "เสียงหนึ่งในบันไดเสียงโครมาติกจีนโบราณ (ใช้เป็นหลักในญี่ปุ่นกับดนตรีกากาคุ ฯลฯ)",
+      "เสียงลำดับที่ 10 ในบันไดเสียงญี่ปุ่นโบราณ ประมาณที"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 30,
+    "entry_key": "鸞鏡",
+    "term": "鸞鏡",
+    "reading": "らんきょう",
+    "seq": 2239800,
+    "g": [
+      "mirror with a mythical Chinese bird carved into the back",
+      "(in Japan) 9th note of the ancient chromatic scale (approx. A sharp)"
+    ],
+    "g_th": [
+      "กระจกสลักรูปนกในตำนานจีนไว้ด้านหลัง",
+      "เสียงลำดับที่ 9 ในบันไดเสียงญี่ปุ่นโบราณ ประมาณลาชาร์ป"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "luan (mythical Chinese bird)",
+      "① (in China) 9th note of the ancient chromatic scale (approx. A sharp)",
+      "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 2,
+        "source": "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+        "context": {
+          "term": "鸞鏡",
+          "reading": "らんきょう"
+        }
+      }
+    ],
+    "xr_th": [
+      "นกหลวนในตำนานจีน",
+      "① เสียงลำดับที่ 9 ในบันไดเสียงจีนโบราณ ประมาณลาชาร์ป",
+      "เสียงหนึ่งในบันไดเสียงโครมาติกจีนโบราณ (ใช้เป็นหลักในญี่ปุ่นกับดนตรีกากาคุ ฯลฯ)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 31,
+    "entry_key": "鸞鏡",
+    "term": "鸞鏡",
+    "reading": "らんけい",
+    "seq": 2239800,
+    "g": [
+      "mirror with a mythical Chinese bird carved into the back",
+      "(in Japan) 9th note of the ancient chromatic scale (approx. A sharp)"
+    ],
+    "g_th": [
+      "กระจกสลักรูปนกในตำนานจีนไว้ด้านหลัง",
+      "เสียงลำดับที่ 9 ในบันไดเสียงญี่ปุ่นโบราณ ประมาณลาชาร์ป"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "luan (mythical Chinese bird)",
+      "① (in China) 9th note of the ancient chromatic scale (approx. A sharp)",
+      "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 2,
+        "source": "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+        "context": {
+          "term": "鸞鏡",
+          "reading": "らんけい"
+        }
+      }
+    ],
+    "xr_th": [
+      "นกหลวนในตำนานจีน",
+      "① เสียงลำดับที่ 9 ในบันไดเสียงจีนโบราณ ประมาณลาชาร์ป",
+      "เสียงหนึ่งในบันไดเสียงโครมาติกจีนโบราณ (ใช้เป็นหลักในญี่ปุ่นกับดนตรีกากาคุ ฯลฯ)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 32,
+    "entry_key": "夷則",
+    "term": "夷則",
+    "reading": "いそく",
+    "seq": 2239810,
+    "g": [
+      "(in China) 9th note of the ancient chromatic scale (approx. A sharp)",
+      "seventh lunar month"
+    ],
+    "g_th": [
+      "เสียงลำดับที่ 9 ในบันไดเสียงจีนโบราณ ประมาณลาชาร์ป",
+      "เดือนจันทรคติที่เจ็ด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+      "① mirror with a mythical Chinese bird carved into the back"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+        "context": {
+          "term": "夷則",
+          "reading": "いそく"
+        }
+      }
+    ],
+    "xr_th": [
+      "เสียงหนึ่งในบันไดเสียงโครมาติกจีนโบราณ (ใช้เป็นหลักในญี่ปุ่นกับดนตรีกากาคุ ฯลฯ)",
+      "① กระจกสลักรูปนกในตำนานจีนไว้ด้านหลัง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 33,
+    "entry_key": "黄鐘",
+    "term": "黄鐘",
+    "reading": "おうしき",
+    "seq": 2239820,
+    "g": [
+      "(in Japan) 8th note of the ancient chromatic scale (approx. A)"
+    ],
+    "g_th": [
+      "เสียงลำดับที่ 8 ในบันไดเสียงญี่ปุ่นโบราณ ประมาณลา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+      "① (in China) 8th note of the ancient chromatic scale (approx. A)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+        "context": {
+          "term": "黄鐘",
+          "reading": "おうしき"
+        }
+      }
+    ],
+    "xr_th": [
+      "เสียงหนึ่งในบันไดเสียงโครมาติกจีนโบราณ (ใช้เป็นหลักในญี่ปุ่นกับดนตรีกากาคุ ฯลฯ)",
+      "① เสียงลำดับที่ 8 ในบันไดเสียงจีนโบราณ ประมาณลา"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 35,
+    "entry_key": "林鐘",
+    "term": "林鐘",
+    "reading": "りんしょう",
+    "seq": 2239830,
+    "g": [
+      "(in China) 8th note of the ancient chromatic scale (approx. A)",
+      "sixth lunar month"
+    ],
+    "g_th": [
+      "เสียงลำดับที่ 8 ในบันไดเสียงจีนโบราณ ประมาณลา",
+      "เดือนจันทรคติที่หก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "(in Japan) 8th note of the ancient chromatic scale (approx. A)",
+      "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+        "context": {
+          "term": "林鐘",
+          "reading": "りんしょう"
+        }
+      }
+    ],
+    "xr_th": [
+      "เสียงลำดับที่ 8 ในบันไดเสียงญี่ปุ่นโบราณ ประมาณลา",
+      "เสียงหนึ่งในบันไดเสียงโครมาติกจีนโบราณ (ใช้เป็นหลักในญี่ปุ่นกับดนตรีกากาคุ ฯลฯ)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 36,
+    "entry_key": "鳧鐘",
+    "term": "鳧鐘",
+    "reading": "ふしょう",
+    "seq": 2239840,
+    "g": [
+      "temple bell",
+      "(in Japan) 7th note of the ancient chromatic scale (approx. G sharp)"
+    ],
+    "g_th": [
+      "ระฆังวัด",
+      "เสียงลำดับที่ 7 ในบันไดเสียงญี่ปุ่นโบราณ ประมาณซอลชาร์ป"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① (in China) 7th note of the ancient chromatic scale (approx. G sharp)",
+      "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+        "context": {
+          "term": "鳧鐘",
+          "reading": "ふしょう"
+        }
+      }
+    ],
+    "xr_th": [
+      "① เสียงลำดับที่ 7 ในบันไดเสียงจีนโบราณ ประมาณซอลชาร์ป",
+      "เสียงหนึ่งในบันไดเสียงโครมาติกจีนโบราณ (ใช้เป็นหลักในญี่ปุ่นกับดนตรีกากาคุ ฯลฯ)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 37,
+    "entry_key": "すい賓",
+    "term": "すい賓",
+    "reading": "すいひん",
+    "seq": 2239850,
+    "g": [
+      "(in China) 7th note of the ancient chromatic scale (approx. G sharp)",
+      "fifth lunar month"
+    ],
+    "g_th": [
+      "เสียงลำดับที่ 7 ในบันไดเสียงจีนโบราณ ประมาณซอลชาร์ป",
+      "เดือนห้าตามปฏิทินจันทรคติ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+      "① temple bell"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+        "context": {
+          "term": "すい賓",
+          "reading": "すいひん"
+        }
+      }
+    ],
+    "xr_th": [
+      "เสียงหนึ่งในบันไดเสียงโครมาติกจีนโบราณ (ใช้เป็นหลักในญี่ปุ่นกับดนตรีกากาคุ ฯลฯ)",
+      "① ระฆังวัด"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 38,
+    "entry_key": "蕤賓",
+    "term": "蕤賓",
+    "reading": "すいひん",
+    "seq": 2239850,
+    "g": [
+      "(in China) 7th note of the ancient chromatic scale (approx. G sharp)",
+      "fifth lunar month"
+    ],
+    "g_th": [
+      "เสียงลำดับที่ 7 ในบันไดเสียงจีนโบราณ ประมาณซอลชาร์ป",
+      "เดือนห้าตามปฏิทินจันทรคติ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+      "① temple bell"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+        "context": {
+          "term": "蕤賓",
+          "reading": "すいひん"
+        }
+      }
+    ],
+    "xr_th": [
+      "เสียงหนึ่งในบันไดเสียงโครมาติกจีนโบราณ (ใช้เป็นหลักในญี่ปุ่นกับดนตรีกากาคุ ฯลฯ)",
+      "① ระฆังวัด"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 41,
+    "entry_key": "頭のおかしい",
+    "term": "頭のおかしい",
+    "reading": "あたまのおかしい",
+    "seq": 2239860,
+    "g": [
+      "insane",
+      "crazy",
+      "nuts",
+      "out of one's mind"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "insane",
+        "context": {
+          "term": "頭のおかしい",
+          "reading": "あたまのおかしい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "crazy",
+        "context": {
+          "term": "頭のおかしい",
+          "reading": "あたまのおかしい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "nuts",
+        "context": {
+          "term": "頭のおかしい",
+          "reading": "あたまのおかしい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "out of one's mind",
+        "context": {
+          "term": "頭のおかしい",
+          "reading": "あたまのおかしい"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "insane; crazy; nuts; out of one's mind",
+        "context": {
+          "term": "頭のおかしい",
+          "reading": "あたまのおかしい"
+        }
+      }
+    ],
+    "g_th": [
+      "เสียสติ",
+      "บ้า",
+      "เพี้ยน",
+      "สติแตก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "insane; crazy; nuts; out of one's mind"
+    ],
+    "xr_th": [
+      "เสียสติ; บ้า; เพี้ยน; สติแตก"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 42,
+    "entry_key": "頭の可笑しい",
+    "term": "頭の可笑しい",
+    "reading": "あたまのおかしい",
+    "seq": 2239860,
+    "g": [
+      "insane",
+      "crazy",
+      "nuts",
+      "out of one's mind"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "insane",
+        "context": {
+          "term": "頭の可笑しい",
+          "reading": "あたまのおかしい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "crazy",
+        "context": {
+          "term": "頭の可笑しい",
+          "reading": "あたまのおかしい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "nuts",
+        "context": {
+          "term": "頭の可笑しい",
+          "reading": "あたまのおかしい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "out of one's mind",
+        "context": {
+          "term": "頭の可笑しい",
+          "reading": "あたまのおかしい"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "insane; crazy; nuts; out of one's mind",
+        "context": {
+          "term": "頭の可笑しい",
+          "reading": "あたまのおかしい"
+        }
+      }
+    ],
+    "g_th": [
+      "เสียสติ",
+      "บ้า",
+      "เพี้ยน",
+      "สติแตก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "insane; crazy; nuts; out of one's mind"
+    ],
+    "xr_th": [
+      "เสียสติ; บ้า; เพี้ยน; สติแตก"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 43,
+    "entry_key": "頭の悪い",
+    "term": "頭の悪い",
+    "reading": "あたまのわるい",
+    "seq": 2239870,
+    "g": [
+      "slow",
+      "weak-headed"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "slow",
+        "context": {
+          "term": "頭の悪い",
+          "reading": "あたまのわるい"
+        }
+      }
+    ],
+    "g_th": [
+      "หัวช้า",
+      "หัวไม่ดี"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "slow; weak-headed; dumb"
+    ],
+    "xr_th": [
+      "ช้า; หัวช้า; โง่"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 45,
+    "entry_key": "旋法",
+    "term": "旋法",
+    "reading": "せんぽう",
+    "seq": 2239880,
+    "g": [
+      "mode"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "mode",
+        "context": {
+          "term": "旋法",
+          "reading": "せんぽう"
+        }
+      }
+    ],
+    "g_th": [
+      "โหมด (ทางดนตรี)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "③ mode"
+    ],
+    "xr_th": [
+      "③ โหมด"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 46,
+    "entry_key": "頭の固い",
+    "term": "頭の固い",
+    "reading": "あたまのかたい",
+    "seq": 2239890,
+    "g": [
+      "obstinate",
+      "inflexible",
+      "thickheaded"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "obstinate",
+        "context": {
+          "term": "頭の固い",
+          "reading": "あたまのかたい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "inflexible",
+        "context": {
+          "term": "頭の固い",
+          "reading": "あたまのかたい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "thickheaded",
+        "context": {
+          "term": "頭の固い",
+          "reading": "あたまのかたい"
+        }
+      }
+    ],
+    "g_th": [
+      "ดื้อรั้น",
+      "ไม่ยืดหยุ่น",
+      "หัวทึบ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "thickheaded; obstinate; inflexible; stubborn"
+    ],
+    "xr_th": [
+      "หัวทึบ; ดื้อรั้น; ไม่ยืดหยุ่น; ดื้อดึง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 47,
+    "entry_key": "頭のかたい",
+    "term": "頭のかたい",
+    "reading": "あたまのかたい",
+    "seq": 2239890,
+    "g": [
+      "obstinate",
+      "inflexible",
+      "thickheaded"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "obstinate",
+        "context": {
+          "term": "頭のかたい",
+          "reading": "あたまのかたい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "inflexible",
+        "context": {
+          "term": "頭のかたい",
+          "reading": "あたまのかたい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "thickheaded",
+        "context": {
+          "term": "頭のかたい",
+          "reading": "あたまのかたい"
+        }
+      }
+    ],
+    "g_th": [
+      "ดื้อรั้น",
+      "ไม่ยืดหยุ่น",
+      "หัวทึบ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "thickheaded; obstinate; inflexible; stubborn"
+    ],
+    "xr_th": [
+      "หัวทึบ; ดื้อรั้น; ไม่ยืดหยุ่น; ดื้อดึง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 48,
+    "entry_key": "頭の高い",
+    "term": "頭の高い",
+    "reading": "あたまのたかい",
+    "seq": 2239900,
+    "g": [
+      "haughty"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "haughty",
+        "context": {
+          "term": "頭の高い",
+          "reading": "あたまのたかい"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "haughty; holding one's head high",
+        "context": {
+          "term": "頭の高い",
+          "reading": "あたまのたかい"
+        }
+      }
+    ],
+    "g_th": [
+      "หยิ่งยโส"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "haughty; holding one's head high"
+    ],
+    "xr_th": [
+      "หยิ่งยโส; เชิดหน้า"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 49,
+    "entry_key": "頭の柔らかい",
+    "term": "頭の柔らかい",
+    "reading": "あたまのやわらかい",
+    "seq": 2239910,
+    "g": [
+      "flexible (of people)",
+      "open-minded"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "open-minded",
+        "context": {
+          "term": "頭の柔らかい",
+          "reading": "あたまのやわらかい"
+        }
+      }
+    ],
+    "g_th": [
+      "ยืดหยุ่น เปิดกว้าง",
+      "ใจกว้าง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "flexible (person); open-minded"
+    ],
+    "xr_th": [
+      "ยืดหยุ่น; ใจกว้าง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 50,
+    "entry_key": "楽舞",
+    "term": "楽舞",
+    "reading": "がくぶ",
+    "seq": 2239920,
+    "g": [
+      "singing and dancing",
+      "song and dance"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "singing and dancing",
+        "context": {
+          "term": "楽舞",
+          "reading": "がくぶ"
+        }
+      }
+    ],
+    "g_th": [
+      "การขับร้องและร่ายรำ",
+      "เพลงและการเต้นรำ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 52,
+    "entry_key": "頭の痛い",
+    "term": "頭の痛い",
+    "reading": "あたまのいたい",
+    "seq": 2239930,
+    "g": [
+      "headache inducing",
+      "vexing"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "vexing",
+        "context": {
+          "term": "頭の痛い",
+          "reading": "あたまのいたい"
+        }
+      }
+    ],
+    "g_th": [
+      "ชวนให้ปวดหัว",
+      "น่าหงุดหงิด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① having a headache"
+    ],
+    "xr_th": [
+      "① มีอาการปวดหัว"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 53,
+    "entry_key": "頭のいたい",
+    "term": "頭のいたい",
+    "reading": "あたまのいたい",
+    "seq": 2239930,
+    "g": [
+      "headache inducing",
+      "vexing"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "vexing",
+        "context": {
+          "term": "頭のいたい",
+          "reading": "あたまのいたい"
+        }
+      }
+    ],
+    "g_th": [
+      "ชวนให้ปวดหัว",
+      "น่าหงุดหงิด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① having a headache"
+    ],
+    "xr_th": [
+      "① มีอาการปวดหัว"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 54,
+    "entry_key": "胴の長い",
+    "term": "胴の長い",
+    "reading": "どうのながい",
+    "seq": 2239940,
+    "g": [
+      "long-bodied"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "long-bodied",
+        "context": {
+          "term": "胴の長い",
+          "reading": "どうのながい"
+        }
+      }
+    ],
+    "g_th": [
+      "มีลำตัวยาว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "having a long body; long-bodied"
+    ],
+    "xr_th": [
+      "มีลำตัวยาว"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 55,
+    "entry_key": "天竺楽",
+    "term": "天竺楽",
+    "reading": "てんじくがく",
+    "seq": 2239950,
+    "g": [
+      "gagaku of Indian origin"
+    ],
+    "g_th": [
+      "กากาคุที่มีต้นกำเนิดจากอินเดีย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "gagaku"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "gagaku",
+        "context": {
+          "term": "天竺楽",
+          "reading": "てんじくがく"
+        }
+      }
+    ],
+    "xr_th": [
+      "ดนตรีราชสำนักญี่ปุ่น (กากาคุ)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 57,
+    "entry_key": "能のない",
+    "term": "能のない",
+    "reading": "のうのない",
+    "seq": 2239960,
+    "g": [
+      "incompetent"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "incompetent",
+        "context": {
+          "term": "能のない",
+          "reading": "のうのない"
+        }
+      }
+    ],
+    "g_th": [
+      "ไร้ความสามารถ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "incompetent; have no merit"
+    ],
+    "xr_th": [
+      "ไร้ความสามารถ; ไม่มีคุณค่า"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 60,
+    "entry_key": "唐楽",
+    "term": "唐楽",
+    "reading": "とうがく",
+    "seq": 2239980,
+    "g": [
+      "Tang-era Chinese music",
+      "tōgaku"
+    ],
+    "g_th": [
+      "ดนตรีจีนสมัยราชวงศ์ถัง",
+      "ดนตรีจีนในกากาคุ"
+    ],
+    "ig": [
+      "style of gagaku based on Tang-era Chinese music and ancient Indian song and dance"
+    ],
+    "ig_th": [
+      "รูปแบบกากาคุที่อิงดนตรีจีนสมัยถังและเพลงเต้นรำอินเดียโบราณ"
+    ],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "gagaku",
+      "Indian song and dance (introduced to Japan by the Chams in approx. 736 CE)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "gagaku",
+        "context": {
+          "term": "唐楽",
+          "reading": "とうがく"
+        }
+      }
+    ],
+    "xr_th": [
+      "ดนตรีราชสำนักญี่ปุ่น (กากาคุ)",
+      "เพลงและการเต้นรำอินเดียที่ชาวจามนำเข้าญี่ปุ่นราว ค.ศ. 736"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 70,
+    "entry_key": "呂旋",
+    "term": "呂旋",
+    "reading": "りょせん",
+    "seq": 2240030,
+    "g": [
+      "Japanese seven-tone gagaku scale (corresponding to: so, la, ti, do, re, mi, fa), similar to Mixolydian mode"
+    ],
+    "g_th": [
+      "บันไดเสียงกากาคุญี่ปุ่นเจ็ดเสียง คล้ายโหมดมิกโซลิเดียน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "Japanese seven-tone gagaku scale (corresponding to: re, mi, fa, so, la, ti, do, i.e. the Dorian mode)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "Japanese seven-tone gagaku scale (corresponding to: re, mi, fa, so, la, ti, do, i.e. the Dorian mode)",
+        "context": {
+          "term": "呂旋",
+          "reading": "りょせん"
+        }
+      }
+    ],
+    "xr_th": [
+      "บันไดเสียงเจ็ดเสียงของกากาคุญี่ปุ่น (เรียงเสียง เร มี ฟา ซอล ลา ที โด หรือโหมดโดเรียน)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 72,
+    "entry_key": "律旋法",
+    "term": "律旋法",
+    "reading": "りつせんぽう",
+    "seq": 2240050,
+    "g": [
+      "Japanese seven-tone gagaku scale (corresponding to: re, mi, fa, so, la, ti, do) similar to Dorian mode"
+    ],
+    "g_th": [
+      "บันไดเสียงกากาคุญี่ปุ่นเจ็ดเสียง คล้ายโหมดโดเรียน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "Japanese seven-tone gagaku scale (corresponding to: so, la, ti, do, re, mi, fa), similar to Mixolydian mode"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "Japanese seven-tone gagaku scale (corresponding to: so, la, ti, do, re, mi, fa), similar to Mixolydian mode",
+        "context": {
+          "term": "律旋法",
+          "reading": "りつせんぽう"
+        }
+      }
+    ],
+    "xr_th": [
+      "บันไดเสียงเจ็ดเสียงของกากาคุญี่ปุ่น (เรียงเสียง ซอล ลา ที โด เร มี ฟา) คล้ายโหมดมิกโซลิเดียน"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 73,
+    "entry_key": "律旋法",
+    "term": "律旋法",
+    "reading": "りっせんぽう",
+    "seq": 2240050,
+    "g": [
+      "Japanese seven-tone gagaku scale (corresponding to: re, mi, fa, so, la, ti, do) similar to Dorian mode"
+    ],
+    "g_th": [
+      "บันไดเสียงกากาคุญี่ปุ่นเจ็ดเสียง คล้ายโหมดโดเรียน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "Japanese seven-tone gagaku scale (corresponding to: so, la, ti, do, re, mi, fa), similar to Mixolydian mode"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "Japanese seven-tone gagaku scale (corresponding to: so, la, ti, do, re, mi, fa), similar to Mixolydian mode",
+        "context": {
+          "term": "律旋法",
+          "reading": "りっせんぽう"
+        }
+      }
+    ],
+    "xr_th": [
+      "บันไดเสียงเจ็ดเสียงของกากาคุญี่ปุ่น (เรียงเสียง ซอล ลา ที โด เร มี ฟา) คล้ายโหมดมิกโซลิเดียน"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 75,
+    "entry_key": "双調",
+    "term": "双調",
+    "reading": "そうじょう",
+    "seq": 2240070,
+    "g": [
+      "(in Japan) 6th note of the ancient chromatic scale (approx. G)",
+      "sōjō mode (one of the six main gagaku modes)"
+    ],
+    "g_th": [
+      "เสียงลำดับที่ 6 ในบันไดเสียงญี่ปุ่นโบราณ ประมาณซอล",
+      "โหมดโซโจ หนึ่งในหกโหมดหลักของกากาคุ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+      "① (in China) 6th note of the ancient chromatic scale (approx. G)",
+      "six main gagaku modes (equivalent to A Dorian, B Dorian, E Dorian, D Mixolydian, E Mixolydian and G Mixolydian)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+        "context": {
+          "term": "双調",
+          "reading": "そうじょう"
+        }
+      }
+    ],
+    "xr_th": [
+      "เสียงหนึ่งในบันไดเสียงโครมาติกจีนโบราณ (ใช้เป็นหลักในญี่ปุ่นกับดนตรีกากาคุ ฯลฯ)",
+      "① เสียงลำดับที่ 6 ในบันไดเสียงจีนโบราณ ประมาณซอล",
+      "หกโหมดหลักของกากาคุ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 77,
+    "entry_key": "仲呂",
+    "term": "仲呂",
+    "reading": "ちゅうりょ",
+    "seq": 2240080,
+    "g": [
+      "(in China) 6th note of the ancient chromatic scale (approx. G)",
+      "fourth lunar month"
+    ],
+    "g_th": [
+      "เสียงลำดับที่ 6 ในบันไดเสียงจีนโบราณ ประมาณซอล",
+      "เดือนจันทรคติที่สี่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+      "① (in Japan) 6th note of the ancient chromatic scale (approx. G)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+        "context": {
+          "term": "仲呂",
+          "reading": "ちゅうりょ"
+        }
+      }
+    ],
+    "xr_th": [
+      "เสียงหนึ่งในบันไดเสียงโครมาติกจีนโบราณ (ใช้เป็นหลักในญี่ปุ่นกับดนตรีกากาคุ ฯลฯ)",
+      "① เสียงลำดับที่ 6 ในบันไดเสียงญี่ปุ่นโบราณ ประมาณซอล"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 78,
+    "entry_key": "中呂",
+    "term": "中呂",
+    "reading": "ちゅうりょ",
+    "seq": 2240080,
+    "g": [
+      "(in China) 6th note of the ancient chromatic scale (approx. G)",
+      "fourth lunar month"
+    ],
+    "g_th": [
+      "เสียงลำดับที่ 6 ในบันไดเสียงจีนโบราณ ประมาณซอล",
+      "เดือนจันทรคติที่สี่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+      "① (in Japan) 6th note of the ancient chromatic scale (approx. G)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+        "context": {
+          "term": "中呂",
+          "reading": "ちゅうりょ"
+        }
+      }
+    ],
+    "xr_th": [
+      "เสียงหนึ่งในบันไดเสียงโครมาติกจีนโบราณ (ใช้เป็นหลักในญี่ปุ่นกับดนตรีกากาคุ ฯลฯ)",
+      "① เสียงลำดับที่ 6 ในบันไดเสียงญี่ปุ่นโบราณ ประมาณซอล"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 79,
+    "entry_key": "仲呂",
+    "term": "仲呂",
+    "reading": "ちゅうろ",
+    "seq": 2240080,
+    "g": [
+      "(in China) 6th note of the ancient chromatic scale (approx. G)",
+      "fourth lunar month"
+    ],
+    "g_th": [
+      "เสียงลำดับที่ 6 ในบันไดเสียงจีนโบราณ ประมาณซอล",
+      "เดือนจันทรคติที่สี่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+      "① (in Japan) 6th note of the ancient chromatic scale (approx. G)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+        "context": {
+          "term": "仲呂",
+          "reading": "ちゅうろ"
+        }
+      }
+    ],
+    "xr_th": [
+      "เสียงหนึ่งในบันไดเสียงโครมาติกจีนโบราณ (ใช้เป็นหลักในญี่ปุ่นกับดนตรีกากาคุ ฯลฯ)",
+      "① เสียงลำดับที่ 6 ในบันไดเสียงญี่ปุ่นโบราณ ประมาณซอล"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 80,
+    "entry_key": "中呂",
+    "term": "中呂",
+    "reading": "ちゅうろ",
+    "seq": 2240080,
+    "g": [
+      "(in China) 6th note of the ancient chromatic scale (approx. G)",
+      "fourth lunar month"
+    ],
+    "g_th": [
+      "เสียงลำดับที่ 6 ในบันไดเสียงจีนโบราณ ประมาณซอล",
+      "เดือนจันทรคติที่สี่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+      "① (in Japan) 6th note of the ancient chromatic scale (approx. G)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+        "context": {
+          "term": "中呂",
+          "reading": "ちゅうろ"
+        }
+      }
+    ],
+    "xr_th": [
+      "เสียงหนึ่งในบันไดเสียงโครมาติกจีนโบราณ (ใช้เป็นหลักในญี่ปุ่นกับดนตรีกากาคุ ฯลฯ)",
+      "① เสียงลำดับที่ 6 ในบันไดเสียงญี่ปุ่นโบราณ ประมาณซอล"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 81,
+    "entry_key": "下無",
+    "term": "下無",
+    "reading": "しもむ",
+    "seq": 2240090,
+    "g": [
+      "(in Japan) 5th note of the ancient chromatic scale (approx. F sharp)"
+    ],
+    "g_th": [
+      "เสียงลำดับที่ 5 ในบันไดเสียงญี่ปุ่นโบราณ ประมาณฟาชาร์ป"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① (in China) 5th note of the ancient chromatic scale (approx. F sharp)",
+      "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+        "context": {
+          "term": "下無",
+          "reading": "しもむ"
+        }
+      }
+    ],
+    "xr_th": [
+      "① เสียงลำดับที่ 5 ในบันไดเสียงจีนโบราณ ประมาณฟาชาร์ป",
+      "เสียงหนึ่งในบันไดเสียงโครมาติกจีนโบราณ (ใช้เป็นหลักในญี่ปุ่นกับดนตรีกากาคุ ฯลฯ)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 82,
+    "entry_key": "姑洗",
+    "term": "姑洗",
+    "reading": "こせん",
+    "seq": 2240100,
+    "g": [
+      "(in China) 5th note of the ancient chromatic scale (approx. F sharp)",
+      "third lunar month"
+    ],
+    "g_th": [
+      "เสียงลำดับที่ 5 ในบันไดเสียงจีนโบราณ ประมาณฟาชาร์ป",
+      "เดือนจันทรคติที่สาม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "(in Japan) 5th note of the ancient chromatic scale (approx. F sharp)",
+      "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+        "context": {
+          "term": "姑洗",
+          "reading": "こせん"
+        }
+      }
+    ],
+    "xr_th": [
+      "เสียงลำดับที่ 5 ในบันไดเสียงญี่ปุ่นโบราณ ประมาณฟาชาร์ป",
+      "เสียงหนึ่งในบันไดเสียงโครมาติกจีนโบราณ (ใช้เป็นหลักในญี่ปุ่นกับดนตรีกากาคุ ฯลฯ)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 83,
+    "entry_key": "勝絶",
+    "term": "勝絶",
+    "reading": "しょうせつ",
+    "seq": 2240110,
+    "g": [
+      "(in Japan) 4th note of the ancient chromatic scale (approx. F)",
+      "excellence (of scenery, etc.)"
+    ],
+    "g_th": [
+      "เสียงลำดับที่ 4 ในบันไดเสียงญี่ปุ่นโบราณ ประมาณฟา",
+      "ความงดงาม เช่น ทิวทัศน์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "usu. しょうぜつ"
+    ],
+    "n_th": [
+      "โดยทั่วไปอ่านว่า โชเซ็ตสึ"
+    ],
+    "xr": [
+      "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+      "① (in China) 4th note of the ancient chromatic scale (approx. F)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+        "context": {
+          "term": "勝絶",
+          "reading": "しょうせつ"
+        }
+      }
+    ],
+    "xr_th": [
+      "เสียงหนึ่งในบันไดเสียงโครมาติกจีนโบราณ (ใช้เป็นหลักในญี่ปุ่นกับดนตรีกากาคุ ฯลฯ)",
+      "① เสียงลำดับที่ 4 ในบันไดเสียงจีนโบราณ ประมาณฟา"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 84,
+    "entry_key": "勝絶",
+    "term": "勝絶",
+    "reading": "しょうぜつ",
+    "seq": 2240110,
+    "g": [
+      "(in Japan) 4th note of the ancient chromatic scale (approx. F)",
+      "excellence (of scenery, etc.)"
+    ],
+    "g_th": [
+      "เสียงลำดับที่ 4 ในบันไดเสียงญี่ปุ่นโบราณ ประมาณฟา",
+      "ความงดงาม เช่น ทิวทัศน์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "usu. しょうぜつ"
+    ],
+    "n_th": [
+      "โดยทั่วไปอ่านว่า โชเซ็ตสึ"
+    ],
+    "xr": [
+      "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+      "① (in China) 4th note of the ancient chromatic scale (approx. F)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+        "context": {
+          "term": "勝絶",
+          "reading": "しょうぜつ"
+        }
+      }
+    ],
+    "xr_th": [
+      "เสียงหนึ่งในบันไดเสียงโครมาติกจีนโบราณ (ใช้เป็นหลักในญี่ปุ่นกับดนตรีกากาคุ ฯลฯ)",
+      "① เสียงลำดับที่ 4 ในบันไดเสียงจีนโบราณ ประมาณฟา"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 86,
+    "entry_key": "夾鐘",
+    "term": "夾鐘",
+    "reading": "きょうしょう",
+    "seq": 2240120,
+    "g": [
+      "(in China) 4th note of the ancient chromatic scale (approx. F)",
+      "second lunar month"
+    ],
+    "g_th": [
+      "เสียงลำดับที่ 4 ในบันไดเสียงจีนโบราณ ประมาณฟา",
+      "เดือนจันทรคติที่สอง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+      "① (in Japan) 4th note of the ancient chromatic scale (approx. F)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+        "context": {
+          "term": "夾鐘",
+          "reading": "きょうしょう"
+        }
+      }
+    ],
+    "xr_th": [
+      "เสียงหนึ่งในบันไดเสียงโครมาติกจีนโบราณ (ใช้เป็นหลักในญี่ปุ่นกับดนตรีกากาคุ ฯลฯ)",
+      "① เสียงลำดับที่ 4 ในบันไดเสียงญี่ปุ่นโบราณ ประมาณฟา"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 87,
+    "entry_key": "平調",
+    "term": "平調",
+    "reading": "ひょうじょう",
+    "seq": 2240130,
+    "g": [
+      "(in Japan) 3rd note of the ancient chromatic scale (approx. E)",
+      "hyōjō mode (one of the six main gagaku modes)"
+    ],
+    "g_th": [
+      "เสียงลำดับที่ 3 ในบันไดเสียงญี่ปุ่นโบราณ ประมาณมี",
+      "โหมดเฮียวโจ หนึ่งในหกโหมดหลักของกากาคุ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+      "① (in China) 3rd note of the ancient chromatic scale (approx. E)",
+      "six main gagaku modes (equivalent to A Dorian, B Dorian, E Dorian, D Mixolydian, E Mixolydian and G Mixolydian)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+        "context": {
+          "term": "平調",
+          "reading": "ひょうじょう"
+        }
+      }
+    ],
+    "xr_th": [
+      "เสียงหนึ่งในบันไดเสียงโครมาติกจีนโบราณ (ใช้เป็นหลักในญี่ปุ่นกับดนตรีกากาคุ ฯลฯ)",
+      "① เสียงลำดับที่ 3 ในบันไดเสียงจีนโบราณ ประมาณมี",
+      "หกโหมดหลักของกากาคุ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 88,
+    "entry_key": "大簇",
+    "term": "大簇",
+    "reading": "たいそう",
+    "seq": 2240140,
+    "g": [
+      "(in China) 3rd note of the ancient chromatic scale (approx. E)",
+      "first lunar month"
+    ],
+    "g_th": [
+      "เสียงลำดับที่ 3 ในบันไดเสียงจีนโบราณ ประมาณมี",
+      "เดือนจันทรคติแรก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+      "① (in Japan) 3rd note of the ancient chromatic scale (approx. E)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+        "context": {
+          "term": "大簇",
+          "reading": "たいそう"
+        }
+      }
+    ],
+    "xr_th": [
+      "เสียงหนึ่งในบันไดเสียงโครมาติกจีนโบราณ (ใช้เป็นหลักในญี่ปุ่นกับดนตรีกากาคุ ฯลฯ)",
+      "① เสียงลำดับที่ 3 ในบันไดเสียงญี่ปุ่นโบราณ ประมาณมี"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 89,
+    "entry_key": "太簇",
+    "term": "太簇",
+    "reading": "たいそう",
+    "seq": 2240140,
+    "g": [
+      "(in China) 3rd note of the ancient chromatic scale (approx. E)",
+      "first lunar month"
+    ],
+    "g_th": [
+      "เสียงลำดับที่ 3 ในบันไดเสียงจีนโบราณ ประมาณมี",
+      "เดือนจันทรคติแรก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+      "① (in Japan) 3rd note of the ancient chromatic scale (approx. E)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+        "context": {
+          "term": "太簇",
+          "reading": "たいそう"
+        }
+      }
+    ],
+    "xr_th": [
+      "เสียงหนึ่งในบันไดเสียงโครมาติกจีนโบราณ (ใช้เป็นหลักในญี่ปุ่นกับดนตรีกากาคุ ฯลฯ)",
+      "① เสียงลำดับที่ 3 ในบันไดเสียงญี่ปุ่นโบราณ ประมาณมี"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 90,
+    "entry_key": "大簇",
+    "term": "大簇",
+    "reading": "たいぞく",
+    "seq": 2240140,
+    "g": [
+      "(in China) 3rd note of the ancient chromatic scale (approx. E)",
+      "first lunar month"
+    ],
+    "g_th": [
+      "เสียงลำดับที่ 3 ในบันไดเสียงจีนโบราณ ประมาณมี",
+      "เดือนจันทรคติแรก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+      "① (in Japan) 3rd note of the ancient chromatic scale (approx. E)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+        "context": {
+          "term": "大簇",
+          "reading": "たいぞく"
+        }
+      }
+    ],
+    "xr_th": [
+      "เสียงหนึ่งในบันไดเสียงโครมาติกจีนโบราณ (ใช้เป็นหลักในญี่ปุ่นกับดนตรีกากาคุ ฯลฯ)",
+      "① เสียงลำดับที่ 3 ในบันไดเสียงญี่ปุ่นโบราณ ประมาณมี"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 91,
+    "entry_key": "太簇",
+    "term": "太簇",
+    "reading": "たいぞく",
+    "seq": 2240140,
+    "g": [
+      "(in China) 3rd note of the ancient chromatic scale (approx. E)",
+      "first lunar month"
+    ],
+    "g_th": [
+      "เสียงลำดับที่ 3 ในบันไดเสียงจีนโบราณ ประมาณมี",
+      "เดือนจันทรคติแรก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+      "① (in Japan) 3rd note of the ancient chromatic scale (approx. E)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+        "context": {
+          "term": "太簇",
+          "reading": "たいぞく"
+        }
+      }
+    ],
+    "xr_th": [
+      "เสียงหนึ่งในบันไดเสียงโครมาติกจีนโบราณ (ใช้เป็นหลักในญี่ปุ่นกับดนตรีกากาคุ ฯลฯ)",
+      "① เสียงลำดับที่ 3 ในบันไดเสียงญี่ปุ่นโบราณ ประมาณมี"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 92,
+    "entry_key": "断金",
+    "term": "断金",
+    "reading": "たんぎん",
+    "seq": 2240150,
+    "g": [
+      "(in Japan) 2nd note of the ancient chromatic scale (approx. D sharp)"
+    ],
+    "g_th": [
+      "เสียงลำดับที่ 2 ในบันไดเสียงญี่ปุ่นโบราณ ประมาณเรชาร์ป"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+      "① second note of the ancient Chinese chromatic scale (approx. D sharp)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+        "context": {
+          "term": "断金",
+          "reading": "たんぎん"
+        }
+      }
+    ],
+    "xr_th": [
+      "เสียงหนึ่งในบันไดเสียงโครมาติกจีนโบราณ (ใช้เป็นหลักในญี่ปุ่นกับดนตรีกากาคุ ฯลฯ)",
+      "① เสียงลำดับที่สองในบันไดเสียงโครมาติกจีนโบราณ ประมาณเรชาร์ป"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 93,
+    "entry_key": "断吟",
+    "term": "断吟",
+    "reading": "たんぎん",
+    "seq": 2240150,
+    "g": [
+      "(in Japan) 2nd note of the ancient chromatic scale (approx. D sharp)"
+    ],
+    "g_th": [
+      "เสียงลำดับที่ 2 ในบันไดเสียงญี่ปุ่นโบราณ ประมาณเรชาร์ป"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+      "① second note of the ancient Chinese chromatic scale (approx. D sharp)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+        "context": {
+          "term": "断吟",
+          "reading": "たんぎん"
+        }
+      }
+    ],
+    "xr_th": [
+      "เสียงหนึ่งในบันไดเสียงโครมาติกจีนโบราณ (ใช้เป็นหลักในญี่ปุ่นกับดนตรีกากาคุ ฯลฯ)",
+      "① เสียงลำดับที่สองในบันไดเสียงโครมาติกจีนโบราณ ประมาณเรชาร์ป"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 96,
+    "entry_key": "大呂",
+    "term": "大呂",
+    "reading": "たいりょ",
+    "seq": 2240160,
+    "g": [
+      "second note of the ancient Chinese chromatic scale (approx. D sharp)",
+      "twelfth lunar month"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "twelfth lunar month",
+        "context": {
+          "term": "大呂",
+          "reading": "たいりょ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+        "context": {
+          "term": "大呂",
+          "reading": "たいりょ"
+        }
+      }
+    ],
+    "g_th": [
+      "เสียงลำดับที่สองในบันไดเสียงโครมาติกจีนโบราณ ประมาณเรชาร์ป",
+      "เดือนที่สิบสองตามปฏิทินจันทรคติ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+      "(in Japan) 2nd note of the ancient chromatic scale (approx. D sharp)"
+    ],
+    "xr_th": [
+      "เสียงหนึ่งในบันไดเสียงโครมาติกจีนโบราณ (ใช้เป็นหลักในญี่ปุ่นกับดนตรีกากาคุ ฯลฯ)",
+      "เสียงลำดับที่ 2 ในบันไดเสียงญี่ปุ่นโบราณ ประมาณเรชาร์ป"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 97,
+    "entry_key": "大呂",
+    "term": "大呂",
+    "reading": "たいろ",
+    "seq": 2240160,
+    "g": [
+      "second note of the ancient Chinese chromatic scale (approx. D sharp)",
+      "twelfth lunar month"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "twelfth lunar month",
+        "context": {
+          "term": "大呂",
+          "reading": "たいろ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+        "context": {
+          "term": "大呂",
+          "reading": "たいろ"
+        }
+      }
+    ],
+    "g_th": [
+      "เสียงลำดับที่สองในบันไดเสียงโครมาติกจีนโบราณ ประมาณเรชาร์ป",
+      "เดือนที่สิบสองตามปฏิทินจันทรคติ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+      "(in Japan) 2nd note of the ancient chromatic scale (approx. D sharp)"
+    ],
+    "xr_th": [
+      "เสียงหนึ่งในบันไดเสียงโครมาติกจีนโบราณ (ใช้เป็นหลักในญี่ปุ่นกับดนตรีกากาคุ ฯลฯ)",
+      "เสียงลำดับที่ 2 ในบันไดเสียงญี่ปุ่นโบราณ ประมาณเรชาร์ป"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 510,
+    "entry_key": "鳥食い蜘蛛",
+    "term": "鳥食い蜘蛛",
+    "reading": "とりくいぐも",
+    "seq": 2241860,
+    "g": [
+      "tarantula (any spider of family Theraphosidae)",
+      "bird spider (Avicularia avicularia)"
+    ],
+    "g_th": [
+      "แมงมุมทารันทูลาในวงศ์เธราฟอซิดี",
+      "แมงมุมทารันทูลา (อาวิคลูลาเรีย อาวิคลูลาเรีย)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "tarantula (any spider of family Theraphosidae)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "tarantula (any spider of family Theraphosidae)",
+        "context": {
+          "term": "鳥食い蜘蛛",
+          "reading": "とりくいぐも"
+        }
+      }
+    ],
+    "xr_th": [
+      "แมงมุมทารันทูลา (แมงมุมวงศ์ Theraphosidae)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 511,
+    "entry_key": "鳥食蜘蛛",
+    "term": "鳥食蜘蛛",
+    "reading": "とりくいぐも",
+    "seq": 2241860,
+    "g": [
+      "tarantula (any spider of family Theraphosidae)",
+      "bird spider (Avicularia avicularia)"
+    ],
+    "g_th": [
+      "แมงมุมทารันทูลาในวงศ์เธราฟอซิดี",
+      "แมงมุมทารันทูลา (อาวิคลูลาเรีย อาวิคลูลาเรีย)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "tarantula (any spider of family Theraphosidae)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "tarantula (any spider of family Theraphosidae)",
+        "context": {
+          "term": "鳥食蜘蛛",
+          "reading": "とりくいぐも"
+        }
+      }
+    ],
+    "xr_th": [
+      "แมงมุมทารันทูลา (แมงมุมวงศ์ Theraphosidae)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 512,
+    "entry_key": "トリクイグモ",
+    "term": "トリクイグモ",
+    "reading": "トリクイグモ",
+    "seq": 2241860,
+    "g": [
+      "tarantula (any spider of family Theraphosidae)",
+      "bird spider (Avicularia avicularia)"
+    ],
+    "g_th": [
+      "แมงมุมทารันทูลาในวงศ์เธราฟอซิดี",
+      "แมงมุมทารันทูลา (อาวิคลูลาเรีย อาวิคลูลาเรีย)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "tarantula (any spider of family Theraphosidae)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "tarantula (any spider of family Theraphosidae)",
+        "context": {
+          "term": "トリクイグモ",
+          "reading": "トリクイグモ"
+        }
+      }
+    ],
+    "xr_th": [
+      "แมงมุมทารันทูลา (แมงมุมวงศ์ Theraphosidae)"
+    ],
+    "ex": [],
+    "ex_th": []
+  }
+]

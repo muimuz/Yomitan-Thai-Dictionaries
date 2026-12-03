@@ -1,0 +1,3133 @@
+[
+  {
+    "bank_file": "term_bank_59.json",
+    "bank_index": 25,
+    "entry_key": "申入",
+    "term": "申入",
+    "reading": "もうしいれ",
+    "seq": 1605130,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "proposal",
+        "context": {
+          "term": "申入",
+          "reading": "もうしいれ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "offer",
+        "context": {
+          "term": "申入",
+          "reading": "もうしいれ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "report",
+        "context": {
+          "term": "申入",
+          "reading": "もうしいれ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "proposition",
+        "context": {
+          "term": "申入",
+          "reading": "もうしいれ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "notice",
+        "context": {
+          "term": "申入",
+          "reading": "もうしいれ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "request",
+        "context": {
+          "term": "申入",
+          "reading": "もうしいれ"
+        }
+      }
+    ],
+    "g": [
+      "proposal",
+      "offer",
+      "report",
+      "proposition",
+      "notice",
+      "request"
+    ],
+    "g_th": [
+      "ข้อเสนอ",
+      "ข้อเสนอ; การยื่นข้อเสนอ",
+      "รายงาน",
+      "ข้อเสนอ; ข้อเสนออย่างเป็นทางการ",
+      "การแจ้ง; หนังสือแจ้ง",
+      "คำขอ; คำร้อง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "あなたの申し入れを受け入れてもよい。",
+        "en": "I'm willing to accept your offer."
+      }
+    ],
+    "ex_th": [
+      "ฉันยินดีที่จะรับข้อเสนอของคุณ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_59.json",
+    "bank_index": 26,
+    "entry_key": "申し込み",
+    "term": "申し込み",
+    "reading": "もうしこみ",
+    "seq": 1605140,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "application",
+        "context": {
+          "term": "申し込み",
+          "reading": "もうしこみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "entry",
+        "context": {
+          "term": "申し込み",
+          "reading": "もうしこみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "request",
+        "context": {
+          "term": "申し込み",
+          "reading": "もうしこみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "subscription",
+        "context": {
+          "term": "申し込み",
+          "reading": "もうしこみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "offer",
+        "context": {
+          "term": "申し込み",
+          "reading": "もうしこみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "proposal",
+        "context": {
+          "term": "申し込み",
+          "reading": "もうしこみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "overture",
+        "context": {
+          "term": "申し込み",
+          "reading": "もうしこみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "challenge",
+        "context": {
+          "term": "申し込み",
+          "reading": "もうしこみ"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "Marriage proposals flooded in.",
+        "context": {
+          "term": "申し込み",
+          "reading": "もうしこみ",
+          "japanese_example": "結婚の申し込みが殺到した。"
+        }
+      }
+    ],
+    "g": [
+      "application",
+      "entry",
+      "request",
+      "subscription",
+      "offer",
+      "proposal",
+      "overture",
+      "challenge"
+    ],
+    "g_th": [
+      "ใบสมัคร; การสมัคร",
+      "การสมัครเข้าร่วม",
+      "คำขอ; คำร้อง",
+      "การสมัครสมาชิก",
+      "ข้อเสนอ; การยื่นข้อเสนอ",
+      "ข้อเสนอ",
+      "การทาบทาม; การเข้าหา",
+      "คำท้าประลอง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "結婚の申し込みが殺到した。",
+        "en": "Marriage proposals flooded in."
+      }
+    ],
+    "ex_th": [
+      "มีคนยื่นข้อเสนอแต่งงานเข้ามามากมาย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_59.json",
+    "bank_index": 27,
+    "entry_key": "申込み",
+    "term": "申込み",
+    "reading": "もうしこみ",
+    "seq": 1605140,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "application",
+        "context": {
+          "term": "申込み",
+          "reading": "もうしこみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "entry",
+        "context": {
+          "term": "申込み",
+          "reading": "もうしこみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "request",
+        "context": {
+          "term": "申込み",
+          "reading": "もうしこみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "subscription",
+        "context": {
+          "term": "申込み",
+          "reading": "もうしこみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "offer",
+        "context": {
+          "term": "申込み",
+          "reading": "もうしこみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "proposal",
+        "context": {
+          "term": "申込み",
+          "reading": "もうしこみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "overture",
+        "context": {
+          "term": "申込み",
+          "reading": "もうしこみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "challenge",
+        "context": {
+          "term": "申込み",
+          "reading": "もうしこみ"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "Marriage proposals flooded in.",
+        "context": {
+          "term": "申込み",
+          "reading": "もうしこみ",
+          "japanese_example": "結婚の申し込みが殺到した。"
+        }
+      }
+    ],
+    "g": [
+      "application",
+      "entry",
+      "request",
+      "subscription",
+      "offer",
+      "proposal",
+      "overture",
+      "challenge"
+    ],
+    "g_th": [
+      "ใบสมัคร; การสมัคร",
+      "การสมัครเข้าร่วม",
+      "คำขอ; คำร้อง",
+      "การสมัครสมาชิก",
+      "ข้อเสนอ; การยื่นข้อเสนอ",
+      "ข้อเสนอ",
+      "การทาบทาม; การเข้าหา",
+      "คำท้าประลอง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "結婚の申し込みが殺到した。",
+        "en": "Marriage proposals flooded in."
+      }
+    ],
+    "ex_th": [
+      "มีคนยื่นข้อเสนอแต่งงานเข้ามามากมาย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_59.json",
+    "bank_index": 28,
+    "entry_key": "申込",
+    "term": "申込",
+    "reading": "もうしこみ",
+    "seq": 1605140,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "application",
+        "context": {
+          "term": "申込",
+          "reading": "もうしこみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "entry",
+        "context": {
+          "term": "申込",
+          "reading": "もうしこみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "request",
+        "context": {
+          "term": "申込",
+          "reading": "もうしこみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "subscription",
+        "context": {
+          "term": "申込",
+          "reading": "もうしこみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "offer",
+        "context": {
+          "term": "申込",
+          "reading": "もうしこみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "proposal",
+        "context": {
+          "term": "申込",
+          "reading": "もうしこみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "overture",
+        "context": {
+          "term": "申込",
+          "reading": "もうしこみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "challenge",
+        "context": {
+          "term": "申込",
+          "reading": "もうしこみ"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "Marriage proposals flooded in.",
+        "context": {
+          "term": "申込",
+          "reading": "もうしこみ",
+          "japanese_example": "結婚の申し込みが殺到した。"
+        }
+      }
+    ],
+    "g": [
+      "application",
+      "entry",
+      "request",
+      "subscription",
+      "offer",
+      "proposal",
+      "overture",
+      "challenge"
+    ],
+    "g_th": [
+      "ใบสมัคร; การสมัคร",
+      "การสมัครเข้าร่วม",
+      "คำขอ; คำร้อง",
+      "การสมัครสมาชิก",
+      "ข้อเสนอ; การยื่นข้อเสนอ",
+      "ข้อเสนอ",
+      "การทาบทาม; การเข้าหา",
+      "คำท้าประลอง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "結婚の申し込みが殺到した。",
+        "en": "Marriage proposals flooded in."
+      }
+    ],
+    "ex_th": [
+      "มีคนยื่นข้อเสนอแต่งงานเข้ามามากมาย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_59.json",
+    "bank_index": 29,
+    "entry_key": "申込書",
+    "term": "申込書",
+    "reading": "もうしこみしょ",
+    "seq": 1605150,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "(written) application",
+        "context": {
+          "term": "申込書",
+          "reading": "もうしこみしょ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "application form",
+        "context": {
+          "term": "申込書",
+          "reading": "もうしこみしょ"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "Jane filled out an application.",
+        "context": {
+          "term": "申込書",
+          "reading": "もうしこみしょ",
+          "japanese_example": "ジェーンは申込書に必要事項を書き入れた。"
+        }
+      }
+    ],
+    "g": [
+      "(written) application",
+      "application form"
+    ],
+    "g_th": [
+      "ใบสมัคร (เป็นลายลักษณ์อักษร)",
+      "แบบฟอร์มใบสมัคร"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "ジェーンは申込書に必要事項を書き入れた。",
+        "en": "Jane filled out an application."
+      }
+    ],
+    "ex_th": [
+      "เจนกรอกข้อมูลที่จำเป็นลงในใบสมัคร"
+    ]
+  },
+  {
+    "bank_file": "term_bank_59.json",
+    "bank_index": 30,
+    "entry_key": "申し込み書",
+    "term": "申し込み書",
+    "reading": "もうしこみしょ",
+    "seq": 1605150,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "(written) application",
+        "context": {
+          "term": "申し込み書",
+          "reading": "もうしこみしょ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "application form",
+        "context": {
+          "term": "申し込み書",
+          "reading": "もうしこみしょ"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "Jane filled out an application.",
+        "context": {
+          "term": "申し込み書",
+          "reading": "もうしこみしょ",
+          "japanese_example": "ジェーンは申込書に必要事項を書き入れた。"
+        }
+      }
+    ],
+    "g": [
+      "(written) application",
+      "application form"
+    ],
+    "g_th": [
+      "ใบสมัคร (เป็นลายลักษณ์อักษร)",
+      "แบบฟอร์มใบสมัคร"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "ジェーンは申込書に必要事項を書き入れた。",
+        "en": "Jane filled out an application."
+      }
+    ],
+    "ex_th": [
+      "เจนกรอกข้อมูลที่จำเป็นลงในใบสมัคร"
+    ]
+  },
+  {
+    "bank_file": "term_bank_59.json",
+    "bank_index": 31,
+    "entry_key": "申し立て",
+    "term": "申し立て",
+    "reading": "もうしたて",
+    "seq": 1605160,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "statement",
+        "context": {
+          "term": "申し立て",
+          "reading": "もうしたて"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "declaration",
+        "context": {
+          "term": "申し立て",
+          "reading": "もうしたて"
+        }
+      }
+    ],
+    "g": [
+      "statement",
+      "account (of something)",
+      "declaration",
+      "allegation"
+    ],
+    "g_th": [
+      "คำแถลง; คำกล่าว",
+      "คำบอกเล่า (เรื่องราว)",
+      "คำประกาศ",
+      "คำกล่าวอ้าง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "私の申し立ては本当だと彼は発表した。",
+        "en": "He announced my statement to be true."
+      }
+    ],
+    "ex_th": [
+      "เขาประกาศว่าคำให้การของฉันเป็นความจริง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_59.json",
+    "bank_index": 32,
+    "entry_key": "申立",
+    "term": "申立",
+    "reading": "もうしたて",
+    "seq": 1605160,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "statement",
+        "context": {
+          "term": "申立",
+          "reading": "もうしたて"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "declaration",
+        "context": {
+          "term": "申立",
+          "reading": "もうしたて"
+        }
+      }
+    ],
+    "g": [
+      "statement",
+      "account (of something)",
+      "declaration",
+      "allegation"
+    ],
+    "g_th": [
+      "คำแถลง; คำกล่าว",
+      "คำบอกเล่า (เรื่องราว)",
+      "คำประกาศ",
+      "คำกล่าวอ้าง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "私の申し立ては本当だと彼は発表した。",
+        "en": "He announced my statement to be true."
+      }
+    ],
+    "ex_th": [
+      "เขาประกาศว่าคำให้การของฉันเป็นความจริง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_59.json",
+    "bank_index": 33,
+    "entry_key": "申立て",
+    "term": "申立て",
+    "reading": "もうしたて",
+    "seq": 1605160,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "statement",
+        "context": {
+          "term": "申立て",
+          "reading": "もうしたて"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "declaration",
+        "context": {
+          "term": "申立て",
+          "reading": "もうしたて"
+        }
+      }
+    ],
+    "g": [
+      "statement",
+      "account (of something)",
+      "declaration",
+      "allegation"
+    ],
+    "g_th": [
+      "คำแถลง; คำกล่าว",
+      "คำบอกเล่า (เรื่องราว)",
+      "คำประกาศ",
+      "คำกล่าวอ้าง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "私の申し立ては本当だと彼は発表した。",
+        "en": "He announced my statement to be true."
+      }
+    ],
+    "ex_th": [
+      "เขาประกาศว่าคำให้การของฉันเป็นความจริง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_59.json",
+    "bank_index": 34,
+    "entry_key": "蒙昧",
+    "term": "蒙昧",
+    "reading": "もうまい",
+    "seq": 1605170,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "ignorant",
+        "context": {
+          "term": "蒙昧",
+          "reading": "もうまい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "unenlightened",
+        "context": {
+          "term": "蒙昧",
+          "reading": "もうまい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "uncivilized",
+        "context": {
+          "term": "蒙昧",
+          "reading": "もうまい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "uncivilised",
+        "context": {
+          "term": "蒙昧",
+          "reading": "もうまい"
+        }
+      }
+    ],
+    "g": [
+      "ignorant",
+      "unenlightened",
+      "uncivilized",
+      "uncivilised"
+    ],
+    "g_th": [
+      "ไม่รู้; ขาดความรู้",
+      "ขาดความรู้ความเข้าใจ",
+      "ไร้อารยธรรม",
+      "ไร้อารยธรรม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_59.json",
+    "bank_index": 37,
+    "entry_key": "濛々",
+    "term": "濛々",
+    "reading": "もうもう",
+    "seq": 1605180,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "thick",
+        "context": {
+          "term": "濛々",
+          "reading": "もうもう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "dim",
+        "context": {
+          "term": "濛々",
+          "reading": "もうもう"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "The car raised a cloud of dust.",
+        "context": {
+          "term": "濛々",
+          "reading": "もうもう",
+          "japanese_example": "車は砂ぼこりをもうもうとあげて走っていた。"
+        }
+      }
+    ],
+    "g": [
+      "dense (e.g. fog, dust, etc.)",
+      "thick",
+      "vague (as in being unable to think clearly)",
+      "dim"
+    ],
+    "g_th": [
+      "หนาแน่นคลุ้ง (เช่น หมอก ฝุ่น ฯลฯ)",
+      "หนาทึบ",
+      "คลุมเครือมัวซัว (คิดอะไรไม่ออก)",
+      "สลัว; พร่ามัว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "車は砂ぼこりをもうもうとあげて走っていた。",
+        "en": "The car raised a cloud of dust."
+      }
+    ],
+    "ex_th": [
+      "รถแล่นไปพร้อมกับฟุ้งฝุ่นคลุ้ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_59.json",
+    "bank_index": 38,
+    "entry_key": "濛濛",
+    "term": "濛濛",
+    "reading": "もうもう",
+    "seq": 1605180,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "thick",
+        "context": {
+          "term": "濛濛",
+          "reading": "もうもう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "dim",
+        "context": {
+          "term": "濛濛",
+          "reading": "もうもう"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "The car raised a cloud of dust.",
+        "context": {
+          "term": "濛濛",
+          "reading": "もうもう",
+          "japanese_example": "車は砂ぼこりをもうもうとあげて走っていた。"
+        }
+      }
+    ],
+    "g": [
+      "dense (e.g. fog, dust, etc.)",
+      "thick",
+      "vague (as in being unable to think clearly)",
+      "dim"
+    ],
+    "g_th": [
+      "หนาแน่นคลุ้ง (เช่น หมอก ฝุ่น ฯลฯ)",
+      "หนาทึบ",
+      "คลุมเครือมัวซัว (คิดอะไรไม่ออก)",
+      "สลัว; พร่ามัว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "車は砂ぼこりをもうもうとあげて走っていた。",
+        "en": "The car raised a cloud of dust."
+      }
+    ],
+    "ex_th": [
+      "รถแล่นไปพร้อมกับฟุ้งฝุ่นคลุ้ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_59.json",
+    "bank_index": 39,
+    "entry_key": "朦朦",
+    "term": "朦朦",
+    "reading": "もうもう",
+    "seq": 1605180,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "thick",
+        "context": {
+          "term": "朦朦",
+          "reading": "もうもう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "dim",
+        "context": {
+          "term": "朦朦",
+          "reading": "もうもう"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "The car raised a cloud of dust.",
+        "context": {
+          "term": "朦朦",
+          "reading": "もうもう",
+          "japanese_example": "車は砂ぼこりをもうもうとあげて走っていた。"
+        }
+      }
+    ],
+    "g": [
+      "dense (e.g. fog, dust, etc.)",
+      "thick",
+      "vague (as in being unable to think clearly)",
+      "dim"
+    ],
+    "g_th": [
+      "หนาแน่นคลุ้ง (เช่น หมอก ฝุ่น ฯลฯ)",
+      "หนาทึบ",
+      "คลุมเครือมัวซัว (คิดอะไรไม่ออก)",
+      "สลัว; พร่ามัว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "車は砂ぼこりをもうもうとあげて走っていた。",
+        "en": "The car raised a cloud of dust."
+      }
+    ],
+    "ex_th": [
+      "รถแล่นไปพร้อมกับฟุ้งฝุ่นคลุ้ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_59.json",
+    "bank_index": 68,
+    "entry_key": "持ち込み",
+    "term": "持ち込み",
+    "reading": "もちこみ",
+    "seq": 1605220,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "unsolicited (e.g. submission of one's work)",
+        "context": {
+          "term": "持ち込み",
+          "reading": "もちこみ"
+        }
+      }
+    ],
+    "g": [
+      "bring-your-own (e.g. food and drink)",
+      "carry-on (e.g. luggage)",
+      "unsolicited (e.g. submission of one's work)"
+    ],
+    "g_th": [
+      "การนำติดตัวเข้าไปเอง (เช่น อาหารและเครื่องดื่ม)",
+      "การนำติดตัวขึ้นไป (เช่น สัมภาระ)",
+      "การส่งมาโดยไม่ได้รับการร้องขอ (เช่น การส่งผลงาน)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "イギリスに加えて、フランスもドイツからの廃棄物の持ち込みを禁止しそうだ。",
+        "en": "Together with Britain, France may ban imports of waste from Germany."
+      }
+    ],
+    "ex_th": [
+      "นอกจากอังกฤษแล้ว ฝรั่งเศสก็ดูเหมือนจะสั่งห้ามการนำเข้าขยะจากเยอรมนีเช่นกัน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_59.json",
+    "bank_index": 69,
+    "entry_key": "持込み",
+    "term": "持込み",
+    "reading": "もちこみ",
+    "seq": 1605220,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "unsolicited (e.g. submission of one's work)",
+        "context": {
+          "term": "持込み",
+          "reading": "もちこみ"
+        }
+      }
+    ],
+    "g": [
+      "bring-your-own (e.g. food and drink)",
+      "carry-on (e.g. luggage)",
+      "unsolicited (e.g. submission of one's work)"
+    ],
+    "g_th": [
+      "การนำติดตัวเข้าไปเอง (เช่น อาหารและเครื่องดื่ม)",
+      "การนำติดตัวขึ้นไป (เช่น สัมภาระ)",
+      "การส่งมาโดยไม่ได้รับการร้องขอ (เช่น การส่งผลงาน)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "イギリスに加えて、フランスもドイツからの廃棄物の持ち込みを禁止しそうだ。",
+        "en": "Together with Britain, France may ban imports of waste from Germany."
+      }
+    ],
+    "ex_th": [
+      "นอกจากอังกฤษแล้ว ฝรั่งเศสก็ดูเหมือนจะสั่งห้ามการนำเข้าขยะจากเยอรมนีเช่นกัน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_59.json",
+    "bank_index": 70,
+    "entry_key": "持込",
+    "term": "持込",
+    "reading": "もちこみ",
+    "seq": 1605220,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "unsolicited (e.g. submission of one's work)",
+        "context": {
+          "term": "持込",
+          "reading": "もちこみ"
+        }
+      }
+    ],
+    "g": [
+      "bring-your-own (e.g. food and drink)",
+      "carry-on (e.g. luggage)",
+      "unsolicited (e.g. submission of one's work)"
+    ],
+    "g_th": [
+      "การนำติดตัวเข้าไปเอง (เช่น อาหารและเครื่องดื่ม)",
+      "การนำติดตัวขึ้นไป (เช่น สัมภาระ)",
+      "การส่งมาโดยไม่ได้รับการร้องขอ (เช่น การส่งผลงาน)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "イギリスに加えて、フランスもドイツからの廃棄物の持ち込みを禁止しそうだ。",
+        "en": "Together with Britain, France may ban imports of waste from Germany."
+      }
+    ],
+    "ex_th": [
+      "นอกจากอังกฤษแล้ว ฝรั่งเศสก็ดูเหมือนจะสั่งห้ามการนำเข้าขยะจากเยอรมนีเช่นกัน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_59.json",
+    "bank_index": 71,
+    "entry_key": "持ち主",
+    "term": "持ち主",
+    "reading": "もちぬし",
+    "seq": 1605230,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "owner",
+        "context": {
+          "term": "持ち主",
+          "reading": "もちぬし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "proprietor",
+        "context": {
+          "term": "持ち主",
+          "reading": "もちぬし"
+        }
+      }
+    ],
+    "g": [
+      "owner",
+      "proprietor",
+      "possessor (e.g. of talent, beauty, etc.)"
+    ],
+    "g_th": [
+      "เจ้าของ",
+      "เจ้าของกิจการ; ผู้ครอบครอง",
+      "ผู้มี (เช่น พรสวรรค์ ความงาม ฯลฯ)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "この家の持ち主は誰ですか。",
+        "en": "Who is the owner of this house?"
+      }
+    ],
+    "ex_th": [
+      "ใครเป็นเจ้าของบ้านหลังนี้ครับ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_59.json",
+    "bank_index": 687,
+    "entry_key": "割り勘",
+    "term": "割り勘",
+    "reading": "わりかん",
+    "seq": 1606840,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "splitting the bill (usu. evenly)",
+        "context": {
+          "term": "割り勘",
+          "reading": "わりかん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "splitting the check",
+        "context": {
+          "term": "割り勘",
+          "reading": "わりかん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "going Dutch",
+        "context": {
+          "term": "割り勘",
+          "reading": "わりかん"
+        }
+      }
+    ],
+    "g": [
+      "splitting the bill (usu. evenly)",
+      "splitting the check",
+      "paying one's own expenses",
+      "going Dutch"
+    ],
+    "g_th": [
+      "การหารค่าใช้จ่าย (โดยปกติแบ่งเท่า ๆ กัน)",
+      "การหารค่าอาหารตามบิล",
+      "การออกค่าใช้จ่ายเอง",
+      "การหารค่าใช้จ่ายกัน โดยแต่ละคนจ่ายส่วนของตนเอง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "食事代を割り勘にした。",
+        "en": "We shared the cost of the meal."
+      }
+    ],
+    "ex_th": [
+      "พวกเราหารค่าอาหารกัน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_59.json",
+    "bank_index": 688,
+    "entry_key": "ワリカン",
+    "term": "ワリカン",
+    "reading": "ワリカン",
+    "seq": 1606840,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "splitting the bill (usu. evenly)",
+        "context": {
+          "term": "ワリカン",
+          "reading": "ワリカン"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "splitting the check",
+        "context": {
+          "term": "ワリカン",
+          "reading": "ワリカン"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "going Dutch",
+        "context": {
+          "term": "ワリカン",
+          "reading": "ワリカン"
+        }
+      }
+    ],
+    "g": [
+      "splitting the bill (usu. evenly)",
+      "splitting the check",
+      "paying one's own expenses",
+      "going Dutch"
+    ],
+    "g_th": [
+      "การหารค่าใช้จ่าย (โดยปกติแบ่งเท่า ๆ กัน)",
+      "การหารค่าอาหารตามบิล",
+      "การออกค่าใช้จ่ายเอง",
+      "การหารค่าใช้จ่ายกัน โดยแต่ละคนจ่ายส่วนของตนเอง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "食事代を割り勘にした。",
+        "en": "We shared the cost of the meal."
+      }
+    ],
+    "ex_th": [
+      "พวกเราหารค่าอาหารกัน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_59.json",
+    "bank_index": 1220,
+    "entry_key": "霊送り",
+    "term": "霊送り",
+    "reading": "たまおくり",
+    "seq": 1608900,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "sending off the spirits of one's ancestors on the last day of the Bon Festival (by lighting small fires)",
+        "context": {
+          "term": "霊送り",
+          "reading": "たまおくり"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① Obon; Bon Festival",
+        "context": {
+          "term": "霊送り",
+          "reading": "たまおくり"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "welcoming the spirits of one's ancestors on the first day of the Bon Festival (by lighting small fires)",
+        "context": {
+          "term": "霊送り",
+          "reading": "たまおくり"
+        }
+      }
+    ],
+    "g": [
+      "sending off the spirits of one's ancestors on the last day of the Bon Festival (by lighting small fires)"
+    ],
+    "g_th": [
+      "การส่งดวงวิญญาณบรรพบุรุษกลับในวันสุดท้ายของเทศกาลโอบ้ง (ด้วยการจุดไฟเล็ก ๆ)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① Obon; Bon Festival",
+      "welcoming the spirits of one's ancestors on the first day of the Bon Festival (by lighting small fires)"
+    ],
+    "xr_th": [
+      "① เทศกาลโอบ้ง; เทศกาลบง",
+      "การต้อนรับดวงวิญญาณบรรพบุรุษในวันแรกของเทศกาลโอบ้ง (ด้วยการจุดไฟเล็ก ๆ)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_59.json",
+    "bank_index": 1221,
+    "entry_key": "魂送り",
+    "term": "魂送り",
+    "reading": "たまおくり",
+    "seq": 1608900,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "sending off the spirits of one's ancestors on the last day of the Bon Festival (by lighting small fires)",
+        "context": {
+          "term": "魂送り",
+          "reading": "たまおくり"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① Obon; Bon Festival",
+        "context": {
+          "term": "魂送り",
+          "reading": "たまおくり"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "welcoming the spirits of one's ancestors on the first day of the Bon Festival (by lighting small fires)",
+        "context": {
+          "term": "魂送り",
+          "reading": "たまおくり"
+        }
+      }
+    ],
+    "g": [
+      "sending off the spirits of one's ancestors on the last day of the Bon Festival (by lighting small fires)"
+    ],
+    "g_th": [
+      "การส่งดวงวิญญาณบรรพบุรุษกลับในวันสุดท้ายของเทศกาลโอบ้ง (ด้วยการจุดไฟเล็ก ๆ)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① Obon; Bon Festival",
+      "welcoming the spirits of one's ancestors on the first day of the Bon Festival (by lighting small fires)"
+    ],
+    "xr_th": [
+      "① เทศกาลโอบ้ง; เทศกาลบง",
+      "การต้อนรับดวงวิญญาณบรรพบุรุษในวันแรกของเทศกาลโอบ้ง (ด้วยการจุดไฟเล็ก ๆ)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_59.json",
+    "bank_index": 1334,
+    "entry_key": "応ずる",
+    "term": "応ずる",
+    "reading": "おうずる",
+    "seq": 1609380,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to answer",
+        "context": {
+          "term": "応ずる",
+          "reading": "おうずる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to respond",
+        "context": {
+          "term": "応ずる",
+          "reading": "おうずる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to meet",
+        "context": {
+          "term": "応ずる",
+          "reading": "おうずる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to satisfy",
+        "context": {
+          "term": "応ずる",
+          "reading": "おうずる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to accept",
+        "context": {
+          "term": "応ずる",
+          "reading": "おうずる"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① to respond; to answer; to reply",
+        "context": {
+          "term": "応ずる",
+          "reading": "おうずる"
+        }
+      }
+    ],
+    "g": [
+      "to answer",
+      "to respond",
+      "to meet",
+      "to satisfy",
+      "to accept"
+    ],
+    "g_th": [
+      "ตอบ",
+      "ตอบสนอง",
+      "ตอบสนอง; เป็นไปตาม",
+      "ตอบสนองความต้องการ; ทำให้พอใจ",
+      "ยอมรับ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① to respond; to answer; to reply"
+    ],
+    "xr_th": [
+      "① ตอบสนอง; ตอบ; ตอบกลับ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_59.json",
+    "bank_index": 1457,
+    "entry_key": "水産",
+    "term": "水産",
+    "reading": "すいさん",
+    "seq": 1609990,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "aquatic products (e.g. seafood)",
+        "context": {
+          "term": "水産",
+          "reading": "すいさん"
+        }
+      }
+    ],
+    "g": [
+      "aquatic products (e.g. seafood)",
+      "fisheries"
+    ],
+    "g_th": [
+      "ผลิตภัณฑ์จากน้ำ (เช่น อาหารทะเล)",
+      "การประมง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_6.json",
+    "bank_index": 0,
+    "entry_key": "シアン",
+    "term": "シアン",
+    "reading": "シアン",
+    "seq": 1059760,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "cyan",
+        "context": {
+          "term": "シアン",
+          "reading": "シアン"
+        }
+      }
+    ],
+    "g": [
+      "cyan"
+    ],
+    "g_th": [
+      "สีฟ้าอมเขียว; สีไซแอน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_6.json",
+    "bank_index": 1,
+    "entry_key": "シアン化合物",
+    "term": "シアン化合物",
+    "reading": "シアンかごうぶつ",
+    "seq": 1059770,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "cyanide",
+        "context": {
+          "term": "シアン化合物",
+          "reading": "シアンかごうぶつ"
+        }
+      }
+    ],
+    "g": [
+      "cyanide"
+    ],
+    "g_th": [
+      "ไซยาไนด์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_6.json",
+    "bank_index": 2,
+    "entry_key": "シアン化物",
+    "term": "シアン化物",
+    "reading": "シアンかぶつ",
+    "seq": 1059780,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "cyanide",
+        "context": {
+          "term": "シアン化物",
+          "reading": "シアンかぶつ"
+        }
+      }
+    ],
+    "g": [
+      "cyanide"
+    ],
+    "g_th": [
+      "ไซยาไนด์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_6.json",
+    "bank_index": 326,
+    "entry_key": "シャン",
+    "term": "シャン",
+    "reading": "シャン",
+    "seq": 1061830,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "beautiful",
+        "context": {
+          "term": "シャン",
+          "reading": "シャン"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "beautiful woman",
+        "context": {
+          "term": "シャン",
+          "reading": "シャン"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "beauty",
+        "context": {
+          "term": "シャン",
+          "reading": "シャン"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "plain woman; unattractive woman",
+        "context": {
+          "term": "シャン",
+          "reading": "シャン"
+        }
+      }
+    ],
+    "g": [
+      "beautiful",
+      "beautiful woman",
+      "beauty"
+    ],
+    "g_th": [
+      "สวยงาม",
+      "หญิงงาม",
+      "ความงาม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "plain woman; unattractive woman"
+    ],
+    "xr_th": [
+      "ผู้หญิงหน้าตาธรรมดา; ผู้หญิงไม่สวย"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_6.json",
+    "bank_index": 1152,
+    "entry_key": "スカート",
+    "term": "スカート",
+    "reading": "スカート",
+    "seq": 1067470,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "skirt (protective or decorative covering below a vehicle)",
+        "context": {
+          "term": "スカート",
+          "reading": "スカート"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "I like your sarong style skirt.",
+        "context": {
+          "term": "スカート",
+          "reading": "スカート",
+          "japanese_example": "あなたのサロン風のスカートが好きです。"
+        }
+      }
+    ],
+    "g": [
+      "skirt",
+      "skirt (protective or decorative covering below a vehicle)"
+    ],
+    "g_th": [
+      "กระโปรง",
+      "แผงบังใต้ท้องรถ (เพื่อป้องกันหรือตกแต่ง)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "あなたのサロン風のスカートが好きです。",
+        "en": "I like your sarong style skirt."
+      }
+    ],
+    "ex_th": [
+      "ฉันชอบกระโปรงสไตล์ซารองของคุณ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_6.json",
+    "bank_index": 1560,
+    "entry_key": "スチール",
+    "term": "スチール",
+    "reading": "スチール",
+    "seq": 1070120,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "steel guitar",
+        "context": {
+          "term": "スチール",
+          "reading": "スチール"
+        }
+      }
+    ],
+    "g": [
+      "steel",
+      "steel guitar"
+    ],
+    "g_th": [
+      "เหล็กกล้า",
+      "กีตาร์สตีล"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① steel",
+      "steel guitar; Hawaiian guitar"
+    ],
+    "xr_th": [
+      "① เหล็กกล้า",
+      "สตีลกีตาร์, กีตาร์ฮาวาย"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_6.json",
+    "bank_index": 1561,
+    "entry_key": "スティール",
+    "term": "スティール",
+    "reading": "スティール",
+    "seq": 1070120,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "steel guitar",
+        "context": {
+          "term": "スティール",
+          "reading": "スティール"
+        }
+      }
+    ],
+    "g": [
+      "steel",
+      "steel guitar"
+    ],
+    "g_th": [
+      "เหล็กกล้า",
+      "กีตาร์สตีล"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① steel",
+      "steel guitar; Hawaiian guitar"
+    ],
+    "xr_th": [
+      "① เหล็กกล้า",
+      "สตีลกีตาร์, กีตาร์ฮาวาย"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_6.json",
+    "bank_index": 1619,
+    "entry_key": "ステッキ",
+    "term": "ステッキ",
+    "reading": "ステッキ",
+    "seq": 1070510,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "cane",
+        "context": {
+          "term": "ステッキ",
+          "reading": "ステッキ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "wand",
+        "context": {
+          "term": "ステッキ",
+          "reading": "ステッキ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① cane; walking stick; staff",
+        "context": {
+          "term": "ステッキ",
+          "reading": "ステッキ"
+        }
+      }
+    ],
+    "g": [
+      "(walking) stick",
+      "cane",
+      "wand"
+    ],
+    "g_th": [
+      "ไม้เท้า",
+      "ไม้เท้า",
+      "คทา; ไม้กายสิทธิ์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① cane; walking stick; staff"
+    ],
+    "xr_th": [
+      "① ไม้เท้า; ไม้พยุงเดิน; คทา"
+    ],
+    "ex": [
+      {
+        "ja": "彼女は手にステッキをずっと持っている。",
+        "en": "She always keeps a stick in her hand."
+      }
+    ],
+    "ex_th": [
+      "เธอถือไม้เท้าไว้ในมือตลอดเวลา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_60.json",
+    "bank_index": 0,
+    "entry_key": "復調器",
+    "term": "復調器",
+    "reading": "ふくちょうき",
+    "seq": 1612430,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "demodulator",
+        "context": {
+          "term": "復調器",
+          "reading": "ふくちょうき"
+        }
+      }
+    ],
+    "g": [
+      "demodulator"
+    ],
+    "g_th": [
+      "เครื่องถอดสัญญาณมอดูเลต"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_60.json",
+    "bank_index": 2,
+    "entry_key": "直交性",
+    "term": "直交性",
+    "reading": "ちょっこうせい",
+    "seq": 1612440,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "orthogonal",
+        "context": {
+          "term": "直交性",
+          "reading": "ちょっこうせい"
+        }
+      }
+    ],
+    "g": [
+      "orthogonal",
+      "quadrature component"
+    ],
+    "g_th": [
+      "ตั้งฉากกัน",
+      "องค์ประกอบเฟสตั้งฉาก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_60.json",
+    "bank_index": 10,
+    "entry_key": "止めどなく",
+    "term": "止めどなく",
+    "reading": "とめどなく",
+    "seq": 1612460,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "endlessly",
+        "context": {
+          "term": "止めどなく",
+          "reading": "とめどなく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "ceaselessly",
+        "context": {
+          "term": "止めどなく",
+          "reading": "とめどなく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "nonstop",
+        "context": {
+          "term": "止めどなく",
+          "reading": "とめどなく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "incessantly",
+        "context": {
+          "term": "止めどなく",
+          "reading": "とめどなく"
+        }
+      }
+    ],
+    "g": [
+      "endlessly",
+      "ceaselessly",
+      "nonstop",
+      "incessantly"
+    ],
+    "g_th": [
+      "อย่างไม่รู้จบ",
+      "อย่างไม่หยุดหย่อน",
+      "อย่างต่อเนื่องไม่หยุด",
+      "อย่างไม่ขาดสาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "彼女の目から涙がとめどなく流れていた。",
+        "en": "An endless flow of tears fell from her eyes."
+      }
+    ],
+    "ex_th": [
+      "น้ำตาไหลรินจากดวงตาของเธออย่างไม่ขาดสาย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_60.json",
+    "bank_index": 11,
+    "entry_key": "止め処なく",
+    "term": "止め処なく",
+    "reading": "とめどなく",
+    "seq": 1612460,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "endlessly",
+        "context": {
+          "term": "止め処なく",
+          "reading": "とめどなく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "ceaselessly",
+        "context": {
+          "term": "止め処なく",
+          "reading": "とめどなく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "nonstop",
+        "context": {
+          "term": "止め処なく",
+          "reading": "とめどなく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "incessantly",
+        "context": {
+          "term": "止め処なく",
+          "reading": "とめどなく"
+        }
+      }
+    ],
+    "g": [
+      "endlessly",
+      "ceaselessly",
+      "nonstop",
+      "incessantly"
+    ],
+    "g_th": [
+      "อย่างไม่รู้จบ",
+      "อย่างไม่หยุดหย่อน",
+      "อย่างต่อเนื่องไม่หยุด",
+      "อย่างไม่ขาดสาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "彼女の目から涙がとめどなく流れていた。",
+        "en": "An endless flow of tears fell from her eyes."
+      }
+    ],
+    "ex_th": [
+      "น้ำตาไหลรินจากดวงตาของเธออย่างไม่ขาดสาย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_60.json",
+    "bank_index": 18,
+    "entry_key": "難なく",
+    "term": "難なく",
+    "reading": "なんなく",
+    "seq": 1612470,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "without trouble",
+        "context": {
+          "term": "難なく",
+          "reading": "なんなく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "easily",
+        "context": {
+          "term": "難なく",
+          "reading": "なんなく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "readily",
+        "context": {
+          "term": "難なく",
+          "reading": "なんなく"
+        }
+      }
+    ],
+    "g": [
+      "without trouble",
+      "easily",
+      "readily"
+    ],
+    "g_th": [
+      "อย่างง่ายดาย; โดยไม่ลำบาก",
+      "อย่างง่ายดาย",
+      "โดยง่าย; อย่างเต็มใจ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "彼はその手品を難無くやって見せた。",
+        "en": "He performed the trick with ease."
+      }
+    ],
+    "ex_th": [
+      "เขาแสดงมายากลนั้นให้ดูได้อย่างง่ายดาย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_60.json",
+    "bank_index": 19,
+    "entry_key": "難無く",
+    "term": "難無く",
+    "reading": "なんなく",
+    "seq": 1612470,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "without trouble",
+        "context": {
+          "term": "難無く",
+          "reading": "なんなく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "easily",
+        "context": {
+          "term": "難無く",
+          "reading": "なんなく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "readily",
+        "context": {
+          "term": "難無く",
+          "reading": "なんなく"
+        }
+      }
+    ],
+    "g": [
+      "without trouble",
+      "easily",
+      "readily"
+    ],
+    "g_th": [
+      "อย่างง่ายดาย; โดยไม่ลำบาก",
+      "อย่างง่ายดาย",
+      "โดยง่าย; อย่างเต็มใจ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "彼はその手品を難無くやって見せた。",
+        "en": "He performed the trick with ease."
+      }
+    ],
+    "ex_th": [
+      "เขาแสดงมายากลนั้นให้ดูได้อย่างง่ายดาย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_60.json",
+    "bank_index": 22,
+    "entry_key": "逃げ道",
+    "term": "逃げ道",
+    "reading": "にげみち",
+    "seq": 1612480,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "way out",
+        "context": {
+          "term": "逃げ道",
+          "reading": "にげみち"
+        }
+      }
+    ],
+    "g": [
+      "way out",
+      "means to escape",
+      "escape route"
+    ],
+    "g_th": [
+      "ทางออก; ทางหนี",
+      "วิธีหลบหนี",
+      "เส้นทางหลบหนี"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "彼女に逃げ道はない。",
+        "en": "There's no escape for her."
+      }
+    ],
+    "ex_th": [
+      "เธอไม่มีทางหนีแล้ว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_60.json",
+    "bank_index": 23,
+    "entry_key": "逃げ路",
+    "term": "逃げ路",
+    "reading": "にげみち",
+    "seq": 1612480,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "way out",
+        "context": {
+          "term": "逃げ路",
+          "reading": "にげみち"
+        }
+      }
+    ],
+    "g": [
+      "way out",
+      "means to escape",
+      "escape route"
+    ],
+    "g_th": [
+      "ทางออก; ทางหนี",
+      "วิธีหลบหนี",
+      "เส้นทางหลบหนี"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "彼女に逃げ道はない。",
+        "en": "There's no escape for her."
+      }
+    ],
+    "ex_th": [
+      "เธอไม่มีทางหนีแล้ว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_60.json",
+    "bank_index": 25,
+    "entry_key": "根っこ",
+    "term": "根っこ",
+    "reading": "ねっこ",
+    "seq": 1612490,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "base",
+        "context": {
+          "term": "根っこ",
+          "reading": "ねっこ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "foundation",
+        "context": {
+          "term": "根っこ",
+          "reading": "ねっこ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "origin",
+        "context": {
+          "term": "根っこ",
+          "reading": "ねっこ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "source",
+        "context": {
+          "term": "根っこ",
+          "reading": "ねっこ"
+        }
+      }
+    ],
+    "g": [
+      "root (of a plant)",
+      "stump (of a tree)",
+      "root (of a problem, etc.)",
+      "base",
+      "foundation",
+      "origin",
+      "source"
+    ],
+    "g_th": [
+      "ราก (ของพืช)",
+      "ตอไม้",
+      "รากเหง้า (ของปัญหา เป็นต้น)",
+      "ฐาน",
+      "รากฐาน",
+      "ต้นกำเนิด",
+      "แหล่งที่มา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_60.json",
+    "bank_index": 26,
+    "entry_key": "根っ子",
+    "term": "根っ子",
+    "reading": "ねっこ",
+    "seq": 1612490,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "base",
+        "context": {
+          "term": "根っ子",
+          "reading": "ねっこ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "foundation",
+        "context": {
+          "term": "根っ子",
+          "reading": "ねっこ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "origin",
+        "context": {
+          "term": "根っ子",
+          "reading": "ねっこ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "source",
+        "context": {
+          "term": "根っ子",
+          "reading": "ねっこ"
+        }
+      }
+    ],
+    "g": [
+      "root (of a plant)",
+      "stump (of a tree)",
+      "root (of a problem, etc.)",
+      "base",
+      "foundation",
+      "origin",
+      "source"
+    ],
+    "g_th": [
+      "ราก (ของพืช)",
+      "ตอไม้",
+      "รากเหง้า (ของปัญหา เป็นต้น)",
+      "ฐาน",
+      "รากฐาน",
+      "ต้นกำเนิด",
+      "แหล่งที่มา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_60.json",
+    "bank_index": 27,
+    "entry_key": "寝ぼける",
+    "term": "寝ぼける",
+    "reading": "ねぼける",
+    "seq": 1612500,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to say or do something nonsensical",
+        "context": {
+          "term": "寝ぼける",
+          "reading": "ねぼける"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to be talking nonsense",
+        "context": {
+          "term": "寝ぼける",
+          "reading": "ねぼける"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "to be indistinct (of a colour, etc.)",
+        "context": {
+          "term": "寝ぼける",
+          "reading": "ねぼける"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "to be dull",
+        "context": {
+          "term": "寝ぼける",
+          "reading": "ねぼける"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "to be blurred",
+        "context": {
+          "term": "寝ぼける",
+          "reading": "ねぼける"
+        }
+      }
+    ],
+    "g": [
+      "to be still half asleep",
+      "to be half awake",
+      "to be not yet quite awake",
+      "to say or do something nonsensical",
+      "to be talking nonsense",
+      "to be indistinct (of a colour, etc.)",
+      "to be dull",
+      "to be blurred"
+    ],
+    "g_th": [
+      "งัวเงีย",
+      "ครึ่งหลับครึ่งตื่น",
+      "ยังไม่ตื่นเต็มที่",
+      "พูดหรือทำสิ่งไร้สาระ",
+      "พูดจาเหลวไหล",
+      "ไม่ชัดเจน (เช่น สี)",
+      "หม่น; ไม่สดใส",
+      "พร่ามัว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "うちの弟は、よく寝ぼけて変なことを言い出す。",
+        "en": "My little brother gets delirious when he's sleepy. He says the weirdest things."
+      }
+    ],
+    "ex_th": [
+      "น้องชายของฉันมักจะงัวเงียแล้วพูดเรื่องแปลกๆ ออกมา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_60.json",
+    "bank_index": 28,
+    "entry_key": "寝惚ける",
+    "term": "寝惚ける",
+    "reading": "ねぼける",
+    "seq": 1612500,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to say or do something nonsensical",
+        "context": {
+          "term": "寝惚ける",
+          "reading": "ねぼける"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to be talking nonsense",
+        "context": {
+          "term": "寝惚ける",
+          "reading": "ねぼける"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "to be indistinct (of a colour, etc.)",
+        "context": {
+          "term": "寝惚ける",
+          "reading": "ねぼける"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "to be dull",
+        "context": {
+          "term": "寝惚ける",
+          "reading": "ねぼける"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "to be blurred",
+        "context": {
+          "term": "寝惚ける",
+          "reading": "ねぼける"
+        }
+      }
+    ],
+    "g": [
+      "to be still half asleep",
+      "to be half awake",
+      "to be not yet quite awake",
+      "to say or do something nonsensical",
+      "to be talking nonsense",
+      "to be indistinct (of a colour, etc.)",
+      "to be dull",
+      "to be blurred"
+    ],
+    "g_th": [
+      "งัวเงีย",
+      "ครึ่งหลับครึ่งตื่น",
+      "ยังไม่ตื่นเต็มที่",
+      "พูดหรือทำสิ่งไร้สาระ",
+      "พูดจาเหลวไหล",
+      "ไม่ชัดเจน (เช่น สี)",
+      "หม่น; ไม่สดใส",
+      "พร่ามัว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "うちの弟は、よく寝ぼけて変なことを言い出す。",
+        "en": "My little brother gets delirious when he's sleepy. He says the weirdest things."
+      }
+    ],
+    "ex_th": [
+      "น้องชายของฉันมักจะงัวเงียแล้วพูดเรื่องแปลกๆ ออกมา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_60.json",
+    "bank_index": 29,
+    "entry_key": "寝惚ける",
+    "term": "寝惚ける",
+    "reading": "ねとぼける",
+    "seq": 1612500,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to say or do something nonsensical",
+        "context": {
+          "term": "寝惚ける",
+          "reading": "ねとぼける"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to be talking nonsense",
+        "context": {
+          "term": "寝惚ける",
+          "reading": "ねとぼける"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "to be indistinct (of a colour, etc.)",
+        "context": {
+          "term": "寝惚ける",
+          "reading": "ねとぼける"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "to be dull",
+        "context": {
+          "term": "寝惚ける",
+          "reading": "ねとぼける"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "to be blurred",
+        "context": {
+          "term": "寝惚ける",
+          "reading": "ねとぼける"
+        }
+      }
+    ],
+    "g": [
+      "to be still half asleep",
+      "to be half awake",
+      "to be not yet quite awake",
+      "to say or do something nonsensical",
+      "to be talking nonsense",
+      "to be indistinct (of a colour, etc.)",
+      "to be dull",
+      "to be blurred"
+    ],
+    "g_th": [
+      "งัวเงีย",
+      "ครึ่งหลับครึ่งตื่น",
+      "ยังไม่ตื่นเต็มที่",
+      "พูดหรือทำสิ่งไร้สาระ",
+      "พูดจาเหลวไหล",
+      "ไม่ชัดเจน (เช่น สี)",
+      "หม่น; ไม่สดใส",
+      "พร่ามัว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "うちの弟は、よく寝ぼけて変なことを言い出す。",
+        "en": "My little brother gets delirious when he's sleepy. He says the weirdest things."
+      }
+    ],
+    "ex_th": [
+      "น้องชายของฉันมักจะงัวเงียแล้วพูดเรื่องแปลกๆ ออกมา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_60.json",
+    "bank_index": 34,
+    "entry_key": "引き締め",
+    "term": "引き締め",
+    "reading": "ひきしめ",
+    "seq": 1612510,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "tightening",
+        "context": {
+          "term": "引き締め",
+          "reading": "ひきしめ"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "A fiscal tightening policy is being enacted.",
+        "context": {
+          "term": "引き締め",
+          "reading": "ひきしめ",
+          "japanese_example": "金融引き締め政策が実施されている。"
+        }
+      }
+    ],
+    "g": [
+      "tightening"
+    ],
+    "g_th": [
+      "การรัดเข็มขัด; การดำเนินนโยบายการเงินแบบเข้มงวด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "金融引き締め政策が実施されている。",
+        "en": "A fiscal tightening policy is being enacted."
+      }
+    ],
+    "ex_th": [
+      "กำลังดำเนินนโยบายการเงินแบบเข้มงวด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_60.json",
+    "bank_index": 35,
+    "entry_key": "引締め",
+    "term": "引締め",
+    "reading": "ひきしめ",
+    "seq": 1612510,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "tightening",
+        "context": {
+          "term": "引締め",
+          "reading": "ひきしめ"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "A fiscal tightening policy is being enacted.",
+        "context": {
+          "term": "引締め",
+          "reading": "ひきしめ",
+          "japanese_example": "金融引き締め政策が実施されている。"
+        }
+      }
+    ],
+    "g": [
+      "tightening"
+    ],
+    "g_th": [
+      "การรัดเข็มขัด; การดำเนินนโยบายการเงินแบบเข้มงวด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "金融引き締め政策が実施されている。",
+        "en": "A fiscal tightening policy is being enacted."
+      }
+    ],
+    "ex_th": [
+      "กำลังดำเนินนโยบายการเงินแบบเข้มงวด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_60.json",
+    "bank_index": 36,
+    "entry_key": "密か",
+    "term": "密か",
+    "reading": "ひそか",
+    "seq": 1612520,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "secret",
+        "context": {
+          "term": "密か",
+          "reading": "ひそか"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "private",
+        "context": {
+          "term": "密か",
+          "reading": "ひそか"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "surreptitious",
+        "context": {
+          "term": "密か",
+          "reading": "ひそか"
+        }
+      }
+    ],
+    "g": [
+      "secret",
+      "private",
+      "surreptitious"
+    ],
+    "g_th": [
+      "ลับ; เป็นความลับ",
+      "ส่วนตัว",
+      "ลับ ๆ; แอบทำ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "彼はひそかにあなたの財産を狙っていますよ。",
+        "en": "He has designs on your property."
+      }
+    ],
+    "ex_th": [
+      "เขากำลังแอบหมายปองทรัพย์สินของคุณอยู่นะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_60.json",
+    "bank_index": 37,
+    "entry_key": "秘か",
+    "term": "秘か",
+    "reading": "ひそか",
+    "seq": 1612520,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "secret",
+        "context": {
+          "term": "秘か",
+          "reading": "ひそか"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "private",
+        "context": {
+          "term": "秘か",
+          "reading": "ひそか"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "surreptitious",
+        "context": {
+          "term": "秘か",
+          "reading": "ひそか"
+        }
+      }
+    ],
+    "g": [
+      "secret",
+      "private",
+      "surreptitious"
+    ],
+    "g_th": [
+      "ลับ; เป็นความลับ",
+      "ส่วนตัว",
+      "ลับ ๆ; แอบทำ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "彼はひそかにあなたの財産を狙っていますよ。",
+        "en": "He has designs on your property."
+      }
+    ],
+    "ex_th": [
+      "เขากำลังแอบหมายปองทรัพย์สินของคุณอยู่นะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_60.json",
+    "bank_index": 38,
+    "entry_key": "窃か",
+    "term": "窃か",
+    "reading": "ひそか",
+    "seq": 1612520,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "secret",
+        "context": {
+          "term": "窃か",
+          "reading": "ひそか"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "private",
+        "context": {
+          "term": "窃か",
+          "reading": "ひそか"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "surreptitious",
+        "context": {
+          "term": "窃か",
+          "reading": "ひそか"
+        }
+      }
+    ],
+    "g": [
+      "secret",
+      "private",
+      "surreptitious"
+    ],
+    "g_th": [
+      "ลับ; เป็นความลับ",
+      "ส่วนตัว",
+      "ลับ ๆ; แอบทำ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "彼はひそかにあなたの財産を狙っていますよ。",
+        "en": "He has designs on your property."
+      }
+    ],
+    "ex_th": [
+      "เขากำลังแอบหมายปองทรัพย์สินของคุณอยู่นะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_60.json",
+    "bank_index": 39,
+    "entry_key": "私か",
+    "term": "私か",
+    "reading": "ひそか",
+    "seq": 1612520,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "secret",
+        "context": {
+          "term": "私か",
+          "reading": "ひそか"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "private",
+        "context": {
+          "term": "私か",
+          "reading": "ひそか"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "surreptitious",
+        "context": {
+          "term": "私か",
+          "reading": "ひそか"
+        }
+      }
+    ],
+    "g": [
+      "secret",
+      "private",
+      "surreptitious"
+    ],
+    "g_th": [
+      "ลับ; เป็นความลับ",
+      "ส่วนตัว",
+      "ลับ ๆ; แอบทำ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "彼はひそかにあなたの財産を狙っていますよ。",
+        "en": "He has designs on your property."
+      }
+    ],
+    "ex_th": [
+      "เขากำลังแอบหมายปองทรัพย์สินของคุณอยู่นะ"
+    ]
+  }
+]

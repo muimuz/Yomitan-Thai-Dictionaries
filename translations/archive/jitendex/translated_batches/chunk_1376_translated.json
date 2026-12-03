@@ -1,0 +1,2310 @@
+[
+  {
+    "bank_file": "term_bank_79.json",
+    "bank_index": 27,
+    "entry_key": "決議事項",
+    "term": "決議事項",
+    "reading": "けつぎじこう",
+    "seq": 1805930,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "resolutions",
+        "context": {
+          "term": "決議事項",
+          "reading": "けつぎじこう"
+        }
+      }
+    ],
+    "g": [
+      "resolutions"
+    ],
+    "g_th": [
+      "มติ; ข้อมติ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_79.json",
+    "bank_index": 28,
+    "entry_key": "決議案",
+    "term": "決議案",
+    "reading": "けつぎあん",
+    "seq": 1805940,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "resolutions",
+        "context": {
+          "term": "決議案",
+          "reading": "けつぎあん"
+        }
+      }
+    ],
+    "g": [
+      "resolutions"
+    ],
+    "g_th": [
+      "มติ; ข้อมติ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "我々はその決議案に賛成投票をした。",
+        "en": "We voted for the resolution."
+      }
+    ],
+    "ex_th": [
+      "พวกเราลงคะแนนเห็นชอบกับมติดังกล่าว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_79.json",
+    "bank_index": 29,
+    "entry_key": "決議権",
+    "term": "決議権",
+    "reading": "けつぎけん",
+    "seq": 1805950,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "voting rights",
+        "context": {
+          "term": "決議権",
+          "reading": "けつぎけん"
+        }
+      }
+    ],
+    "g": [
+      "voting rights"
+    ],
+    "g_th": [
+      "สิทธิในการออกเสียง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_79.json",
+    "bank_index": 31,
+    "entry_key": "決議機関",
+    "term": "決議機関",
+    "reading": "けつぎきかん",
+    "seq": 1805960,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "caucus",
+        "context": {
+          "term": "決議機関",
+          "reading": "けつぎきかん"
+        }
+      }
+    ],
+    "g": [
+      "voting body",
+      "caucus"
+    ],
+    "g_th": [
+      "องค์กรลงมติ",
+      "กลุ่มสมาชิกพรรคที่ประชุมหารือ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_79.json",
+    "bank_index": 33,
+    "entry_key": "歳旦",
+    "term": "歳旦",
+    "reading": "さいたん",
+    "seq": 1805990,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "morning of New Year's Day",
+        "context": {
+          "term": "歳旦",
+          "reading": "さいたん"
+        }
+      }
+    ],
+    "g": [
+      "New Year's morning",
+      "morning of New Year's Day",
+      "New Year's Day"
+    ],
+    "g_th": [
+      "เช้าวันขึ้นปีใหม่",
+      "เช้าวันขึ้นปีใหม่",
+      "วันขึ้นปีใหม่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "② New Year's morning; morning of New Year's Day"
+    ],
+    "xr_th": [
+      "เช้าวันขึ้นปีใหม่ หรือ เช้าวันปีใหม่"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_79.json",
+    "bank_index": 35,
+    "entry_key": "歳次",
+    "term": "歳次",
+    "reading": "さいじ",
+    "seq": 1806000,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "year",
+        "context": {
+          "term": "歳次",
+          "reading": "さいじ"
+        }
+      }
+    ],
+    "g": [
+      "year"
+    ],
+    "g_th": [
+      "ปี"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_79.json",
+    "bank_index": 45,
+    "entry_key": "歳歳",
+    "term": "歳歳",
+    "reading": "さいさい",
+    "seq": 1806040,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "annual",
+        "context": {
+          "term": "歳歳",
+          "reading": "さいさい"
+        }
+      }
+    ],
+    "g": [
+      "annual"
+    ],
+    "g_th": [
+      "ประจำปี"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_79.json",
+    "bank_index": 46,
+    "entry_key": "歳々",
+    "term": "歳々",
+    "reading": "さいさい",
+    "seq": 1806040,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "annual",
+        "context": {
+          "term": "歳々",
+          "reading": "さいさい"
+        }
+      }
+    ],
+    "g": [
+      "annual"
+    ],
+    "g_th": [
+      "ประจำปี"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_79.json",
+    "bank_index": 49,
+    "entry_key": "刮目",
+    "term": "刮目",
+    "reading": "かつもく",
+    "seq": 1806060,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "close attention",
+        "context": {
+          "term": "刮目",
+          "reading": "かつもく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "(watching with) keen interest",
+        "context": {
+          "term": "刮目",
+          "reading": "かつもく"
+        }
+      }
+    ],
+    "g": [
+      "close attention",
+      "(watching with) keen interest"
+    ],
+    "g_th": [
+      "ความใส่ใจอย่างใกล้ชิด",
+      "การเฝ้าดูด้วยความสนใจอย่างมาก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_79.json",
+    "bank_index": 50,
+    "entry_key": "活目",
+    "term": "活目",
+    "reading": "かつもく",
+    "seq": 1806060,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "close attention",
+        "context": {
+          "term": "活目",
+          "reading": "かつもく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "(watching with) keen interest",
+        "context": {
+          "term": "活目",
+          "reading": "かつもく"
+        }
+      }
+    ],
+    "g": [
+      "close attention",
+      "(watching with) keen interest"
+    ],
+    "g_th": [
+      "ความใส่ใจอย่างใกล้ชิด",
+      "การเฝ้าดูด้วยความสนใจอย่างมาก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_79.json",
+    "bank_index": 52,
+    "entry_key": "越中褌",
+    "term": "越中褌",
+    "reading": "えっちゅうふんどし",
+    "seq": 1806070,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "G-string",
+        "context": {
+          "term": "越中褌",
+          "reading": "えっちゅうふんどし"
+        }
+      }
+    ],
+    "g": [
+      "string loincloth",
+      "G-string"
+    ],
+    "g_th": [
+      "ผ้าเตี่ยวแบบสายคาด",
+      "จีสตริง; กางเกงชั้นในแบบสายเส้นเล็ก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_79.json",
+    "bank_index": 53,
+    "entry_key": "越中ふんどし",
+    "term": "越中ふんどし",
+    "reading": "えっちゅうふんどし",
+    "seq": 1806070,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "G-string",
+        "context": {
+          "term": "越中ふんどし",
+          "reading": "えっちゅうふんどし"
+        }
+      }
+    ],
+    "g": [
+      "string loincloth",
+      "G-string"
+    ],
+    "g_th": [
+      "ผ้าเตี่ยวแบบสายคาด",
+      "จีสตริง; กางเกงชั้นในแบบสายเส้นเล็ก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_79.json",
+    "bank_index": 367,
+    "entry_key": "目の色",
+    "term": "目の色",
+    "reading": "めのいろ",
+    "seq": 1807880,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "look",
+        "context": {
+          "term": "目の色",
+          "reading": "めのいろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "countenance",
+        "context": {
+          "term": "目の色",
+          "reading": "めのいろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "appearance",
+        "context": {
+          "term": "目の色",
+          "reading": "めのいろ"
+        }
+      }
+    ],
+    "g": [
+      "eye color",
+      "eye colour",
+      "expression (of the eyes)",
+      "look",
+      "countenance",
+      "appearance"
+    ],
+    "g_th": [
+      "สีตา",
+      "สีตา",
+      "สีหน้าและแววตา",
+      "แววตา; สีหน้า",
+      "สีหน้า; ใบหน้า",
+      "รูปลักษณ์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_79.json",
+    "bank_index": 368,
+    "entry_key": "眼の色",
+    "term": "眼の色",
+    "reading": "めのいろ",
+    "seq": 1807880,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "look",
+        "context": {
+          "term": "眼の色",
+          "reading": "めのいろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "countenance",
+        "context": {
+          "term": "眼の色",
+          "reading": "めのいろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "appearance",
+        "context": {
+          "term": "眼の色",
+          "reading": "めのいろ"
+        }
+      }
+    ],
+    "g": [
+      "eye color",
+      "eye colour",
+      "expression (of the eyes)",
+      "look",
+      "countenance",
+      "appearance"
+    ],
+    "g_th": [
+      "สีตา",
+      "สีตา",
+      "สีหน้าและแววตา",
+      "แววตา; สีหน้า",
+      "สีหน้า; ใบหน้า",
+      "รูปลักษณ์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_79.json",
+    "bank_index": 816,
+    "entry_key": "硬化症",
+    "term": "硬化症",
+    "reading": "こうかしょう",
+    "seq": 1810670,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "sclerosis",
+        "context": {
+          "term": "硬化症",
+          "reading": "こうかしょう"
+        }
+      }
+    ],
+    "g": [
+      "sclerosis"
+    ],
+    "g_th": [
+      "ภาวะเนื้อเยื่อแข็งตัว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_8.json",
+    "bank_index": 0,
+    "entry_key": "トレンド",
+    "term": "トレンド",
+    "reading": "トレンド",
+    "seq": 1087340,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "trend",
+        "context": {
+          "term": "トレンド",
+          "reading": "トレンド"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "The question here is one of creating the framework with which we can outline the social trend.",
+        "context": {
+          "term": "トレンド",
+          "reading": "トレンド",
+          "japanese_example": "ここでの問題は、社会のトレンドを概観できるような枠組みを創出することである。"
+        }
+      }
+    ],
+    "g": [
+      "trend"
+    ],
+    "g_th": [
+      "แนวโน้ม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "ここでの問題は、社会のトレンドを概観できるような枠組みを創出することである。",
+        "en": "The question here is one of creating the framework with which we can outline the social trend."
+      }
+    ],
+    "ex_th": [
+      "ประเด็นในที่นี้คือการสร้างกรอบที่ช่วยให้มองเห็นภาพรวมของแนวโน้มทางสังคมได้"
+    ]
+  },
+  {
+    "bank_file": "term_bank_8.json",
+    "bank_index": 1,
+    "entry_key": "トローチ",
+    "term": "トローチ",
+    "reading": "トローチ",
+    "seq": 1087350,
+    "needs": [
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "These cough lozenges taste bitter but they will do you much good.",
+        "context": {
+          "term": "トローチ",
+          "reading": "トローチ",
+          "japanese_example": "この咳止め用トローチは苦味があるがよくきく。"
+        }
+      }
+    ],
+    "g": [
+      "troche",
+      "(throat) lozenge",
+      "cough drop"
+    ],
+    "g_th": [
+      "ยาอม",
+      "ยาอมแก้เจ็บคอ",
+      "ยาอมแก้ไอ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "この咳止め用トローチは苦味があるがよくきく。",
+        "en": "These cough lozenges taste bitter but they will do you much good."
+      }
+    ],
+    "ex_th": [
+      "ยาอมแก้ไอนี้มีรสขมแต่ได้ผลดีมาก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_8.json",
+    "bank_index": 2,
+    "entry_key": "トローリング",
+    "term": "トローリング",
+    "reading": "トローリング",
+    "seq": 1087360,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "trolling",
+        "context": {
+          "term": "トローリング",
+          "reading": "トローリング"
+        }
+      }
+    ],
+    "g": [
+      "trolling"
+    ],
+    "g_th": [
+      "การลากเหยื่อตกปลา; การก่อกวนบนอินเทอร์เน็ต"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_8.json",
+    "bank_index": 230,
+    "entry_key": "ドラフトビール",
+    "term": "ドラフトビール",
+    "reading": "ドラフトビール",
+    "seq": 1088820,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "unpasteurized beer",
+        "context": {
+          "term": "ドラフトビール",
+          "reading": "ドラフトビール"
+        }
+      }
+    ],
+    "g": [
+      "unpasteurized beer"
+    ],
+    "g_th": [
+      "เบียร์สดไม่ผ่านการพาสเจอไรซ์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "unpasteurized beer"
+    ],
+    "xr_th": [
+      "เบียร์ที่ไม่ผ่านการพาสเจอไรซ์"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_8.json",
+    "bank_index": 231,
+    "entry_key": "ドラフト・ビール",
+    "term": "ドラフト・ビール",
+    "reading": "ドラフト・ビール",
+    "seq": 1088820,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "unpasteurized beer",
+        "context": {
+          "term": "ドラフト・ビール",
+          "reading": "ドラフト・ビール"
+        }
+      }
+    ],
+    "g": [
+      "unpasteurized beer"
+    ],
+    "g_th": [
+      "เบียร์สดไม่ผ่านการพาสเจอไรซ์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "unpasteurized beer"
+    ],
+    "xr_th": [
+      "เบียร์ที่ไม่ผ่านการพาสเจอไรซ์"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_8.json",
+    "bank_index": 770,
+    "entry_key": "ネーム",
+    "term": "ネーム",
+    "reading": "ネーム",
+    "seq": 1092430,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "name",
+        "context": {
+          "term": "ネーム",
+          "reading": "ネーム"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "nameplate",
+        "context": {
+          "term": "ネーム",
+          "reading": "ネーム"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "caption",
+        "context": {
+          "term": "ネーム",
+          "reading": "ネーム"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "storyboard",
+        "context": {
+          "term": "ネーム",
+          "reading": "ネーム"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "rough draft",
+        "context": {
+          "term": "ネーム",
+          "reading": "ネーム"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "dialogue in a speech balloon",
+        "context": {
+          "term": "ネーム",
+          "reading": "ネーム"
+        }
+      }
+    ],
+    "g": [
+      "name",
+      "nameplate",
+      "caption",
+      "storyboard",
+      "rough draft",
+      "dialogue in a speech balloon"
+    ],
+    "g_th": [
+      "ชื่อ",
+      "ป้ายชื่อ",
+      "คำบรรยายภาพ",
+      "สตอรีบอร์ด; ลำดับภาพร่าง",
+      "ร่างคร่าว ๆ",
+      "ข้อความบทสนทนาในบอลลูนคำพูด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "nameplate"
+    ],
+    "xr_th": [
+      "ป้ายชื่อ"
+    ],
+    "ex": [
+      {
+        "ja": "昔の作品ですが、ネーム無しで好き放題やってしまったので無駄に長いです。",
+        "en": "This is an early work, I did it freely without storyboarding so it's unreasonably long."
+      }
+    ],
+    "ex_th": [
+      "เป็นผลงานสมัยก่อนครับ เพราะวาดตามใจชอบโดยไม่ได้ร่างสตอรีบอร์ดไว้ก่อน เรื่องก็เลยยาวเกินความจำเป็น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_8.json",
+    "bank_index": 1630,
+    "entry_key": "バザー",
+    "term": "バザー",
+    "reading": "バザー",
+    "seq": 1098360,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "charitable fund-raising fair (e.g. for an organization)",
+        "context": {
+          "term": "バザー",
+          "reading": "バザー"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "bazaar",
+        "context": {
+          "term": "バザー",
+          "reading": "バザー"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "bazar",
+        "context": {
+          "term": "バザー",
+          "reading": "バザー"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① bazaar; bazar",
+        "context": {
+          "term": "バザー",
+          "reading": "バザー"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "The bazaar ended a great success.",
+        "context": {
+          "term": "バザー",
+          "reading": "バザー",
+          "japanese_example": "バザーは盛況のうちに終わった。"
+        }
+      }
+    ],
+    "g": [
+      "charitable fund-raising fair (e.g. for an organization)",
+      "charity bazaar",
+      "bazaar",
+      "bazar"
+    ],
+    "g_th": [
+      "งานออกร้านเพื่อระดมทุนการกุศล (เช่น ให้แก่องค์กร)",
+      "ตลาดนัดการกุศล",
+      "ตลาดนัดการกุศล",
+      "ตลาดนัดการกุศล"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① bazaar; bazar"
+    ],
+    "xr_th": [
+      "① ตลาดนัด; ตลาดนัดการกุศล"
+    ],
+    "ex": [
+      {
+        "ja": "バザーは盛況のうちに終わった。",
+        "en": "The bazaar ended a great success."
+      }
+    ],
+    "ex_th": [
+      "งานตลาดนัดจบลงอย่างประสบความสำเร็จ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_80.json",
+    "bank_index": 1,
+    "entry_key": "詩魂",
+    "term": "詩魂",
+    "reading": "しこん",
+    "seq": 1816780,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "poetic sentiment",
+        "context": {
+          "term": "詩魂",
+          "reading": "しこん"
+        }
+      }
+    ],
+    "g": [
+      "poetic sentiment"
+    ],
+    "g_th": [
+      "อารมณ์กวี"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_80.json",
+    "bank_index": 2,
+    "entry_key": "詩語",
+    "term": "詩語",
+    "reading": "しご",
+    "seq": 1816790,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "poetic word",
+        "context": {
+          "term": "詩語",
+          "reading": "しご"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "words used in poetry",
+        "context": {
+          "term": "詩語",
+          "reading": "しご"
+        }
+      }
+    ],
+    "g": [
+      "poetic diction",
+      "poetic word",
+      "words used in poetry"
+    ],
+    "g_th": [
+      "ถ้อยคำทางกวีนิพนธ์",
+      "ถ้อยคำเชิงกวี",
+      "ถ้อยคำที่ใช้ในบทกวี"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_80.json",
+    "bank_index": 5,
+    "entry_key": "詩趣",
+    "term": "詩趣",
+    "reading": "ししゅ",
+    "seq": 1816820,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "poetic",
+        "context": {
+          "term": "詩趣",
+          "reading": "ししゅ"
+        }
+      }
+    ],
+    "g": [
+      "poetic"
+    ],
+    "g_th": [
+      "เชิงกวี; มีลักษณะเป็นบทกวี"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_80.json",
+    "bank_index": 7,
+    "entry_key": "詩選",
+    "term": "詩選",
+    "reading": "しせん",
+    "seq": 1816840,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "selected poems",
+        "context": {
+          "term": "詩選",
+          "reading": "しせん"
+        }
+      }
+    ],
+    "g": [
+      "selected poems"
+    ],
+    "g_th": [
+      "บทกวีคัดสรร"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_80.json",
+    "bank_index": 8,
+    "entry_key": "詩興",
+    "term": "詩興",
+    "reading": "しきょう",
+    "seq": 1816850,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "poetic inspiration",
+        "context": {
+          "term": "詩興",
+          "reading": "しきょう"
+        }
+      }
+    ],
+    "g": [
+      "poetic inspiration"
+    ],
+    "g_th": [
+      "แรงบันดาลใจในการแต่งบทกวี"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_80.json",
+    "bank_index": 17,
+    "entry_key": "志気",
+    "term": "志気",
+    "reading": "しき",
+    "seq": 1816880,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "determination",
+        "context": {
+          "term": "志気",
+          "reading": "しき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "esprit de corps",
+        "context": {
+          "term": "志気",
+          "reading": "しき"
+        }
+      }
+    ],
+    "g": [
+      "determination",
+      "esprit de corps"
+    ],
+    "g_th": [
+      "ความมุ่งมั่น",
+      "ขวัญและความสามัคคีของหมู่คณะ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_80.json",
+    "bank_index": 19,
+    "entry_key": "志望者",
+    "term": "志望者",
+    "reading": "しぼうしゃ",
+    "seq": 1816890,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "candidate",
+        "context": {
+          "term": "志望者",
+          "reading": "しぼうしゃ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "applicant",
+        "context": {
+          "term": "志望者",
+          "reading": "しぼうしゃ"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "The applicant impressed the examiner favorably.",
+        "context": {
+          "term": "志望者",
+          "reading": "しぼうしゃ",
+          "japanese_example": "その志望者は試験官に好ましい印象を与えた。"
+        }
+      }
+    ],
+    "g": [
+      "candidate",
+      "applicant"
+    ],
+    "g_th": [
+      "ผู้สมัคร; ผู้เข้าชิง",
+      "ผู้สมัคร"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "その志望者は試験官に好ましい印象を与えた。",
+        "en": "The applicant impressed the examiner favorably."
+      }
+    ],
+    "ex_th": [
+      "ผู้สมัครคนนั้นสร้างความประทับใจที่ดีแก่ผู้คุมสอบ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_80.json",
+    "bank_index": 21,
+    "entry_key": "志操",
+    "term": "志操",
+    "reading": "しそう",
+    "seq": 1816900,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "principle",
+        "context": {
+          "term": "志操",
+          "reading": "しそう"
+        }
+      }
+    ],
+    "g": [
+      "principle"
+    ],
+    "g_th": [
+      "หลักการ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_80.json",
+    "bank_index": 24,
+    "entry_key": "耳下腺炎",
+    "term": "耳下腺炎",
+    "reading": "じかせんえん",
+    "seq": 1816930,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "mumps",
+        "context": {
+          "term": "耳下腺炎",
+          "reading": "じかせんえん"
+        }
+      }
+    ],
+    "g": [
+      "mumps",
+      "parotitis"
+    ],
+    "g_th": [
+      "คางทูม",
+      "ต่อมน้ำลายพาโรติดอักเสบ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_80.json",
+    "bank_index": 26,
+    "entry_key": "耳介",
+    "term": "耳介",
+    "reading": "じかい",
+    "seq": 1816950,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "pinna",
+        "context": {
+          "term": "耳介",
+          "reading": "じかい"
+        }
+      }
+    ],
+    "g": [
+      "auricle",
+      "pinna"
+    ],
+    "g_th": [
+      "ใบหู",
+      "ใบหูส่วนที่มองเห็นได้; ใบหู"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_80.json",
+    "bank_index": 31,
+    "entry_key": "耳垂れ",
+    "term": "耳垂れ",
+    "reading": "みみだれ",
+    "seq": 1816980,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "ear discharge",
+        "context": {
+          "term": "耳垂れ",
+          "reading": "みみだれ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "question mark",
+        "context": {
+          "term": "耳垂れ",
+          "reading": "みみだれ"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "I have a discharge from my left ear.",
+        "context": {
+          "term": "耳垂れ",
+          "reading": "みみだれ",
+          "japanese_example": "左耳から耳だれが出ます。"
+        }
+      }
+    ],
+    "g": [
+      "ear discharge",
+      "running ear",
+      "question mark"
+    ],
+    "g_th": [
+      "ของเหลวที่ไหลออกจากหู",
+      "อาการหูน้ำหนวก",
+      "เครื่องหมายคำถาม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "printing jargon"
+    ],
+    "n_th": [
+      "ศัพท์เฉพาะทางการพิมพ์"
+    ],
+    "xr": [
+      "question mark"
+    ],
+    "xr_th": [
+      "เครื่องหมายคำถาม"
+    ],
+    "ex": [
+      {
+        "ja": "左耳から耳だれが出ます。",
+        "en": "I have a discharge from my left ear."
+      }
+    ],
+    "ex_th": [
+      "มีของเหลวไหลออกจากหูซ้าย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_80.json",
+    "bank_index": 32,
+    "entry_key": "耳だれ",
+    "term": "耳だれ",
+    "reading": "みみだれ",
+    "seq": 1816980,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "ear discharge",
+        "context": {
+          "term": "耳だれ",
+          "reading": "みみだれ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "question mark",
+        "context": {
+          "term": "耳だれ",
+          "reading": "みみだれ"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "I have a discharge from my left ear.",
+        "context": {
+          "term": "耳だれ",
+          "reading": "みみだれ",
+          "japanese_example": "左耳から耳だれが出ます。"
+        }
+      }
+    ],
+    "g": [
+      "ear discharge",
+      "running ear",
+      "question mark"
+    ],
+    "g_th": [
+      "ของเหลวที่ไหลออกจากหู",
+      "อาการหูน้ำหนวก",
+      "เครื่องหมายคำถาม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "printing jargon"
+    ],
+    "n_th": [
+      "ศัพท์เฉพาะทางการพิมพ์"
+    ],
+    "xr": [
+      "question mark"
+    ],
+    "xr_th": [
+      "เครื่องหมายคำถาม"
+    ],
+    "ex": [
+      {
+        "ja": "左耳から耳だれが出ます。",
+        "en": "I have a discharge from my left ear."
+      }
+    ],
+    "ex_th": [
+      "มีของเหลวไหลออกจากหูซ้าย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_80.json",
+    "bank_index": 33,
+    "entry_key": "耳漏",
+    "term": "耳漏",
+    "reading": "みみだれ",
+    "seq": 1816980,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "ear discharge",
+        "context": {
+          "term": "耳漏",
+          "reading": "みみだれ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "question mark",
+        "context": {
+          "term": "耳漏",
+          "reading": "みみだれ"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "I have a discharge from my left ear.",
+        "context": {
+          "term": "耳漏",
+          "reading": "みみだれ",
+          "japanese_example": "左耳から耳だれが出ます。"
+        }
+      }
+    ],
+    "g": [
+      "ear discharge",
+      "running ear",
+      "question mark"
+    ],
+    "g_th": [
+      "ของเหลวที่ไหลออกจากหู",
+      "อาการหูน้ำหนวก",
+      "เครื่องหมายคำถาม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "printing jargon"
+    ],
+    "n_th": [
+      "ศัพท์เฉพาะทางการพิมพ์"
+    ],
+    "xr": [
+      "question mark"
+    ],
+    "xr_th": [
+      "เครื่องหมายคำถาม"
+    ],
+    "ex": [
+      {
+        "ja": "左耳から耳だれが出ます。",
+        "en": "I have a discharge from my left ear."
+      }
+    ],
+    "ex_th": [
+      "มีของเหลวไหลออกจากหูซ้าย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_80.json",
+    "bank_index": 36,
+    "entry_key": "耳くそ",
+    "term": "耳くそ",
+    "reading": "みみくそ",
+    "seq": 1817000,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "cerumen",
+        "context": {
+          "term": "耳くそ",
+          "reading": "みみくそ"
+        }
+      }
+    ],
+    "g": [
+      "earwax",
+      "cerumen"
+    ],
+    "g_th": [
+      "ขี้หู",
+      "ขี้หู"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_80.json",
+    "bank_index": 37,
+    "entry_key": "耳屎",
+    "term": "耳屎",
+    "reading": "みみくそ",
+    "seq": 1817000,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "cerumen",
+        "context": {
+          "term": "耳屎",
+          "reading": "みみくそ"
+        }
+      }
+    ],
+    "g": [
+      "earwax",
+      "cerumen"
+    ],
+    "g_th": [
+      "ขี้หู",
+      "ขี้หู"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_80.json",
+    "bank_index": 38,
+    "entry_key": "耳糞",
+    "term": "耳糞",
+    "reading": "みみくそ",
+    "seq": 1817000,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "cerumen",
+        "context": {
+          "term": "耳糞",
+          "reading": "みみくそ"
+        }
+      }
+    ],
+    "g": [
+      "earwax",
+      "cerumen"
+    ],
+    "g_th": [
+      "ขี้หู",
+      "ขี้หู"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_80.json",
+    "bank_index": 40,
+    "entry_key": "耳殻",
+    "term": "耳殻",
+    "reading": "じかく",
+    "seq": 1817020,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "pinna",
+        "context": {
+          "term": "耳殻",
+          "reading": "じかく"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "auricle; pinna",
+        "context": {
+          "term": "耳殻",
+          "reading": "じかく"
+        }
+      }
+    ],
+    "g": [
+      "auricle",
+      "pinna"
+    ],
+    "g_th": [
+      "ใบหู",
+      "ใบหูส่วนที่มองเห็นได้; ใบหู"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "auricle; pinna"
+    ],
+    "xr_th": [
+      "ใบหู; ส่วนใบหูที่มองเห็นได้"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_80.json",
+    "bank_index": 45,
+    "entry_key": "耳遠い",
+    "term": "耳遠い",
+    "reading": "みみどおい",
+    "seq": 1817050,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "hard of hearing",
+        "context": {
+          "term": "耳遠い",
+          "reading": "みみどおい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "unfamiliar",
+        "context": {
+          "term": "耳遠い",
+          "reading": "みみどおい"
+        }
+      }
+    ],
+    "g": [
+      "hard of hearing",
+      "unfamiliar"
+    ],
+    "g_th": [
+      "หูตึง; ได้ยินไม่ชัด",
+      "ไม่คุ้นเคย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_80.json",
+    "bank_index": 46,
+    "entry_key": "耳漏",
+    "term": "耳漏",
+    "reading": "じろう",
+    "seq": 1817060,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "ear discharge",
+        "context": {
+          "term": "耳漏",
+          "reading": "じろう"
+        }
+      }
+    ],
+    "g": [
+      "otorrhea",
+      "ear discharge"
+    ],
+    "g_th": [
+      "อาการหูน้ำหนวก",
+      "ของเหลวที่ไหลออกจากหู"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_80.json",
+    "bank_index": 48,
+    "entry_key": "耳語",
+    "term": "耳語",
+    "reading": "じご",
+    "seq": 1817070,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "whispering",
+        "context": {
+          "term": "耳語",
+          "reading": "じご"
+        }
+      }
+    ],
+    "g": [
+      "whispering"
+    ],
+    "g_th": [
+      "การกระซิบ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_80.json",
+    "bank_index": 51,
+    "entry_key": "耳こすり",
+    "term": "耳こすり",
+    "reading": "みみこすり",
+    "seq": 1817090,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "snide remark",
+        "context": {
+          "term": "耳こすり",
+          "reading": "みみこすり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "insinuation",
+        "context": {
+          "term": "耳こすり",
+          "reading": "みみこすり"
+        }
+      }
+    ],
+    "g": [
+      "whispering into someone's ear",
+      "snide remark",
+      "sly dig",
+      "insinuation"
+    ],
+    "g_th": [
+      "การกระซิบข้างหู",
+      "คำพูดเหน็บแนม",
+      "การเหน็บแนม",
+      "การพูดเป็นนัย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_80.json",
+    "bank_index": 52,
+    "entry_key": "耳擦り",
+    "term": "耳擦り",
+    "reading": "みみこすり",
+    "seq": 1817090,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "snide remark",
+        "context": {
+          "term": "耳擦り",
+          "reading": "みみこすり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "insinuation",
+        "context": {
+          "term": "耳擦り",
+          "reading": "みみこすり"
+        }
+      }
+    ],
+    "g": [
+      "whispering into someone's ear",
+      "snide remark",
+      "sly dig",
+      "insinuation"
+    ],
+    "g_th": [
+      "การกระซิบข้างหู",
+      "คำพูดเหน็บแนม",
+      "การเหน็บแนม",
+      "การพูดเป็นนัย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_80.json",
+    "bank_index": 53,
+    "entry_key": "耐久力",
+    "term": "耐久力",
+    "reading": "たいきゅうりょく",
+    "seq": 1817150,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "durability",
+        "context": {
+          "term": "耐久力",
+          "reading": "たいきゅうりょく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "persistence",
+        "context": {
+          "term": "耐久力",
+          "reading": "たいきゅうりょく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "stamina",
+        "context": {
+          "term": "耐久力",
+          "reading": "たいきゅうりょく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "endurance",
+        "context": {
+          "term": "耐久力",
+          "reading": "たいきゅうりょく"
+        }
+      }
+    ],
+    "g": [
+      "durability",
+      "persistence",
+      "stamina",
+      "endurance",
+      "staying power"
+    ],
+    "g_th": [
+      "ความทนทาน",
+      "ความทรหด; ความอึด",
+      "กำลังวังชา",
+      "ความอดทน",
+      "พลังความอึด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "１万メートルを走るには大いに耐久力を必要とする。",
+        "en": "You need great endurance to run ten thousand meters."
+      }
+    ],
+    "ex_th": [
+      "การวิ่งระยะทางหนึ่งหมื่นเมตรจำเป็นต้องใช้ความอึดเป็นอย่างมาก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_80.json",
+    "bank_index": 54,
+    "entry_key": "耐久性",
+    "term": "耐久性",
+    "reading": "たいきゅうせい",
+    "seq": 1817160,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "durability",
+        "context": {
+          "term": "耐久性",
+          "reading": "たいきゅうせい"
+        }
+      }
+    ],
+    "g": [
+      "durability"
+    ],
+    "g_th": [
+      "ความทนทาน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "この機械は、耐久性であの機械に劣ります。",
+        "en": "This machine is inferior to that one in durability."
+      }
+    ],
+    "ex_th": [
+      "เครื่องจักรเครื่องนี้ด้อยกว่าเครื่องนั้นในแง่ของความทนทาน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_80.json",
+    "bank_index": 238,
+    "entry_key": "草葺き",
+    "term": "草葺き",
+    "reading": "くさぶき",
+    "seq": 1818500,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "thatching",
+        "context": {
+          "term": "草葺き",
+          "reading": "くさぶき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "thatch",
+        "context": {
+          "term": "草葺き",
+          "reading": "くさぶき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "thatched roof",
+        "context": {
+          "term": "草葺き",
+          "reading": "くさぶき"
+        }
+      }
+    ],
+    "g": [
+      "thatching",
+      "thatch",
+      "thatched roof"
+    ],
+    "g_th": [
+      "การมุงหลังคาด้วยหญ้า",
+      "วัสดุมุงหลังคาจากหญ้าหรือฟาง",
+      "หลังคามุงหญ้า"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "thatching a roof (with grass); thatched roof",
+      "straw-thatching; straw-thatched roof"
+    ],
+    "xr_th": [
+      "การมุงหลังคา (ด้วยหญ้า); หลังคามุงจาก",
+      "การมุงหลังคาด้วยฟาง; หลังคามุงฟาง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_80.json",
+    "bank_index": 239,
+    "entry_key": "草ぶき",
+    "term": "草ぶき",
+    "reading": "くさぶき",
+    "seq": 1818500,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "thatching",
+        "context": {
+          "term": "草ぶき",
+          "reading": "くさぶき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "thatch",
+        "context": {
+          "term": "草ぶき",
+          "reading": "くさぶき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "thatched roof",
+        "context": {
+          "term": "草ぶき",
+          "reading": "くさぶき"
+        }
+      }
+    ],
+    "g": [
+      "thatching",
+      "thatch",
+      "thatched roof"
+    ],
+    "g_th": [
+      "การมุงหลังคาด้วยหญ้า",
+      "วัสดุมุงหลังคาจากหญ้าหรือฟาง",
+      "หลังคามุงหญ้า"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "thatching a roof (with grass); thatched roof",
+      "straw-thatching; straw-thatched roof"
+    ],
+    "xr_th": [
+      "การมุงหลังคา (ด้วยหญ้า); หลังคามุงจาก",
+      "การมุงหลังคาด้วยฟาง; หลังคามุงฟาง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_80.json",
+    "bank_index": 240,
+    "entry_key": "草葺",
+    "term": "草葺",
+    "reading": "くさぶき",
+    "seq": 1818500,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "thatching",
+        "context": {
+          "term": "草葺",
+          "reading": "くさぶき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "thatch",
+        "context": {
+          "term": "草葺",
+          "reading": "くさぶき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "thatched roof",
+        "context": {
+          "term": "草葺",
+          "reading": "くさぶき"
+        }
+      }
+    ],
+    "g": [
+      "thatching",
+      "thatch",
+      "thatched roof"
+    ],
+    "g_th": [
+      "การมุงหลังคาด้วยหญ้า",
+      "วัสดุมุงหลังคาจากหญ้าหรือฟาง",
+      "หลังคามุงหญ้า"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "thatching a roof (with grass); thatched roof",
+      "straw-thatching; straw-thatched roof"
+    ],
+    "xr_th": [
+      "การมุงหลังคา (ด้วยหญ้า); หลังคามุงจาก",
+      "การมุงหลังคาด้วยฟาง; หลังคามุงฟาง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_80.json",
+    "bank_index": 1479,
+    "entry_key": "撰修",
+    "term": "撰修",
+    "reading": "せんしゅう",
+    "seq": 1824310,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "writing (a book)",
+        "context": {
+          "term": "撰修",
+          "reading": "せんしゅう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "compiling",
+        "context": {
+          "term": "撰修",
+          "reading": "せんしゅう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "editing",
+        "context": {
+          "term": "撰修",
+          "reading": "せんしゅう"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① editing (a book, article, etc.); compilation; cutting (e.g. a video)",
+        "context": {
+          "term": "撰修",
+          "reading": "せんしゅう"
+        }
+      }
+    ],
+    "g": [
+      "writing (a book)",
+      "compiling",
+      "editing"
+    ],
+    "g_th": [
+      "การเขียน (หนังสือ)",
+      "การรวบรวม; การเรียบเรียง",
+      "การบรรณาธิการ; การตัดต่อ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① editing (a book, article, etc.); compilation; cutting (e.g. a video)"
+    ],
+    "xr_th": [
+      "① การบรรณาธิการ (หนังสือ บทความ ฯลฯ); การรวบรวม; การตัดต่อ (เช่น วิดีโอ)"
+    ],
+    "ex": [],
+    "ex_th": []
+  }
+]

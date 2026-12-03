@@ -1,0 +1,914 @@
+{
+  "pos": {
+    "unc": [
+      "unclass",
+      "unclassified"
+    ],
+    "n": [
+      "noun",
+      "noun (common) (futsuumeishi)"
+    ],
+    "exp": [
+      "exp",
+      "expressions (phrases, clauses, etc.)"
+    ],
+    "adj-na": [
+      "na-adj",
+      "adjectival nouns or quasi-adjectives (keiyodoshi)"
+    ],
+    "adj-no": [
+      "no-adj",
+      "nouns which may take the genitive case particle 'no'"
+    ],
+    "adj-i": [
+      "adjective",
+      "adjective (keiyoushi)"
+    ],
+    "v5u": [
+      "5-dan",
+      "Godan verb with 'u' ending"
+    ],
+    "vt": [
+      "transitive",
+      "transitive verb"
+    ],
+    "pn": [
+      "pronoun",
+      "pronoun"
+    ],
+    "adv": [
+      "adverb",
+      "adverb (fukushi)"
+    ],
+    "adv-to": [
+      "to-adverb",
+      "adverb taking the 'to' particle"
+    ],
+    "vs": [
+      "suru",
+      "noun or participle which takes the aux. verb suru"
+    ],
+    "adj-pn": [
+      "adjectival",
+      "pre-noun adjectival (rentaishi)"
+    ],
+    "int": [
+      "interjection",
+      "interjection (kandoushi)"
+    ],
+    "v1": [
+      "1-dan",
+      "Ichidan verb"
+    ],
+    "vi": [
+      "intransitive",
+      "intransitive verb"
+    ],
+    "v5s": [
+      "5-dan",
+      "Godan verb with 'su' ending"
+    ],
+    "v5k": [
+      "5-dan",
+      "Godan verb with 'ku' ending"
+    ],
+    "v5r": [
+      "5-dan",
+      "Godan verb with 'ru' ending"
+    ],
+    "v5aru": [
+      "5-dan (spec.)",
+      "Godan verb - -aru special class"
+    ],
+    "aux-v": [
+      "aux-verb",
+      "auxiliary verb"
+    ],
+    "adj-f": [
+      "adjectival",
+      "noun or verb acting prenominally"
+    ],
+    "conj": [
+      "conjunction",
+      "conjunction"
+    ],
+    "prt": [
+      "particle",
+      "particle"
+    ],
+    "v5m": [
+      "5-dan",
+      "Godan verb with 'mu' ending"
+    ],
+    "n-suf": [
+      "suffix",
+      "noun, used as a suffix"
+    ],
+    "pref": [
+      "prefix",
+      "prefix"
+    ],
+    "v5g": [
+      "5-dan",
+      "Godan verb with 'gu' ending"
+    ],
+    "v5r-i": [
+      "5-dan (irreg.)",
+      "Godan verb with 'ru' ending (irregular verb)"
+    ],
+    "suf": [
+      "suffix",
+      "suffix"
+    ],
+    "vs-i": [
+      "suru",
+      "suru verb - included"
+    ],
+    "adj-t": [
+      "taru",
+      "'taru' adjective"
+    ],
+    "adj-ix": [
+      "adjective",
+      "adjective (keiyoushi) - yoi/ii class"
+    ],
+    "aux": [
+      "auxiliary",
+      "auxiliary"
+    ],
+    "cop": [
+      "copula",
+      "copula"
+    ],
+    "ctr": [
+      "counter",
+      "counter"
+    ],
+    "v4h": [
+      "4-dan",
+      "Yodan verb with 'hu/fu' ending (archaic)"
+    ],
+    "v4t": [
+      "4-dan",
+      "Yodan verb with 'tsu' ending (archaic)"
+    ],
+    "vs-s": [
+      "suru",
+      "suru verb - special class"
+    ],
+    "v4g": [
+      "4-dan",
+      "Yodan verb with 'gu' ending (archaic)"
+    ],
+    "v5t": [
+      "5-dan",
+      "Godan verb with 'tsu' ending"
+    ],
+    "vk": [
+      "kuru",
+      "Kuru verb - special class"
+    ],
+    "aux-adj": [
+      "aux-adj",
+      "auxiliary adjective"
+    ],
+    "adj-ku": [
+      "ku-adj",
+      "'ku' adjective (archaic)"
+    ],
+    "v2r-s": [
+      "2-dan",
+      "Nidan verb (lower class) with 'ru' ending (archaic)"
+    ],
+    "v2h-s": [
+      "2-dan",
+      "Nidan verb (lower class) with 'hu/fu' ending (archaic)"
+    ],
+    "v5b": [
+      "5-dan",
+      "Godan verb with 'bu' ending"
+    ],
+    "n-pref": [
+      "prefix",
+      "noun, used as a prefix"
+    ],
+    "v2m-s": [
+      "2-dan",
+      "Nidan verb (lower class) with 'mu' ending (archaic)"
+    ],
+    "v5k-s": [
+      "5-dan (spec.)",
+      "Godan verb - Iku/Yuku special class"
+    ],
+    "vz": [
+      "zuru",
+      "Ichidan verb - zuru verb (alternative form of -jiru verbs)"
+    ],
+    "v4r": [
+      "4-dan",
+      "Yodan verb with 'ru' ending (archaic)"
+    ],
+    "num": [
+      "numeric",
+      "numeric"
+    ],
+    "vs-c": [
+      "su-verb",
+      "su verb - precursor to the modern suru"
+    ],
+    "v5n": [
+      "5-dan",
+      "Godan verb with 'nu' ending"
+    ],
+    "vn": [
+      "nu-verb",
+      "irregular nu verb"
+    ],
+    "vr": [
+      "ri-verb",
+      "irregular ru verb, plain form ends with -ri"
+    ],
+    "adj-nari": [
+      "nari",
+      "archaic/formal form of na-adjective"
+    ],
+    "v4k": [
+      "4-dan",
+      "Yodan verb with 'ku' ending (archaic)"
+    ],
+    "v1-s": [
+      "1-dan (spec.)",
+      "Ichidan verb - kureru special class"
+    ],
+    "adj-shiku": [
+      "shiku",
+      "'shiku' adjective (archaic)"
+    ],
+    "v2g-s": [
+      "2-dan",
+      "Nidan verb (lower class) with 'gu' ending (archaic)"
+    ],
+    "v4s": [
+      "4-dan",
+      "Yodan verb with 'su' ending (archaic)"
+    ],
+    "v2a-s": [
+      "2-dan",
+      "Nidan verb with 'u' ending (archaic)"
+    ],
+    "v4m": [
+      "4-dan",
+      "Yodan verb with 'mu' ending (archaic)"
+    ],
+    "v2t-k": [
+      "2-dan",
+      "Nidan verb (upper class) with 'tsu' ending (archaic)"
+    ],
+    "v5u-s": [
+      "5-dan (spec.)",
+      "Godan verb with 'u' ending (special class)"
+    ],
+    "v4b": [
+      "4-dan",
+      "Yodan verb with 'bu' ending (archaic)"
+    ],
+    "v2y-s": [
+      "2-dan",
+      "Nidan verb (lower class) with 'yu' ending (archaic)"
+    ],
+    "v2d-s": [
+      "2-dan",
+      "Nidan verb (lower class) with 'dzu' ending (archaic)"
+    ],
+    "v2y-k": [
+      "2-dan",
+      "Nidan verb (upper class) with 'yu' ending (archaic)"
+    ],
+    "v2k-k": [
+      "2-dan",
+      "Nidan verb (upper class) with 'ku' ending (archaic)"
+    ],
+    "v2k-s": [
+      "2-dan",
+      "Nidan verb (lower class) with 'ku' ending (archaic)"
+    ],
+    "v2g-k": [
+      "2-dan",
+      "Nidan verb (upper class) with 'gu' ending (archaic)"
+    ],
+    "v2b-k": [
+      "2-dan",
+      "Nidan verb (upper class) with 'bu' ending (archaic)"
+    ],
+    "v2s-s": [
+      "2-dan",
+      "Nidan verb (lower class) with 'su' ending (archaic)"
+    ],
+    "v2z-s": [
+      "2-dan",
+      "Nidan verb (lower class) with 'zu' ending (archaic)"
+    ],
+    "v2t-s": [
+      "2-dan",
+      "Nidan verb (lower class) with 'tsu' ending (archaic)"
+    ],
+    "v2n-s": [
+      "2-dan",
+      "Nidan verb (lower class) with 'nu' ending (archaic)"
+    ],
+    "v2w-s": [
+      "2-dan",
+      "Nidan verb (lower class) with 'u' ending and 'we' conjugation (archaic)"
+    ],
+    "v-unspec": [
+      "verb",
+      "verb unspecified"
+    ],
+    "v2h-k": [
+      "2-dan",
+      "Nidan verb (upper class) with 'hu/fu' ending (archaic)"
+    ],
+    "v2r-k": [
+      "2-dan",
+      "Nidan verb (upper class) with 'ru' ending (archaic)"
+    ]
+  },
+  "misc": {
+    "abbr": [
+      "abbr.",
+      "abbreviation"
+    ],
+    "id": [
+      "idiom",
+      "idiomatic expression"
+    ],
+    "obs": [
+      "obsolete",
+      "obsolete term"
+    ],
+    "uk": [
+      "kana",
+      "word usually written using kana alone"
+    ],
+    "col": [
+      "colloquial",
+      "colloquial"
+    ],
+    "euph": [
+      "euphemism",
+      "euphemistic"
+    ],
+    "on-mim": [
+      "mimetic",
+      "onomatopoeic or mimetic word"
+    ],
+    "arch": [
+      "archaic",
+      "archaic"
+    ],
+    "hon": [
+      "honorific",
+      "honorific or respectful (sonkeigo) language"
+    ],
+    "fem": [
+      "feminine",
+      "female term or language"
+    ],
+    "chn": [
+      "childish",
+      "children's language"
+    ],
+    "sl": [
+      "slang",
+      "slang"
+    ],
+    "fam": [
+      "familiar",
+      "familiar language"
+    ],
+    "male": [
+      "masculine",
+      "male term or language"
+    ],
+    "vulg": [
+      "vulgar",
+      "vulgar expression or word"
+    ],
+    "derog": [
+      "derogatory",
+      "derogatory"
+    ],
+    "pol": [
+      "polite",
+      "polite (teineigo) language"
+    ],
+    "joc": [
+      "jocular",
+      "jocular, humorous term"
+    ],
+    "hum": [
+      "humble",
+      "humble (kenjougo) language"
+    ],
+    "hist": [
+      "historical",
+      "historical term"
+    ],
+    "dated": [
+      "dated",
+      "dated term"
+    ],
+    "rare": [
+      "rare",
+      "rare term"
+    ],
+    "form": [
+      "formal",
+      "formal or literary term"
+    ],
+    "proverb": [
+      "proverb",
+      "proverb"
+    ],
+    "sens": [
+      "sensitive",
+      "sensitive"
+    ],
+    "person": [
+      "person",
+      "full name of a particular person"
+    ],
+    "yoji": [
+      "yoji",
+      "yojijukugo"
+    ],
+    "poet": [
+      "poetical",
+      "poetical term"
+    ],
+    "work": [
+      "work",
+      "work of art, literature, music, etc. name"
+    ],
+    "net-sl": [
+      "net slang",
+      "Internet slang"
+    ],
+    "relig": [
+      "religion",
+      "religion"
+    ],
+    "m-sl": [
+      "manga slang",
+      "manga slang"
+    ],
+    "quote": [
+      "quote",
+      "quotation"
+    ],
+    "leg": [
+      "legend",
+      "legend"
+    ],
+    "place": [
+      "place",
+      "place name"
+    ]
+  },
+  "field": {
+    "food": [
+      "food",
+      "food, cooking"
+    ],
+    "comp": [
+      "computing",
+      "computing"
+    ],
+    "baseb": [
+      "baseball",
+      "baseball"
+    ],
+    "fish": [
+      "fishing",
+      "fishing"
+    ],
+    "tradem": [
+      "trademark",
+      "trademark"
+    ],
+    "Buddh": [
+      "Buddhism",
+      "Buddhism"
+    ],
+    "med": [
+      "medical",
+      "medicine"
+    ],
+    "hanaf": [
+      "hanafuda",
+      "hanafuda"
+    ],
+    "physics": [
+      "physics",
+      "physics"
+    ],
+    "MA": [
+      "martial arts",
+      "martial arts"
+    ],
+    "sumo": [
+      "sumō",
+      "sumo"
+    ],
+    "kabuki": [
+      "kabuki",
+      "kabuki"
+    ],
+    "golf": [
+      "golf",
+      "golf"
+    ],
+    "cards": [
+      "card games",
+      "card games"
+    ],
+    "astron": [
+      "astronomy",
+      "astronomy"
+    ],
+    "aviat": [
+      "aviation",
+      "aviation"
+    ],
+    "print": [
+      "printing",
+      "printing"
+    ],
+    "dent": [
+      "dentistry",
+      "dentistry"
+    ],
+    "sports": [
+      "sports",
+      "sports"
+    ],
+    "electr": [
+      "electronics",
+      "electronics"
+    ],
+    "music": [
+      "music",
+      "music"
+    ],
+    "stockm": [
+      "stock market",
+      "stock market"
+    ],
+    "elec": [
+      "electricity",
+      "electricity, elec. eng."
+    ],
+    "boxing": [
+      "boxing",
+      "boxing"
+    ],
+    "pharm": [
+      "pharmacology",
+      "pharmacology"
+    ],
+    "internet": [
+      "internet",
+      "Internet"
+    ],
+    "econ": [
+      "economics",
+      "economics"
+    ],
+    "rommyth": [
+      "Roman myth.",
+      "Roman mythology"
+    ],
+    "geol": [
+      "geology",
+      "geology"
+    ],
+    "photo": [
+      "photography",
+      "photography"
+    ],
+    "biochem": [
+      "biochemistry",
+      "biochemistry"
+    ],
+    "Christn": [
+      "Christian",
+      "Christianity"
+    ],
+    "ling": [
+      "linguistics",
+      "linguistics"
+    ],
+    "grmyth": [
+      "Greek myth.",
+      "Greek mythology"
+    ],
+    "finc": [
+      "finance",
+      "finance"
+    ],
+    "genet": [
+      "genetics",
+      "genetics"
+    ],
+    "math": [
+      "math",
+      "mathematics"
+    ],
+    "prowres": [
+      "wrestling",
+      "professional wrestling"
+    ],
+    "chem": [
+      "chemistry",
+      "chemistry"
+    ],
+    "bus": [
+      "business",
+      "business"
+    ],
+    "cloth": [
+      "clothing",
+      "clothing"
+    ],
+    "rail": [
+      "railway",
+      "railway"
+    ],
+    "ski": [
+      "skiing",
+      "skiing"
+    ],
+    "vidg": [
+      "video games",
+      "video games"
+    ],
+    "archeol": [
+      "archeology",
+      "archeology"
+    ],
+    "art": [
+      "art",
+      "art, aesthetics"
+    ],
+    "zool": [
+      "zoology",
+      "zoology"
+    ],
+    "Shinto": [
+      "Shintō",
+      "Shinto"
+    ],
+    "jpmyth": [
+      "Japanese myth.",
+      "Japanese mythology"
+    ],
+    "law": [
+      "law",
+      "law"
+    ],
+    "archit": [
+      "architecture",
+      "architecture"
+    ],
+    "biol": [
+      "biology",
+      "biology"
+    ],
+    "min": [
+      "mineralogy",
+      "mineralogy"
+    ],
+    "bot": [
+      "botany",
+      "botany"
+    ],
+    "gramm": [
+      "grammar",
+      "grammar"
+    ],
+    "go": [
+      "go (game)",
+      "go (game)"
+    ],
+    "anat": [
+      "anatomy",
+      "anatomy"
+    ],
+    "mahj": [
+      "mahjong",
+      "mahjong"
+    ],
+    "shogi": [
+      "shōgi",
+      "shogi"
+    ],
+    "logic": [
+      "logic",
+      "logic"
+    ],
+    "stat": [
+      "statistics",
+      "statistics"
+    ],
+    "phil": [
+      "philosophy",
+      "philosophy"
+    ],
+    "met": [
+      "meteorology",
+      "meteorology"
+    ],
+    "motor": [
+      "motorsport",
+      "motorsport"
+    ],
+    "geogr": [
+      "geography",
+      "geography"
+    ],
+    "cryst": [
+      "crystal",
+      "crystallography"
+    ],
+    "paleo": [
+      "paleontology",
+      "paleontology"
+    ],
+    "psy": [
+      "psychiatry",
+      "psychiatry"
+    ],
+    "engr": [
+      "engineering",
+      "engineering"
+    ],
+    "ecol": [
+      "ecology",
+      "ecology"
+    ],
+    "film": [
+      "film",
+      "film"
+    ],
+    "tv": [
+      "television",
+      "television"
+    ],
+    "vet": [
+      "veterinary medicine",
+      "veterinary terms"
+    ],
+    "physiol": [
+      "physiology",
+      "physiology"
+    ],
+    "figskt": [
+      "skating",
+      "figure skating"
+    ],
+    "psych": [
+      "psychology",
+      "psychology"
+    ],
+    "psyanal": [
+      "psychoanalysis",
+      "psychoanalysis"
+    ],
+    "geom": [
+      "geometry",
+      "geometry"
+    ],
+    "noh": [
+      "noh",
+      "noh"
+    ],
+    "gardn": [
+      "gardening",
+      "gardening, horticulture"
+    ],
+    "telec": [
+      "telecom",
+      "telecommunications"
+    ],
+    "ent": [
+      "entomology",
+      "entomology"
+    ],
+    "embryo": [
+      "embryology",
+      "embryology"
+    ],
+    "ornith": [
+      "ornithology",
+      "ornithology"
+    ],
+    "mil": [
+      "military",
+      "military"
+    ],
+    "chmyth": [
+      "Chinese myth.",
+      "Chinese mythology"
+    ],
+    "civeng": [
+      "civil eng.",
+      "civil engineering"
+    ],
+    "horse": [
+      "horse racing",
+      "horse racing"
+    ],
+    "politics": [
+      "politics",
+      "politics"
+    ],
+    "mech": [
+      "mech. eng.",
+      "mechanical engineering"
+    ],
+    "agric": [
+      "agriculture",
+      "agriculture"
+    ],
+    "surg": [
+      "surgery",
+      "surgery"
+    ],
+    "audvid": [
+      "audiovisual",
+      "audiovisual"
+    ],
+    "mining": [
+      "mining",
+      "mining"
+    ],
+    "pathol": [
+      "pathology",
+      "pathology"
+    ],
+    "manga": [
+      "manga",
+      "manga"
+    ]
+  },
+  "dialect": {
+    "ksb": [
+      "Kansai",
+      "Kansai-ben"
+    ],
+    "tsb": [
+      "Tosa",
+      "Tosa-ben"
+    ],
+    "kyb": [
+      "Kyōto",
+      "Kyoto-ben"
+    ],
+    "ktb": [
+      "Kantō",
+      "Kantou-ben"
+    ],
+    "thb": [
+      "Tōhoku",
+      "Touhoku-ben"
+    ],
+    "kyu": [
+      "Kyūshū",
+      "Kyuushuu-ben"
+    ],
+    "hob": [
+      "Hokkaidō",
+      "Hokkaido-ben"
+    ],
+    "osb": [
+      "Ōsaka",
+      "Osaka-ben"
+    ],
+    "rkb": [
+      "Ryūkyū",
+      "Ryuukyuu-ben"
+    ],
+    "tsug": [
+      "Tsugaru",
+      "Tsugaru-ben"
+    ],
+    "nab": [
+      "Nagano",
+      "Nagano-ben"
+    ],
+    "bra": [
+      "Brazil",
+      "Brazilian"
+    ]
+  }
+}

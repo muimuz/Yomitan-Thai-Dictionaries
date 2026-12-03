@@ -1,0 +1,4556 @@
+[
+  {
+    "seq": 1000110,
+    "term": "ＣＤプレーヤー",
+    "reading": "シーディープレーヤー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "CD player"
+    ],
+    "ex": [
+      {
+        "ja": "私は、このＣＤプレイヤーをただで得ました。",
+        "en": "I got this CD player for free."
+      }
+    ]
+  },
+  {
+    "seq": 1000160,
+    "term": "Ｔシャツ",
+    "reading": "ティーシャツ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "T-shirt",
+      "tee shirt"
+    ],
+    "ex": [
+      {
+        "ja": "このＴシャツはバーゲンで買ったんだ。",
+        "en": "I bought this T-shirt on sale."
+      }
+    ]
+  },
+  {
+    "seq": 1000170,
+    "term": "Ｔバック",
+    "reading": "ティーバック",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "T-back",
+      "bikini thong"
+    ]
+  },
+  {
+    "seq": 1000220,
+    "term": "明白",
+    "reading": "めいはく",
+    "pos": [
+      "adj-na"
+    ],
+    "g": [
+      "obvious",
+      "clear",
+      "plain",
+      "evident",
+      "apparent",
+      "explicit",
+      "overt"
+    ],
+    "ex": [
+      {
+        "ja": "何をしなければならないかは明白です。",
+        "en": "It is clear what must be done."
+      }
+    ]
+  },
+  {
+    "seq": 1000320,
+    "term": "あそこ",
+    "reading": "あそこ",
+    "pos": [
+      "pn",
+      "n"
+    ],
+    "g": [
+      "there",
+      "over there",
+      "that place",
+      "yonder",
+      "you-know-where",
+      "genitals",
+      "private parts",
+      "nether regions",
+      "that far",
+      "that much",
+      "that point"
+    ],
+    "n": [
+      "place physically distant from both speaker and listener",
+      "something psychologically distant from both speaker and listener"
+    ],
+    "xr": [
+      "① where; what place",
+      "① here; this place",
+      "① there (place relatively near listener)",
+      "to that extent"
+    ]
+  },
+  {
+    "seq": 1000360,
+    "term": "あっさり",
+    "reading": "あっさり",
+    "pos": [
+      "adv",
+      "adv-to",
+      "vs"
+    ],
+    "g": [
+      "easily",
+      "readily",
+      "quickly",
+      "flatly (refuse)",
+      "lightly (seasoned food, applied make-up, etc.)",
+      "plainly",
+      "simply"
+    ],
+    "ex": [
+      {
+        "ja": "彼はあっさり罪を白状した。",
+        "en": "He confessed his crime frankly."
+      }
+    ]
+  },
+  {
+    "seq": 1000390,
+    "term": "あっという間に",
+    "reading": "あっというまに",
+    "pos": [
+      "exp",
+      "adv"
+    ],
+    "g": [
+      "in an instant",
+      "in a flash",
+      "in the blink of an eye",
+      "in no time at all",
+      "just like that"
+    ],
+    "ex": [
+      {
+        "ja": "休暇はあっという間に終わった。",
+        "en": "The holiday ended all too soon."
+      }
+    ]
+  },
+  {
+    "seq": 1000420,
+    "term": "あの",
+    "reading": "あの",
+    "pos": [
+      "adj-pn"
+    ],
+    "g": [
+      "that",
+      "those",
+      "the"
+    ],
+    "n": [
+      "someone or something distant from both speaker and listener, or situation unfamiliar to both speaker and listener"
+    ],
+    "xr": [
+      "which; what (way)",
+      "① this",
+      "① that; the"
+    ],
+    "ex": [
+      {
+        "ja": "あのおいしいワインをなぜ飲まないんだい。",
+        "en": "Why not try that delicious wine?"
+      }
+    ]
+  },
+  {
+    "seq": 1000430,
+    "term": "あの",
+    "reading": "あの",
+    "pos": [
+      "int"
+    ],
+    "g": [
+      "say",
+      "well",
+      "um",
+      "er"
+    ],
+    "ex": [
+      {
+        "ja": "あの〜郵便局はどちらでしょうか。",
+        "en": "Uh..., where's the post office?"
+      }
+    ]
+  },
+  {
+    "seq": 1000440,
+    "term": "あの人",
+    "reading": "あのひと",
+    "pos": [
+      "pn"
+    ],
+    "g": [
+      "he",
+      "she",
+      "that person",
+      "you"
+    ],
+    "n": [
+      "sometimes of one's spouse or partner"
+    ],
+    "ex": [
+      {
+        "ja": "冗談じゃないよ。あの人は私同様医者なんかじゃないよ。",
+        "en": "You can't be serious! He's no more a doctor than I am."
+      }
+    ]
+  },
+  {
+    "seq": 1000450,
+    "term": "あの方",
+    "reading": "あのかた",
+    "pos": [
+      "pn"
+    ],
+    "g": [
+      "that gentleman",
+      "that lady",
+      "he",
+      "she"
+    ],
+    "ex": [
+      {
+        "ja": "あの方たちに大変うれしいです。",
+        "en": "I am very pleased to meet them."
+      }
+    ]
+  },
+  {
+    "seq": 1000470,
+    "term": "あべこべ",
+    "reading": "あべこべ",
+    "pos": [
+      "adj-no",
+      "adj-na",
+      "n"
+    ],
+    "g": [
+      "contrary",
+      "opposite",
+      "inverse",
+      "reverse",
+      "back-to-front"
+    ],
+    "ex": [
+      {
+        "ja": "あなたはシャツをあべこべに着ている。",
+        "en": "You are wearing your shirt inside out."
+      }
+    ]
+  },
+  {
+    "seq": 1000510,
+    "term": "あやふや",
+    "reading": "あやふや",
+    "pos": [
+      "adj-na"
+    ],
+    "g": [
+      "uncertain",
+      "indefinite",
+      "vague",
+      "ambiguous",
+      "equivocal",
+      "dubious",
+      "doubtful",
+      "non-committal"
+    ],
+    "ex": [
+      {
+        "ja": "あやふやな手つきで一枚の紙を動かした。",
+        "en": "She fumbled with a piece of paper."
+      }
+    ]
+  },
+  {
+    "seq": 1000520,
+    "term": "あら",
+    "reading": "あら",
+    "pos": [
+      "int"
+    ],
+    "g": [
+      "oh!",
+      "ah!",
+      "oh no"
+    ],
+    "ex": [
+      {
+        "ja": "あら、アンジェラと呼んでください。",
+        "en": "Oh, please call me Angela."
+      }
+    ]
+  },
+  {
+    "seq": 1000580,
+    "term": "あれ",
+    "reading": "あれ",
+    "pos": [
+      "pn",
+      "n"
+    ],
+    "g": [
+      "that",
+      "that thing",
+      "that person",
+      "then",
+      "that time",
+      "that place (over there)",
+      "down there (i.e. one's genitals)",
+      "period",
+      "menses"
+    ],
+    "n": [
+      "indicating something distant from both speaker and listener (in space, time or psychologically), or something understood without naming it directly",
+      "used to refer to one's equals or inferiors",
+      "oft. written as アレ",
+      "oft. written as アレ"
+    ],
+    "xr": [
+      "① this; this one",
+      "① that; it",
+      "① which (of three or more)"
+    ]
+  },
+  {
+    "seq": 1000590,
+    "term": "あんな",
+    "reading": "あんな",
+    "pos": [
+      "adj-pn"
+    ],
+    "g": [
+      "that sort of",
+      "that kind of",
+      "like that",
+      "such",
+      "so"
+    ],
+    "n": [
+      "about something or someone distant from both speaker and listener, or about a situation unfamiliar to both speaker and listener"
+    ],
+    "xr": [
+      "to that extent; to that degree; so much; so",
+      "this sort of; this kind of; like this; such",
+      "① such; that sort of; that kind of; like that",
+      "① what kind of; what sort of; what"
+    ],
+    "ex": [
+      {
+        "ja": "あんな男見ても胸くそが悪い。",
+        "en": "I can't bear the sight of him."
+      }
+    ]
+  },
+  {
+    "seq": 1000620,
+    "term": "否々",
+    "reading": "いやいや",
+    "pos": [
+      "int"
+    ],
+    "g": [
+      "no!",
+      "no no!",
+      "no, not at all"
+    ],
+    "ex": [
+      {
+        "ja": "私はいやいやその仕事をした。",
+        "en": "I did the work against my will."
+      }
+    ]
+  },
+  {
+    "seq": 1000660,
+    "term": "如何にも",
+    "reading": "いかにも",
+    "pos": [
+      "adv",
+      "int"
+    ],
+    "g": [
+      "indeed",
+      "really",
+      "truly",
+      "just (like)",
+      "very",
+      "extremely",
+      "totally",
+      "terribly",
+      "absolutely",
+      "certainly",
+      "for sure"
+    ],
+    "n": [
+      "indicating emotive conviction",
+      "indicating agreement"
+    ],
+    "ex": [
+      {
+        "ja": "こんな格好をしているといかにもスポーツしてそうに見えるけど、全然やってないんだよ。",
+        "en": "I look for all the world like an athlete in this outfit, but the truth is I don't do any sports at all."
+      }
+    ]
+  },
+  {
+    "seq": 1000730,
+    "term": "いけない",
+    "reading": "いけない",
+    "pos": [
+      "exp",
+      "adj-i"
+    ],
+    "g": [
+      "bad",
+      "wrong",
+      "naughty",
+      "must not (do, be)",
+      "should not",
+      "ought not to",
+      "useless",
+      "no good",
+      "bad",
+      "hopeless",
+      "beyond hope",
+      "unfortunate",
+      "a shame",
+      "a pity",
+      "unable to drink (alcohol)",
+      "so as not to ...",
+      "so that ... (won't)",
+      "in case ...",
+      "for fear that ...",
+      "lest ..."
+    ],
+    "n": [
+      "after the -te form of a verb or adjective",
+      "used to express sympathy",
+      "as ...（すると／しては）～（から／ので）"
+    ]
+  },
+  {
+    "seq": 1000760,
+    "term": "いざこざ",
+    "reading": "いざこざ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "trouble",
+      "quarrel",
+      "difficulties",
+      "complication",
+      "tangle"
+    ],
+    "ex": [
+      {
+        "ja": "たとえばあなたの家庭のいざこざを考えてごらんなさい。",
+        "en": "Take, for instance, your family problems."
+      }
+    ]
+  },
+  {
+    "seq": 1000820,
+    "term": "いそいそ",
+    "reading": "いそいそ",
+    "pos": [
+      "adv-to",
+      "adv",
+      "vs"
+    ],
+    "g": [
+      "cheerfully",
+      "joyously",
+      "joyfully",
+      "happily",
+      "lightheartedly",
+      "excitedly",
+      "eagerly"
+    ],
+    "ex": [
+      {
+        "ja": "智子はイソイソと出掛けていった。",
+        "en": "Tomoko bounced happily out the door."
+      }
+    ]
+  },
+  {
+    "seq": 1000920,
+    "term": "いらっしゃい",
+    "reading": "いらっしゃい",
+    "pos": [
+      "int"
+    ],
+    "g": [
+      "come",
+      "go",
+      "stay",
+      "welcome"
+    ],
+    "n": [
+      "used as a polite imperative"
+    ],
+    "xr": [
+      "① to come; to go; to be (somewhere)",
+      "welcome"
+    ]
+  },
+  {
+    "seq": 1000930,
+    "term": "いらっしゃいませ",
+    "reading": "いらっしゃいませ",
+    "pos": [
+      "exp"
+    ],
+    "g": [
+      "welcome"
+    ],
+    "n": [
+      "used in shops, restaurants, etc."
+    ],
+    "ex": [
+      {
+        "ja": "いらっしゃいませ、何名様ですか。",
+        "en": "Good evening. How many are in your party?"
+      }
+    ]
+  },
+  {
+    "seq": 1000940,
+    "term": "いらっしゃる",
+    "reading": "いらっしゃる",
+    "pos": [
+      "v5aru",
+      "vi",
+      "aux-v"
+    ],
+    "g": [
+      "to come",
+      "to go",
+      "to be (somewhere)",
+      "to be (doing)"
+    ],
+    "n": [
+      "after a -te form, or the particle \"de\""
+    ]
+  },
+  {
+    "seq": 1000980,
+    "term": "うずうず",
+    "reading": "うずうず",
+    "pos": [
+      "adv",
+      "adv-to",
+      "vs"
+    ],
+    "g": [
+      "itching to do something",
+      "impatient",
+      "sorely tempted",
+      "eager"
+    ],
+    "ex": [
+      {
+        "ja": "彼はそれを試してみたくてうずうずしていた。",
+        "en": "He was panting to have a go at it."
+      }
+    ]
+  },
+  {
+    "seq": 1001010,
+    "term": "うっかり",
+    "reading": "うっかり",
+    "pos": [
+      "adv",
+      "adv-to",
+      "vs"
+    ],
+    "g": [
+      "carelessly",
+      "thoughtlessly",
+      "inadvertently"
+    ],
+    "ex": [
+      {
+        "ja": "うっかりそれを忘れるところだったわ。",
+        "en": "I almost forgot all about that."
+      }
+    ]
+  },
+  {
+    "seq": 1001030,
+    "term": "うとうと",
+    "reading": "うとうと",
+    "pos": [
+      "adv",
+      "adv-to",
+      "vs"
+    ],
+    "g": [
+      "falling into a doze",
+      "dozing off",
+      "nodding off"
+    ],
+    "ex": [
+      {
+        "ja": "彼は一日中うとうとしていた。",
+        "en": "He slumbered out the whole day."
+      }
+    ]
+  },
+  {
+    "seq": 1001050,
+    "term": "うねり",
+    "reading": "うねり",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "undulation",
+      "winding",
+      "meandering",
+      "swell (of waves)",
+      "ground swell",
+      "surge",
+      "billow",
+      "roller"
+    ],
+    "ex": [
+      {
+        "ja": "濃霧に加えてうねりも高かった。",
+        "en": "In addition to a thick fog, there was a heavy swell."
+      }
+    ]
+  },
+  {
+    "seq": 1001060,
+    "term": "うろうろ",
+    "reading": "うろうろ",
+    "pos": [
+      "adv",
+      "adv-to",
+      "vs"
+    ],
+    "g": [
+      "restlessly",
+      "aimlessly",
+      "without purpose",
+      "to loiter",
+      "to drift",
+      "to hang about doing nothing",
+      "to wander aimlessly",
+      "to be restless",
+      "to be restless",
+      "to fuss",
+      "to be in a fidget"
+    ],
+    "xr": [
+      "to loiter; to hang around; to wander around; to prowl; to roam"
+    ],
+    "ex": [
+      {
+        "ja": "今日一日当ても無くうろうろした。",
+        "en": "I wandered about aimlessly all day."
+      }
+    ]
+  },
+  {
+    "seq": 1001090,
+    "term": "うん",
+    "reading": "うん",
+    "pos": [
+      "int"
+    ],
+    "g": [
+      "yes",
+      "yeah",
+      "uh huh",
+      "hum",
+      "hmmm",
+      "well",
+      "erm",
+      "huh?",
+      "oof"
+    ],
+    "n": [
+      "moan or groan (of pain)"
+    ]
+  },
+  {
+    "seq": 1001100,
+    "term": "うんこ",
+    "reading": "うんこ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "g": [
+      "poop",
+      "poo",
+      "faeces",
+      "feces",
+      "crap",
+      "trash",
+      "garbage"
+    ],
+    "ex": [
+      {
+        "ja": "生き物なんだからウンコするに決まってんだろ。",
+        "en": "It's a living being, so of course it shits."
+      }
+    ]
+  },
+  {
+    "seq": 1001110,
+    "term": "うんざり",
+    "reading": "うんざり",
+    "pos": [
+      "adv",
+      "adv-to",
+      "vs"
+    ],
+    "g": [
+      "tedious",
+      "boring",
+      "being fed up with"
+    ],
+    "ex": [
+      {
+        "ja": "あの子にはうんざりする。",
+        "en": "The kid is a pain in the neck."
+      }
+    ]
+  },
+  {
+    "seq": 1001120,
+    "term": "ウンチ",
+    "reading": "ウンチ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "g": [
+      "poo",
+      "poop",
+      "doo-doo",
+      "caca",
+      "number two",
+      "whoopsie"
+    ],
+    "xr": [
+      "① poop; poo; faeces; feces"
+    ]
+  },
+  {
+    "seq": 1001140,
+    "term": "ええ",
+    "reading": "ええ",
+    "pos": [
+      "int",
+      "adj-f"
+    ],
+    "g": [
+      "yes",
+      "that is correct",
+      "right",
+      "um",
+      "errr",
+      "well",
+      "huh?",
+      "grrr",
+      "gah",
+      "must I?",
+      "good"
+    ],
+    "n": [
+      "usu. ええ",
+      "usu. えー",
+      "usu. えー",
+      "usu. えー",
+      "usu. ええ"
+    ],
+    "xr": [
+      "① good; excellent; fine; nice; pleasant; agreeable"
+    ]
+  },
+  {
+    "seq": 1001150,
+    "term": "えっと",
+    "reading": "えっと",
+    "pos": [
+      "int"
+    ],
+    "g": [
+      "let me see",
+      "well",
+      "errr ...",
+      "uhh ..."
+    ],
+    "ex": [
+      {
+        "ja": "ええと、私はジョギングはよいと思う。",
+        "en": "Well, I think jogging is good."
+      }
+    ]
+  },
+  {
+    "seq": 1001200,
+    "term": "おい",
+    "reading": "おい",
+    "pos": [
+      "int",
+      "pn"
+    ],
+    "g": [
+      "hey!",
+      "say!",
+      "I say!",
+      "come on!",
+      "look!",
+      "oi!",
+      "I",
+      "me"
+    ],
+    "ex": [
+      {
+        "ja": "・・・・おいおいおい、奢りとわかったらリミッター解除ですか二人とも。",
+        "en": "... Hey-hey you two, is it no holds barred as soon as you know it's my treat?"
+      }
+    ]
+  },
+  {
+    "seq": 1001260,
+    "term": "おしっこ",
+    "reading": "おしっこ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "g": [
+      "wee-wee",
+      "pee-pee",
+      "number one"
+    ],
+    "ex": [
+      {
+        "ja": "便座におしっこしちゃったら、ちゃんと拭くのよ！",
+        "en": "If you piss on the toilet seat, wipe it off!"
+      }
+    ]
+  },
+  {
+    "seq": 1001350,
+    "term": "おっさん",
+    "reading": "おっさん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "middle-aged man",
+      "Buddhist priest"
+    ],
+    "ex": [
+      {
+        "ja": "おい、おっさん！何やってんだよ！",
+        "en": "Hey, pops! What are you doing!"
+      }
+    ]
+  },
+  {
+    "seq": 1001370,
+    "term": "おっぱい",
+    "reading": "おっぱい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "boobs",
+      "boobies",
+      "breasts",
+      "tits",
+      "breast milk"
+    ],
+    "ex": [
+      {
+        "ja": "おっぱいはまだそんなに出ません。",
+        "en": "Her breasts don't give much milk yet."
+      }
+    ]
+  },
+  {
+    "seq": 1001390,
+    "term": "おでん",
+    "reading": "おでん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "oden"
+    ],
+    "ig": [
+      "dish of various ingredients, e.g. egg, daikon, potato, chikuwa, konnyaku stewed in soy-flavored dashi"
+    ]
+  },
+  {
+    "seq": 1001400,
+    "term": "オドオド",
+    "reading": "オドオド",
+    "pos": [
+      "adv",
+      "adv-to",
+      "vs"
+    ],
+    "g": [
+      "timidly",
+      "nervously",
+      "hesitantly",
+      "trembling (with fear)",
+      "fearfully",
+      "anxiously"
+    ],
+    "ex": [
+      {
+        "ja": "その来たばかりの子はおどおどして口ごもった。",
+        "en": "The new boy had a nervous stammer."
+      }
+    ]
+  },
+  {
+    "seq": 1001420,
+    "term": "おなら",
+    "reading": "おなら",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "wind",
+      "gas",
+      "fart"
+    ]
+  },
+  {
+    "seq": 1001480,
+    "term": "おまけに",
+    "reading": "おまけに",
+    "pos": [
+      "conj",
+      "exp"
+    ],
+    "g": [
+      "to make matters worse",
+      "besides",
+      "what's more",
+      "in addition",
+      "on top of that"
+    ],
+    "ex": [
+      {
+        "ja": "おまけに雨まで降っていた。",
+        "en": "On top of that, it was raining."
+      }
+    ]
+  },
+  {
+    "seq": 1001540,
+    "term": "おめでとうございます",
+    "reading": "おめでとうございます",
+    "pos": [
+      "exp"
+    ],
+    "g": [
+      "congratulations"
+    ]
+  },
+  {
+    "seq": 1001560,
+    "term": "おや",
+    "reading": "おや",
+    "pos": [
+      "int"
+    ],
+    "g": [
+      "oh!",
+      "oh?",
+      "my!"
+    ],
+    "ex": [
+      {
+        "ja": "おや、今朝は早いですね。",
+        "en": "Oh, you are early this morning."
+      }
+    ]
+  },
+  {
+    "seq": 1001580,
+    "term": "おろおろ",
+    "reading": "おろおろ",
+    "pos": [
+      "adv",
+      "adv-to",
+      "vs"
+    ],
+    "g": [
+      "in confusion",
+      "in a fluster",
+      "in bewilderment",
+      "in a dither",
+      "in a panic",
+      "all shook up",
+      "helplessly",
+      "sobbing",
+      "tearfully",
+      "trembling (voice)"
+    ],
+    "ex": [
+      {
+        "ja": "あんなにおろおろしちゃって恥ずかしいったらありゃしない。馬鹿みたいだったわよ。",
+        "en": "Shame on you for getting so flustered. You looked ridiculous."
+      }
+    ]
+  },
+  {
+    "seq": 1001620,
+    "term": "おにぎり",
+    "reading": "おにぎり",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "onigiri",
+      "rice ball (often triangular, sometimes with a filling and wrapped in nori)"
+    ],
+    "ex": [
+      {
+        "ja": "サンドイッチとおにぎりじゃ、どっちが重いかしら。",
+        "en": "Which are heavier, sandwiches or onigiris?"
+      }
+    ]
+  },
+  {
+    "seq": 1001670,
+    "term": "お化け",
+    "reading": "おばけ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "ghost",
+      "apparition",
+      "goblin",
+      "monster",
+      "demon",
+      "something unusually large"
+    ],
+    "ex": [
+      {
+        "ja": "私の家におばけが出たのは本当だ。",
+        "en": "It's true that a ghost appeared at my house."
+      }
+    ]
+  },
+  {
+    "seq": 1001710,
+    "term": "お菓子",
+    "reading": "おかし",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "confections",
+      "sweets",
+      "candy",
+      "cake"
+    ],
+    "xr": [
+      "confectionery; sweets; candy; cake"
+    ],
+    "ex": [
+      {
+        "ja": "お菓子で赤ちゃんが窒息するところだった。",
+        "en": "The baby almost choked on a piece of candy."
+      }
+    ]
+  },
+  {
+    "seq": 1001720,
+    "term": "お願いします",
+    "reading": "おねがいします",
+    "pos": [
+      "exp"
+    ],
+    "g": [
+      "please"
+    ],
+    "ex": [
+      {
+        "ja": "フライトの再確認をお願いします。",
+        "en": "Flight reconfirmation, please."
+      }
+    ]
+  },
+  {
+    "seq": 1001730,
+    "term": "お願いいたします",
+    "reading": "おねがいいたします",
+    "pos": [
+      "exp"
+    ],
+    "g": [
+      "please"
+    ],
+    "xr": [
+      "please"
+    ],
+    "ex": [
+      {
+        "ja": "お願いいたします、最後までお聞きください。",
+        "en": "I do beseech you, hear me through."
+      }
+    ]
+  },
+  {
+    "seq": 1001740,
+    "term": "お帰りなさい",
+    "reading": "おかえりなさい",
+    "pos": [
+      "int"
+    ],
+    "g": [
+      "welcome home"
+    ],
+    "n": [
+      "stock phrase said when someone comes home"
+    ],
+    "ex": [
+      {
+        "ja": "「ただいまー」「お帰りなさい」",
+        "en": "\"I'm back.\" \"Welcome home.\""
+      }
+    ]
+  },
+  {
+    "seq": 1001770,
+    "term": "お客様",
+    "reading": "おきゃくさま",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "guest",
+      "visitor",
+      "customer",
+      "client",
+      "shopper",
+      "spectator",
+      "audience",
+      "tourist",
+      "sightseer",
+      "passenger"
+    ],
+    "ex": [
+      {
+        "ja": "お客様のサイズは切らしてしまっているようですが。",
+        "en": "I think we're out of your size."
+      }
+    ]
+  },
+  {
+    "seq": 1001780,
+    "term": "お休みなさい",
+    "reading": "おやすみなさい",
+    "pos": [
+      "exp"
+    ],
+    "g": [
+      "good night"
+    ],
+    "ex": [
+      {
+        "ja": "彼は両親に「おやすみなさい」と言った。",
+        "en": "He said good night to his parents."
+      }
+    ]
+  },
+  {
+    "seq": 1001820,
+    "term": "お金",
+    "reading": "おかね",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "money"
+    ],
+    "xr": [
+      "① money"
+    ],
+    "ex": [
+      {
+        "ja": "どうやってそのお金を手に入れたんですか。",
+        "en": "How did you come by the money?"
+      }
+    ]
+  },
+  {
+    "seq": 1001830,
+    "term": "お兄さん",
+    "reading": "おにいさん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "older brother",
+      "elder brother",
+      "young man",
+      "buddy",
+      "fella",
+      "laddie"
+    ],
+    "n": [
+      "oft. vocative"
+    ],
+    "xr": [
+      "① older brother; elder brother",
+      "③ young man; buddy; fella; laddie"
+    ],
+    "ex": [
+      {
+        "ja": "彼のお兄さんは有名なサッカーの選手です。",
+        "en": "His brother is a famous soccer player."
+      }
+    ]
+  },
+  {
+    "seq": 1001890,
+    "term": "お好み焼き",
+    "reading": "おこのみやき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "okonomiyaki"
+    ],
+    "ig": [
+      "savoury pancake fried on an iron griddle with vegetables, meat and/or seafood and topped with various sauces and condiments"
+    ]
+  },
+  {
+    "seq": 1001910,
+    "term": "お絞り",
+    "reading": "おしぼり",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "wet towel (supplied at table)",
+      "hot, moistened hand towel"
+    ],
+    "ex": [
+      {
+        "ja": "おしぼりが欲しいのです。",
+        "en": "Do you have hot towels?"
+      }
+    ]
+  },
+  {
+    "seq": 1001950,
+    "term": "お参り",
+    "reading": "おまいり",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "g": [
+      "visit (to a shrine, grave, etc.)",
+      "worship"
+    ],
+    "ex": [
+      {
+        "ja": "元旦には近所の神社にお参りする人が多い。",
+        "en": "On New Year's Day, many people visit neighborhood shrines."
+      }
+    ]
+  },
+  {
+    "seq": 1001960,
+    "term": "お産",
+    "reading": "おさん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "(giving) birth",
+      "childbirth",
+      "delivery"
+    ],
+    "xr": [
+      "① childbirth; (giving) birth; delivery; parturition"
+    ],
+    "ex": [
+      {
+        "ja": "ケイちゃんはとても運がいいのよ。お産の時から、そうだったわ。",
+        "en": "Kei's very lucky! He has been since his birth."
+      }
+    ]
+  },
+  {
+    "seq": 1001970,
+    "term": "おしまい",
+    "reading": "おしまい",
+    "pos": [
+      "n",
+      "int"
+    ],
+    "g": [
+      "the end",
+      "closing",
+      "being done for",
+      "that's it",
+      "that's enough",
+      "that's all"
+    ],
+    "xr": [
+      "① end; close; finish; termination"
+    ],
+    "ex": [
+      {
+        "ja": "今日はこれでおしまいにしてはどうでしょう。",
+        "en": "What do you say to calling it a day?"
+      }
+    ]
+  },
+  {
+    "seq": 1001980,
+    "term": "お使い",
+    "reading": "おつかい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "errand",
+      "mission",
+      "going on an errand",
+      "messenger",
+      "bearer",
+      "errand boy",
+      "errand girl",
+      "familiar spirit"
+    ],
+    "xr": [
+      "① errand; mission; going on an errand"
+    ],
+    "ex": [
+      {
+        "ja": "あの子はよくお使いをする。",
+        "en": "The boy often runs errands."
+      }
+    ]
+  },
+  {
+    "seq": 1001990,
+    "term": "お姉さん",
+    "reading": "おねえさん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "older sister",
+      "elder sister",
+      "young lady",
+      "miss",
+      "ma'am",
+      "older girl"
+    ],
+    "n": [
+      "usu. お姉さん",
+      "vocative",
+      "referring to a waitress, etc.; usu. お姐さん",
+      "used by geisha to refer to their superiors; usu. お姐さん"
+    ],
+    "xr": [
+      "① older sister; elder sister",
+      "② young lady",
+      "③ miss",
+      "④ ma'am"
+    ]
+  },
+  {
+    "seq": 1002010,
+    "term": "お子様",
+    "reading": "おこさま",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "(another's) child",
+      "child",
+      "kid"
+    ],
+    "ex": [
+      {
+        "ja": "いいお子様たちだと愛想を言う。",
+        "en": "Say nice things about a person's children."
+      }
+    ]
+  },
+  {
+    "seq": 1002030,
+    "term": "お辞儀",
+    "reading": "おじぎ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "g": [
+      "bow",
+      "bowing"
+    ],
+    "xr": [
+      "① bow; bowing (and greeting)"
+    ],
+    "ex": [
+      {
+        "ja": "どの子も先生にお辞儀した。",
+        "en": "Every child bowed to the teacher."
+      }
+    ]
+  },
+  {
+    "seq": 1002050,
+    "term": "お邪魔します",
+    "reading": "おじゃまします",
+    "pos": [
+      "exp"
+    ],
+    "g": [
+      "please excuse the intrusion",
+      "I'm coming in"
+    ],
+    "n": [
+      "greeting used when entering someone's home"
+    ]
+  },
+  {
+    "seq": 1002060,
+    "term": "お守り",
+    "reading": "おまもり",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "charm",
+      "amulet",
+      "talisman"
+    ],
+    "ex": [
+      {
+        "ja": "安全のために御守りを持って行きなさい。",
+        "en": "Take an amulet for safety's sake."
+      }
+    ]
+  },
+  {
+    "seq": 1002080,
+    "term": "お手上げ",
+    "reading": "おてあげ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "being done for",
+      "giving up",
+      "being in a hopeless situation",
+      "not knowing what to do",
+      "being brought to one's knees"
+    ],
+    "ig": [
+      "throwing up (one's) hands"
+    ],
+    "ex": [
+      {
+        "ja": "火災で全てのコンピューターディスクが駄目になってしまった時、会社はもうお手上げの状況だった。",
+        "en": "The company faced a major interruption in business when a fire destroyed their archive of computer hard drives and optical discs."
+      }
+    ]
+  },
+  {
+    "seq": 1002100,
+    "term": "お手洗い",
+    "reading": "おてあらい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "toilet",
+      "restroom",
+      "lavatory",
+      "bathroom"
+    ],
+    "ex": [
+      {
+        "ja": "お手洗いはどこですか。",
+        "en": "Where's the restroom?"
+      }
+    ]
+  },
+  {
+    "seq": 1002110,
+    "term": "お手伝いさん",
+    "reading": "おてつだいさん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "maid"
+    ],
+    "ex": [
+      {
+        "ja": "お手伝いさんたちは主人の命令を実行しようと努めた。",
+        "en": "The servants tried to carry out their master's order."
+      }
+    ]
+  },
+  {
+    "seq": 1002120,
+    "term": "お巡りさん",
+    "reading": "おまわりさん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "police officer"
+    ],
+    "xr": [
+      "police officer; policeman; constable"
+    ],
+    "ex": [
+      {
+        "ja": "おまわりさんに車を片側に寄せるように合図された。",
+        "en": "The patrolman motioned me to pull over."
+      }
+    ]
+  },
+  {
+    "seq": 1002170,
+    "term": "お嬢さん",
+    "reading": "おじょうさん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "(another's) daughter",
+      "young lady"
+    ],
+    "xr": [
+      "① (another's) daughter"
+    ]
+  },
+  {
+    "seq": 1002250,
+    "term": "お世辞",
+    "reading": "おせじ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "flattery",
+      "compliment"
+    ],
+    "ex": [
+      {
+        "ja": "私達は彼女の料理にお世辞を言った。",
+        "en": "We flattered her on her cooking."
+      }
+    ]
+  },
+  {
+    "seq": 1002260,
+    "term": "お世話になる",
+    "reading": "おせわになる",
+    "pos": [
+      "exp",
+      "v5r"
+    ],
+    "g": [
+      "to receive favor",
+      "to receive assistance",
+      "to receive help",
+      "to be looked after",
+      "to be taken care of",
+      "to become dependent (on)",
+      "to become much obliged (to someone)",
+      "to become indebted"
+    ],
+    "n": [
+      "oft. used to express gratitude"
+    ],
+    "xr": [
+      "to receive favor; to receive assistance; to receive help; to be looked after; to be taken care of; to become dependent (on); to become much obliged (to someone); to become indebted"
+    ],
+    "ex": [
+      {
+        "ja": "お世話になりました。",
+        "en": "I really appreciate your kindness."
+      }
+    ]
+  },
+  {
+    "seq": 1002280,
+    "term": "お先に",
+    "reading": "おさきに",
+    "pos": [
+      "adv",
+      "exp"
+    ],
+    "g": [
+      "before",
+      "previously",
+      "ahead",
+      "pardon me for leaving (before you)"
+    ],
+    "xr": [
+      "pardon me for leaving (first)"
+    ]
+  },
+  {
+    "seq": 1002290,
+    "term": "お前",
+    "reading": "おまえ",
+    "pos": [
+      "pn",
+      "n"
+    ],
+    "g": [
+      "you",
+      "before (a god, nobleman, etc.)",
+      "in front of"
+    ],
+    "n": [
+      "formerly honorific, now very informal"
+    ],
+    "ex": [
+      {
+        "ja": "お前を娘の夫にしよう。",
+        "en": "You shall be my daughter's husband."
+      }
+    ]
+  },
+  {
+    "seq": 1002320,
+    "term": "お祖父さん",
+    "reading": "おじいさん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "grandfather",
+      "male senior-citizen",
+      "old man"
+    ],
+    "n": [
+      "usu. お祖父さん when written with kanji",
+      "usu. お爺さん when written with kanji"
+    ]
+  },
+  {
+    "seq": 1002330,
+    "term": "お祖母さん",
+    "reading": "おばあさん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "grandmother",
+      "old woman",
+      "female senior citizen"
+    ],
+    "n": [
+      "usu. お祖母さん when written with kanji",
+      "usu. お婆さん when written with kanji"
+    ],
+    "xr": [
+      "① grandmother",
+      "② old woman; female senior citizen"
+    ]
+  },
+  {
+    "seq": 1002340,
+    "term": "おはようございます",
+    "reading": "おはようございます",
+    "pos": [
+      "int"
+    ],
+    "g": [
+      "good morning"
+    ],
+    "n": [
+      "used at any time of the day in some industries and workplaces"
+    ],
+    "xr": [
+      "good morning"
+    ],
+    "ex": [
+      {
+        "ja": "皆さん、おはようございます。",
+        "en": "Good morning, everyone."
+      }
+    ]
+  },
+  {
+    "seq": 1002370,
+    "term": "お袋",
+    "reading": "おふくろ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "(one's) mother"
+    ],
+    "ex": [
+      {
+        "ja": "お袋の前ではそのことに触れるな。",
+        "en": "Don't talk about it in my mother's presence."
+      }
+    ]
+  },
+  {
+    "seq": 1002390,
+    "term": "お大事に",
+    "reading": "おだいじに",
+    "pos": [
+      "exp"
+    ],
+    "g": [
+      "take care of yourself",
+      "get well soon"
+    ],
+    "ex": [
+      {
+        "ja": "くれぐれもお体をお大事に。",
+        "en": "Please take good care of yourself."
+      }
+    ]
+  },
+  {
+    "seq": 1002400,
+    "term": "お宅",
+    "reading": "おたく",
+    "pos": [
+      "n",
+      "pn"
+    ],
+    "g": [
+      "your house",
+      "your home",
+      "your family",
+      "your husband",
+      "your organization",
+      "you"
+    ],
+    "n": [
+      "referring to someone of equal status with whom one is not especially close"
+    ],
+    "ex": [
+      {
+        "ja": "お宅の暖房はどのようにしていますか。",
+        "en": "How do you heat the house?"
+      }
+    ]
+  },
+  {
+    "seq": 1002410,
+    "term": "お誕生日おめでとうございます",
+    "reading": "おたんじょうびおめでとうございます",
+    "pos": [
+      "exp"
+    ],
+    "g": [
+      "happy birthday"
+    ]
+  },
+  {
+    "seq": 1002430,
+    "term": "お茶",
+    "reading": "おちゃ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "g": [
+      "tea (esp. green or barley)",
+      "tea break",
+      "teatime",
+      "tea ceremony"
+    ],
+    "xr": [
+      "① tea",
+      "tea ceremony; chanoyu"
+    ]
+  },
+  {
+    "seq": 1002450,
+    "term": "お喋り",
+    "reading": "おしゃべり",
+    "pos": [
+      "n",
+      "vs",
+      "vt",
+      "adj-na"
+    ],
+    "g": [
+      "chattering",
+      "talk",
+      "idle talk",
+      "chat",
+      "chitchat",
+      "gossip",
+      "chatty",
+      "talkative",
+      "chatterbox",
+      "blabbermouth"
+    ],
+    "ex": [
+      {
+        "ja": "彼らは天気についておしゃべりした。",
+        "en": "They chatted about the weather."
+      }
+    ]
+  },
+  {
+    "seq": 1002470,
+    "term": "お天気",
+    "reading": "おてんき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "weather",
+      "mood",
+      "temper"
+    ],
+    "xr": [
+      "① weather"
+    ]
+  },
+  {
+    "seq": 1002500,
+    "term": "お土産",
+    "reading": "おみやげ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "local specialty or souvenir bought as a gift while traveling (travelling)",
+      "present brought by a visitor",
+      "something unpleasant that one is given (e.g. an illness while on vacation)",
+      "unwelcome gift",
+      "disservice"
+    ],
+    "xr": [
+      "① local specialty or souvenir bought as a gift while travelling"
+    ]
+  },
+  {
+    "seq": 1002520,
+    "term": "お得",
+    "reading": "おとく",
+    "pos": [
+      "adj-na"
+    ],
+    "g": [
+      "good-value",
+      "economical",
+      "advantageous (price, deal, etc.)",
+      "useful",
+      "helpful"
+    ],
+    "ex": [
+      {
+        "ja": "買い替えた方がお得ですよ。",
+        "en": "You will be better off buying a new one than trying to fix it."
+      }
+    ]
+  },
+  {
+    "seq": 1002530,
+    "term": "おでこ",
+    "reading": "おでこ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "brow",
+      "forehead",
+      "prominent forehead",
+      "beetle brow",
+      "not catching anything"
+    ],
+    "xr": [
+      "① brow; forehead"
+    ],
+    "ex": [
+      {
+        "ja": "前髪が、おでこにかからないように髪を上げることをおすすめします。",
+        "en": "I recommend putting up your hair so your fringe doesn't get on your forehead."
+      }
+    ]
+  },
+  {
+    "seq": 1002570,
+    "term": "お疲れ様",
+    "reading": "おつかれさま",
+    "pos": [
+      "int"
+    ],
+    "g": [
+      "thank you (for your hard work)",
+      "good work",
+      "see you",
+      "goodbye",
+      "goodnight"
+    ],
+    "ex": [
+      {
+        "ja": "「おさきにしつれいします」「おつかれさまでした」",
+        "en": "\"I'm finished for the day.\" \"Much appreciated.\""
+      }
+    ]
+  },
+  {
+    "seq": 1002590,
+    "term": "お父さん",
+    "reading": "おとうさん",
+    "pos": [
+      "n",
+      "pn"
+    ],
+    "g": [
+      "father",
+      "dad",
+      "papa",
+      "pa",
+      "pop",
+      "daddy",
+      "dada",
+      "husband",
+      "you (of an elderly person older than the speaker)",
+      "he",
+      "him"
+    ],
+    "xr": [
+      "father; dad; papa; pa; pop; daddy; dada"
+    ],
+    "ex": [
+      {
+        "ja": "お父さんは煙草の煙でたくさん輪を作れる。",
+        "en": "Dad can blow many smoke rings."
+      }
+    ]
+  },
+  {
+    "seq": 1002610,
+    "term": "お腹",
+    "reading": "おなか",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "belly",
+      "abdomen",
+      "stomach"
+    ],
+    "ex": [
+      {
+        "ja": "いいえ、結構です。お腹が一杯ですから。",
+        "en": "No, thank you. I've had enough."
+      }
+    ]
+  },
+  {
+    "seq": 1002640,
+    "term": "お返し",
+    "reading": "おかえし",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "g": [
+      "return gift",
+      "return favour",
+      "revenge",
+      "change (in a cash transaction)"
+    ]
+  },
+  {
+    "seq": 1002650,
+    "term": "お母さん",
+    "reading": "おかあさん",
+    "pos": [
+      "n",
+      "pn"
+    ],
+    "g": [
+      "mother",
+      "mom",
+      "mum",
+      "ma",
+      "wife",
+      "you (of an elderly person older than the speaker)",
+      "she",
+      "her"
+    ],
+    "xr": [
+      "① mother"
+    ],
+    "ex": [
+      {
+        "ja": "お母さんに口答えしてはいけませんよ。",
+        "en": "Don't answer your mother back."
+      }
+    ]
+  },
+  {
+    "seq": 1002680,
+    "term": "お墨付き",
+    "reading": "おすみつき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "certificate",
+      "certified document",
+      "authorization",
+      "authorisation",
+      "(the) thumbs up",
+      "seal of approval",
+      "paper with signature of the shogun or lord"
+    ],
+    "n": [
+      "original meaning"
+    ],
+    "xr": [
+      "① certificate; certified document; authorization; authorisation",
+      "③ paper with signature of the shogun or lord"
+    ]
+  },
+  {
+    "seq": 1002750,
+    "term": "お話中",
+    "reading": "おはなしちゅう",
+    "pos": [
+      "adj-no"
+    ],
+    "g": [
+      "busy (phone)"
+    ],
+    "xr": [
+      "① busy (phone)"
+    ],
+    "ex": [
+      {
+        "ja": "お話し中、ごめんなさい。",
+        "en": "Excuse me for interrupting you."
+      }
+    ]
+  },
+  {
+    "seq": 1002770,
+    "term": "お洒落",
+    "reading": "おしゃれ",
+    "pos": [
+      "adj-na",
+      "n",
+      "vs",
+      "vi"
+    ],
+    "g": [
+      "stylish",
+      "fashionable",
+      "trendy",
+      "chic",
+      "smartly dressed",
+      "careful about one's appearance",
+      "dressing (oneself) up",
+      "dressing smartly",
+      "dressing nicely",
+      "making oneself look attractive",
+      "fashionable dresser",
+      "smartly dressed person"
+    ],
+    "ex": [
+      {
+        "ja": "彼女はオシャレだ。",
+        "en": "She's fashionable."
+      }
+    ]
+  },
+  {
+    "seq": 1002790,
+    "term": "畏まりました",
+    "reading": "かしこまりました",
+    "pos": [
+      "exp"
+    ],
+    "g": [
+      "certainly!",
+      "very well",
+      "with pleasure",
+      "understood!"
+    ],
+    "n": [
+      "in response to a request or instructions from a superior, customer, etc."
+    ],
+    "ex": [
+      {
+        "ja": "かしこまりました。サラダバーはあちらです。",
+        "en": "All right, sir. The salad bar is over there."
+      }
+    ]
+  },
+  {
+    "seq": 1002800,
+    "term": "かしら",
+    "reading": "かしら",
+    "pos": [
+      "prt"
+    ],
+    "g": [
+      "I wonder",
+      "do you think?",
+      "I might",
+      "how about",
+      "some kind",
+      "some stage",
+      "somehow",
+      "somewhere"
+    ],
+    "n": [
+      "indicates imprecision"
+    ],
+    "ex": [
+      {
+        "ja": "これは誰の車かしら。",
+        "en": "I wonder whose car this is."
+      }
+    ]
+  },
+  {
+    "seq": 1002840,
+    "term": "カチカチ",
+    "reading": "カチカチ",
+    "pos": [
+      "adv-to",
+      "adv",
+      "adj-no",
+      "adj-na"
+    ],
+    "g": [
+      "ticktock",
+      "chinking (e.g. of a hammer against rock)",
+      "knocking",
+      "clicking",
+      "clacking",
+      "clattering",
+      "dry and hard",
+      "(frozen) stiff",
+      "hidebound",
+      "die-hard",
+      "stubborn",
+      "obstinate",
+      "bigoted",
+      "scared stiff",
+      "tense",
+      "nervous",
+      "frightened"
+    ]
+  },
+  {
+    "seq": 1002910,
+    "term": "カッと",
+    "reading": "カッと",
+    "pos": [
+      "adv",
+      "vs"
+    ],
+    "g": [
+      "flaring up",
+      "burning hotly",
+      "suddenly becoming bright",
+      "flying into a rage",
+      "losing one's cool",
+      "opening suddenly and widely (e.g. eyes, mouth)",
+      "acting resolutely"
+    ]
+  },
+  {
+    "seq": 1002940,
+    "term": "かな",
+    "reading": "かな",
+    "pos": [
+      "prt"
+    ],
+    "g": [
+      "I wonder",
+      "should I?",
+      "is it?",
+      "I wish that",
+      "I hope that"
+    ],
+    "n": [
+      "at sentence end",
+      "at sentence end",
+      "at sentence end; with a negative"
+    ]
+  },
+  {
+    "seq": 1002950,
+    "term": "敵わない",
+    "reading": "かなわない",
+    "pos": [
+      "adj-i"
+    ],
+    "g": [
+      "no match for",
+      "cannot compete with",
+      "not in the same league as",
+      "powerless against",
+      "cannot stand",
+      "cannot bear",
+      "cannot put up with",
+      "unbearable",
+      "intolerable",
+      "unable to do",
+      "cannot do",
+      "impossible"
+    ],
+    "n": [
+      "oft. after an adjective as 〜て(は)かなわない"
+    ]
+  },
+  {
+    "seq": 1002970,
+    "term": "かも知れない",
+    "reading": "かもしれない",
+    "pos": [
+      "exp"
+    ],
+    "g": [
+      "may",
+      "might",
+      "perhaps",
+      "may be",
+      "possibly"
+    ],
+    "ex": [
+      {
+        "ja": "あなたの言うことは正しいかもしれない。",
+        "en": "You could be right, I suppose."
+      }
+    ]
+  },
+  {
+    "seq": 1002975,
+    "term": "かも知れません",
+    "reading": "かもしれません",
+    "pos": [
+      "exp"
+    ],
+    "g": [
+      "may",
+      "might",
+      "perhaps",
+      "may be",
+      "possibly"
+    ],
+    "xr": [
+      "may; might; perhaps; may be; possibly"
+    ],
+    "ex": [
+      {
+        "ja": "旅行でこのガイドブックが役に立つかもしれませんよ。",
+        "en": "This guidebook might be of use to you on your trip."
+      }
+    ]
+  },
+  {
+    "seq": 1002980,
+    "term": "から",
+    "reading": "から",
+    "pos": [
+      "prt",
+      "conj"
+    ],
+    "g": [
+      "from",
+      "since",
+      "at",
+      "through (e.g. a window, door)",
+      "via",
+      "by",
+      "from",
+      "because",
+      "as",
+      "since",
+      "so",
+      "therefore",
+      "from (as in \"made from\")",
+      "of (as in \"consisting of\")",
+      "out of",
+      "from (as in \"a quotation from a book\")",
+      "out of (as in \"out of 10 people\")",
+      "from among",
+      "after (doing)",
+      "since",
+      "from",
+      "by (as in \"getting scolded by\")",
+      "from (e.g. one's viewpoint)",
+      "based on",
+      "according to",
+      "in (e.g. one's eyes)",
+      "by",
+      "because of",
+      "from",
+      "out of (curiosity, necessity, etc.)",
+      "due to",
+      "by",
+      "owing to",
+      "as much as",
+      "upwards of",
+      "at least",
+      "more than",
+      "marks the starting state of a change",
+      "expresses warning, sympathy, excitement or determination",
+      "emphasizes the previous statement",
+      "trails off with an implied reason or consequence left unstated",
+      "so ...",
+      "even",
+      "to begin with, even ...",
+      "right from ...",
+      "starting with ... (let alone)",
+      "it is precisely due to ... (one can't)",
+      "it is because ...",
+      "now that",
+      "since",
+      "so long as",
+      "because",
+      "so",
+      "therefore",
+      "accordingly",
+      "consequently",
+      "on those grounds",
+      "that is why",
+      "for that reason",
+      "just from (doing)",
+      "simply by",
+      "by",
+      "with",
+      "by means of",
+      "via"
+    ],
+    "n": [
+      "indicates starting location or time, or point of separation; as ...～...まで when setting a scope",
+      "indicates passage or transit",
+      "after a verb or i-adjective; だ～ after a noun or na-adjective",
+      "indicates constituency",
+      "indicates source domain",
+      "after the -te form of a verb",
+      "indicates origin of action",
+      "indicates basis or standpoint; oft. ～見て, ～言って or ～すると",
+      "indicates reason, cause or motive",
+      "emphasizes an amount; ～（ある／の）for weight, distance, size or general quantity, ～する for price and ～の for people",
+      "at sentence end",
+      "at sentence end",
+      "as ～（して／が）or にして～; when comparing to the most basic example of something; emphatic",
+      "as ～といって or ～って; oft. with a neg. sentence",
+      "as ～（に）は; indicates that what follows is natural or expected"
+    ],
+    "xr": [
+      "① never mind that; don't worry about that",
+      "now that; since; so long as; because",
+      "now that; since; so long as; because",
+      "① so; therefore; accordingly; consequently; on those grounds; that is why; for that reason",
+      "② just from (doing); simply by"
+    ]
+  },
+  {
+    "seq": 1003040,
+    "term": "からり",
+    "reading": "からり",
+    "pos": [
+      "adv-to",
+      "adv"
+    ],
+    "g": [
+      "with a clatter",
+      "with a fling (opening a door, window, etc.)",
+      "bright and clear (weather, sky, etc.)",
+      "perfectly (fine weather)",
+      "nicely dry (laundry, air, etc.)",
+      "crisply (fried, cooked, etc.)",
+      "cheerfully",
+      "frankly",
+      "open-heartedly",
+      "completely (forget, change, etc.)",
+      "totally"
+    ]
+  },
+  {
+    "seq": 1003060,
+    "term": "か弱い",
+    "reading": "かよわい",
+    "pos": [
+      "adj-i"
+    ],
+    "g": [
+      "weak",
+      "feeble",
+      "delicate",
+      "frail",
+      "helpless"
+    ],
+    "ex": [
+      {
+        "ja": "彼女の子どもはか弱かった。",
+        "en": "Her child was in delicate health."
+      }
+    ]
+  },
+  {
+    "seq": 1003090,
+    "term": "がさがさ",
+    "reading": "がさがさ",
+    "pos": [
+      "adv",
+      "adv-to",
+      "vs",
+      "adj-na",
+      "adj-no",
+      "n"
+    ],
+    "g": [
+      "rustling",
+      "dry",
+      "rough feeling",
+      "rough to the touch",
+      "rough (of a person)",
+      "coarse",
+      "crude",
+      "unrefined",
+      "uncouth",
+      "catching fish with a net"
+    ],
+    "ex": [
+      {
+        "ja": "長年の風雨でこのアパートの壁はガサガサになっている。",
+        "en": "After being out in the wind and rain for years and years the walls of this apartment building are weather-beaten and brittle."
+      }
+    ]
+  },
+  {
+    "seq": 1003100,
+    "term": "ガタガタ",
+    "reading": "ガタガタ",
+    "pos": [
+      "adv",
+      "adv-to",
+      "vs",
+      "adj-no",
+      "adj-na"
+    ],
+    "g": [
+      "rattling",
+      "clattering",
+      "trembling",
+      "shivering",
+      "quaking",
+      "wobbling",
+      "swaying",
+      "whining",
+      "grumbling",
+      "griping",
+      "bellyaching",
+      "rickety",
+      "shaky",
+      "wobbly",
+      "decrepit",
+      "ramshackle",
+      "broken down"
+    ],
+    "ex": [
+      {
+        "ja": "嵐が雨戸をがたがたとならした。",
+        "en": "The storm rattled the shutters."
+      }
+    ]
+  },
+  {
+    "seq": 1003170,
+    "term": "がっかり",
+    "reading": "がっかり",
+    "pos": [
+      "vs",
+      "adv"
+    ],
+    "g": [
+      "to be disappointed",
+      "to be dejected",
+      "to be downhearted",
+      "to be discouraged",
+      "to be disheartened",
+      "to lose heart",
+      "to feel let down",
+      "to feel exhausted",
+      "to feel drained"
+    ],
+    "ex": [
+      {
+        "ja": "その知らせにはがっかりだ。",
+        "en": "I am disappointed at the news."
+      }
+    ]
+  },
+  {
+    "seq": 1003190,
+    "term": "がっくり",
+    "reading": "がっくり",
+    "pos": [
+      "adv",
+      "n",
+      "vs",
+      "adv-to"
+    ],
+    "g": [
+      "heartbroken",
+      "crestfallen",
+      "dejected",
+      "disappointed",
+      "feeling exhausted",
+      "feeling drained"
+    ]
+  },
+  {
+    "seq": 1003200,
+    "term": "がっしり",
+    "reading": "がっしり",
+    "pos": [
+      "adv",
+      "adv-to",
+      "vs"
+    ],
+    "g": [
+      "firmly",
+      "solidly",
+      "sturdily",
+      "strongly",
+      "toughly"
+    ],
+    "ex": [
+      {
+        "ja": "そのスポーツ選手はがっしりした体格をしていた。",
+        "en": "The athlete had a strong build."
+      }
+    ]
+  },
+  {
+    "seq": 1003210,
+    "term": "がっちり",
+    "reading": "がっちり",
+    "pos": [
+      "adv",
+      "adv-to",
+      "vs"
+    ],
+    "g": [
+      "solid",
+      "robust",
+      "well-built",
+      "tight",
+      "taut",
+      "shrewd",
+      "calculating",
+      "astute"
+    ],
+    "ex": [
+      {
+        "ja": "彼は背が高く骨組みのがっちりした人だ。",
+        "en": "He is a tall and strongly built man."
+      }
+    ]
+  },
+  {
+    "seq": 1003250,
+    "term": "がぶがぶ",
+    "reading": "がぶがぶ",
+    "pos": [
+      "adv",
+      "adv-to",
+      "adj-na"
+    ],
+    "g": [
+      "gulping down (a drink)",
+      "guzzling",
+      "chugging",
+      "sloshing around (of liquid in one's stomach)"
+    ],
+    "ex": [
+      {
+        "ja": "そんなにがぶがぶ飲み続けると、アル中になるのがオチですよ。",
+        "en": "If you go on drinking so much, you may well end up an alcoholic."
+      }
+    ]
+  },
+  {
+    "seq": 1003280,
+    "term": "がやがや",
+    "reading": "がやがや",
+    "pos": [
+      "adv",
+      "adv-to",
+      "vs"
+    ],
+    "g": [
+      "noisily (crowd of people talking)",
+      "clamorously",
+      "in a hubbub",
+      "jabberingly",
+      "chatteringly",
+      "buzzingly",
+      "loudly (laughing)"
+    ]
+  },
+  {
+    "seq": 1003390,
+    "term": "きちっと",
+    "reading": "きちっと",
+    "pos": [
+      "adv",
+      "vs"
+    ],
+    "g": [
+      "properly",
+      "accurately",
+      "exactly",
+      "precisely",
+      "regularly",
+      "neatly",
+      "tidily",
+      "orderly"
+    ],
+    "xr": [
+      "① properly; accurately; exactly; precisely; regularly",
+      "② neatly; tidily; orderly"
+    ]
+  },
+  {
+    "seq": 1003400,
+    "term": "きちんと",
+    "reading": "きちんと",
+    "pos": [
+      "adv",
+      "vs"
+    ],
+    "g": [
+      "properly",
+      "accurately",
+      "exactly",
+      "precisely",
+      "regularly",
+      "neatly",
+      "tidily",
+      "orderly"
+    ]
+  },
+  {
+    "seq": 1003420,
+    "term": "きっちり",
+    "reading": "きっちり",
+    "pos": [
+      "adv",
+      "adv-to",
+      "vs"
+    ],
+    "g": [
+      "exactly",
+      "precisely",
+      "punctually",
+      "on the dot",
+      "closely",
+      "tightly",
+      "(fitting) perfectly",
+      "properly",
+      "without fail"
+    ]
+  },
+  {
+    "seq": 1003430,
+    "term": "きっと",
+    "reading": "きっと",
+    "pos": [
+      "adv"
+    ],
+    "g": [
+      "surely",
+      "undoubtedly",
+      "almost certainly",
+      "most likely (e.g. 90 percent)",
+      "sternly",
+      "severely",
+      "having no slack",
+      "rigid",
+      "stiff",
+      "tight",
+      "suddenly",
+      "abruptly",
+      "instantly"
+    ],
+    "n": [
+      "esp. キッと"
+    ],
+    "ex": [
+      {
+        "ja": "でもよー、オラのおとうさんは良い気しねーよ、きっと。",
+        "en": "But I don't think Dad would like me to."
+      }
+    ]
+  },
+  {
+    "seq": 1003440,
+    "term": "きっぱり",
+    "reading": "きっぱり",
+    "pos": [
+      "adv",
+      "adv-to",
+      "vs"
+    ],
+    "g": [
+      "clearly",
+      "plainly",
+      "distinctly",
+      "decisively",
+      "flatly",
+      "definitely",
+      "resolutely"
+    ],
+    "ex": [
+      {
+        "ja": "彼は私を中に入れるのをきっぱりと断った。",
+        "en": "He flatly refused to let me in."
+      }
+    ]
+  },
+  {
+    "seq": 1003450,
+    "term": "きつい",
+    "reading": "きつい",
+    "pos": [
+      "adj-i"
+    ],
+    "g": [
+      "tough",
+      "hard",
+      "severe",
+      "demanding",
+      "harsh",
+      "determined",
+      "strong-minded",
+      "forceful",
+      "formidable",
+      "fierce",
+      "strong (e.g. sunlight, alcohol)",
+      "severe",
+      "intense",
+      "(too) tight",
+      "constricting",
+      "close",
+      "extreme",
+      "unusually strong"
+    ]
+  },
+  {
+    "seq": 1003490,
+    "term": "キョロキョロ",
+    "reading": "キョロキョロ",
+    "pos": [
+      "adv",
+      "adv-to",
+      "vs"
+    ],
+    "g": [
+      "(looking around) restlessly",
+      "(looking) all around",
+      "goggling"
+    ],
+    "ex": [
+      {
+        "ja": "彼は不安そうにあたりをきょときょと見回した。",
+        "en": "He looked around uneasily."
+      }
+    ]
+  },
+  {
+    "seq": 1003500,
+    "term": "キラキラ",
+    "reading": "キラキラ",
+    "pos": [
+      "adv",
+      "adv-to",
+      "vs"
+    ],
+    "g": [
+      "glittering",
+      "sparkling",
+      "glistening",
+      "twinkling"
+    ],
+    "ex": [
+      {
+        "ja": "星が空にきらきら輝いている。",
+        "en": "The stars are twinkling in the sky."
+      }
+    ]
+  },
+  {
+    "seq": 1003550,
+    "term": "ぎこちない",
+    "reading": "ぎこちない",
+    "pos": [
+      "adj-i"
+    ],
+    "g": [
+      "awkward",
+      "clumsy",
+      "stiff",
+      "crude",
+      "unrefined",
+      "constrained"
+    ],
+    "ex": [
+      {
+        "ja": "彼は動作がぎこちない。",
+        "en": "He is awkward in his movements."
+      }
+    ]
+  },
+  {
+    "seq": 1003560,
+    "term": "ギザギザ",
+    "reading": "ギザギザ",
+    "pos": [
+      "n",
+      "adj-na",
+      "adv",
+      "adv-to",
+      "vs"
+    ],
+    "g": [
+      "notches",
+      "serration",
+      "indentation",
+      "jaggies (stair-step artifacts in computer images)",
+      "notched",
+      "serrated",
+      "jagged",
+      "corrugated",
+      "milled"
+    ],
+    "ex": [
+      {
+        "ja": "ぎざぎざのかどが彼のズボンに引っかかって穴を空けた。",
+        "en": "The jagged edge ripped a hole in his trousers."
+      }
+    ]
+  },
+  {
+    "seq": 1003590,
+    "term": "ぎっしり",
+    "reading": "ぎっしり",
+    "pos": [
+      "adv",
+      "adv-to"
+    ],
+    "g": [
+      "tightly (packed)",
+      "densely",
+      "closely",
+      "crammed"
+    ],
+    "ex": [
+      {
+        "ja": "エレベーターにぎっしりいっぱいに乗った。",
+        "en": "We jammed into the elevator."
+      }
+    ]
+  },
+  {
+    "seq": 1003600,
+    "term": "ぎゅうぎゅう",
+    "reading": "ぎゅうぎゅう",
+    "pos": [
+      "adv",
+      "adv-to",
+      "adj-na",
+      "adj-no"
+    ],
+    "g": [
+      "creaking",
+      "squeaking",
+      "packing in tightly",
+      "cramming",
+      "squeezing",
+      "hard (pressing, tying, twisting, etc.)",
+      "tightly",
+      "with force",
+      "going hard (on someone)",
+      "tormenting (e.g. with questions)"
+    ],
+    "ex": [
+      {
+        "ja": "どの電車も通勤者でぎゅうぎゅう詰めだった。",
+        "en": "The trains were jammed with commuters."
+      }
+    ]
+  },
+  {
+    "seq": 1003620,
+    "term": "ぎゅっと",
+    "reading": "ぎゅっと",
+    "pos": [
+      "adv",
+      "vs"
+    ],
+    "g": [
+      "tightly (hold, squeeze, etc.)",
+      "firmly",
+      "forcefully (e.g. push)",
+      "hard"
+    ]
+  },
+  {
+    "seq": 1003630,
+    "term": "ぎょっと",
+    "reading": "ぎょっと",
+    "pos": [
+      "adv",
+      "vs"
+    ],
+    "g": [
+      "being startled"
+    ],
+    "ex": [
+      {
+        "ja": "その光景を見てぎょっとした。",
+        "en": "I was frightened at the sight."
+      }
+    ]
+  },
+  {
+    "seq": 1003650,
+    "term": "ギラギラ",
+    "reading": "ギラギラ",
+    "pos": [
+      "adv",
+      "adv-to",
+      "vs"
+    ],
+    "g": [
+      "glaringly",
+      "dazzlingly",
+      "blazingly"
+    ],
+    "ex": [
+      {
+        "ja": "彼の目は怒りでぎらぎらしていた。",
+        "en": "His eyes were blazing with anger."
+      }
+    ]
+  },
+  {
+    "seq": 1003660,
+    "term": "限り限り",
+    "reading": "ぎりぎり",
+    "pos": [
+      "adj-na",
+      "adj-no",
+      "n",
+      "adv"
+    ],
+    "g": [
+      "just barely",
+      "only just",
+      "at the very limit",
+      "at the last moment"
+    ],
+    "ex": [
+      {
+        "ja": "ギリギリのところで間に合った。",
+        "en": "I just made it under the wire."
+      }
+    ]
+  },
+  {
+    "seq": 1003700,
+    "term": "くしゃくしゃ",
+    "reading": "くしゃくしゃ",
+    "pos": [
+      "adj-no",
+      "adj-na",
+      "adv",
+      "adv-to",
+      "vs"
+    ],
+    "g": [
+      "crumpled",
+      "rumpled",
+      "wrinkled",
+      "creased",
+      "tousled",
+      "disheveled",
+      "dishevelled",
+      "to be annoyed",
+      "to be irritated",
+      "to be upset",
+      "noisily (chewing)"
+    ],
+    "ex": [
+      {
+        "ja": "顔が涙でくしゃくしゃになった。",
+        "en": "His face went to pieces with tears."
+      }
+    ]
+  },
+  {
+    "seq": 1003710,
+    "term": "くしゃみ",
+    "reading": "くしゃみ",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "exp"
+    ],
+    "g": [
+      "sneeze",
+      "sneezing",
+      "spoken twice in response to someone sneezing as a charm against an early death"
+    ],
+    "ex": [
+      {
+        "ja": "咳、くしゃみ、あくびをする時は口を手で隠しなさい。",
+        "en": "Cover your mouth when you cough, sneeze, or yawn."
+      }
+    ]
+  },
+  {
+    "seq": 1003730,
+    "term": "くすぐったい",
+    "reading": "くすぐったい",
+    "pos": [
+      "adj-i"
+    ],
+    "g": [
+      "ticklish",
+      "embarrassing"
+    ]
+  },
+  {
+    "seq": 1003740,
+    "term": "くすぐる",
+    "reading": "くすぐる",
+    "pos": [
+      "v5r",
+      "vt"
+    ],
+    "g": [
+      "to tickle",
+      "to tickle (one's curiosity, vanity, etc.)",
+      "to arouse",
+      "to appeal to",
+      "to flatter",
+      "to make (someone) laugh",
+      "to amuse",
+      "to entertain"
+    ]
+  },
+  {
+    "seq": 1003770,
+    "term": "くたくた",
+    "reading": "くたくた",
+    "pos": [
+      "adj-na",
+      "adv",
+      "adv-to",
+      "adj-no"
+    ],
+    "g": [
+      "exhausted",
+      "worn out",
+      "dead tired",
+      "battered (esp. of clothing)",
+      "worn out",
+      "ragged",
+      "tattered",
+      "(boiling) to a pulp",
+      "to a mash",
+      "to a mush"
+    ]
+  },
+  {
+    "seq": 1003790,
+    "term": "くたばる",
+    "reading": "くたばる",
+    "pos": [
+      "v5r",
+      "vi"
+    ],
+    "g": [
+      "to kick the bucket",
+      "to drop dead",
+      "to die",
+      "to croak",
+      "to be pooped",
+      "to be exhausted",
+      "to be knackered"
+    ],
+    "ex": [
+      {
+        "ja": "あいつは簡単にはくたばらない。",
+        "en": "He has more lives than a cat."
+      }
+    ]
+  },
+  {
+    "seq": 1003810,
+    "term": "くたびれる",
+    "reading": "くたびれる",
+    "pos": [
+      "v1",
+      "vi",
+      "aux-v"
+    ],
+    "g": [
+      "to get tired",
+      "to become exhausted",
+      "to grow weary",
+      "to become worn out",
+      "to become battered (from long use)",
+      "to get tired of (doing)",
+      "to get fed up with"
+    ],
+    "n": [
+      "after the -masu stem of a verb"
+    ]
+  },
+  {
+    "seq": 1003840,
+    "term": "くっきり",
+    "reading": "くっきり",
+    "pos": [
+      "adv",
+      "adv-to",
+      "vs"
+    ],
+    "g": [
+      "clearly (standing out)",
+      "distinctly",
+      "sharply",
+      "boldly",
+      "in sharp relief"
+    ],
+    "ex": [
+      {
+        "ja": "その木は空にくっきりと浮かび上がっていた。",
+        "en": "The tree was clearly defined against the sky."
+      }
+    ]
+  },
+  {
+    "seq": 1003860,
+    "term": "くっ付く",
+    "reading": "くっつく",
+    "pos": [
+      "v5k",
+      "vi"
+    ],
+    "g": [
+      "to adhere to",
+      "to stick to",
+      "to cling to",
+      "to keep close to",
+      "to go along with",
+      "to get involved with",
+      "to be thick with",
+      "to become intimate"
+    ],
+    "ex": [
+      {
+        "ja": "ぬれた衣装が彼女の体にくっついていた。",
+        "en": "Wet clothes clung to her body."
+      }
+    ]
+  },
+  {
+    "seq": 1003870,
+    "term": "くっつける",
+    "reading": "くっつける",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "g": [
+      "to attach",
+      "to stick together",
+      "to paste",
+      "to glue",
+      "to place together",
+      "to put side by side",
+      "to make (someone) get married",
+      "to get (someone) hitched"
+    ]
+  },
+  {
+    "seq": 1003890,
+    "term": "くどくど",
+    "reading": "くどくど",
+    "pos": [
+      "adv",
+      "adv-to",
+      "vs"
+    ],
+    "g": [
+      "tediously (explain, complain, etc.)",
+      "repeatedly",
+      "persistently",
+      "insistently",
+      "ad nauseam",
+      "at great length"
+    ],
+    "ex": [
+      {
+        "ja": "くどくど言わないようにしよう。",
+        "en": "Let's not go into details."
+      }
+    ]
+  },
+  {
+    "seq": 1003920,
+    "term": "隈なく",
+    "reading": "くまなく",
+    "pos": [
+      "adv"
+    ],
+    "g": [
+      "all over",
+      "everywhere",
+      "in every nook and cranny",
+      "brightly",
+      "clearly"
+    ],
+    "ex": [
+      {
+        "ja": "彼は戸を白のペンキでくまなく塗った。",
+        "en": "He painted the door over white."
+      }
+    ]
+  },
+  {
+    "seq": 1003930,
+    "term": "くよくよ",
+    "reading": "くよくよ",
+    "pos": [
+      "vs",
+      "adv",
+      "adv-to"
+    ],
+    "g": [
+      "to fret (over)",
+      "to brood (about)",
+      "to mope",
+      "to worry",
+      "worriedly",
+      "(fretting) constantly",
+      "(worrying) over this and that",
+      "(obsessing) to no end"
+    ],
+    "ex": [
+      {
+        "ja": "彼は過去の失敗の事をくよくよ思っている。",
+        "en": "He dwells on his past failures."
+      }
+    ]
+  },
+  {
+    "seq": 1003950,
+    "term": "比べ",
+    "reading": "くらべ",
+    "pos": [
+      "n",
+      "n-suf"
+    ],
+    "g": [
+      "contest",
+      "comparison",
+      "competition"
+    ]
+  },
+  {
+    "seq": 1003960,
+    "term": "くるくる",
+    "reading": "くるくる",
+    "pos": [
+      "adv",
+      "adv-to",
+      "vs"
+    ],
+    "g": [
+      "whirling",
+      "revolving",
+      "spinning",
+      "going round and round",
+      "coiling around",
+      "winding around",
+      "rolling around",
+      "working tirelessly",
+      "working hard",
+      "constantly changing"
+    ],
+    "ex": [
+      {
+        "ja": "木の葉が庭でくるくる舞っていた。",
+        "en": "The leaves whirled in the yard."
+      }
+    ]
+  },
+  {
+    "seq": 1004040,
+    "term": "ぐずぐず",
+    "reading": "ぐずぐず",
+    "pos": [
+      "adv",
+      "adv-to",
+      "vs",
+      "adj-na"
+    ],
+    "g": [
+      "slowly",
+      "tardily",
+      "dawdling",
+      "lingering",
+      "hesitantly",
+      "complaining",
+      "grumbling",
+      "unsettled (e.g. weather)",
+      "loose",
+      "slackened"
+    ]
+  },
+  {
+    "seq": 1004060,
+    "term": "ぐっすり",
+    "reading": "ぐっすり",
+    "pos": [
+      "adv",
+      "adv-to"
+    ],
+    "g": [
+      "soundly (sleeping)",
+      "fast (asleep)"
+    ],
+    "ex": [
+      {
+        "ja": "昨夜はぐっすり眠れなかった。",
+        "en": "I couldn't sleep well last night."
+      }
+    ]
+  },
+  {
+    "seq": 1004070,
+    "term": "ぐったり",
+    "reading": "ぐったり",
+    "pos": [
+      "adv",
+      "adv-to",
+      "vs"
+    ],
+    "g": [
+      "limply",
+      "wearily",
+      "listlessly",
+      "languidly",
+      "exhaustedly",
+      "unenergetically"
+    ],
+    "ex": [
+      {
+        "ja": "私たちは５時間の旅でぐったりしてしまった。",
+        "en": "We felt dead from the five-hour trip."
+      }
+    ]
+  },
+  {
+    "seq": 1004110,
+    "term": "グラグラ",
+    "reading": "グラグラ",
+    "pos": [
+      "adv",
+      "adv-to",
+      "vs",
+      "adj-no",
+      "adj-na"
+    ],
+    "g": [
+      "wobbling",
+      "tottering",
+      "shaking",
+      "unstably",
+      "unsteadily",
+      "wavering (e.g. over a decision)",
+      "dithering",
+      "indecisively",
+      "boiling up",
+      "dizzily",
+      "giddily"
+    ],
+    "xr": [
+      "① dizzily; giddily; spinning; reeling; swimming"
+    ]
+  },
+  {
+    "seq": 1004140,
+    "term": "ぐるぐる",
+    "reading": "ぐるぐる",
+    "pos": [
+      "adv",
+      "adv-to"
+    ],
+    "g": [
+      "(turning) round and round",
+      "in circles",
+      "wrapping around",
+      "winding around"
+    ],
+    "ex": [
+      {
+        "ja": "犬はぐるぐる駆け回った。",
+        "en": "The dog ran around and around."
+      }
+    ]
+  },
+  {
+    "seq": 1004170,
+    "term": "けじめ",
+    "reading": "けじめ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "distinction",
+      "difference (between two things)",
+      "sense of propriety",
+      "proper conduct (according to social or moral norms)",
+      "accountability",
+      "taking clear responsibility (for a fault or failing)",
+      "boundary",
+      "dividing point"
+    ],
+    "xr": [
+      "③ to take responsibility (for)"
+    ]
+  },
+  {
+    "seq": 1004200,
+    "term": "けど",
+    "reading": "けど",
+    "pos": [
+      "conj",
+      "prt"
+    ],
+    "g": [
+      "but",
+      "however",
+      "although"
+    ],
+    "ex": [
+      {
+        "ja": "欠点があるけどやはり彼が好きです。",
+        "en": "I love him despite his faults."
+      }
+    ]
+  },
+  {
+    "seq": 1004310,
+    "term": "こう",
+    "reading": "こう",
+    "pos": [
+      "adv",
+      "int"
+    ],
+    "g": [
+      "in this way",
+      "like this",
+      "so",
+      "thus",
+      "this (much)",
+      "so",
+      "uh",
+      "er",
+      "mm",
+      "well"
+    ],
+    "n": [
+      "used for something or someone close to the speaker, including the speaker himself, or for the opinions of the speaker",
+      "interjection used as a verbal pause"
+    ],
+    "xr": [
+      "① in that way; thus; such",
+      "like that; so",
+      "how; in what way; how about"
+    ],
+    "ex": [
+      {
+        "ja": "違いはこうだ。つまり、彼のほうが君よりよく働くのだ。",
+        "en": "The difference is this: he works harder than you."
+      }
+    ]
+  },
+  {
+    "seq": 1004320,
+    "term": "こう言う",
+    "reading": "こういう",
+    "pos": [
+      "adj-pn"
+    ],
+    "g": [
+      "such",
+      "this sort of",
+      "like this"
+    ],
+    "ex": [
+      {
+        "ja": "こういうチェックポイントを注意すると、いいですね。",
+        "en": "You'd better check these points."
+      }
+    ]
+  },
+  {
+    "seq": 1004330,
+    "term": "こうすると",
+    "reading": "こうすると",
+    "pos": [
+      "exp"
+    ],
+    "g": [
+      "having done this",
+      "if this is done",
+      "if it is done in this way"
+    ]
+  },
+  {
+    "seq": 1004340,
+    "term": "こうすれば",
+    "reading": "こうすれば",
+    "pos": [
+      "exp"
+    ],
+    "g": [
+      "if you do this",
+      "if this is the case"
+    ]
+  },
+  {
+    "seq": 1004410,
+    "term": "こそ",
+    "reading": "こそ",
+    "pos": [
+      "prt"
+    ],
+    "g": [
+      "it is ... that ...",
+      "precisely",
+      "in particular",
+      "definitely",
+      "for sure",
+      "only (when, after, because, etc.)",
+      "although",
+      "while",
+      "it is the case that ... but",
+      "it is precisely because ... that ...",
+      "only because ...",
+      "not at all",
+      "not in the slightest",
+      "absolutely not",
+      "never"
+    ],
+    "n": [
+      "emphasizes preceding word or phrase",
+      "as こそあれ, こそすれ, こそするが, etc.",
+      "after conditional -ba form of verb",
+      "after -nai stem of verb + ば"
+    ]
+  },
+  {
+    "seq": 1004420,
+    "term": "こそこそ",
+    "reading": "こそこそ",
+    "pos": [
+      "adv",
+      "adv-to",
+      "vs"
+    ],
+    "g": [
+      "sneakily",
+      "secretly",
+      "stealthily",
+      "on the sly"
+    ],
+    "xr": [
+      "stealthily; secretly; in secret"
+    ],
+    "ex": [
+      {
+        "ja": "影でこそこそせず面と向かって彼にそれを言いたまえ。",
+        "en": "Say it to his face, not behind his back."
+      }
+    ]
+  },
+  {
+    "seq": 1004480,
+    "term": "こだわる",
+    "reading": "こだわる",
+    "pos": [
+      "v5r",
+      "vi"
+    ],
+    "g": [
+      "to be obsessive (about)",
+      "to be overly concerned (with)",
+      "to fuss (over)",
+      "to worry too much (about)",
+      "to be picky (about)",
+      "to be hung up (on)",
+      "to stick to",
+      "to be particular (about)",
+      "to pay special attention (to)",
+      "to be fastidious (about)",
+      "to insist (on)",
+      "to be uncompromising",
+      "to get stuck",
+      "to be obstructed"
+    ],
+    "n": [
+      "positive nuance"
+    ]
+  },
+  {
+    "seq": 1004500,
+    "term": "こちら",
+    "reading": "こちら",
+    "pos": [
+      "pn"
+    ],
+    "g": [
+      "this way",
+      "this direction",
+      "here",
+      "this (one)",
+      "I",
+      "me",
+      "we",
+      "us",
+      "this person"
+    ],
+    "n": [
+      "direction close to the speaker or towards the speaker",
+      "place close to the speaker or where the speaker is",
+      "something physically close to the speaker",
+      "someone physically close to the speaker and of equal or higher status"
+    ],
+    "xr": [
+      "① that way; that direction",
+      "① that way; that direction; over there; yonder",
+      "① which way; which direction; where"
+    ]
+  },
+  {
+    "seq": 1004520,
+    "term": "こっそり",
+    "reading": "こっそり",
+    "pos": [
+      "adv",
+      "adv-to"
+    ],
+    "g": [
+      "stealthily",
+      "secretly",
+      "in secret"
+    ],
+    "ex": [
+      {
+        "ja": "彼はそのことを私にこっそり話してくれた。",
+        "en": "He told me about it in private."
+      }
+    ]
+  },
+  {
+    "seq": 1004530,
+    "term": "コツコツ",
+    "reading": "コツコツ",
+    "pos": [
+      "adv-to",
+      "adv"
+    ],
+    "g": [
+      "steadily",
+      "unflaggingly",
+      "untiringly",
+      "laboriously",
+      "diligently",
+      "knocking",
+      "tapping",
+      "clicking",
+      "drumming"
+    ]
+  },
+  {
+    "seq": 1004540,
+    "term": "事がある",
+    "reading": "ことがある",
+    "pos": [
+      "exp",
+      "v5r-i"
+    ],
+    "g": [
+      "(for something) to have occurred",
+      "to have done (something)",
+      "(for something) to happen on occasion"
+    ],
+    "n": [
+      "after the past tense form of a verb"
+    ],
+    "xr": [
+      "① (something) has never occurred; to have never done (something); such a thing has not happened",
+      "② never happens; there is never a time when"
+    ]
+  },
+  {
+    "seq": 1004550,
+    "term": "ことが出来る",
+    "reading": "ことができる",
+    "pos": [
+      "exp",
+      "v1"
+    ],
+    "g": [
+      "to be able (to)",
+      "to be possible (to)"
+    ],
+    "n": [
+      "usu. verb+ことが..."
+    ],
+    "ex": [
+      {
+        "ja": "緑色植物は自分自身の食物を作ることができる。",
+        "en": "Green plants can make their own food."
+      }
+    ]
+  },
+  {
+    "seq": 1004570,
+    "term": "悉く",
+    "reading": "ことごとく",
+    "pos": [
+      "adv"
+    ],
+    "g": [
+      "altogether",
+      "entirely"
+    ],
+    "ex": [
+      {
+        "ja": "トムはこれまで手をつけた仕事はことごとく成功した。",
+        "en": "Tom has always done well in every job he has had."
+      }
+    ]
+  },
+  {
+    "seq": 1004590,
+    "term": "事になる",
+    "reading": "ことになる",
+    "pos": [
+      "exp",
+      "v5r"
+    ],
+    "g": [
+      "to have been decided (so) that",
+      "to have been arranged (so) that",
+      "to be the result (of)",
+      "to be the outcome",
+      "to be the reason (for)"
+    ],
+    "n": [
+      "usu. sentence ending"
+    ]
+  },
+  {
+    "seq": 1004600,
+    "term": "事によって",
+    "reading": "ことによって",
+    "pos": [
+      "exp"
+    ],
+    "g": [
+      "via",
+      "through",
+      "by doing",
+      "by means of",
+      "using"
+    ],
+    "xr": [
+      "① depending on the circumstances"
+    ],
+    "ex": [
+      {
+        "ja": "私は本を読むことによって知識を得る。",
+        "en": "I get knowledge by reading books."
+      }
+    ]
+  },
+  {
+    "seq": 1004640,
+    "term": "このため",
+    "reading": "このため",
+    "pos": [
+      "exp"
+    ],
+    "g": [
+      "because of this"
+    ]
+  },
+  {
+    "seq": 1004660,
+    "term": "この外",
+    "reading": "このほか",
+    "pos": [
+      "conj"
+    ],
+    "g": [
+      "besides",
+      "moreover",
+      "in addition"
+    ]
+  },
+  {
+    "seq": 1004690,
+    "term": "この間",
+    "reading": "このあいだ",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "g": [
+      "the other day",
+      "lately",
+      "recently",
+      "during this period",
+      "meanwhile",
+      "in the meantime"
+    ],
+    "ex": [
+      {
+        "ja": "この間の台風で、時速２００キロの風が吹きました。",
+        "en": "In the last typhoon, the wind blew at over 200 kilometers per hour!"
+      }
+    ]
+  },
+  {
+    "seq": 1004710,
+    "term": "この頃",
+    "reading": "このごろ",
+    "pos": [
+      "adv",
+      "n"
+    ],
+    "g": [
+      "these days",
+      "nowadays",
+      "now",
+      "at present",
+      "recently",
+      "lately"
+    ],
+    "ex": [
+      {
+        "ja": "このごろ少しも見ないです。",
+        "en": "I have seen nothing of him lately."
+      }
+    ]
+  },
+  {
+    "seq": 1004750,
+    "term": "この辺",
+    "reading": "このへん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "this area",
+      "around here",
+      "this point",
+      "this much",
+      "this extent"
+    ],
+    "ex": [
+      {
+        "ja": "この辺に詳しいですか。",
+        "en": "Are you familiar with this area?"
+      }
+    ]
+  },
+  {
+    "seq": 1004790,
+    "term": "これから",
+    "reading": "これから",
+    "pos": [
+      "exp"
+    ],
+    "g": [
+      "from now on",
+      "after this",
+      "in the future",
+      "in future",
+      "from here",
+      "from this point"
+    ],
+    "ex": [
+      {
+        "ja": "これからは決してうそをつきません。",
+        "en": "I will never tell a lie from now on."
+      }
+    ]
+  },
+  {
+    "seq": 1004800,
+    "term": "これで",
+    "reading": "これで",
+    "pos": [
+      "exp"
+    ],
+    "g": [
+      "here",
+      "with this"
+    ],
+    "ex": [
+      {
+        "ja": "これでこの一画は少なくとも２０匹ニジマスがいるわけだ。",
+        "en": "So now there are at least 20 rainbow trout in this area."
+      }
+    ]
+  },
+  {
+    "seq": 1004820,
+    "term": "これまで",
+    "reading": "これまで",
+    "pos": [
+      "exp",
+      "adj-no"
+    ],
+    "g": [
+      "so far",
+      "up to now",
+      "hitherto",
+      "that's enough (for today)",
+      "it ends here"
+    ],
+    "ex": [
+      {
+        "ja": "これまでのところすべて順調だ。",
+        "en": "So far everything has been going well."
+      }
+    ]
+  },
+  {
+    "seq": 1004830,
+    "term": "これ等",
+    "reading": "これら",
+    "pos": [
+      "pn"
+    ],
+    "g": [
+      "these"
+    ],
+    "ex": [
+      {
+        "ja": "これらのクッキーは星の形をしている。",
+        "en": "These cookies are star-shaped."
+      }
+    ]
+  },
+  {
+    "seq": 1004840,
+    "term": "コロコロ",
+    "reading": "コロコロ",
+    "pos": [
+      "adv",
+      "adv-to",
+      "vs",
+      "n"
+    ],
+    "g": [
+      "(rolling) along",
+      "(rolling) over and over",
+      "with a bright, ringing sound (e.g. of a bell)",
+      "(laughing) in a bright, high-pitched tone",
+      "merrily",
+      "(changing) frequently (of opinions, conversation topic, etc.)",
+      "constantly",
+      "often",
+      "always",
+      "(losing) all too easily",
+      "(being defeated) one after another",
+      "in quick succession",
+      "chubby (and cute)",
+      "plump",
+      "round",
+      "chirping (of insects)",
+      "croaking (of a frog)",
+      "ribbit ribbit",
+      "roller",
+      "lint roller",
+      "paint roller"
+    ],
+    "xr": [
+      "① croaking (of a frog); ribbit ribbit"
+    ]
+  },
+  {
+    "seq": 1004880,
+    "term": "こんな",
+    "reading": "こんな",
+    "pos": [
+      "adj-pn"
+    ],
+    "g": [
+      "this sort of",
+      "this kind of",
+      "like this",
+      "such"
+    ],
+    "n": [
+      "about something or someone close to the speaker (including the speaker), or about ideas expressed by the speaker"
+    ],
+    "xr": [
+      "that sort of; that kind of; like that; such; so",
+      "① such; that sort of; that kind of; like that",
+      "① what kind of; what sort of; what"
+    ],
+    "ex": [
+      {
+        "ja": "こんな風に、彼は私を扱った。",
+        "en": "This is the way he treated me."
+      }
+    ]
+  },
+  {
+    "seq": 1004890,
+    "term": "こんなに",
+    "reading": "こんなに",
+    "pos": [
+      "adv"
+    ],
+    "g": [
+      "so",
+      "like this",
+      "in this way",
+      "this much",
+      "to this extent"
+    ],
+    "xr": [
+      "this sort of; this kind of; like this; such"
+    ],
+    "ex": [
+      {
+        "ja": "どうして帰りがこんなに遅くなったの。",
+        "en": "Why did you come home so late?"
+      }
+    ]
+  },
+  {
+    "seq": 1005010,
+    "term": "ゴミ箱",
+    "reading": "ゴミばこ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "trash can",
+      "garbage can",
+      "rubbish bin",
+      "dustbin"
+    ],
+    "ex": [
+      {
+        "ja": "そのごみ箱は悪臭を放っていた。",
+        "en": "The garbage-can gave off a bad smell."
+      }
+    ]
+  },
+  {
+    "seq": 1005020,
+    "term": "ゴロゴロ",
+    "reading": "ゴロゴロ",
+    "pos": [
+      "adv",
+      "adv-to",
+      "vs",
+      "n"
+    ],
+    "g": [
+      "rumbling (of thunder, one's stomach, etc.)",
+      "grumbling",
+      "growling",
+      "purring",
+      "rolling (of something large and heavy)",
+      "tumbling",
+      "all over the place",
+      "everywhere",
+      "commonly",
+      "in great numbers",
+      "idly",
+      "lazily",
+      "slothfully",
+      "(uncomfortable feeling of) having a foreign substance in one's eye, stomach, etc.",
+      "thunder"
+    ]
+  },
+  {
+    "seq": 1005030,
+    "term": "ご苦労様",
+    "reading": "ごくろうさま",
+    "pos": [
+      "exp",
+      "adj-na"
+    ],
+    "g": [
+      "thank you (for your hard work)",
+      "I appreciate your efforts"
+    ],
+    "n": [
+      "usu. to one's subordinate"
+    ],
+    "xr": [
+      "① thank you (for your hard work); good work"
+    ],
+    "ex": [
+      {
+        "ja": "ご苦労様でした。",
+        "en": "Thank you for your trouble."
+      }
+    ]
+  },
+  {
+    "seq": 1005080,
+    "term": "ご馳走様でした",
+    "reading": "ごちそうさまでした",
+    "pos": [
+      "exp"
+    ],
+    "g": [
+      "thank you for the meal",
+      "that was a delicious meal",
+      "what a wonderful meal"
+    ]
+  },
+  {
+    "seq": 1005110,
+    "term": "さあ",
+    "reading": "さあ",
+    "pos": [
+      "int"
+    ],
+    "g": [
+      "come (on)",
+      "come now",
+      "come along",
+      "here",
+      "all right",
+      "right",
+      "okay",
+      "now",
+      "here goes",
+      "well",
+      "hmm",
+      "uh",
+      "let's see",
+      "I'm not sure",
+      "here",
+      "now",
+      "there (we go)",
+      "ah",
+      "oh",
+      "about that, ...",
+      "actually, ..."
+    ],
+    "n": [
+      "used to urge or encourage others",
+      "indicates resolve",
+      "indicates uncertainty or hesitation",
+      "said when something arrives, starts, finishes, etc.",
+      "used when interrupting someone"
+    ],
+    "ex": [
+      {
+        "ja": "さあ東京駅に着きました。",
+        "en": "Here we were at Tokyo Station."
+      }
+    ]
+  },
+  {
+    "seq": 1005120,
+    "term": "さえ",
+    "reading": "さえ",
+    "pos": [
+      "prt"
+    ],
+    "g": [
+      "even",
+      "(if) only",
+      "just",
+      "as long as",
+      "besides",
+      "on top of that",
+      "what's more"
+    ],
+    "n": [
+      "in a conditional clause; indicates the only thing needed"
+    ]
+  },
+  {
+    "seq": 1005160,
+    "term": "させる",
+    "reading": "させる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "g": [
+      "to make (someone) do",
+      "to allow (someone) to do"
+    ],
+    "xr": [
+      "① to do; to carry out; to perform"
+    ]
+  },
+  {
+    "seq": 1005180,
+    "term": "さっき",
+    "reading": "さっき",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "g": [
+      "a short while ago",
+      "a moment ago",
+      "just now",
+      "some time ago"
+    ],
+    "ex": [
+      {
+        "ja": "いいからさっき盗ったモノを、カバンの中から出しなさい。",
+        "en": "Never mind that, just take out what you've just nicked from your bag."
+      }
+    ]
+  },
+  {
+    "seq": 1005190,
+    "term": "さっさと",
+    "reading": "さっさと",
+    "pos": [
+      "adv"
+    ],
+    "g": [
+      "quickly",
+      "promptly",
+      "immediately",
+      "without delay",
+      "without hesitation",
+      "briskly",
+      "hurriedly",
+      "hastily",
+      "indifferently",
+      "coldly"
+    ],
+    "ex": [
+      {
+        "ja": "さっさと宿題をしなさい。",
+        "en": "Do your homework without delay."
+      }
+    ]
+  },
+  {
+    "seq": 1005200,
+    "term": "さっと",
+    "reading": "さっと",
+    "pos": [
+      "adv"
+    ],
+    "g": [
+      "quickly (esp. actions)",
+      "suddenly (esp. wind, rain, etc.)"
+    ]
+  },
+  {
+    "seq": 1005210,
+    "term": "さっぱり",
+    "reading": "さっぱり",
+    "pos": [
+      "adv",
+      "adv-to",
+      "vs",
+      "adj-na"
+    ],
+    "g": [
+      "feeling refreshed",
+      "feeling relieved",
+      "neat",
+      "tidy",
+      "clean",
+      "frank",
+      "open-hearted",
+      "plain",
+      "simple",
+      "completely",
+      "entirely",
+      "not in the least (with neg. verb)",
+      "not at all",
+      "nothing at all",
+      "completely useless",
+      "hopeless",
+      "awful",
+      "(of food) light",
+      "refreshing",
+      "not greasy"
+    ]
+  },
+  {
+    "seq": 1005310,
+    "term": "さらさら",
+    "reading": "さらさら",
+    "pos": [
+      "adv",
+      "adv-to",
+      "adj-no",
+      "vs"
+    ],
+    "g": [
+      "with a rustling sound",
+      "rippling (of a stream, etc.)",
+      "murmuring",
+      "purling",
+      "slurping down (ochazuke)",
+      "quickly and easily (e.g. write a letter)",
+      "with ease",
+      "smoothly",
+      "fluently",
+      "smooth and dry (hair, sand, etc.)",
+      "silky",
+      "powdery (e.g. snow)",
+      "free-flowing (e.g. blood)"
+    ],
+    "xr": [
+      "ochazuke; rice with tea poured on it"
+    ]
+  },
+  {
+    "seq": 1005340,
+    "term": "さん",
+    "reading": "さん",
+    "pos": [
+      "suf"
+    ],
+    "g": [
+      "Mr",
+      "Mrs",
+      "Miss",
+      "Ms",
+      "-san"
+    ],
+    "ig": [
+      "politeness marker"
+    ],
+    "n": [
+      "after a person's name (or position, etc.)",
+      "usu. after a noun or sometimes na-adjective"
+    ],
+    "xr": [
+      "① Mr; Mrs; Miss; Ms"
+    ]
+  },
+  {
+    "seq": 1005390,
+    "term": "ざっと",
+    "reading": "ざっと",
+    "pos": [
+      "adv"
+    ],
+    "g": [
+      "roughly",
+      "approximately",
+      "round about",
+      "more or less",
+      "cursorily",
+      "briefly",
+      "quickly",
+      "lightly",
+      "roughly"
+    ],
+    "ex": [
+      {
+        "ja": "私はパンフレットにざっと目をとおした。",
+        "en": "I glanced through the brochure."
+      }
+    ]
+  },
+  {
+    "seq": 1005420,
+    "term": "ザラザラ",
+    "reading": "ザラザラ",
+    "pos": [
+      "adv",
+      "adv-to",
+      "vs",
+      "adj-no",
+      "adj-na"
+    ],
+    "g": [
+      "rough (touch, voice, etc.)",
+      "coarse",
+      "gritty",
+      "sandy",
+      "granular",
+      "rattling (of beans, beads, etc.)"
+    ],
+    "ex": [
+      {
+        "ja": "猫の舌はざらざらしている。",
+        "en": "The tongue of a cat feels rough."
+      }
+    ]
+  },
+  {
+    "seq": 1005430,
+    "term": "ざわざわ",
+    "reading": "ざわざわ",
+    "pos": [
+      "adv",
+      "adv-to",
+      "vs"
+    ],
+    "g": [
+      "noisily (from many people talking)",
+      "in a commotion",
+      "with a rustling sound (of leaves, branches, etc.)",
+      "with a rippling sound (of the surface of a lake, etc.)",
+      "feeling a chill",
+      "with a chill (up one's spine)"
+    ]
+  },
+  {
+    "seq": 1005460,
+    "term": "しか",
+    "reading": "しか",
+    "pos": [
+      "prt"
+    ],
+    "g": [
+      "nothing but",
+      "except",
+      "no more than"
+    ],
+    "n": [
+      "with neg. verb or adjective"
+    ]
+  },
+  {
+    "seq": 1005480,
+    "term": "頻りに",
+    "reading": "しきりに",
+    "pos": [
+      "adv"
+    ],
+    "g": [
+      "frequently",
+      "repeatedly",
+      "often",
+      "incessantly",
+      "constantly",
+      "eagerly",
+      "keenly",
+      "strongly",
+      "intently",
+      "hard",
+      "terribly",
+      "extremely",
+      "severely"
+    ],
+    "ex": [
+      {
+        "ja": "トムはしきりに新車を買いたがっている。",
+        "en": "Tom is eager to buy a new car."
+      }
+    ]
+  },
+  {
+    "seq": 1005500,
+    "term": "しくじる",
+    "reading": "しくじる",
+    "pos": [
+      "v5r",
+      "vi"
+    ],
+    "g": [
+      "to fail",
+      "to blunder",
+      "to mess up",
+      "to screw up",
+      "to be dismissed",
+      "to be fired"
+    ],
+    "ex": [
+      {
+        "ja": "今回はしくじれないぞ。",
+        "en": "You cannot fail this time."
+      }
+    ]
+  }
+]

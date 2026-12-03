@@ -1,0 +1,2096 @@
+[
+  {
+    "bank_file": "term_bank_77.json",
+    "bank_index": 32,
+    "entry_key": "大弓",
+    "term": "大弓",
+    "reading": "おおゆみ",
+    "seq": 1785240,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "bow",
+        "context": {
+          "term": "大弓",
+          "reading": "おおゆみ"
+        }
+      }
+    ],
+    "g": [
+      "bow",
+      "longbow"
+    ],
+    "g_th": [
+      "คันธนู",
+      "ธนูยาว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "small bow"
+    ],
+    "xr_th": [
+      "ธนูเล็ก"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_77.json",
+    "bank_index": 42,
+    "entry_key": "大元帥",
+    "term": "大元帥",
+    "reading": "だいげんすい",
+    "seq": 1785290,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "commander-in-chief",
+        "context": {
+          "term": "大元帥",
+          "reading": "だいげんすい"
+        }
+      }
+    ],
+    "g": [
+      "commander-in-chief",
+      "generalissimo"
+    ],
+    "g_th": [
+      "ผู้บัญชาการทหารสูงสุด",
+      "จอมพลสูงสุด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_77.json",
+    "bank_index": 43,
+    "entry_key": "大太鼓",
+    "term": "大太鼓",
+    "reading": "おおだいこ",
+    "seq": 1785300,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "bass drum",
+        "context": {
+          "term": "大太鼓",
+          "reading": "おおだいこ"
+        }
+      }
+    ],
+    "g": [
+      "large drum",
+      "bass drum"
+    ],
+    "g_th": [
+      "กลองใหญ่",
+      "กลองเบส"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_77.json",
+    "bank_index": 44,
+    "entry_key": "大凶",
+    "term": "大凶",
+    "reading": "だいきょう",
+    "seq": 1785310,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "fortune slip (usu. bought at a shrine); omikuji",
+        "context": {
+          "term": "大凶",
+          "reading": "だいきょう"
+        }
+      }
+    ],
+    "g": [
+      "terrible luck (esp. on an omikuji slip)",
+      "very bad luck"
+    ],
+    "g_th": [
+      "โชคร้ายอย่างยิ่ง (โดยเฉพาะในใบเซียมซี)",
+      "อับโชคอย่างหนัก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "fortune slip (usu. bought at a shrine); omikuji"
+    ],
+    "xr_th": [
+      "ใบเซียมซี (มักซื้อจากศาลเจ้า); โอมิคุจิ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_77.json",
+    "bank_index": 50,
+    "entry_key": "大写し",
+    "term": "大写し",
+    "reading": "おおうつし",
+    "seq": 1785360,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "close-up",
+        "context": {
+          "term": "大写し",
+          "reading": "おおうつし"
+        }
+      }
+    ],
+    "g": [
+      "close-up"
+    ],
+    "g_th": [
+      "ภาพระยะใกล้; ภาพโคลสอัป"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_77.json",
+    "bank_index": 127,
+    "entry_key": "大君",
+    "term": "大君",
+    "reading": "おおきみ",
+    "seq": 1785780,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "emperor",
+        "context": {
+          "term": "大君",
+          "reading": "おおきみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "princess",
+        "context": {
+          "term": "大君",
+          "reading": "おおきみ"
+        }
+      }
+    ],
+    "g": [
+      "emperor",
+      "prince",
+      "princess"
+    ],
+    "g_th": [
+      "จักรพรรดิ",
+      "เจ้าชาย",
+      "เจ้าหญิง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_77.json",
+    "bank_index": 128,
+    "entry_key": "大王",
+    "term": "大王",
+    "reading": "おおきみ",
+    "seq": 1785780,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "emperor",
+        "context": {
+          "term": "大王",
+          "reading": "おおきみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "princess",
+        "context": {
+          "term": "大王",
+          "reading": "おおきみ"
+        }
+      }
+    ],
+    "g": [
+      "emperor",
+      "prince",
+      "princess"
+    ],
+    "g_th": [
+      "จักรพรรดิ",
+      "เจ้าชาย",
+      "เจ้าหญิง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_77.json",
+    "bank_index": 129,
+    "entry_key": "王",
+    "term": "王",
+    "reading": "おおきみ",
+    "seq": 1785780,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "emperor",
+        "context": {
+          "term": "王",
+          "reading": "おおきみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "princess",
+        "context": {
+          "term": "王",
+          "reading": "おおきみ"
+        }
+      }
+    ],
+    "g": [
+      "emperor",
+      "prince",
+      "princess"
+    ],
+    "g_th": [
+      "จักรพรรดิ",
+      "เจ้าชาย",
+      "เจ้าหญิง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_77.json",
+    "bank_index": 130,
+    "entry_key": "大君",
+    "term": "大君",
+    "reading": "おおぎみ",
+    "seq": 1785780,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "emperor",
+        "context": {
+          "term": "大君",
+          "reading": "おおぎみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "princess",
+        "context": {
+          "term": "大君",
+          "reading": "おおぎみ"
+        }
+      }
+    ],
+    "g": [
+      "emperor",
+      "prince",
+      "princess"
+    ],
+    "g_th": [
+      "จักรพรรดิ",
+      "เจ้าชาย",
+      "เจ้าหญิง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_77.json",
+    "bank_index": 131,
+    "entry_key": "大王",
+    "term": "大王",
+    "reading": "おおぎみ",
+    "seq": 1785780,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "emperor",
+        "context": {
+          "term": "大王",
+          "reading": "おおぎみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "princess",
+        "context": {
+          "term": "大王",
+          "reading": "おおぎみ"
+        }
+      }
+    ],
+    "g": [
+      "emperor",
+      "prince",
+      "princess"
+    ],
+    "g_th": [
+      "จักรพรรดิ",
+      "เจ้าชาย",
+      "เจ้าหญิง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_77.json",
+    "bank_index": 132,
+    "entry_key": "王",
+    "term": "王",
+    "reading": "おおぎみ",
+    "seq": 1785780,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "emperor",
+        "context": {
+          "term": "王",
+          "reading": "おおぎみ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "princess",
+        "context": {
+          "term": "王",
+          "reading": "おおぎみ"
+        }
+      }
+    ],
+    "g": [
+      "emperor",
+      "prince",
+      "princess"
+    ],
+    "g_th": [
+      "จักรพรรดิ",
+      "เจ้าชาย",
+      "เจ้าหญิง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_77.json",
+    "bank_index": 955,
+    "entry_key": "塩魚",
+    "term": "塩魚",
+    "reading": "しおざかな",
+    "seq": 1790520,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "salted fish",
+        "context": {
+          "term": "塩魚",
+          "reading": "しおざかな"
+        }
+      }
+    ],
+    "g": [
+      "salted fish"
+    ],
+    "g_th": [
+      "ปลาเค็ม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_77.json",
+    "bank_index": 956,
+    "entry_key": "塩肴",
+    "term": "塩肴",
+    "reading": "しおざかな",
+    "seq": 1790520,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "salted fish",
+        "context": {
+          "term": "塩肴",
+          "reading": "しおざかな"
+        }
+      }
+    ],
+    "g": [
+      "salted fish"
+    ],
+    "g_th": [
+      "ปลาเค็ม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_77.json",
+    "bank_index": 1777,
+    "entry_key": "渋皮",
+    "term": "渋皮",
+    "reading": "しぶかわ",
+    "seq": 1793980,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "(chestnut) epidermis",
+        "context": {
+          "term": "渋皮",
+          "reading": "しぶかわ"
+        }
+      }
+    ],
+    "g": [
+      "inner, astringent skin (of a chestnut)",
+      "(chestnut) epidermis"
+    ],
+    "g_th": [
+      "เปลือกบางชั้นในที่มีรสฝาด (ของเกาลัด)",
+      "เยื่อหุ้มเมล็ด (เกาลัด)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_78.json",
+    "bank_index": 0,
+    "entry_key": "炯々",
+    "term": "炯々",
+    "reading": "けいけい",
+    "seq": 1795130,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "piercing",
+        "context": {
+          "term": "炯々",
+          "reading": "けいけい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "penetrating",
+        "context": {
+          "term": "炯々",
+          "reading": "けいけい"
+        }
+      }
+    ],
+    "g": [
+      "glaring (eyes)",
+      "piercing",
+      "penetrating"
+    ],
+    "g_th": [
+      "(สายตา) ที่จ้องเขม็ง",
+      "แหลมคม; แทงทะลุ",
+      "ลึกซึ้ง; ทะลุทะลวง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_78.json",
+    "bank_index": 1,
+    "entry_key": "炯炯",
+    "term": "炯炯",
+    "reading": "けいけい",
+    "seq": 1795130,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "piercing",
+        "context": {
+          "term": "炯炯",
+          "reading": "けいけい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "penetrating",
+        "context": {
+          "term": "炯炯",
+          "reading": "けいけい"
+        }
+      }
+    ],
+    "g": [
+      "glaring (eyes)",
+      "piercing",
+      "penetrating"
+    ],
+    "g_th": [
+      "(สายตา) ที่จ้องเขม็ง",
+      "แหลมคม; แทงทะลุ",
+      "ลึกซึ้ง; ทะลุทะลวง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_78.json",
+    "bank_index": 2,
+    "entry_key": "烱々",
+    "term": "烱々",
+    "reading": "けいけい",
+    "seq": 1795130,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "piercing",
+        "context": {
+          "term": "烱々",
+          "reading": "けいけい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "penetrating",
+        "context": {
+          "term": "烱々",
+          "reading": "けいけい"
+        }
+      }
+    ],
+    "g": [
+      "glaring (eyes)",
+      "piercing",
+      "penetrating"
+    ],
+    "g_th": [
+      "(สายตา) ที่จ้องเขม็ง",
+      "แหลมคม; แทงทะลุ",
+      "ลึกซึ้ง; ทะลุทะลวง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_78.json",
+    "bank_index": 3,
+    "entry_key": "烱烱",
+    "term": "烱烱",
+    "reading": "けいけい",
+    "seq": 1795130,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "piercing",
+        "context": {
+          "term": "烱烱",
+          "reading": "けいけい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "penetrating",
+        "context": {
+          "term": "烱烱",
+          "reading": "けいけい"
+        }
+      }
+    ],
+    "g": [
+      "glaring (eyes)",
+      "piercing",
+      "penetrating"
+    ],
+    "g_th": [
+      "(สายตา) ที่จ้องเขม็ง",
+      "แหลมคม; แทงทะลุ",
+      "ลึกซึ้ง; ทะลุทะลวง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_78.json",
+    "bank_index": 6,
+    "entry_key": "炯眼",
+    "term": "炯眼",
+    "reading": "けいがん",
+    "seq": 1795140,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "keen eyes",
+        "context": {
+          "term": "炯眼",
+          "reading": "けいがん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "sharp eye",
+        "context": {
+          "term": "炯眼",
+          "reading": "けいがん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "keen insight",
+        "context": {
+          "term": "炯眼",
+          "reading": "けいがん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "keen perception",
+        "context": {
+          "term": "炯眼",
+          "reading": "けいがん"
+        }
+      }
+    ],
+    "g": [
+      "keen eyes",
+      "piercing gaze",
+      "penetrating eyes",
+      "sharp eye",
+      "keen insight",
+      "keen perception"
+    ],
+    "g_th": [
+      "สายตาเฉียบคม",
+      "การจ้องมองอย่างทะลุปรุโปร่ง",
+      "ดวงตาที่คมกริบ",
+      "สายตาแหลมคม",
+      "ความเข้าใจอันเฉียบแหลม",
+      "การรับรู้อันเฉียบคม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "keen eye; sharp eye; keen insight; keen perception"
+    ],
+    "xr_th": [
+      "สายตาอันเฉียบแหลม; สายตาที่ไวต่อการสังเกต; ความเฉียบแหลมทางปัญญา; ความเข้าใจอย่างลึกซึ้ง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_78.json",
+    "bank_index": 7,
+    "entry_key": "烱眼",
+    "term": "烱眼",
+    "reading": "けいがん",
+    "seq": 1795140,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "keen eyes",
+        "context": {
+          "term": "烱眼",
+          "reading": "けいがん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "sharp eye",
+        "context": {
+          "term": "烱眼",
+          "reading": "けいがん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "keen insight",
+        "context": {
+          "term": "烱眼",
+          "reading": "けいがん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "keen perception",
+        "context": {
+          "term": "烱眼",
+          "reading": "けいがん"
+        }
+      }
+    ],
+    "g": [
+      "keen eyes",
+      "piercing gaze",
+      "penetrating eyes",
+      "sharp eye",
+      "keen insight",
+      "keen perception"
+    ],
+    "g_th": [
+      "สายตาเฉียบคม",
+      "การจ้องมองอย่างทะลุปรุโปร่ง",
+      "ดวงตาที่คมกริบ",
+      "สายตาแหลมคม",
+      "ความเข้าใจอันเฉียบแหลม",
+      "การรับรู้อันเฉียบคม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "keen eye; sharp eye; keen insight; keen perception"
+    ],
+    "xr_th": [
+      "สายตาอันเฉียบแหลม; สายตาที่ไวต่อการสังเกต; ความเฉียบแหลมทางปัญญา; ความเข้าใจอย่างลึกซึ้ง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_78.json",
+    "bank_index": 17,
+    "entry_key": "改元",
+    "term": "改元",
+    "reading": "かいげん",
+    "seq": 1795200,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "change of era",
+        "context": {
+          "term": "改元",
+          "reading": "かいげん"
+        }
+      }
+    ],
+    "g": [
+      "change of era"
+    ],
+    "g_th": [
+      "การเปลี่ยนรัชศก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_78.json",
+    "bank_index": 18,
+    "entry_key": "改号",
+    "term": "改号",
+    "reading": "かいごう",
+    "seq": 1795210,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "change of era",
+        "context": {
+          "term": "改号",
+          "reading": "かいごう"
+        }
+      }
+    ],
+    "g": [
+      "change of name or title",
+      "change of era"
+    ],
+    "g_th": [
+      "การเปลี่ยนนามแฝงหรือฉายา",
+      "การเปลี่ยนรัชศก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_78.json",
+    "bank_index": 21,
+    "entry_key": "改革者",
+    "term": "改革者",
+    "reading": "かいかくしゃ",
+    "seq": 1795240,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "reformer",
+        "context": {
+          "term": "改革者",
+          "reading": "かいかくしゃ"
+        }
+      }
+    ],
+    "g": [
+      "reformer"
+    ],
+    "g_th": [
+      "นักปฏิรูป"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "改革者たちは支配層からのあらゆる非難にさらされた。",
+        "en": "The reformers were subject to every attack from the Establishment."
+      }
+    ],
+    "ex_th": [
+      "เหล่าผู้ปฏิรูปต้องเผชิญกับเสียงวิพากษ์วิจารณ์ทุกรูปแบบจากชนชั้นปกครอง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_78.json",
+    "bank_index": 25,
+    "entry_key": "改悟",
+    "term": "改悟",
+    "reading": "かいご",
+    "seq": 1795260,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "reform",
+        "context": {
+          "term": "改悟",
+          "reading": "かいご"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "reformation",
+        "context": {
+          "term": "改悟",
+          "reading": "かいご"
+        }
+      }
+    ],
+    "g": [
+      "reform",
+      "reformation"
+    ],
+    "g_th": [
+      "การปฏิรูป",
+      "การปฏิรูป; การปรับปรุง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_78.json",
+    "bank_index": 26,
+    "entry_key": "改進",
+    "term": "改進",
+    "reading": "かいしん",
+    "seq": 1795270,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "progress",
+        "context": {
+          "term": "改進",
+          "reading": "かいしん"
+        }
+      }
+    ],
+    "g": [
+      "bringing up to date",
+      "progress"
+    ],
+    "g_th": [
+      "การปรับปรุงให้ทันสมัย",
+      "ความก้าวหน้า"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_78.json",
+    "bank_index": 27,
+    "entry_key": "改進党",
+    "term": "改進党",
+    "reading": "かいしんとう",
+    "seq": 1795280,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "Constitutional Reform Party (1882-1896)",
+        "context": {
+          "term": "改進党",
+          "reading": "かいしんとう"
+        }
+      }
+    ],
+    "g": [
+      "Constitutional Reform Party (1882-1896)",
+      "Reform Party (1952-1954)"
+    ],
+    "g_th": [
+      "พรรคปฏิรูปรัฐธรรมนูญ (ค.ศ. 1882–1896)",
+      "พรรคปฏิรูป (ค.ศ. 1952-1954)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "Constitutional Reform Party (1882-1896)"
+    ],
+    "xr_th": [
+      "พรรคปฏิรูปรัฐธรรมนูญ (ค.ศ. 1882-1896)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_78.json",
+    "bank_index": 31,
+    "entry_key": "記号論",
+    "term": "記号論",
+    "reading": "きごうろん",
+    "seq": 1795310,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "semiotics",
+        "context": {
+          "term": "記号論",
+          "reading": "きごうろん"
+        }
+      }
+    ],
+    "g": [
+      "semiotics"
+    ],
+    "g_th": [
+      "สัญวิทยา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_78.json",
+    "bank_index": 36,
+    "entry_key": "記念物",
+    "term": "記念物",
+    "reading": "きねんぶつ",
+    "seq": 1795350,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "souvenir",
+        "context": {
+          "term": "記念物",
+          "reading": "きねんぶつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "memento",
+        "context": {
+          "term": "記念物",
+          "reading": "きねんぶつ"
+        }
+      }
+    ],
+    "g": [
+      "souvenir",
+      "memento"
+    ],
+    "g_th": [
+      "ของฝาก; ของที่ระลึก",
+      "ของที่ระลึก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_78.json",
+    "bank_index": 37,
+    "entry_key": "記念品",
+    "term": "記念品",
+    "reading": "きねんひん",
+    "seq": 1795360,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "souvenir",
+        "context": {
+          "term": "記念品",
+          "reading": "きねんひん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "memento",
+        "context": {
+          "term": "記念品",
+          "reading": "きねんひん"
+        }
+      }
+    ],
+    "g": [
+      "souvenir",
+      "memento"
+    ],
+    "g_th": [
+      "ของฝาก; ของที่ระลึก",
+      "ของที่ระลึก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_78.json",
+    "bank_index": 38,
+    "entry_key": "記念祭",
+    "term": "記念祭",
+    "reading": "きねんさい",
+    "seq": 1795370,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "anniversary",
+        "context": {
+          "term": "記念祭",
+          "reading": "きねんさい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "commemoration",
+        "context": {
+          "term": "記念祭",
+          "reading": "きねんさい"
+        }
+      }
+    ],
+    "g": [
+      "anniversary",
+      "commemoration"
+    ],
+    "g_th": [
+      "วันครบรอบ",
+      "การรำลึก; งานฉลองครบรอบ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_78.json",
+    "bank_index": 42,
+    "entry_key": "記紀",
+    "term": "記紀",
+    "reading": "きき",
+    "seq": 1795400,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "Kojiki (earliest historical record of Japan, compiled in 712 CE); Records of Ancient Matters",
+        "context": {
+          "term": "記紀",
+          "reading": "きき"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "Nihon Shoki (second oldest work of Japanese history, compiled in 720 CE); Nihongi; Chronicles of Japan",
+        "context": {
+          "term": "記紀",
+          "reading": "きき"
+        }
+      }
+    ],
+    "g": [
+      "the Kojiki and Nihon Shoki (earliest historical records of Japan)"
+    ],
+    "g_th": [
+      "คัมภีร์โคจิกิและนิฮงโชกิ (บันทึกประวัติศาสตร์ที่เก่าแก่ที่สุดของญี่ปุ่น)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "Kojiki (earliest historical record of Japan, compiled in 712 CE); Records of Ancient Matters",
+      "Nihon Shoki (second oldest work of Japanese history, compiled in 720 CE); Nihongi; Chronicles of Japan"
+    ],
+    "xr_th": [
+      "โคจิกิ (บันทึกประวัติศาสตร์ญี่ปุ่นที่เก่าแก่ที่สุด รวบรวมใน ค.ศ. 712); บันทึกเรื่องราวโบราณ",
+      "นิฮงโชกิ (งานประวัติศาสตร์ญี่ปุ่นที่เก่าแก่เป็นอันดับสอง รวบรวมใน ค.ศ. 720); นิฮงงิ; พงศาวดารญี่ปุ่น"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_78.json",
+    "bank_index": 43,
+    "entry_key": "記憶力",
+    "term": "記憶力",
+    "reading": "きおくりょく",
+    "seq": 1795410,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "memory",
+        "context": {
+          "term": "記憶力",
+          "reading": "きおくりょく"
+        }
+      }
+    ],
+    "g": [
+      "memory",
+      "ability to remember"
+    ],
+    "g_th": [
+      "ความจำ",
+      "ความสามารถในการจดจำ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "彼はよい記憶力をもっている。",
+        "en": "He has a good memory."
+      }
+    ],
+    "ex_th": [
+      "เขามีความจำที่ดี"
+    ]
+  },
+  {
+    "bank_file": "term_bank_78.json",
+    "bank_index": 44,
+    "entry_key": "記憶素子",
+    "term": "記憶素子",
+    "reading": "きおくそし",
+    "seq": 1795420,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "storage element",
+        "context": {
+          "term": "記憶素子",
+          "reading": "きおくそし"
+        }
+      }
+    ],
+    "g": [
+      "(computer) storage cell",
+      "storage element"
+    ],
+    "g_th": [
+      "หน่วยเก็บข้อมูล (คอมพิวเตอร์)",
+      "หน่วยเก็บข้อมูล"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_78.json",
+    "bank_index": 50,
+    "entry_key": "記録的",
+    "term": "記録的",
+    "reading": "きろくてき",
+    "seq": 1795450,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "record",
+        "context": {
+          "term": "記録的",
+          "reading": "きろくてき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "record-breaking",
+        "context": {
+          "term": "記録的",
+          "reading": "きろくてき"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "A record number of shares changed hands in busy trading as prices soared to a historic high.",
+        "context": {
+          "term": "記録的",
+          "reading": "きろくてき",
+          "japanese_example": "株価が史上最高に上昇する中、記録的な出来高となった。"
+        }
+      }
+    ],
+    "g": [
+      "record",
+      "record-setting",
+      "record-breaking"
+    ],
+    "g_th": [
+      "สถิติ; บันทึก",
+      "ที่ทำลายสถิติ",
+      "ทำลายสถิติ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "株価が史上最高に上昇する中、記録的な出来高となった。",
+        "en": "A record number of shares changed hands in busy trading as prices soared to a historic high."
+      }
+    ],
+    "ex_th": [
+      "ขณะที่ราคาหุ้นพุ่งขึ้นสู่ระดับสูงสุดเป็นประวัติการณ์ ปริมาณการซื้อขายก็ทำสถิติใหม่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_78.json",
+    "bank_index": 52,
+    "entry_key": "記録係",
+    "term": "記録係",
+    "reading": "きろくがかり",
+    "seq": 1795460,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "record keeper",
+        "context": {
+          "term": "記録係",
+          "reading": "きろくがかり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "recorder",
+        "context": {
+          "term": "記録係",
+          "reading": "きろくがかり"
+        }
+      }
+    ],
+    "g": [
+      "record keeper",
+      "recorder",
+      "archivist"
+    ],
+    "g_th": [
+      "ผู้ดูแลบันทึก",
+      "ผู้บันทึก",
+      "นักจดหมายเหตุ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_78.json",
+    "bank_index": 67,
+    "entry_key": "起き抜け",
+    "term": "起き抜け",
+    "reading": "おきぬけ",
+    "seq": 1795540,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "first thing after rising",
+        "context": {
+          "term": "起き抜け",
+          "reading": "おきぬけ"
+        }
+      }
+    ],
+    "g": [
+      "first thing after rising",
+      "as soon as getting up"
+    ],
+    "g_th": [
+      "สิ่งแรกหลังตื่นนอน",
+      "พอตื่นขึ้นมาปุ๊บ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_78.json",
+    "bank_index": 68,
+    "entry_key": "起きぬけ",
+    "term": "起きぬけ",
+    "reading": "おきぬけ",
+    "seq": 1795540,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "first thing after rising",
+        "context": {
+          "term": "起きぬけ",
+          "reading": "おきぬけ"
+        }
+      }
+    ],
+    "g": [
+      "first thing after rising",
+      "as soon as getting up"
+    ],
+    "g_th": [
+      "สิ่งแรกหลังตื่นนอน",
+      "พอตื่นขึ้นมาปุ๊บ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_78.json",
+    "bank_index": 721,
+    "entry_key": "状袋",
+    "term": "状袋",
+    "reading": "じょうぶくろ",
+    "seq": 1799210,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "envelope",
+        "context": {
+          "term": "状袋",
+          "reading": "じょうぶくろ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "envelope",
+        "context": {
+          "term": "状袋",
+          "reading": "じょうぶくろ"
+        }
+      }
+    ],
+    "g": [
+      "envelope"
+    ],
+    "g_th": [
+      "ซองจดหมาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "envelope"
+    ],
+    "xr_th": [
+      "ซองจดหมาย"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_79.json",
+    "bank_index": 0,
+    "entry_key": "快絶",
+    "term": "快絶",
+    "reading": "かいぜつ",
+    "seq": 1805750,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "splendid",
+        "context": {
+          "term": "快絶",
+          "reading": "かいぜつ"
+        }
+      }
+    ],
+    "g": [
+      "splendid"
+    ],
+    "g_th": [
+      "ยอดเยี่ยม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_79.json",
+    "bank_index": 4,
+    "entry_key": "快癒",
+    "term": "快癒",
+    "reading": "かいゆ",
+    "seq": 1805770,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "recovery",
+        "context": {
+          "term": "快癒",
+          "reading": "かいゆ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "convalescence",
+        "context": {
+          "term": "快癒",
+          "reading": "かいゆ"
+        }
+      }
+    ],
+    "g": [
+      "recovery",
+      "convalescence"
+    ],
+    "g_th": [
+      "การฟื้นตัว",
+      "การพักฟื้น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "母は神経痛が快癒した。",
+        "en": "My mother made a complete recovery from neuralgia."
+      }
+    ],
+    "ex_th": [
+      "แม่หายขาดจากอาการปวดเส้นประสาทแล้ว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_79.json",
+    "bank_index": 6,
+    "entry_key": "決まり手",
+    "term": "決まり手",
+    "reading": "きまりて",
+    "seq": 1805790,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "clincher",
+        "context": {
+          "term": "決まり手",
+          "reading": "きまりて"
+        }
+      }
+    ],
+    "g": [
+      "clincher",
+      "winning technique",
+      "official winning technique"
+    ],
+    "g_th": [
+      "ท่าไม้ตาย; จุดตัดสิน",
+      "ท่าที่ทำให้ชนะ",
+      "ท่าชนะอย่างเป็นทางการ (ในซูโม่หรือมวยปล้ำ)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_79.json",
+    "bank_index": 7,
+    "entry_key": "決り手",
+    "term": "決り手",
+    "reading": "きまりて",
+    "seq": 1805790,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "clincher",
+        "context": {
+          "term": "決り手",
+          "reading": "きまりて"
+        }
+      }
+    ],
+    "g": [
+      "clincher",
+      "winning technique",
+      "official winning technique"
+    ],
+    "g_th": [
+      "ท่าไม้ตาย; จุดตัดสิน",
+      "ท่าที่ทำให้ชนะ",
+      "ท่าชนะอย่างเป็นทางการ (ในซูโม่หรือมวยปล้ำ)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_79.json",
+    "bank_index": 8,
+    "entry_key": "極り手",
+    "term": "極り手",
+    "reading": "きまりて",
+    "seq": 1805790,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "clincher",
+        "context": {
+          "term": "極り手",
+          "reading": "きまりて"
+        }
+      }
+    ],
+    "g": [
+      "clincher",
+      "winning technique",
+      "official winning technique"
+    ],
+    "g_th": [
+      "ท่าไม้ตาย; จุดตัดสิน",
+      "ท่าที่ทำให้ชนะ",
+      "ท่าชนะอย่างเป็นทางการ (ในซูโม่หรือมวยปล้ำ)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_79.json",
+    "bank_index": 11,
+    "entry_key": "決め所",
+    "term": "決め所",
+    "reading": "きめどころ",
+    "seq": 1805830,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "crucial point",
+        "context": {
+          "term": "決め所",
+          "reading": "きめどころ"
+        }
+      }
+    ],
+    "g": [
+      "crucial point",
+      "perfect chance",
+      "golden opportunity"
+    ],
+    "g_th": [
+      "จุดสำคัญ",
+      "จังหวะเหมาะเจาะ",
+      "โอกาสทอง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_79.json",
+    "bank_index": 12,
+    "entry_key": "決めどころ",
+    "term": "決めどころ",
+    "reading": "きめどころ",
+    "seq": 1805830,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "crucial point",
+        "context": {
+          "term": "決めどころ",
+          "reading": "きめどころ"
+        }
+      }
+    ],
+    "g": [
+      "crucial point",
+      "perfect chance",
+      "golden opportunity"
+    ],
+    "g_th": [
+      "จุดสำคัญ",
+      "จังหวะเหมาะเจาะ",
+      "โอกาสทอง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_79.json",
+    "bank_index": 13,
+    "entry_key": "極め所",
+    "term": "極め所",
+    "reading": "きめどころ",
+    "seq": 1805830,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "crucial point",
+        "context": {
+          "term": "極め所",
+          "reading": "きめどころ"
+        }
+      }
+    ],
+    "g": [
+      "crucial point",
+      "perfect chance",
+      "golden opportunity"
+    ],
+    "g_th": [
+      "จุดสำคัญ",
+      "จังหวะเหมาะเจาะ",
+      "โอกาสทอง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_79.json",
+    "bank_index": 15,
+    "entry_key": "決断力",
+    "term": "決断力",
+    "reading": "けつだんりょく",
+    "seq": 1805840,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "decisiveness",
+        "context": {
+          "term": "決断力",
+          "reading": "けつだんりょく"
+        }
+      }
+    ],
+    "g": [
+      "decisiveness"
+    ],
+    "g_th": [
+      "ความเด็ดขาด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "彼は決断力に欠けている。",
+        "en": "He lacks decisiveness."
+      }
+    ],
+    "ex_th": [
+      "เขาขาดความเด็ดขาดในการตัดสินใจ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_79.json",
+    "bank_index": 17,
+    "entry_key": "決勝線",
+    "term": "決勝線",
+    "reading": "けっしょうせん",
+    "seq": 1805850,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "goal line",
+        "context": {
+          "term": "決勝線",
+          "reading": "けっしょうせん"
+        }
+      }
+    ],
+    "g": [
+      "finish line",
+      "goal line"
+    ],
+    "g_th": [
+      "เส้นชัย",
+      "เส้นชัย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "二人の走者は同時に決勝線に着いた。",
+        "en": "The two runners reached the finish line at the same time."
+      }
+    ],
+    "ex_th": [
+      "นักวิ่งทั้งสองคนเข้าเส้นชัยพร้อมกัน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_79.json",
+    "bank_index": 18,
+    "entry_key": "決算日",
+    "term": "決算日",
+    "reading": "けっさんび",
+    "seq": 1805870,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "settlement day",
+        "context": {
+          "term": "決算日",
+          "reading": "けっさんび"
+        }
+      }
+    ],
+    "g": [
+      "settlement day",
+      "day of reckoning"
+    ],
+    "g_th": [
+      "วันชำระบัญชี",
+      "วันชำระสะสาง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_79.json",
+    "bank_index": 19,
+    "entry_key": "決算報告",
+    "term": "決算報告",
+    "reading": "けっさんほうこく",
+    "seq": 1805880,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "financial statement",
+        "context": {
+          "term": "決算報告",
+          "reading": "けっさんほうこく"
+        }
+      }
+    ],
+    "g": [
+      "financial statement"
+    ],
+    "g_th": [
+      "งบการเงิน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "決算報告を申し上げます。",
+        "en": "We will now report on this year's business results."
+      }
+    ],
+    "ex_th": [
+      "ขอรายงานผลประกอบการและงบการเงินประจำปี"
+    ]
+  }
+]

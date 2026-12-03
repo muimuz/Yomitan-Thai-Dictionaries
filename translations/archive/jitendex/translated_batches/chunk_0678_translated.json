@@ -1,0 +1,3541 @@
+[
+  {
+    "bank_file": "term_bank_129.json",
+    "bank_index": 1967,
+    "entry_key": "自動呼出し装置",
+    "seq": 2360750,
+    "term": "自動呼出し装置",
+    "reading": "じどうよびだしそうち",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "automatic calling unit",
+      "ACU"
+    ],
+    "g_th": [
+      "หน่วยโทรออกอัตโนมัติ",
+      "หน่วยคำนวณและควบคุม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_129.json",
+    "bank_index": 1970,
+    "entry_key": "自動航空管制",
+    "seq": 2360780,
+    "term": "自動航空管制",
+    "reading": "じどうこうくうかんせい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "AATC",
+      "Automatic Air Traffic Control"
+    ],
+    "g_th": [
+      "ระบบควบคุมการจราจรทางอากาศอัตโนมัติ",
+      "การควบคุมการจราจรทางอากาศอัตโนมัติ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_129.json",
+    "bank_index": 1971,
+    "entry_key": "自動再計算",
+    "seq": 2360790,
+    "term": "自動再計算",
+    "reading": "じどうさいけいさん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "auto recalculation"
+    ],
+    "g_th": [
+      "การคำนวณใหม่อัตโนมัติ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_129.json",
+    "bank_index": 1972,
+    "entry_key": "自動再送信要求",
+    "seq": 2360800,
+    "term": "自動再送信要求",
+    "reading": "じどうさいそうしんようきゅう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Automatic Request for Repetition",
+      "ARQ"
+    ],
+    "g_th": [
+      "การร้องขอส่งซ้ำอัตโนมัติ",
+      "การร้องขอส่งซ้ำอัตโนมัติ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_129.json",
+    "bank_index": 1973,
+    "entry_key": "自動再送要求",
+    "seq": 2360810,
+    "term": "自動再送要求",
+    "reading": "じどうさいそうようきゅう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "ARQ",
+      "Automatic Repeat reQuest"
+    ],
+    "g_th": [
+      "การร้องขอส่งซ้ำอัตโนมัติ",
+      "การร้องขอส่งซ้ำอัตโนมัติ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_129.json",
+    "bank_index": 1974,
+    "entry_key": "自動再表示",
+    "seq": 2360820,
+    "term": "自動再表示",
+    "reading": "じどうさいひょうじ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "implicit regeneration"
+    ],
+    "g_th": [
+      "การสร้างใหม่โดยปริยาย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_129.json",
+    "bank_index": 1975,
+    "entry_key": "自動削除",
+    "seq": 2360830,
+    "term": "自動削除",
+    "reading": "じどうさくじょ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "automatic deletion"
+    ],
+    "g_th": [
+      "การลบอัตโนมัติ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_129.json",
+    "bank_index": 1976,
+    "entry_key": "自動索引作業",
+    "seq": 2360840,
+    "term": "自動索引作業",
+    "reading": "じどうさくいんさぎょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "automatic indexing"
+    ],
+    "g_th": [
+      "การทำดัชนีอัตโนมัติ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_129.json",
+    "bank_index": 1977,
+    "entry_key": "自動式構内交換機",
+    "seq": 2360860,
+    "term": "自動式構内交換機",
+    "reading": "じどうしきこうないこうかんき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "private automatic branch exchange",
+      "private branch exchange",
+      "PABX",
+      "PBX"
+    ],
+    "g_th": [
+      "ชุมสายโทรศัพท์สาขาอัตโนมัติส่วนตัว",
+      "ชุมสายโทรศัพท์ส่วนบุคคล",
+      "ชุมสายโทรศัพท์สาขาอัตโนมัติส่วนตัว",
+      "ชุมสายโทรศัพท์ส่วนบุคคล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_129.json",
+    "bank_index": 1979,
+    "entry_key": "自動周波数制御",
+    "seq": 2360870,
+    "term": "自動周波数制御",
+    "reading": "じどうしゅうはすうせいぎょ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "AFC",
+      "Automatic Frequency Control"
+    ],
+    "g_th": [
+      "การควบคุมความถี่อัตโนมัติ",
+      "การควบคุมความถี่อัตโนมัติ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_129.json",
+    "bank_index": 1981,
+    "entry_key": "自動抄録作業",
+    "seq": 2360880,
+    "term": "自動抄録作業",
+    "reading": "じどうしょうろくさぎょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "automatic abstracting"
+    ],
+    "g_th": [
+      "การสร้างบทคัดย่ออัตโนมัติ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_129.json",
+    "bank_index": 1983,
+    "entry_key": "自動振り分け機能",
+    "seq": 2360890,
+    "term": "自動振り分け機能",
+    "reading": "じどうふりわけきのう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "auto filing"
+    ],
+    "g_th": [
+      "การจัดเก็บอัตโนมัติ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_129.json",
+    "bank_index": 1984,
+    "entry_key": "自動制御装置",
+    "seq": 2360900,
+    "term": "自動制御装置",
+    "reading": "じどうせいぎょそうち",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "automatic controller",
+      "servo"
+    ],
+    "g_th": [
+      "ตัวควบคุมอัตโนมัติ",
+      "กลไกเซอร์โว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_129.json",
+    "bank_index": 1986,
+    "entry_key": "自動生成",
+    "seq": 2360910,
+    "term": "自動生成",
+    "reading": "じどうせいせい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "automatic creation"
+    ],
+    "g_th": [
+      "การสร้างอัตโนมัติ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_129.json",
+    "bank_index": 1987,
+    "entry_key": "自動切り替え",
+    "seq": 2360920,
+    "term": "自動切り替え",
+    "reading": "じどうきりかえ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "automatic switchover",
+      "automatic cutover"
+    ],
+    "g_th": [
+      "การสลับระบบอัตโนมัติ",
+      "การสลับระบบอัตโนมัติ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_129.json",
+    "bank_index": 1988,
+    "entry_key": "自動設定繰返し演算",
+    "seq": 2360930,
+    "term": "自動設定繰返し演算",
+    "reading": "じどうせっていくりかえしえんざん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "iterative operation",
+      "automatic sequential operation"
+    ],
+    "g_th": [
+      "การทำงานซ้ำแบบวนรอบ",
+      "การทำงานตามลำดับอัตโนมัติ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_129.json",
+    "bank_index": 1989,
+    "entry_key": "自動選択",
+    "seq": 2360940,
+    "term": "自動選択",
+    "reading": "じどうせんたく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "automatic selection"
+    ],
+    "g_th": [
+      "การเลือกอัตโนมัติ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_129.json",
+    "bank_index": 1991,
+    "entry_key": "自動定数機能",
+    "seq": 2360950,
+    "term": "自動定数機能",
+    "reading": "じどうていすうきのう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "automatic constant function"
+    ],
+    "g_th": [
+      "ฟังก์ชันค่าคงที่อัตโนมัติ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_129.json",
+    "bank_index": 1993,
+    "entry_key": "自動電圧切替",
+    "seq": 2360960,
+    "term": "自動電圧切替",
+    "reading": "じどうでんあつきりかえ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "automatic line switching",
+      "ALS"
+    ],
+    "g_th": [
+      "การสวิตช์สายอัตโนมัติ",
+      "การสวิตช์สายอัตโนมัติ; ระบบลงจอดอัตโนมัติ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_129.json",
+    "bank_index": 1995,
+    "entry_key": "自動動作",
+    "seq": 2360970,
+    "term": "自動動作",
+    "reading": "じどうどうさ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "auto-action"
+    ],
+    "g_th": [
+      "การดำเนินการอัตโนมัติ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_129.json",
+    "bank_index": 1996,
+    "entry_key": "自動々作",
+    "seq": 2360970,
+    "term": "自動々作",
+    "reading": "じどうどうさ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "auto-action"
+    ],
+    "g_th": [
+      "การดำเนินการอัตโนมัติ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_129.json",
+    "bank_index": 1997,
+    "entry_key": "自動動作種別",
+    "seq": 2360980,
+    "term": "自動動作種別",
+    "reading": "じどうどうさしゅべつ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "auto-action-type"
+    ],
+    "g_th": [
+      "ชนิดการดำเนินการอัตโนมัติ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_129.json",
+    "bank_index": 1998,
+    "entry_key": "自動々作種別",
+    "seq": 2360980,
+    "term": "自動々作種別",
+    "reading": "じどうどうさしゅべつ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "auto-action-type"
+    ],
+    "g_th": [
+      "ชนิดการดำเนินการอัตโนมัติ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_129.json",
+    "bank_index": 1999,
+    "entry_key": "自動発着信装置",
+    "seq": 2360990,
+    "term": "自動発着信装置",
+    "reading": "じどうはっちゃくしんそうち",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "automatic calling and automatic answering unit"
+    ],
+    "g_th": [
+      "หน่วยโทรออกและรับสายอัตโนมัติ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 3,
+    "entry_key": "自動変更",
+    "seq": 2361000,
+    "term": "自動変更",
+    "reading": "じどうへんこう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "automatic conversion"
+    ],
+    "g_th": [
+      "การแปลงอัตโนมัติ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 5,
+    "entry_key": "自動保存",
+    "seq": 2361010,
+    "term": "自動保存",
+    "reading": "じどうほぞん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "automatic saving"
+    ],
+    "g_th": [
+      "การบันทึกอัตโนมัติ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 6,
+    "entry_key": "自動翻訳",
+    "seq": 2361020,
+    "term": "自動翻訳",
+    "reading": "じどうほんやく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "machine translation",
+      "automatic translation",
+      "MT"
+    ],
+    "xr": [
+      "machine translation; mechanical translation; automatic translation"
+    ],
+    "g_th": [
+      "การแปลด้วยเครื่อง",
+      "การแปลอัตโนมัติ",
+      "การแปลด้วยเครื่อง; การแปลอัตโนมัติ"
+    ],
+    "xr_th": [
+      "การแปลด้วยเครื่อง; การแปลเชิงกล; การแปลอัตโนมัติ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 7,
+    "entry_key": "自動飜訳",
+    "seq": 2361020,
+    "term": "自動飜訳",
+    "reading": "じどうほんやく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "machine translation",
+      "automatic translation",
+      "MT"
+    ],
+    "xr": [
+      "machine translation; mechanical translation; automatic translation"
+    ],
+    "g_th": [
+      "การแปลด้วยเครื่อง",
+      "การแปลอัตโนมัติ",
+      "การแปลด้วยเครื่อง; การแปลอัตโนมัติ"
+    ],
+    "xr_th": [
+      "การแปลด้วยเครื่อง; การแปลเชิงกล; การแปลอัตโนมัติ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 10,
+    "entry_key": "自動優先順位グループ",
+    "seq": 2361030,
+    "term": "自動優先順位グループ",
+    "reading": "じどうゆうせんじゅんいグループ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "APG",
+      "Automatic Priority Group"
+    ],
+    "g_th": [
+      "กลุ่มลำดับความสำคัญอัตโนมัติ",
+      "กลุ่มลำดับความสำคัญอัตโนมัติ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 11,
+    "entry_key": "自動預金支払機",
+    "seq": 2361040,
+    "term": "自動預金支払機",
+    "reading": "じどうよきんしはらいき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Automated Teller Machine",
+      "ATM"
+    ],
+    "g_th": [
+      "เครื่องถอนเงินอัตโนมัติ",
+      "เครื่องถอนเงินอัตโนมัติ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 13,
+    "entry_key": "自動利得制御",
+    "seq": 2361050,
+    "term": "自動利得制御",
+    "reading": "じどうりとくせいぎょ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "AGC",
+      "automatic gain control"
+    ],
+    "g_th": [
+      "การควบคุมอัตราขยายอัตโนมัติ",
+      "การควบคุมอัตราขยายอัตโนมัติ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 14,
+    "entry_key": "自由曲線",
+    "seq": 2361090,
+    "term": "自由曲線",
+    "reading": "じゆうきょくせん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "freeform curve"
+    ],
+    "g_th": [
+      "เส้นโค้งรูปแบบอิสระ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 15,
+    "entry_key": "自由形式",
+    "seq": 2361100,
+    "term": "自由形式",
+    "reading": "じゆうけいしき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "free format"
+    ],
+    "g_th": [
+      "รูปแบบอิสระ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 16,
+    "entry_key": "自律コンピューティング",
+    "seq": 2361120,
+    "term": "自律コンピューティング",
+    "reading": "じりつコンピューティング",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "autonomic computing"
+    ],
+    "g_th": [
+      "การประมวลผลแบบจัดการตนเอง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 17,
+    "entry_key": "自律メッセージ",
+    "seq": 2361130,
+    "term": "自律メッセージ",
+    "reading": "じりつメッセージ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "autonomous message"
+    ],
+    "g_th": [
+      "ข้อความอิสระ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 18,
+    "entry_key": "自律動作",
+    "seq": 2361140,
+    "term": "自律動作",
+    "reading": "じりつどうさ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "autonomous action"
+    ],
+    "g_th": [
+      "การทำงานอัตโนมัติ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 19,
+    "entry_key": "自立型",
+    "seq": 2361150,
+    "term": "自立型",
+    "reading": "じりつがた",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "stand-alone"
+    ],
+    "g_th": [
+      "ทำงานแยกเดี่ยว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 20,
+    "entry_key": "辞書攻撃",
+    "seq": 2361160,
+    "term": "辞書攻撃",
+    "reading": "じしょこうげき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "dictionary attack"
+    ],
+    "g_th": [
+      "การโจมตีแบบพจนานุกรม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 24,
+    "entry_key": "識別子オクテット",
+    "seq": 2361170,
+    "term": "識別子オクテット",
+    "reading": "しきべつしオクテット",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "identifier octets"
+    ],
+    "g_th": [
+      "ออกเตตตัวระบุ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 25,
+    "entry_key": "識別子参照値",
+    "seq": 2361180,
+    "term": "識別子参照値",
+    "reading": "しきべつしさんしょうち",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "identifier reference value"
+    ],
+    "g_th": [
+      "ค่าอ้างอิงตัวระบุ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 27,
+    "entry_key": "識別子参照並び",
+    "seq": 2361190,
+    "term": "識別子参照並び",
+    "reading": "しきべつしさんしょうならび",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "identifier reference list"
+    ],
+    "g_th": [
+      "รายการอ้างอิงตัวระบุ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 31,
+    "entry_key": "識別子値",
+    "seq": 2361200,
+    "term": "識別子値",
+    "reading": "しきべつしち",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "identifier value"
+    ],
+    "g_th": [
+      "ค่าตัวระบุ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 32,
+    "entry_key": "識別番号",
+    "seq": 2361220,
+    "term": "識別番号",
+    "reading": "しきべつばんごう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "identification number"
+    ],
+    "g_th": [
+      "หมายเลขระบุตัวตน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 34,
+    "entry_key": "失効日時表示",
+    "seq": 2361230,
+    "term": "失効日時表示",
+    "reading": "しっこうにちじひょうじ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "expiry date indication",
+      "expiration date indication"
+    ],
+    "g_th": [
+      "ตัวบ่งชี้วันหมดอายุ",
+      "ตัวบ่งชี้วันหมดอายุ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 36,
+    "entry_key": "失敗判定",
+    "seq": 2361240,
+    "term": "失敗判定",
+    "reading": "しっぱいはんてい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "fail verdict"
+    ],
+    "g_th": [
+      "ผลตัดสินว่าล้มเหลว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 37,
+    "entry_key": "室内実験",
+    "seq": 2361250,
+    "term": "室内実験",
+    "reading": "しつないじっけん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "lab test",
+      "in-house test"
+    ],
+    "g_th": [
+      "การทดสอบในห้องปฏิบัติการ",
+      "การทดสอบภายใน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 45,
+    "entry_key": "実１０進小数点",
+    "seq": 2361260,
+    "term": "実１０進小数点",
+    "reading": "じつじっしんしょうすうてん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "actual decimal point"
+    ],
+    "g_th": [
+      "จุดทศนิยมจริง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 46,
+    "entry_key": "実十進小数点",
+    "seq": 2361260,
+    "term": "実十進小数点",
+    "reading": "じつじっしんしょうすうてん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "actual decimal point"
+    ],
+    "g_th": [
+      "จุดทศนิยมจริง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 61,
+    "entry_key": "実アドレス",
+    "seq": 2361270,
+    "term": "実アドレス",
+    "reading": "じつアドレス",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "real address",
+      "actual address"
+    ],
+    "g_th": [
+      "ที่อยู่จริง",
+      "ที่อยู่จริง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 63,
+    "entry_key": "実アドレス領域",
+    "seq": 2361280,
+    "term": "実アドレス領域",
+    "reading": "じつアドレスりょういき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "real address area"
+    ],
+    "g_th": [
+      "พื้นที่ที่อยู่จริง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 65,
+    "entry_key": "実グループＩＤ",
+    "seq": 2361290,
+    "term": "実グループＩＤ",
+    "reading": "じつグループアイディー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "real group ID"
+    ],
+    "g_th": [
+      "รหัสกลุ่มจริง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 67,
+    "entry_key": "実システム",
+    "seq": 2361300,
+    "term": "実システム",
+    "reading": "じつシステム",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "real system"
+    ],
+    "g_th": [
+      "ระบบจริง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 69,
+    "entry_key": "実システム環境",
+    "seq": 2361310,
+    "term": "実システム環境",
+    "reading": "じつシステムかんきょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "real system environment"
+    ],
+    "g_th": [
+      "สภาพแวดล้อมระบบจริง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 71,
+    "entry_key": "実パラメータ",
+    "seq": 2361320,
+    "term": "実パラメータ",
+    "reading": "じつパラメータ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "actual parameter",
+      "actual argument"
+    ],
+    "g_th": [
+      "พารามิเตอร์จริง",
+      "อาร์กิวเมนต์จริง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 75,
+    "entry_key": "実ファイル",
+    "seq": 2361340,
+    "term": "実ファイル",
+    "reading": "じつファイル",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "real file"
+    ],
+    "g_th": [
+      "ไฟล์จริง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 77,
+    "entry_key": "実ファイルストア",
+    "seq": 2361350,
+    "term": "実ファイルストア",
+    "reading": "じつファイルストア",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "real filestore"
+    ],
+    "g_th": [
+      "ที่เก็บไฟล์จริง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 79,
+    "entry_key": "実引数",
+    "seq": 2361360,
+    "term": "実引数",
+    "reading": "じつひきすう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "(actual) argument",
+      "actual parameter"
+    ],
+    "xr": [
+      "(formal) parameter; formal argument"
+    ],
+    "g_th": [
+      "อาร์กิวเมนต์จริง",
+      "พารามิเตอร์จริง"
+    ],
+    "xr_th": [
+      "พารามิเตอร์รูปแบบ; อาร์กิวเมนต์รูปแบบ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 80,
+    "entry_key": "実引き数",
+    "seq": 2361360,
+    "term": "実引き数",
+    "reading": "じつひきすう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "(actual) argument",
+      "actual parameter"
+    ],
+    "xr": [
+      "(formal) parameter; formal argument"
+    ],
+    "g_th": [
+      "อาร์กิวเมนต์จริง",
+      "พารามิเตอร์จริง"
+    ],
+    "xr_th": [
+      "พารามิเตอร์รูปแบบ; อาร์กิวเมนต์รูปแบบ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 87,
+    "entry_key": "実開放型システム",
+    "seq": 2361380,
+    "term": "実開放型システム",
+    "reading": "じつかいほうがたシステム",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "real open system"
+    ],
+    "g_th": [
+      "ระบบเปิดจริง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 89,
+    "entry_key": "実記憶",
+    "seq": 2361390,
+    "term": "実記憶",
+    "reading": "じつきおく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "real storage"
+    ],
+    "g_th": [
+      "หน่วยเก็บข้อมูลจริง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 91,
+    "entry_key": "実記憶装置",
+    "seq": 2361400,
+    "term": "実記憶装置",
+    "reading": "じつきおくそうち",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "real storage"
+    ],
+    "g_th": [
+      "หน่วยเก็บข้อมูลจริง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 95,
+    "entry_key": "実験システム",
+    "seq": 2361410,
+    "term": "実験システム",
+    "reading": "じっけんシステム",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "trial system",
+      "test system",
+      "prototype"
+    ],
+    "g_th": [
+      "ระบบทดลอง",
+      "ระบบทดสอบ",
+      "ต้นแบบ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 99,
+    "entry_key": "実験期間",
+    "seq": 2361420,
+    "term": "実験期間",
+    "reading": "じっけんきかん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "test period",
+      "experimental period"
+    ],
+    "g_th": [
+      "ช่วงทดสอบ",
+      "ช่วงทดลอง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 103,
+    "entry_key": "実験網",
+    "seq": 2361430,
+    "term": "実験網",
+    "reading": "じっけんもう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "test network"
+    ],
+    "g_th": [
+      "เครือข่ายทดสอบ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 107,
+    "entry_key": "実現された辺",
+    "seq": 2361450,
+    "term": "実現された辺",
+    "reading": "じつげんされたへん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "realized edge"
+    ],
+    "g_th": [
+      "ขอบที่เกิดขึ้นจริง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 111,
+    "entry_key": "実現可能性検討",
+    "seq": 2361460,
+    "term": "実現可能性検討",
+    "reading": "じつげんかのうせいけんとう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "feasibility study"
+    ],
+    "g_th": [
+      "การศึกษาความเป็นไปได้"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 115,
+    "entry_key": "実現可能性調査",
+    "seq": 2361470,
+    "term": "実現可能性調査",
+    "reading": "じつげんかのうせいちょうさ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "feasibility study"
+    ],
+    "g_th": [
+      "การศึกษาความเป็นไปได้"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 117,
+    "entry_key": "実現方法",
+    "seq": 2361490,
+    "term": "実現方法",
+    "reading": "じつげんほうほう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "implementation method"
+    ],
+    "g_th": [
+      "วิธีการติดตั้งใช้งาน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 119,
+    "entry_key": "実効グループＩＤ",
+    "seq": 2361510,
+    "term": "実効グループＩＤ",
+    "reading": "じっこうグループアイディー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "effective group ID"
+    ],
+    "g_th": [
+      "รหัสกลุ่มที่มีผล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 123,
+    "entry_key": "実効スループット",
+    "seq": 2361520,
+    "term": "実効スループット",
+    "reading": "じっこうスループット",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "effective throughput"
+    ],
+    "g_th": [
+      "อัตรารับส่งข้อมูลที่มีผล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 127,
+    "entry_key": "実効値",
+    "seq": 2361530,
+    "term": "実効値",
+    "reading": "じっこうち",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "root mean squared value"
+    ],
+    "g_th": [
+      "ค่ารากกำลังสองเฉลี่ย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 131,
+    "entry_key": "実効長",
+    "seq": 2361540,
+    "term": "実効長",
+    "reading": "じっこうちょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "effective length"
+    ],
+    "g_th": [
+      "ความยาวที่มีผล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 135,
+    "entry_key": "実効転送速度",
+    "seq": 2361550,
+    "term": "実効転送速度",
+    "reading": "じっこうてんそうそくど",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "effective transfer rate"
+    ],
+    "g_th": [
+      "อัตราถ่ายโอนที่มีผล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 143,
+    "entry_key": "実効命令",
+    "seq": 2361560,
+    "term": "実効命令",
+    "reading": "じっこうめいれい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "actual instruction"
+    ],
+    "g_th": [
+      "คำสั่งจริง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 147,
+    "entry_key": "実効利用者ＩＤ",
+    "seq": 2361570,
+    "term": "実効利用者ＩＤ",
+    "reading": "じっこうりようしゃアイディー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "effective user ID"
+    ],
+    "g_th": [
+      "รหัสผู้ใช้ที่มีผล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 155,
+    "entry_key": "実効輻射電力",
+    "seq": 2361580,
+    "term": "実効輻射電力",
+    "reading": "じっこうふくしゃでんりょく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "ERP",
+      "effective radiated power"
+    ],
+    "g_th": [
+      "กำลังส่งคลื่นวิทยุที่มีผล",
+      "กำลังแผ่รังสีที่มีผล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 159,
+    "entry_key": "実行サイクル",
+    "seq": 2361590,
+    "term": "実行サイクル",
+    "reading": "じっこうサイクル",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "execute cycle"
+    ],
+    "g_th": [
+      "รอบการทำงาน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 161,
+    "entry_key": "実行ファイル",
+    "seq": 2361600,
+    "term": "実行ファイル",
+    "reading": "じっこうファイル",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "executable file"
+    ],
+    "g_th": [
+      "ไฟล์ที่เรียกใช้งานได้"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 163,
+    "entry_key": "実行プロファイル",
+    "seq": 2361610,
+    "term": "実行プロファイル",
+    "reading": "じっこうプロファイル",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "execution profile"
+    ],
+    "g_th": [
+      "โปรไฟล์การเรียกใช้งาน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 165,
+    "entry_key": "実行レベル",
+    "seq": 2361620,
+    "term": "実行レベル",
+    "reading": "じっこうレベル",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "run level"
+    ],
+    "g_th": [
+      "ระดับการทำงาน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 167,
+    "entry_key": "実行可能プログラム",
+    "seq": 2361630,
+    "term": "実行可能プログラム",
+    "reading": "じっこうかのうプログラム",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "executable program"
+    ],
+    "g_th": [
+      "โปรแกรมที่เรียกใช้งานได้"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 169,
+    "entry_key": "実行可能モジュール",
+    "seq": 2361640,
+    "term": "実行可能モジュール",
+    "reading": "じっこうかのうモジュール",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "executable module"
+    ],
+    "g_th": [
+      "มอดูลที่เรียกใช้งานได้"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 171,
+    "entry_key": "実行可能試験項目",
+    "seq": 2361650,
+    "term": "実行可能試験項目",
+    "reading": "じっこうかのうしけんこうもく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "executable test case"
+    ],
+    "g_th": [
+      "กรณีทดสอบที่เรียกใช้งานได้"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 175,
+    "entry_key": "実行可能試験項目群",
+    "seq": 2361660,
+    "term": "実行可能試験項目群",
+    "reading": "じっこうかのうしけんこうもくぐん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "executable test suite"
+    ],
+    "g_th": [
+      "ชุดทดสอบที่เรียกใช้งานได้"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 179,
+    "entry_key": "実行環境",
+    "seq": 2361670,
+    "term": "実行環境",
+    "reading": "じっこうかんきょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "execution environment"
+    ],
+    "g_th": [
+      "สภาพแวดล้อมการเรียกใช้งาน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 181,
+    "entry_key": "実行許可",
+    "seq": 2361680,
+    "term": "実行許可",
+    "reading": "じっこうきょか",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "execute permission"
+    ],
+    "g_th": [
+      "สิทธิ์เรียกใช้งาน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 183,
+    "entry_key": "実行形式",
+    "seq": 2361690,
+    "term": "実行形式",
+    "reading": "じっこうけいしき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "executable form"
+    ],
+    "g_th": [
+      "รูปแบบที่เรียกใช้งานได้"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 185,
+    "entry_key": "実行形式ライブラリ",
+    "seq": 2361700,
+    "term": "実行形式ライブラリ",
+    "reading": "じっこうけいしきライブラリ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "execution image library"
+    ],
+    "g_th": [
+      "ไลบรารีอิมเมจสำหรับเรียกใช้งาน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 187,
+    "entry_key": "実行構文",
+    "seq": 2361710,
+    "term": "実行構文",
+    "reading": "じっこうこうぶん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "executable construct"
+    ],
+    "g_th": [
+      "โครงสร้างที่เรียกใช้งานได้"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 189,
+    "entry_key": "実行時エラー",
+    "seq": 2361720,
+    "term": "実行時エラー",
+    "reading": "じっこうじエラー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "run-time error"
+    ],
+    "g_th": [
+      "ข้อผิดพลาดขณะทำงาน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 191,
+    "entry_key": "実行時間",
+    "seq": 2361730,
+    "term": "実行時間",
+    "reading": "じっこうじかん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "execution time",
+      "run time"
+    ],
+    "g_th": [
+      "เวลาการเรียกใช้งาน",
+      "เวลาทำงาน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 193,
+    "entry_key": "実行順序",
+    "seq": 2361740,
+    "term": "実行順序",
+    "reading": "じっこうじゅんじょ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "execution order",
+      "execution sequence"
+    ],
+    "g_th": [
+      "ลำดับการเรียกใช้งาน",
+      "ลำดับการเรียกใช้งาน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 195,
+    "entry_key": "実行制御ファイル",
+    "seq": 2361750,
+    "term": "実行制御ファイル",
+    "reading": "じっこうせいぎょファイル",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "run control file (*rc)"
+    ],
+    "g_th": [
+      "ไฟล์ควบคุมการทำงาน (นามสกุลอาร์ซี)"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 197,
+    "entry_key": "実行側ＣＭＩＳＥサービス利用者",
+    "seq": 2361760,
+    "term": "実行側ＣＭＩＳＥサービス利用者",
+    "reading": "じっこうがわシーエムアイエスイーサービスりようしゃ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "performing CMISE-service-user"
+    ],
+    "g_th": [
+      "ผู้ใช้บริการกำลังดำเนินการบริการซีเอ็มไอเอสอี"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 201,
+    "entry_key": "実行側応用エンティティ",
+    "seq": 2361770,
+    "term": "実行側応用エンティティ",
+    "reading": "じっこうがわおうようエンティティ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "performing-application-entity"
+    ],
+    "g_th": [
+      "เอนทิตีแอปพลิเคชันที่กำลังทำงาน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 205,
+    "entry_key": "実行速度",
+    "seq": 2361780,
+    "term": "実行速度",
+    "reading": "じっこうそくど",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "execution speed"
+    ],
+    "g_th": [
+      "ความเร็วการเรียกใช้งาน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 207,
+    "entry_key": "実行単位",
+    "seq": 2361790,
+    "term": "実行単位",
+    "reading": "じっこうたんい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "run unit"
+    ],
+    "g_th": [
+      "หน่วยการทำงาน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 211,
+    "entry_key": "実行不成功",
+    "seq": 2361800,
+    "term": "実行不成功",
+    "reading": "じっこうふせいこう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "unsuccessful execution"
+    ],
+    "g_th": [
+      "การเรียกใช้งานไม่สำเร็จ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 213,
+    "entry_key": "実行不能文",
+    "seq": 2361810,
+    "term": "実行不能文",
+    "reading": "じっこうふのうぶん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "nonexecutable statement"
+    ],
+    "g_th": [
+      "คำสั่งที่เรียกใช้งานไม่ได้"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 215,
+    "entry_key": "実行文",
+    "seq": 2361820,
+    "term": "実行文",
+    "reading": "じっこうぶん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "executable statement"
+    ],
+    "g_th": [
+      "คำสั่งที่เรียกใช้งานได้"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 217,
+    "entry_key": "実行優先順位",
+    "seq": 2361830,
+    "term": "実行優先順位",
+    "reading": "じっこうゆうせんじゅんい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "dispatching priority"
+    ],
+    "g_th": [
+      "ลำดับความสำคัญการจัดส่ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 219,
+    "entry_key": "実行用プログラム",
+    "seq": 2361840,
+    "term": "実行用プログラム",
+    "reading": "じっこうようプログラム",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "object program"
+    ],
+    "g_th": [
+      "โปรแกรมอ็อบเจ็กต์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 221,
+    "entry_key": "実行用計算機",
+    "seq": 2361850,
+    "term": "実行用計算機",
+    "reading": "じっこうようけいさんき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "object-computer"
+    ],
+    "g_th": [
+      "คอมพิวเตอร์อ็อบเจ็กต์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 223,
+    "entry_key": "実行用計算機記述項",
+    "seq": 2361860,
+    "term": "実行用計算機記述項",
+    "reading": "じっこうようけいさんききじゅつこう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "object computer entry"
+    ],
+    "g_th": [
+      "รายการคอมพิวเตอร์อ็อบเจ็กต์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 225,
+    "entry_key": "実際の小数点",
+    "seq": 2361870,
+    "term": "実際の小数点",
+    "reading": "じっさいのしょうすうてん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "actual decimal point"
+    ],
+    "g_th": [
+      "จุดทศนิยมจริง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 233,
+    "entry_key": "実施項目",
+    "seq": 2361890,
+    "term": "実施項目",
+    "reading": "じっしこうもく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "working item"
+    ],
+    "g_th": [
+      "รายการที่กำลังทำงาน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 235,
+    "entry_key": "実試験手段",
+    "seq": 2361900,
+    "term": "実試験手段",
+    "reading": "じつしけんしゅだん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "real tester"
+    ],
+    "g_th": [
+      "ตัวทดสอบจริง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 239,
+    "entry_key": "実時間演算",
+    "seq": 2361910,
+    "term": "実時間演算",
+    "reading": "じつじかんえんざん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "real-time operation (e.g. in analog computing)"
+    ],
+    "g_th": [
+      "การทำงานตามเวลาจริง (เช่น การประมวลผลแอนะล็อก)"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 241,
+    "entry_key": "実受信者",
+    "seq": 2361920,
+    "term": "実受信者",
+    "reading": "じつじゅしんしゃ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "actual recipient"
+    ],
+    "g_th": [
+      "ผู้รับจริง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 245,
+    "entry_key": "実小数点",
+    "seq": 2361930,
+    "term": "実小数点",
+    "reading": "じつしょうすうてん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "actual decimal point"
+    ],
+    "g_th": [
+      "จุดทศนิยมจริง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 253,
+    "entry_key": "実数値入力装置",
+    "seq": 2361940,
+    "term": "実数値入力装置",
+    "reading": "じっすうちにゅうりょくそうち",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "valuator device"
+    ],
+    "g_th": [
+      "อุปกรณ์ประเมินค่า"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 261,
+    "entry_key": "実績データ",
+    "seq": 2361950,
+    "term": "実績データ",
+    "reading": "じっせきデータ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "results (data)"
+    ],
+    "g_th": [
+      "ผลลัพธ์ (ข้อมูล)"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 263,
+    "entry_key": "実装者定義",
+    "seq": 2361960,
+    "term": "実装者定義",
+    "reading": "じっそうしゃていぎ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "implementation defined"
+    ],
+    "g_th": [
+      "กำหนดโดยการติดตั้งใช้งาน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 271,
+    "entry_key": "実装標準",
+    "seq": 2361980,
+    "term": "実装標準",
+    "reading": "じっそうひょうじゅん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "implementation standard"
+    ],
+    "g_th": [
+      "มาตรฐานการติดตั้งใช้งาน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 275,
+    "entry_key": "実装密度",
+    "seq": 2361990,
+    "term": "実装密度",
+    "reading": "じっそうみつど",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "population (density)"
+    ],
+    "g_th": [
+      "ประชากร (ความหนาแน่น)"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 279,
+    "entry_key": "実体管理系",
+    "seq": 2362000,
+    "term": "実体管理系",
+    "reading": "じったいかんりけい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "entity manager"
+    ],
+    "g_th": [
+      "ตัวจัดการเอนทิตี"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 283,
+    "entry_key": "実体記述子",
+    "seq": 2362010,
+    "term": "実体記述子",
+    "reading": "じったいきじゅつし",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "entity descriptor"
+    ],
+    "g_th": [
+      "ตัวบรรยายเอนทิตี"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 287,
+    "entry_key": "実体構造",
+    "seq": 2362020,
+    "term": "実体構造",
+    "reading": "じったいこうぞう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "entity structure"
+    ],
+    "g_th": [
+      "โครงสร้างเอนทิตี"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 291,
+    "entry_key": "実体参照",
+    "seq": 2362030,
+    "term": "実体参照",
+    "reading": "じったいさんしょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "entity reference"
+    ],
+    "g_th": [
+      "การอ้างอิงเอนทิตี"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 299,
+    "entry_key": "実体終了信号",
+    "seq": 2362040,
+    "term": "実体終了信号",
+    "reading": "じったいしゅうりょうしんごう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "entity end (signal)"
+    ],
+    "g_th": [
+      "สัญญาณสิ้นสุดเอนทิตี"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 307,
+    "entry_key": "実体集合",
+    "seq": 2362050,
+    "term": "実体集合",
+    "reading": "じったいしゅうごう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "entity set"
+    ],
+    "g_th": [
+      "ชุดเอนทิตี"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 311,
+    "entry_key": "実体宣言",
+    "seq": 2362060,
+    "term": "実体宣言",
+    "reading": "じったいせんげん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "entity declaration"
+    ],
+    "g_th": [
+      "การประกาศเอนทิตี"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 315,
+    "entry_key": "実体文",
+    "seq": 2362070,
+    "term": "実体文",
+    "reading": "じったいぶん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "entity text"
+    ],
+    "g_th": [
+      "ข้อความเอนทิตี"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 319,
+    "entry_key": "実体木",
+    "seq": 2362080,
+    "term": "実体木",
+    "reading": "じったいぼく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "entity tree"
+    ],
+    "g_th": [
+      "ต้นไม้เอนทิตี"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 323,
+    "entry_key": "写真図書館",
+    "seq": 2362100,
+    "term": "写真図書館",
+    "reading": "しゃしんとしょかん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "photographic library"
+    ],
+    "g_th": [
+      "คลังภาพถ่าย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 339,
+    "entry_key": "車々間通信",
+    "seq": 2362120,
+    "term": "車々間通信",
+    "reading": "しゃしゃかんつうしん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "IVC",
+      "intervehicle communication"
+    ],
+    "g_th": [
+      "การสื่อสารระหว่างยานพาหนะ",
+      "การสื่อสารระหว่างยานพาหนะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 340,
+    "entry_key": "車車間通信",
+    "seq": 2362120,
+    "term": "車車間通信",
+    "reading": "しゃしゃかんつうしん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "IVC",
+      "intervehicle communication"
+    ],
+    "g_th": [
+      "การสื่อสารระหว่างยานพาหนะ",
+      "การสื่อสารระหว่างยานพาหนะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 341,
+    "entry_key": "借り数",
+    "seq": 2362140,
+    "term": "借り数",
+    "reading": "かりすう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "borrow digit"
+    ],
+    "g_th": [
+      "เลขยืม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 343,
+    "entry_key": "主エントリ",
+    "seq": 2362150,
+    "term": "主エントリ",
+    "reading": "しゅエントリ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "main-entry"
+    ],
+    "g_th": [
+      "รายการหลัก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 344,
+    "entry_key": "主キー",
+    "seq": 2362160,
+    "term": "主キー",
+    "reading": "しゅキー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "master key"
+    ],
+    "g_th": [
+      "กุญแจหลัก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 345,
+    "entry_key": "主クロック",
+    "seq": 2362170,
+    "term": "主クロック",
+    "reading": "しゅクロック",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "master clock"
+    ],
+    "g_th": [
+      "นาฬิกาหลัก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 346,
+    "entry_key": "主プログラム",
+    "seq": 2362180,
+    "term": "主プログラム",
+    "reading": "しゅプログラム",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "main program"
+    ],
+    "g_th": [
+      "โปรแกรมหลัก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 347,
+    "entry_key": "主メモリ",
+    "seq": 2362190,
+    "term": "主メモリ",
+    "reading": "しゅメモリ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "main storage",
+      "main memory"
+    ],
+    "g_th": [
+      "หน่วยเก็บข้อมูลหลัก",
+      "หน่วยความจำหลัก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 348,
+    "entry_key": "主レコードキー",
+    "seq": 2362200,
+    "term": "主レコードキー",
+    "reading": "しゅレコードキー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "prime record key"
+    ],
+    "g_th": [
+      "คีย์หลักของระเบียน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 349,
+    "entry_key": "主管機関ディレクトリ管理領域",
+    "seq": 2362220,
+    "term": "主管機関ディレクトリ管理領域",
+    "reading": "しゅかんきかんディレクトリかんりりょういき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Administration Directory Management Domain",
+      "ADDMD"
+    ],
+    "g_th": [
+      "โดเมนจัดการไดเรกทอรีการดูแล",
+      "โดเมนจัดการไดเรกทอรีการดูแล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 351,
+    "entry_key": "主管機関管理領域",
+    "seq": 2362230,
+    "term": "主管機関管理領域",
+    "reading": "しゅかんきかんかんりりょういき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Administration Management Domain",
+      "ADMD"
+    ],
+    "g_th": [
+      "โดเมนจัดการการดูแล",
+      "โดเมนจัดการการดูแล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 353,
+    "entry_key": "主管機関領域名",
+    "seq": 2362240,
+    "term": "主管機関領域名",
+    "reading": "しゅかんきかんりょういきめい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "administration domain name"
+    ],
+    "g_th": [
+      "ชื่อโดเมนการดูแลระบบ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 355,
+    "entry_key": "主記憶装置",
+    "seq": 2362250,
+    "term": "主記憶装置",
+    "reading": "しゅきおくそうち",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "main memory",
+      "primary storage"
+    ],
+    "g_th": [
+      "หน่วยความจำหลัก",
+      "หน่วยเก็บข้อมูลหลัก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 357,
+    "entry_key": "主局",
+    "seq": 2362260,
+    "term": "主局",
+    "reading": "しゅきょく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "master station"
+    ],
+    "g_th": [
+      "สถานีหลัก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 358,
+    "entry_key": "主刻時機構",
+    "seq": 2362270,
+    "term": "主刻時機構",
+    "reading": "しゅこくじきこう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "master clock"
+    ],
+    "g_th": [
+      "นาฬิกาหลัก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 359,
+    "entry_key": "主制御機構",
+    "seq": 2362280,
+    "term": "主制御機構",
+    "reading": "しゅせいぎょきこう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "main control unit"
+    ],
+    "g_th": [
+      "หน่วยควบคุมหลัก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 360,
+    "entry_key": "主制御装置",
+    "seq": 2362290,
+    "term": "主制御装置",
+    "reading": "しゅせいぎょそうち",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "main control unit"
+    ],
+    "g_th": [
+      "หน่วยควบคุมหลัก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 362,
+    "entry_key": "主成分分析",
+    "seq": 2362300,
+    "term": "主成分分析",
+    "reading": "しゅせいぶんぶんせき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "principal component analysis",
+      "PCA"
+    ],
+    "g_th": [
+      "การวิเคราะห์องค์ประกอบหลัก",
+      "การวิเคราะห์องค์ประกอบหลัก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 363,
+    "entry_key": "主成分々析",
+    "seq": 2362300,
+    "term": "主成分々析",
+    "reading": "しゅせいぶんぶんせき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "principal component analysis",
+      "PCA"
+    ],
+    "g_th": [
+      "การวิเคราะห์องค์ประกอบหลัก",
+      "การวิเคราะห์องค์ประกอบหลัก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 364,
+    "entry_key": "主題表示",
+    "seq": 2362310,
+    "term": "主題表示",
+    "reading": "しゅだいひょうじ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "subject indication"
+    ],
+    "g_th": [
+      "ตัวบ่งชี้หัวเรื่อง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 365,
+    "entry_key": "主配線盤",
+    "seq": 2362330,
+    "term": "主配線盤",
+    "reading": "しゅはいせんばん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "MDF",
+      "Main Division Frame"
+    ],
+    "g_th": [
+      "แผงกระจายสายหลัก",
+      "แผงกระจายสายหลัก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 366,
+    "entry_key": "主力商品",
+    "seq": 2362340,
+    "term": "主力商品",
+    "reading": "しゅりょくしょうひん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "leading product",
+      "flagship product",
+      "top product"
+    ],
+    "g_th": [
+      "ผลิตภัณฑ์ชั้นนำ",
+      "ผลิตภัณฑ์เรือธง",
+      "ผลิตภัณฑ์ยอดนิยม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 367,
+    "entry_key": "取り外し可能",
+    "seq": 2362350,
+    "term": "取り外し可能",
+    "reading": "とりはずしかのう",
+    "pos": [
+      "adj-na"
+    ],
+    "g": [
+      "removable",
+      "detachable",
+      "demountable",
+      "dismountable"
+    ],
+    "g_th": [
+      "ถอดออกได้",
+      "ถอดออกได้",
+      "ถอดแยกได้",
+      "ถอดแยกได้"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 370,
+    "entry_key": "取り外し可能記憶装置",
+    "seq": 2362360,
+    "term": "取り外し可能記憶装置",
+    "reading": "とりはずしかのうきおくそうち",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "removable storage"
+    ],
+    "g_th": [
+      "สื่อบันทึกข้อมูลแบบถอดได้"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 372,
+    "entry_key": "取り出しボタン",
+    "seq": 2362370,
+    "term": "取り出しボタン",
+    "reading": "とりだしボタン",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "load",
+      "eject button"
+    ],
+    "g_th": [
+      "โหลด",
+      "ปุ่มนำออก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 373,
+    "entry_key": "取り出し制限",
+    "seq": 2362380,
+    "term": "取り出し制限",
+    "reading": "とりだしせいげん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "fetch-restrictions"
+    ],
+    "g_th": [
+      "ข้อจำกัดการดึงข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 374,
+    "entry_key": "取り出し抽象操作",
+    "seq": 2362390,
+    "term": "取り出し抽象操作",
+    "reading": "とりだしちゅうしょうそうさ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "fetch abstract-operation"
+    ],
+    "g_th": [
+      "การดำเนินการนามธรรมดึงข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 375,
+    "entry_key": "手順終了",
+    "seq": 2362400,
+    "term": "手順終了",
+    "reading": "てじゅんしゅうりょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "end of procedure"
+    ],
+    "g_th": [
+      "จบกระบวนงาน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 376,
+    "entry_key": "手順書",
+    "seq": 2362410,
+    "term": "手順書",
+    "reading": "てじゅんしょ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "process document",
+      "procedure manual"
+    ],
+    "g_th": [
+      "เอกสารกระบวนการ",
+      "คู่มือกระบวนงาน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 377,
+    "entry_key": "手順名",
+    "seq": 2362420,
+    "term": "手順名",
+    "reading": "てじゅんめい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "routine-name"
+    ],
+    "g_th": [
+      "ชื่อชุดคำสั่ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 378,
+    "entry_key": "手書き認識",
+    "seq": 2362430,
+    "term": "手書き認識",
+    "reading": "てがきにんしき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "handwriting recognition"
+    ],
+    "xr": [
+      "handwriting recognition; handwritten text recognition"
+    ],
+    "g_th": [
+      "การรู้จำลายมือ"
+    ],
+    "xr_th": [
+      "การรู้จำลายมือ; การรู้จำข้อความเขียนด้วยมือ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 379,
+    "entry_key": "手書き文字",
+    "seq": 2362440,
+    "term": "手書き文字",
+    "reading": "てがきもじ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "handwritten letter",
+      "handwritten character"
+    ],
+    "g_th": [
+      "จดหมายเขียนด้วยมือ",
+      "อักขระเขียนด้วยมือ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 380,
+    "entry_key": "手書き文字認識",
+    "seq": 2362450,
+    "term": "手書き文字認識",
+    "reading": "てがきもじにんしき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "handwriting recognition",
+      "handwritten text recognition"
+    ],
+    "g_th": [
+      "การรู้จำลายมือ",
+      "การรู้จำข้อความเขียนด้วยมือ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 381,
+    "entry_key": "手続きの入口",
+    "seq": 2362460,
+    "term": "手続きの入口",
+    "reading": "てつづきのいりぐち",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "entry of a procedure"
+    ],
+    "g_th": [
+      "รายการของกระบวนงาน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 383,
+    "entry_key": "手続き型言語",
+    "seq": 2362470,
+    "term": "手続き型言語",
+    "reading": "てつづきがたげんご",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "procedural language"
+    ],
+    "g_th": [
+      "ภาษาเชิงกระบวนการ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 385,
+    "entry_key": "手続き形言語",
+    "seq": 2362480,
+    "term": "手続き形言語",
+    "reading": "てつづきがたげんご",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "procedural language"
+    ],
+    "g_th": [
+      "ภาษาเชิงกระบวนการ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 387,
+    "entry_key": "手続き呼び出し",
+    "seq": 2362490,
+    "term": "手続き呼び出し",
+    "reading": "てつづきよびだし",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "procedure call"
+    ],
+    "g_th": [
+      "การเรียกกระบวนงาน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 388,
+    "entry_key": "手続き呼出",
+    "seq": 2362490,
+    "term": "手続き呼出",
+    "reading": "てつづきよびだし",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "procedure call"
+    ],
+    "g_th": [
+      "การเรียกกระบวนงาน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 391,
+    "entry_key": "手続き向き言語",
+    "seq": 2362500,
+    "term": "手続き向き言語",
+    "reading": "てつづきむきげんご",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "procedural language"
+    ],
+    "g_th": [
+      "ภาษาเชิงกระบวนการ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 393,
+    "entry_key": "手続き集合",
+    "seq": 2362510,
+    "term": "手続き集合",
+    "reading": "てつづきしゅうごう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "procedure set"
+    ],
+    "g_th": [
+      "ชุดกระบวนงาน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 395,
+    "entry_key": "手続き宣言",
+    "seq": 2362520,
+    "term": "手続き宣言",
+    "reading": "てつづきせんげん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "procedure declaration"
+    ],
+    "g_th": [
+      "การประกาศกระบวนงาน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 397,
+    "entry_key": "手続き部の終わり",
+    "seq": 2362530,
+    "term": "手続き部の終わり",
+    "reading": "てつづきぶのおわり",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "end of procedure division"
+    ],
+    "g_th": [
+      "จบส่วนกระบวนงาน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 399,
+    "entry_key": "手続き分岐文",
+    "seq": 2362540,
+    "term": "手続き分岐文",
+    "reading": "てつづきぶんきぶん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "procedure branching statement"
+    ],
+    "g_th": [
+      "คำสั่งแยกแขนงกระบวนงาน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 401,
+    "entry_key": "手続き名",
+    "seq": 2362550,
+    "term": "手続き名",
+    "reading": "てつづきめい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "procedure-name"
+    ],
+    "g_th": [
+      "ชื่อกระบวนงาน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 403,
+    "entry_key": "手続引用仕様",
+    "seq": 2362560,
+    "term": "手続引用仕様",
+    "reading": "てつづきいんようしよう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "procedure interface"
+    ],
+    "g_th": [
+      "ส่วนต่อประสานกระบวนงาน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 407,
+    "entry_key": "手動による",
+    "seq": 2362570,
+    "term": "手動による",
+    "reading": "しゅどうによる",
+    "pos": [
+      "exp",
+      "adj-f"
+    ],
+    "g": [
+      "manually powered",
+      "manual"
+    ],
+    "g_th": [
+      "ใช้แรงคน",
+      "ด้วยตนเอง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 408,
+    "entry_key": "手動応答",
+    "seq": 2362580,
+    "term": "手動応答",
+    "reading": "しゅどうおうとう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "manual answering"
+    ],
+    "g_th": [
+      "การรับสายด้วยตนเอง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 410,
+    "entry_key": "手動機能",
+    "seq": 2362590,
+    "term": "手動機能",
+    "reading": "しゅどうきのう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "manual function"
+    ],
+    "g_th": [
+      "ฟังก์ชันด้วยตนเอง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 411,
+    "entry_key": "手動呼出し",
+    "seq": 2362600,
+    "term": "手動呼出し",
+    "reading": "しゅどうよびだし",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "manual calling (e.g. in data network)"
+    ],
+    "g_th": [
+      "การโทรด้วยตนเอง (เช่น ในเครือข่ายข้อมูล)"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 412,
+    "entry_key": "受け側ドライブ",
+    "seq": 2362630,
+    "term": "受け側ドライブ",
+    "reading": "うけがわドライブ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "destination drive"
+    ],
+    "g_th": [
+      "ไดรฟ์ปลายทาง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 413,
+    "entry_key": "受け入れ機能",
+    "seq": 2362640,
+    "term": "受け入れ機能",
+    "reading": "うけいれきのう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "acceptance function"
+    ],
+    "g_th": [
+      "ฟังก์ชันยอมรับ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 414,
+    "entry_key": "受け入れ検査",
+    "seq": 2362650,
+    "term": "受け入れ検査",
+    "reading": "うけいれけんさ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "acceptance test"
+    ],
+    "g_th": [
+      "การทดสอบการยอมรับ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 416,
+    "entry_key": "受信アンテナ",
+    "seq": 2362660,
+    "term": "受信アンテナ",
+    "reading": "じゅしんアンテナ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "receiver antenna"
+    ],
+    "g_th": [
+      "เสาอากาศรับสัญญาณ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 417,
+    "entry_key": "受信バッファ",
+    "seq": 2362670,
+    "term": "受信バッファ",
+    "reading": "じゅしんバッファ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "receive buffer"
+    ],
+    "g_th": [
+      "บัฟเฟอร์รับข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 418,
+    "entry_key": "受信相手",
+    "seq": 2362690,
+    "term": "受信相手",
+    "reading": "じゅしんあいて",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "recipient (of email, e.g.)"
+    ],
+    "g_th": [
+      "ผู้รับ (เช่น อีเมล)"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 419,
+    "entry_key": "受信側ＳＰＭ",
+    "seq": 2362700,
+    "term": "受信側ＳＰＭ",
+    "reading": "じゅしんがわエスピーエム",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "receiving SPM"
+    ],
+    "g_th": [
+      "เอสพีเอ็มฝั่งรับ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 420,
+    "entry_key": "受信側ＳＳ利用者",
+    "seq": 2362710,
+    "term": "受信側ＳＳ利用者",
+    "reading": "じゅしんがわエスエスりようしゃ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "receiving SS user"
+    ],
+    "g_th": [
+      "ผู้ใช้บริการเอสเอสฝั่งรับ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 422,
+    "entry_key": "受信側ＴＳ利用者",
+    "seq": 2362720,
+    "term": "受信側ＴＳ利用者",
+    "reading": "じゅしんがわティーエスりようしゃ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "receiving TS user"
+    ],
+    "g_th": [
+      "ผู้ใช้บริการทีเอสฝั่งรับ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 424,
+    "entry_key": "受信側エンティティ",
+    "seq": 2362730,
+    "term": "受信側エンティティ",
+    "reading": "じゅしんがわエンティティ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "receiving entity",
+      "receiver"
+    ],
+    "g_th": [
+      "เอนทิตีฝั่งรับ",
+      "ตัวรับ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 425,
+    "entry_key": "受信側トランスポートエンティティ",
+    "seq": 2362740,
+    "term": "受信側トランスポートエンティティ",
+    "reading": "じゅしんがわトランスポートエンティティ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "receiving transport entity"
+    ],
+    "g_th": [
+      "เอนทิตีขนส่งฝั่งรับ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 426,
+    "entry_key": "受信通知",
+    "seq": 2362750,
+    "term": "受信通知",
+    "reading": "じゅしんつうち",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "acknowledgment"
+    ],
+    "g_th": [
+      "การตอบรับ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 427,
+    "entry_key": "受信通知要求表示",
+    "seq": 2362760,
+    "term": "受信通知要求表示",
+    "reading": "じゅしんつうちようきゅうひょうじ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "receipt notification request indication"
+    ],
+    "g_th": [
+      "ตัวบ่งชี้คำขอแจ้งการรับ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 428,
+    "entry_key": "受信不能通知要求表示",
+    "seq": 2362770,
+    "term": "受信不能通知要求表示",
+    "reading": "じゅしんふのうつうちようきゅうひょうじ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "non-receipt notification request indication"
+    ],
+    "g_th": [
+      "ตัวบ่งชี้คำขอแจ้งว่าไม่ได้รับ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 429,
+    "entry_key": "受諾側",
+    "seq": 2362780,
+    "term": "受諾側",
+    "reading": "じゅだくがわ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "acceptor",
+      "accepting SS user"
+    ],
+    "g_th": [
+      "ตัวรับ",
+      "ผู้ใช้บริการเอสเอสฝั่งรับ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 430,
+    "entry_key": "受諾側アソシエーション制御プロトコル機械",
+    "seq": 2362790,
+    "term": "受諾側アソシエーション制御プロトコル機械",
+    "reading": "じゅだくがわアソシエーションせいぎょプロトコルきかい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "accepting Association Control Protocol Machine"
+    ],
+    "g_th": [
+      "เครื่องโพรโทคอลควบคุมการเชื่อมโยงที่รับข้อมูล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 431,
+    "entry_key": "受渡し検査",
+    "seq": 2362820,
+    "term": "受渡し検査",
+    "reading": "うけわたしけんさ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "delivery test"
+    ],
+    "g_th": [
+      "การทดสอบการส่งมอบ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 433,
+    "entry_key": "受渡し試験",
+    "seq": 2362830,
+    "term": "受渡し試験",
+    "reading": "うけわたししけん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "delivery test"
+    ],
+    "g_th": [
+      "การทดสอบการส่งมอบ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 435,
+    "entry_key": "受動局",
+    "seq": 2362840,
+    "term": "受動局",
+    "reading": "じゅどうきょく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "passive station"
+    ],
+    "g_th": [
+      "สถานีรับ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 436,
+    "entry_key": "受動的脅威",
+    "seq": 2362850,
+    "term": "受動的脅威",
+    "reading": "じゅどうてききょうい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "passive threat"
+    ],
+    "g_th": [
+      "ภัยคุกคามแบบไม่โต้ตอบ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 437,
+    "entry_key": "受入れ試験",
+    "seq": 2362870,
+    "term": "受入れ試験",
+    "reading": "うけいれしけん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "acceptance test"
+    ],
+    "g_th": [
+      "การทดสอบการยอมรับ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 439,
+    "entry_key": "受領システム",
+    "seq": 2362880,
+    "term": "受領システム",
+    "reading": "じゅりょうシステム",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "receiving system"
+    ],
+    "g_th": [
+      "ระบบรับ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 440,
+    "entry_key": "授受特性",
+    "seq": 2362890,
+    "term": "授受特性",
+    "reading": "じゅじゅとくせい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "intent"
+    ],
+    "g_th": [
+      "เจตนา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 441,
+    "entry_key": "需要増加",
+    "seq": 2362900,
+    "term": "需要増加",
+    "reading": "じゅようぞうか",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "increased demand",
+      "increasing demand"
+    ],
+    "g_th": [
+      "ความต้องการที่เพิ่มขึ้น",
+      "ความต้องการที่เพิ่มขึ้น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 443,
+    "entry_key": "周期冗長検査",
+    "seq": 2362910,
+    "term": "周期冗長検査",
+    "reading": "しゅうきじょうちょうけんさ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "CRC",
+      "Cyclic Redundancy Check"
+    ],
+    "g_th": [
+      "การตรวจสอบความซ้ำซ้อนแบบวนรอบ",
+      "การตรวจสอบความซ้ำซ้อนแบบวนรอบ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 445,
+    "entry_key": "周波数スペクトル",
+    "seq": 2362930,
+    "term": "周波数スペクトル",
+    "reading": "しゅうはすうスペクトル",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "frequency spectrum"
+    ],
+    "g_th": [
+      "สเปกตรัมความถี่"
+    ]
+  }
+]

@@ -1,0 +1,2241 @@
+[
+  {
+    "bank_file": "term_bank_118.json",
+    "bank_index": 69,
+    "entry_key": "カメラ・オブスクーラ",
+    "term": "カメラ・オブスクーラ",
+    "reading": "カメラ・オブスクーラ",
+    "seq": 2220720,
+    "g": [
+      "camera obscura"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "camera obscura",
+        "context": {
+          "term": "カメラ・オブスクーラ",
+          "reading": "カメラ・オブスクーラ"
+        }
+      }
+    ],
+    "g_th": [
+      "กล้องรูเข็ม (camera obscura)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_118.json",
+    "bank_index": 76,
+    "entry_key": "とてもじゃない",
+    "term": "とてもじゃない",
+    "reading": "とてもじゃない",
+    "seq": 2220770,
+    "g": [
+      "(not) at all",
+      "(not) by any means",
+      "(cannot) possibly",
+      "absolutely (not)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "(not) at all",
+        "context": {
+          "term": "とてもじゃない",
+          "reading": "とてもじゃない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "(not) by any means",
+        "context": {
+          "term": "とてもじゃない",
+          "reading": "とてもじゃない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "(cannot) possibly",
+        "context": {
+          "term": "とてもじゃない",
+          "reading": "とてもじゃない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "absolutely (not)",
+        "context": {
+          "term": "とてもじゃない",
+          "reading": "とてもじゃない"
+        }
+      }
+    ],
+    "g_th": [
+      "(ไม่)...เลย",
+      "ไม่...ไม่ว่ากรณีใด",
+      "เป็นไปไม่ได้ที่จะ...",
+      "(ไม่)...อย่างเด็ดขาด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "emphatic; with neg. sentence; oft. followed by a concessive, e.g. as ～けど or ～が"
+    ],
+    "n_th": [
+      "ใช้เน้นในประโยคปฏิเสธ มักตามด้วยคำเชื่อมแสดงการยอมรับ เช่น ～けど หรือ ～が"
+    ],
+    "xr": [
+      "② (not) at all; by no means; simply (cannot)"
+    ],
+    "xr_th": [
+      "② ไม่...เลย; ไม่มีทาง; ไม่สามารถ...ได้โดยสิ้นเชิง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_118.json",
+    "bank_index": 78,
+    "entry_key": "とてもとても",
+    "term": "とてもとても",
+    "reading": "とてもとても",
+    "seq": 2220780,
+    "g": [
+      "(not) at all",
+      "(not) by any means",
+      "(cannot) possibly",
+      "absolutely"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "(not) at all",
+        "context": {
+          "term": "とてもとても",
+          "reading": "とてもとても"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "(not) by any means",
+        "context": {
+          "term": "とてもとても",
+          "reading": "とてもとても"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "(cannot) possibly",
+        "context": {
+          "term": "とてもとても",
+          "reading": "とてもとても"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "absolutely",
+        "context": {
+          "term": "とてもとても",
+          "reading": "とてもとても"
+        }
+      }
+    ],
+    "g_th": [
+      "(ไม่)...เลย",
+      "ไม่...ไม่ว่ากรณีใด",
+      "เป็นไปไม่ได้ที่จะ...",
+      "อย่างสิ้นเชิง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "emphatic; with neg. sentence"
+    ],
+    "n_th": [
+      "ใช้เน้นในประโยคปฏิเสธ"
+    ],
+    "xr": [
+      "② (not) at all; by no means; simply (cannot)"
+    ],
+    "xr_th": [
+      "② ไม่...เลย; ไม่มีทาง; ไม่สามารถ...ได้โดยสิ้นเชิง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_118.json",
+    "bank_index": 79,
+    "entry_key": "迚も迚も",
+    "term": "迚も迚も",
+    "reading": "とてもとても",
+    "seq": 2220780,
+    "g": [
+      "(not) at all",
+      "(not) by any means",
+      "(cannot) possibly",
+      "absolutely"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "(not) at all",
+        "context": {
+          "term": "迚も迚も",
+          "reading": "とてもとても"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "(not) by any means",
+        "context": {
+          "term": "迚も迚も",
+          "reading": "とてもとても"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "(cannot) possibly",
+        "context": {
+          "term": "迚も迚も",
+          "reading": "とてもとても"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "absolutely",
+        "context": {
+          "term": "迚も迚も",
+          "reading": "とてもとても"
+        }
+      }
+    ],
+    "g_th": [
+      "(ไม่)...เลย",
+      "ไม่...ไม่ว่ากรณีใด",
+      "เป็นไปไม่ได้ที่จะ...",
+      "อย่างสิ้นเชิง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "emphatic; with neg. sentence"
+    ],
+    "n_th": [
+      "ใช้เน้นในประโยคปฏิเสธ"
+    ],
+    "xr": [
+      "② (not) at all; by no means; simply (cannot)"
+    ],
+    "xr_th": [
+      "② ไม่...เลย; ไม่มีทาง; ไม่สามารถ...ได้โดยสิ้นเชิง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_118.json",
+    "bank_index": 82,
+    "entry_key": "我",
+    "term": "我",
+    "reading": "が",
+    "seq": 2220800,
+    "g": [
+      "obstinacy",
+      "atman",
+      "the self",
+      "the ego"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "obstinacy",
+        "context": {
+          "term": "我",
+          "reading": "が"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "the self",
+        "context": {
+          "term": "我",
+          "reading": "が"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "the ego",
+        "context": {
+          "term": "我",
+          "reading": "が"
+        }
+      }
+    ],
+    "g_th": [
+      "ความดื้อรั้น",
+      "อาตมัน",
+      "ตัวตน",
+      "อัตตา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_118.json",
+    "bank_index": 86,
+    "entry_key": "薬",
+    "term": "薬",
+    "reading": "やく",
+    "seq": 2220820,
+    "g": [
+      "dope",
+      "narcotic",
+      "drug"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "dope",
+        "context": {
+          "term": "薬",
+          "reading": "やく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "narcotic",
+        "context": {
+          "term": "薬",
+          "reading": "やく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "drug",
+        "context": {
+          "term": "薬",
+          "reading": "やく"
+        }
+      }
+    ],
+    "g_th": [
+      "ยาเสพติด",
+      "สารเสพติด",
+      "ยา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "narcotic; drug; dope"
+    ],
+    "xr_th": [
+      "ยาเสพติด; ยา; สารมึนเมา"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_118.json",
+    "bank_index": 87,
+    "entry_key": "ヤク",
+    "term": "ヤク",
+    "reading": "ヤク",
+    "seq": 2220820,
+    "g": [
+      "dope",
+      "narcotic",
+      "drug"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "dope",
+        "context": {
+          "term": "ヤク",
+          "reading": "ヤク"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "narcotic",
+        "context": {
+          "term": "ヤク",
+          "reading": "ヤク"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "drug",
+        "context": {
+          "term": "ヤク",
+          "reading": "ヤク"
+        }
+      }
+    ],
+    "g_th": [
+      "ยาเสพติด",
+      "สารเสพติด",
+      "ยา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "narcotic; drug; dope"
+    ],
+    "xr_th": [
+      "ยาเสพติด; ยา; สารมึนเมา"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_118.json",
+    "bank_index": 90,
+    "entry_key": "我僧",
+    "term": "我僧",
+    "reading": "わそう",
+    "seq": 2220840,
+    "g": [
+      "monk"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "monk",
+        "context": {
+          "term": "我僧",
+          "reading": "わそう"
+        }
+      }
+    ],
+    "g_th": [
+      "พระสงฆ์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "vocative; familiar or derogatory"
+    ],
+    "n_th": [
+      "คำเรียก ใช้แบบสนิทสนมหรือดูหมิ่น"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_118.json",
+    "bank_index": 555,
+    "entry_key": "うふっ",
+    "term": "うふっ",
+    "reading": "うふっ",
+    "seq": 2223020,
+    "g": [
+      "chuckle",
+      "chuckling"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "chuckle",
+        "context": {
+          "term": "うふっ",
+          "reading": "うふっ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "chuckling",
+        "context": {
+          "term": "うふっ",
+          "reading": "うふっ"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "When she saw the lengths he'd gone to to get all dressed up, she couldn't help letting a brief chuckle escape.",
+        "context": {
+          "term": "うふっ",
+          "reading": "うふっ",
+          "japanese_example": "彼女は彼が精一杯のおめかしをしてきたのを見て、ウフッと笑った。"
+        }
+      }
+    ],
+    "g_th": [
+      "หัวเราะคิกคัก",
+      "เสียงหัวเราะคิกคัก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "tee-hee"
+    ],
+    "xr_th": [
+      "หัวเราะคิกคัก"
+    ],
+    "ex": [
+      {
+        "ja": "彼女は彼が精一杯のおめかしをしてきたのを見て、ウフッと笑った。",
+        "en": "When she saw the lengths he'd gone to to get all dressed up, she couldn't help letting a brief chuckle escape."
+      }
+    ],
+    "ex_th": [
+      "เมื่อเห็นว่าเขาพยายามแต่งตัวอย่างเต็มที่ เธอก็อดหัวเราะคิกคักออกมาเบา ๆ ไม่ได้"
+    ]
+  },
+  {
+    "bank_file": "term_bank_118.json",
+    "bank_index": 556,
+    "entry_key": "ウフッ",
+    "term": "ウフッ",
+    "reading": "ウフッ",
+    "seq": 2223020,
+    "g": [
+      "chuckle",
+      "chuckling"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "chuckle",
+        "context": {
+          "term": "ウフッ",
+          "reading": "ウフッ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "chuckling",
+        "context": {
+          "term": "ウフッ",
+          "reading": "ウフッ"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "When she saw the lengths he'd gone to to get all dressed up, she couldn't help letting a brief chuckle escape.",
+        "context": {
+          "term": "ウフッ",
+          "reading": "ウフッ",
+          "japanese_example": "彼女は彼が精一杯のおめかしをしてきたのを見て、ウフッと笑った。"
+        }
+      }
+    ],
+    "g_th": [
+      "หัวเราะคิกคัก",
+      "เสียงหัวเราะคิกคัก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "tee-hee"
+    ],
+    "xr_th": [
+      "หัวเราะคิกคัก"
+    ],
+    "ex": [
+      {
+        "ja": "彼女は彼が精一杯のおめかしをしてきたのを見て、ウフッと笑った。",
+        "en": "When she saw the lengths he'd gone to to get all dressed up, she couldn't help letting a brief chuckle escape."
+      }
+    ],
+    "ex_th": [
+      "เมื่อเห็นว่าเขาพยายามแต่งตัวอย่างเต็มที่ เธอก็อดหัวเราะคิกคักออกมาเบา ๆ ไม่ได้"
+    ]
+  },
+  {
+    "bank_file": "term_bank_118.json",
+    "bank_index": 665,
+    "entry_key": "ＤＱＮ",
+    "term": "ＤＱＮ",
+    "reading": "ドキュン",
+    "seq": 2223580,
+    "g": [
+      "dumb-ass",
+      "person lacking common sense or basic knowledge",
+      "delinquent",
+      "violent person",
+      "rough-looking person"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "delinquent",
+        "context": {
+          "term": "ＤＱＮ",
+          "reading": "ドキュン"
+        }
+      }
+    ],
+    "g_th": [
+      "คนโง่เง่า",
+      "คนที่ขาดสามัญสำนึกหรือความรู้พื้นฐาน",
+      "เด็กเกเร",
+      "คนชอบใช้ความรุนแรง",
+      "คนหน้าตาหยาบกร้าน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_118.json",
+    "bank_index": 666,
+    "entry_key": "ＤＱＮ",
+    "term": "ＤＱＮ",
+    "reading": "ドキュソ",
+    "seq": 2223580,
+    "g": [
+      "dumb-ass",
+      "person lacking common sense or basic knowledge",
+      "delinquent",
+      "violent person",
+      "rough-looking person"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "delinquent",
+        "context": {
+          "term": "ＤＱＮ",
+          "reading": "ドキュソ"
+        }
+      }
+    ],
+    "g_th": [
+      "คนโง่เง่า",
+      "คนที่ขาดสามัญสำนึกหรือความรู้พื้นฐาน",
+      "เด็กเกเร",
+      "คนชอบใช้ความรุนแรง",
+      "คนหน้าตาหยาบกร้าน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_118.json",
+    "bank_index": 1379,
+    "entry_key": "コテハン",
+    "term": "コテハン",
+    "reading": "コテハン",
+    "seq": 2227040,
+    "g": [
+      "user name (on an online forum like 2ch where the majority of users post anonymously)",
+      "user who uses an online handle (instead of posting anonymously)",
+      "namefag"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "user name (on an online forum like 2ch where the majority of users post anonymously)",
+        "context": {
+          "term": "コテハン",
+          "reading": "コテハン"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① online handle (esp. on an online forum like 2ch where the majority of users post anonymously); screen name; user name",
+        "context": {
+          "term": "コテハン",
+          "reading": "コテハン"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "② user who uses an online handle (instead of posting anonymously)",
+        "context": {
+          "term": "コテハン",
+          "reading": "コテハン"
+        }
+      }
+    ],
+    "g_th": [
+      "ชื่อผู้ใช้ (ในเว็บบอร์ดอย่าง 2ch ที่ผู้ใช้ส่วนใหญ่โพสต์แบบไม่เปิดเผยตัวตน)",
+      "ผู้ใช้ที่ใช้ชื่อแฝงออนไลน์แทนการโพสต์แบบไม่เปิดเผยตัว",
+      "ผู้ใช้ชื่อประจำในเว็บบอร์ด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① online handle (esp. on an online forum like 2ch where the majority of users post anonymously); screen name; user name",
+      "② user who uses an online handle (instead of posting anonymously)"
+    ],
+    "xr_th": [
+      "① ชื่อแฝงออนไลน์ (โดยเฉพาะในเว็บบอร์ดอย่าง 2ch ที่ผู้ใช้ส่วนใหญ่โพสต์แบบไม่เปิดเผยตัวตน); ชื่อหน้าจอ; ชื่อผู้ใช้",
+      "② ผู้ใช้ชื่อแฝงออนไลน์ (แทนการโพสต์โดยไม่เปิดเผยตัวตน)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_118.json",
+    "bank_index": 1380,
+    "entry_key": "こてハン",
+    "term": "こてハン",
+    "reading": "こてハン",
+    "seq": 2227040,
+    "g": [
+      "user name (on an online forum like 2ch where the majority of users post anonymously)",
+      "user who uses an online handle (instead of posting anonymously)",
+      "namefag"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "user name (on an online forum like 2ch where the majority of users post anonymously)",
+        "context": {
+          "term": "こてハン",
+          "reading": "こてハン"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① online handle (esp. on an online forum like 2ch where the majority of users post anonymously); screen name; user name",
+        "context": {
+          "term": "こてハン",
+          "reading": "こてハン"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "② user who uses an online handle (instead of posting anonymously)",
+        "context": {
+          "term": "こてハン",
+          "reading": "こてハン"
+        }
+      }
+    ],
+    "g_th": [
+      "ชื่อผู้ใช้ (ในเว็บบอร์ดอย่าง 2ch ที่ผู้ใช้ส่วนใหญ่โพสต์แบบไม่เปิดเผยตัวตน)",
+      "ผู้ใช้ที่ใช้ชื่อแฝงออนไลน์แทนการโพสต์แบบไม่เปิดเผยตัว",
+      "ผู้ใช้ชื่อประจำในเว็บบอร์ด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① online handle (esp. on an online forum like 2ch where the majority of users post anonymously); screen name; user name",
+      "② user who uses an online handle (instead of posting anonymously)"
+    ],
+    "xr_th": [
+      "① ชื่อแฝงออนไลน์ (โดยเฉพาะในเว็บบอร์ดอย่าง 2ch ที่ผู้ใช้ส่วนใหญ่โพสต์แบบไม่เปิดเผยตัวตน); ชื่อหน้าจอ; ชื่อผู้ใช้",
+      "② ผู้ใช้ชื่อแฝงออนไลน์ (แทนการโพสต์โดยไม่เปิดเผยตัวตน)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 5,
+    "entry_key": "清楽",
+    "term": "清楽",
+    "reading": "しんがく",
+    "seq": 2230270,
+    "g": [
+      "Qing-era Chinese music (popularized in Japan during the early 19th century)"
+    ],
+    "g_th": [
+      "ดนตรีจีนสมัยชิง (เผยแพร่ในญี่ปุ่นช่วงต้นศตวรรษที่ 19)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "Qing dynasty (of China; 1644-1912); Ch'ing dynasty; Manchu dynasty"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "Qing dynasty (of China; 1644-1912); Ch'ing dynasty; Manchu dynasty",
+        "context": {
+          "term": "清楽",
+          "reading": "しんがく"
+        }
+      }
+    ],
+    "xr_th": [
+      "ราชวงศ์ชิงของจีน (ค.ศ. 1644–1912); ราชวงศ์ชิง; ราชวงศ์แมนจู"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 9,
+    "entry_key": "清",
+    "term": "清",
+    "reading": "しん",
+    "seq": 2230280,
+    "g": [
+      "Qing dynasty (of China; 1644-1912)",
+      "Ch'ing dynasty",
+      "Manchu dynasty"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "Qing dynasty (of China; 1644-1912)",
+        "context": {
+          "term": "清",
+          "reading": "しん"
+        }
+      }
+    ],
+    "g_th": [
+      "ราชวงศ์ชิงของจีน (ค.ศ. 1644–1912)",
+      "ราชวงศ์ชิง",
+      "ราชวงศ์แมนจู"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 20,
+    "entry_key": "氐",
+    "term": "氐",
+    "reading": "てい",
+    "seq": 2230330,
+    "g": [
+      "Di (ancient Chinese ethnic group)",
+      "Chinese \"root\" constellation (one of the 28 mansions)"
+    ],
+    "g_th": [
+      "ชนเผ่าตี (จีนโบราณ)",
+      "กลุ่มดาวจีน “ราก” (หนึ่งใน 28 เขตดาว)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "28 mansions of Chinese astronomy (constellations dividing the ecliptic into 28 positions)",
+      "③ seven mansions (Chinese constellations) of the eastern heavens"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "28 mansions of Chinese astronomy (constellations dividing the ecliptic into 28 positions)",
+        "context": {
+          "term": "氐",
+          "reading": "てい"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "③ seven mansions (Chinese constellations) of the eastern heavens",
+        "context": {
+          "term": "氐",
+          "reading": "てい"
+        }
+      }
+    ],
+    "xr_th": [
+      "กลุ่มดาวฤกษ์ 28 เขตในดาราศาสตร์จีน ซึ่งแบ่งแนวสุริยวิถีออกเป็น 28 ตำแหน่ง",
+      "③ กลุ่มดาวฤกษ์เจ็ดเขตของท้องฟ้าทิศตะวันออกตามดาราศาสตร์จีน"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 30,
+    "entry_key": "頭が柔らかい",
+    "term": "頭が柔らかい",
+    "reading": "あたまがやわらかい",
+    "seq": 2230430,
+    "g": [
+      "flexible (person)",
+      "open-minded"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "open-minded",
+        "context": {
+          "term": "頭が柔らかい",
+          "reading": "あたまがやわらかい"
+        }
+      }
+    ],
+    "g_th": [
+      "คนยืดหยุ่น",
+      "ใจกว้าง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "thickheaded; obstinate; inflexible; stubborn",
+      "flexible (of people); open-minded"
+    ],
+    "xr_th": [
+      "หัวทึบ; ดื้อรั้น; ไม่ยืดหยุ่น; ดื้อดึง",
+      "ยืดหยุ่น; เปิดใจกว้าง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 31,
+    "entry_key": "もうすっかり",
+    "term": "もうすっかり",
+    "reading": "もうすっかり",
+    "seq": 2230440,
+    "g": [
+      "already completely (did, happened, etc.)",
+      "already entirely"
+    ],
+    "g_th": [
+      "อย่างสิ้นเชิงแล้ว",
+      "โดยสมบูรณ์แล้ว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "秘密はもうすっかり知れ渡っているよ。",
+        "en": "The cat is well out of the bag."
+      }
+    ],
+    "needs": [
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "The cat is well out of the bag.",
+        "context": {
+          "term": "もうすっかり",
+          "reading": "もうすっかり",
+          "japanese_example": "秘密はもうすっかり知れ渡っているよ。"
+        }
+      }
+    ],
+    "ex_th": [
+      "ความลับแพร่สะพัดไปหมดแล้ว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 34,
+    "entry_key": "御前",
+    "term": "御前",
+    "reading": "おんまえ",
+    "seq": 2230470,
+    "g": [
+      "Dear"
+    ],
+    "g_th": [
+      "เรียน..."
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "used after an addressee's name in a formal letter"
+    ],
+    "n_th": [
+      "ใช้หลังชื่อผู้รับในจดหมายทางการ"
+    ],
+    "xr": [
+      "any of a number of respectful terms written after the addressee's name in a formal letter"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "any of a number of respectful terms written after the addressee's name in a formal letter",
+        "context": {
+          "term": "御前",
+          "reading": "おんまえ"
+        }
+      }
+    ],
+    "xr_th": [
+      "คำยกย่องคำใดคำหนึ่งที่เขียนต่อท้ายชื่อผู้รับในจดหมายทางการ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 35,
+    "entry_key": "御前方",
+    "term": "御前方",
+    "reading": "おまえがた",
+    "seq": 2230480,
+    "g": [
+      "you (plural)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "you (plural)",
+        "context": {
+          "term": "御前方",
+          "reading": "おまえがた"
+        }
+      }
+    ],
+    "g_th": [
+      "พวกคุณ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 44,
+    "entry_key": "赤緯",
+    "term": "赤緯",
+    "reading": "せきい",
+    "seq": 2230510,
+    "g": [
+      "declination"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "declination",
+        "context": {
+          "term": "赤緯",
+          "reading": "せきい"
+        }
+      }
+    ],
+    "g_th": [
+      "เดคลิเนชัน (พิกัดทางดาราศาสตร์)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 54,
+    "entry_key": "白羊宮",
+    "term": "白羊宮",
+    "reading": "はくようきゅう",
+    "seq": 2230560,
+    "g": [
+      "Aries (1st zodiacal sign)",
+      "the Ram"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "the Ram",
+        "context": {
+          "term": "白羊宮",
+          "reading": "はくようきゅう"
+        }
+      }
+    ],
+    "g_th": [
+      "ราศีเมษ",
+      "ราศีเมษ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 60,
+    "entry_key": "処女宮",
+    "term": "処女宮",
+    "reading": "しょじょきゅう",
+    "seq": 2230590,
+    "g": [
+      "Virgo (6th zodiacal sign)",
+      "the Virgin"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "the Virgin",
+        "context": {
+          "term": "処女宮",
+          "reading": "しょじょきゅう"
+        }
+      }
+    ],
+    "g_th": [
+      "ราศีกันย์",
+      "ราศีกันย์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 62,
+    "entry_key": "天秤宮",
+    "term": "天秤宮",
+    "reading": "てんびんきゅう",
+    "seq": 2230600,
+    "g": [
+      "Libra (7th zodiacal sign)",
+      "the Scales"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "the Scales",
+        "context": {
+          "term": "天秤宮",
+          "reading": "てんびんきゅう"
+        }
+      }
+    ],
+    "g_th": [
+      "ราศีตุลย์",
+      "ราศีตุลย์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 63,
+    "entry_key": "天蠍宮",
+    "term": "天蠍宮",
+    "reading": "てんかつきゅう",
+    "seq": 2230610,
+    "g": [
+      "Scorpio (8th zodiacal sign)",
+      "the Scorpion"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "the Scorpion",
+        "context": {
+          "term": "天蠍宮",
+          "reading": "てんかつきゅう"
+        }
+      }
+    ],
+    "g_th": [
+      "ราศีพิจิก",
+      "ราศีพิจิก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 64,
+    "entry_key": "天蝎宮",
+    "term": "天蝎宮",
+    "reading": "てんかつきゅう",
+    "seq": 2230610,
+    "g": [
+      "Scorpio (8th zodiacal sign)",
+      "the Scorpion"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "the Scorpion",
+        "context": {
+          "term": "天蝎宮",
+          "reading": "てんかつきゅう"
+        }
+      }
+    ],
+    "g_th": [
+      "ราศีพิจิก",
+      "ราศีพิจิก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 65,
+    "entry_key": "人馬宮",
+    "term": "人馬宮",
+    "reading": "じんばきゅう",
+    "seq": 2230620,
+    "g": [
+      "Sagittarius (9th zodiacal sign)",
+      "the Archer"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "the Archer",
+        "context": {
+          "term": "人馬宮",
+          "reading": "じんばきゅう"
+        }
+      }
+    ],
+    "g_th": [
+      "ราศีธนู",
+      "ราศีธนู"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 66,
+    "entry_key": "騎射宮",
+    "term": "騎射宮",
+    "reading": "きしゃきゅう",
+    "seq": 2230630,
+    "g": [
+      "Sagittarius (9th zodiacal sign)",
+      "the Archer"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "the Archer",
+        "context": {
+          "term": "騎射宮",
+          "reading": "きしゃきゅう"
+        }
+      }
+    ],
+    "g_th": [
+      "ราศีธนู",
+      "ราศีธนู"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "Sagittarius (9th zodiacal sign); the Archer"
+    ],
+    "xr_th": [
+      "ราศีธนู; กลุ่มดาวคนยิงธนู"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 67,
+    "entry_key": "磨羯宮",
+    "term": "磨羯宮",
+    "reading": "まかつきゅう",
+    "seq": 2230640,
+    "g": [
+      "Capricorn (10th zodiacal sign)",
+      "the Goat"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "the Goat",
+        "context": {
+          "term": "磨羯宮",
+          "reading": "まかつきゅう"
+        }
+      }
+    ],
+    "g_th": [
+      "ราศีมังกร",
+      "ราศีมกร"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 68,
+    "entry_key": "宝瓶宮",
+    "term": "宝瓶宮",
+    "reading": "ほうへいきゅう",
+    "seq": 2230650,
+    "g": [
+      "Aquarius (11th zodiacal sign)",
+      "the Water Bearer",
+      "the Water Carrier"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "the Water Bearer",
+        "context": {
+          "term": "宝瓶宮",
+          "reading": "ほうへいきゅう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "the Water Carrier",
+        "context": {
+          "term": "宝瓶宮",
+          "reading": "ほうへいきゅう"
+        }
+      }
+    ],
+    "g_th": [
+      "ราศีกุมภ์",
+      "ราศีกุมภ์",
+      "ราศีกุมภ์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 72,
+    "entry_key": "双魚宮",
+    "term": "双魚宮",
+    "reading": "そうぎょきゅう",
+    "seq": 2230660,
+    "g": [
+      "Pisces (12th zodiacal sign)",
+      "the Fish",
+      "the Fishes"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "the Fish",
+        "context": {
+          "term": "双魚宮",
+          "reading": "そうぎょきゅう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "the Fishes",
+        "context": {
+          "term": "双魚宮",
+          "reading": "そうぎょきゅう"
+        }
+      }
+    ],
+    "g_th": [
+      "ราศีมีน",
+      "ราศีมีน",
+      "ราศีมีน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 75,
+    "entry_key": "黒雀蜂",
+    "term": "黒雀蜂",
+    "reading": "くろすずめばち",
+    "seq": 2230690,
+    "g": [
+      "Vespula flaviceps (species of yellowjacket)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "Vespula flaviceps (species of yellowjacket)",
+        "context": {
+          "term": "黒雀蜂",
+          "reading": "くろすずめばち"
+        }
+      }
+    ],
+    "g_th": [
+      "แตนดำ Vespula flaviceps (แตนวงศ์ yellowjacket)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 76,
+    "entry_key": "クロスズメバチ",
+    "term": "クロスズメバチ",
+    "reading": "クロスズメバチ",
+    "seq": 2230690,
+    "g": [
+      "Vespula flaviceps (species of yellowjacket)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "Vespula flaviceps (species of yellowjacket)",
+        "context": {
+          "term": "クロスズメバチ",
+          "reading": "クロスズメバチ"
+        }
+      }
+    ],
+    "g_th": [
+      "แตนดำ Vespula flaviceps (แตนวงศ์ yellowjacket)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 83,
+    "entry_key": "腰細蜂",
+    "term": "腰細蜂",
+    "reading": "こしぼそばち",
+    "seq": 2230730,
+    "g": [
+      "red-banded sand wasp (Ammophila sabulosa)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "red-banded sand wasp (Ammophila sabulosa)",
+        "context": {
+          "term": "腰細蜂",
+          "reading": "こしぼそばち"
+        }
+      }
+    ],
+    "g_th": [
+      "แตนทรายแถบแดง (Ammophila sabulosa)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① red-banded sand wasp (Ammophila sabulosa)"
+    ],
+    "xr_th": [
+      "① ต่อนักขุดแถบแดง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 84,
+    "entry_key": "嬢さん",
+    "term": "嬢さん",
+    "reading": "じょうさん",
+    "seq": 2230740,
+    "g": [
+      "(another's) daughter",
+      "young lady (esp. of respectable upbringing)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "(another's) daughter",
+        "context": {
+          "term": "嬢さん",
+          "reading": "じょうさん"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① (another's) daughter",
+        "context": {
+          "term": "嬢さん",
+          "reading": "じょうさん"
+        }
+      }
+    ],
+    "g_th": [
+      "ลูกสาวของผู้อื่น",
+      "หญิงสาว โดยเฉพาะผู้ที่ได้รับการเลี้ยงดูอย่างดี"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① (another's) daughter",
+      "② young lady"
+    ],
+    "xr_th": [
+      "① ลูกสาวของผู้อื่น",
+      "② หญิงสาว"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 427,
+    "entry_key": "地支",
+    "term": "地支",
+    "reading": "ちし",
+    "seq": 2232380,
+    "g": [
+      "earthly branches (the 12 signs of the Chinese zodiac)"
+    ],
+    "g_th": [
+      "กิ่งดิน (นักษัตรจีน 12 ราศี)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "the 12 signs of the Chinese zodiac (the Rat, the Ox, the Tiger, the Rabbit, the Snake, the Horse, the Sheep, the Monkey, the Rooster, the Dog and the Boar)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "the 12 signs of the Chinese zodiac (the Rat, the Ox, the Tiger, the Rabbit, the Snake, the Horse, the Sheep, the Monkey, the Rooster, the Dog and the Boar)",
+        "context": {
+          "term": "地支",
+          "reading": "ちし"
+        }
+      }
+    ],
+    "xr_th": [
+      "นักษัตรจีน 12 นักษัตร (ชวด ฉลู ขาล เถาะ มะโรง มะเส็ง มะเมีย มะแม วอก ระกา จอ และกุน)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_12.json",
+    "bank_index": 1,
+    "entry_key": "リエゾン",
+    "term": "リエゾン",
+    "reading": "リエゾン",
+    "seq": 1141040,
+    "g": [
+      "liaison (phonetics)",
+      "liaison",
+      "contact",
+      "connection",
+      "liaison"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "liaison",
+        "context": {
+          "term": "リエゾン",
+          "reading": "リエゾン"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "contact",
+        "context": {
+          "term": "リエゾン",
+          "reading": "リエゾン"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "connection",
+        "context": {
+          "term": "リエゾン",
+          "reading": "リエゾン"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "liaison",
+        "context": {
+          "term": "リエゾン",
+          "reading": "リエゾン"
+        }
+      }
+    ],
+    "g_th": [
+      "การเชื่อมเสียง (ทางสัทศาสตร์)",
+      "ผู้ประสานงาน",
+      "การติดต่อ",
+      "ความเชื่อมโยง",
+      "ผู้ประสานงาน"
+    ],
+    "ig": [
+      "mixture of egg yolks and heavy cream (for thickening)"
+    ],
+    "ig_th": [
+      "ส่วนผสมของไข่แดงและครีมข้น (ใช้เพิ่มความข้นหนืดในการทำอาหาร)"
+    ],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_12.json",
+    "bank_index": 2,
+    "entry_key": "リカー",
+    "term": "リカー",
+    "reading": "リカー",
+    "seq": 1141050,
+    "g": [
+      "liquor"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "liquor",
+        "context": {
+          "term": "リカー",
+          "reading": "リカー"
+        }
+      }
+    ],
+    "g_th": [
+      "สุรา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_12.json",
+    "bank_index": 3,
+    "entry_key": "リカーシブ",
+    "term": "リカーシブ",
+    "reading": "リカーシブ",
+    "seq": 1141060,
+    "g": [
+      "recursive"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "recursive",
+        "context": {
+          "term": "リカーシブ",
+          "reading": "リカーシブ"
+        }
+      }
+    ],
+    "g_th": [
+      "เวียนเกิดซ้ำ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_12.json",
+    "bank_index": 4,
+    "entry_key": "リカージョン",
+    "term": "リカージョン",
+    "reading": "リカージョン",
+    "seq": 1141070,
+    "g": [
+      "recursion"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "recursion",
+        "context": {
+          "term": "リカージョン",
+          "reading": "リカージョン"
+        }
+      }
+    ],
+    "g_th": [
+      "การเรียกซ้ำ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 0,
+    "entry_key": "内府",
+    "term": "内府",
+    "reading": "だいふ",
+    "seq": 2239580,
+    "g": [
+      "Minister of the Interior (669-1868)",
+      "Lord Keeper of the Privy Seal (1885-1945)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "Minister of the Interior (669-1868)",
+        "context": {
+          "term": "内府",
+          "reading": "だいふ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "Lord Keeper of the Privy Seal (1885-1945)",
+        "context": {
+          "term": "内府",
+          "reading": "だいふ"
+        }
+      }
+    ],
+    "g_th": [
+      "รัฐมนตรีว่าการกระทรวงมหาดไทย (ค.ศ. 669–1868)",
+      "ผู้รักษาพระราชลัญจกร (ค.ศ. 1885–1945)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① Lord Keeper of the Privy Seal (1885-1945)"
+    ],
+    "xr_th": [
+      "① ผู้รักษาพระราชลัญจกร ค.ศ. 1885–1945"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 9,
+    "entry_key": "律宗",
+    "term": "律宗",
+    "reading": "りっしゅう",
+    "seq": 2239630,
+    "g": [
+      "Ritsu (school of Buddhism)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "Ritsu (school of Buddhism)",
+        "context": {
+          "term": "律宗",
+          "reading": "りっしゅう"
+        }
+      }
+    ],
+    "g_th": [
+      "นิกายริสชู (นิกายหนึ่งในพุทธศาสนา)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 10,
+    "entry_key": "戒律宗",
+    "term": "戒律宗",
+    "reading": "かいりつしゅう",
+    "seq": 2239640,
+    "g": [
+      "Ritsu (school of Buddhism)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "Ritsu (school of Buddhism)",
+        "context": {
+          "term": "戒律宗",
+          "reading": "かいりつしゅう"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "Ritsu (school of Buddhism)",
+        "context": {
+          "term": "戒律宗",
+          "reading": "かいりつしゅう"
+        }
+      }
+    ],
+    "g_th": [
+      "นิกายริสชู (นิกายหนึ่งในพุทธศาสนา)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "Ritsu (school of Buddhism)"
+    ],
+    "xr_th": [
+      "นิกายริสชู (นิกายหนึ่งในพุทธศาสนา)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 18,
+    "entry_key": "律管",
+    "term": "律管",
+    "reading": "りっかん",
+    "seq": 2239710,
+    "g": [
+      "ancient Chinese pitch pipe (12 pipes corresponding to the ancient Chinese chromatic scale)"
+    ],
+    "g_th": [
+      "ขลุ่ยตั้งเสียงจีนโบราณ 12 เลา ตามบันไดเสียงโครมาติกจีนโบราณ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+        "context": {
+          "term": "律管",
+          "reading": "りっかん"
+        }
+      }
+    ],
+    "xr_th": [
+      "บันไดเสียงโครมาติกจีนโบราณ (ใช้เป็นหลักในดนตรีกากาคุของญี่ปุ่น ฯลฯ)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 19,
+    "entry_key": "十二律",
+    "term": "十二律",
+    "reading": "じゅうにりつ",
+    "seq": 2239720,
+    "g": [
+      "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)"
+    ],
+    "g_th": [
+      "บันไดเสียงโครมาติกจีนโบราณ ซึ่งญี่ปุ่นใช้เป็นหลักในดนตรีกากาคุ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "gagaku"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "gagaku",
+        "context": {
+          "term": "十二律",
+          "reading": "じゅうにりつ"
+        }
+      }
+    ],
+    "xr_th": [
+      "ดนตรีกากาคุ (ดนตรีราชสำนักญี่ปุ่น)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 20,
+    "entry_key": "応鐘",
+    "term": "応鐘",
+    "reading": "おうしょう",
+    "seq": 2239730,
+    "g": [
+      "(in China) 12th note of the ancient chromatic scale (approx. C sharp)",
+      "tenth month of the lunar calendar"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "tenth month of the lunar calendar",
+        "context": {
+          "term": "応鐘",
+          "reading": "おうしょう"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+        "context": {
+          "term": "応鐘",
+          "reading": "おうしょう"
+        }
+      }
+    ],
+    "g_th": [
+      "เสียงลำดับที่ 12 ในบันไดเสียงจีนโบราณ ประมาณโดชาร์ป",
+      "เดือนที่สิบตามปฏิทินจันทรคติ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+      "(in Japan) 12th note of the ancient chromatic scale (approx. C sharp)"
+    ],
+    "xr_th": [
+      "บันไดเสียงโครมาติกจีนโบราณ (ใช้เป็นหลักในดนตรีกากาคุของญี่ปุ่น ฯลฯ)",
+      "เสียงลำดับที่ 12 ในบันไดเสียงญี่ปุ่นโบราณ ประมาณโดชาร์ป"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 22,
+    "entry_key": "上無",
+    "term": "上無",
+    "reading": "かみむ",
+    "seq": 2239740,
+    "g": [
+      "(in Japan) 12th note of the ancient chromatic scale (approx. C sharp)"
+    ],
+    "g_th": [
+      "เสียงลำดับที่ 12 ในบันไดเสียงญี่ปุ่นโบราณ ประมาณโดชาร์ป"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① (in China) 12th note of the ancient chromatic scale (approx. C sharp)",
+      "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+        "context": {
+          "term": "上無",
+          "reading": "かみむ"
+        }
+      }
+    ],
+    "xr_th": [
+      "① เสียงลำดับที่ 12 ในบันไดเสียงจีนโบราณ ประมาณโดชาร์ป",
+      "บันไดเสียงโครมาติกจีนโบราณ (ใช้เป็นหลักในดนตรีกากาคุของญี่ปุ่น ฯลฯ)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 23,
+    "entry_key": "無射",
+    "term": "無射",
+    "reading": "ぶえき",
+    "seq": 2239750,
+    "g": [
+      "(in China) 11th note of the ancient chromatic scale (approx. C)",
+      "ninth month of the lunar calendar"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "ninth month of the lunar calendar",
+        "context": {
+          "term": "無射",
+          "reading": "ぶえき"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+        "context": {
+          "term": "無射",
+          "reading": "ぶえき"
+        }
+      }
+    ],
+    "g_th": [
+      "เสียงลำดับที่ 11 ในบันไดเสียงจีนโบราณ ประมาณโด",
+      "เดือนที่เก้าตามปฏิทินจันทรคติ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)"
+    ],
+    "xr_th": [
+      "บันไดเสียงโครมาติกจีนโบราณ (ใช้เป็นหลักในดนตรีกากาคุของญี่ปุ่น ฯลฯ)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 24,
+    "entry_key": "無射",
+    "term": "無射",
+    "reading": "むえき",
+    "seq": 2239750,
+    "g": [
+      "(in China) 11th note of the ancient chromatic scale (approx. C)",
+      "ninth month of the lunar calendar"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "ninth month of the lunar calendar",
+        "context": {
+          "term": "無射",
+          "reading": "むえき"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)",
+        "context": {
+          "term": "無射",
+          "reading": "むえき"
+        }
+      }
+    ],
+    "g_th": [
+      "เสียงลำดับที่ 11 ในบันไดเสียงจีนโบราณ ประมาณโด",
+      "เดือนที่เก้าตามปฏิทินจันทรคติ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "ancient Chinese chromatic scale (primarily used in Japan for gagaku, etc.)"
+    ],
+    "xr_th": [
+      "บันไดเสียงโครมาติกจีนโบราณ (ใช้เป็นหลักในดนตรีกากาคุของญี่ปุ่น ฯลฯ)"
+    ],
+    "ex": [],
+    "ex_th": []
+  }
+]

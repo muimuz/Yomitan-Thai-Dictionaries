@@ -1,0 +1,2606 @@
+[
+  {
+    "seq": 1725190,
+    "term": "晩成",
+    "reading": "ばんせい",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "g": [
+      "late completion",
+      "succeeding later in life",
+      "being a late bloomer"
+    ]
+  },
+  {
+    "seq": 1725200,
+    "term": "晩景",
+    "reading": "ばんけい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "evening scene"
+    ]
+  },
+  {
+    "seq": 1725210,
+    "term": "晩期",
+    "reading": "ばんき",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "g": [
+      "the last stage"
+    ]
+  },
+  {
+    "seq": 1725220,
+    "term": "晩節",
+    "reading": "ばんせつ",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "g": [
+      "late in life",
+      "one's later years"
+    ]
+  },
+  {
+    "seq": 1725230,
+    "term": "晩熟",
+    "reading": "ばんじゅく",
+    "pos": [
+      "n",
+      "adj-no",
+      "adj-na"
+    ],
+    "g": [
+      "late ripening",
+      "late maturity",
+      "developing late"
+    ],
+    "xr": [
+      "precocity; early ripening; premature development"
+    ]
+  },
+  {
+    "seq": 1725240,
+    "term": "晩霜",
+    "reading": "ばんそう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "late frost"
+    ]
+  },
+  {
+    "seq": 1725250,
+    "term": "この上",
+    "reading": "このうえ",
+    "pos": [
+      "exp",
+      "adv"
+    ],
+    "g": [
+      "(any) more",
+      "further",
+      "in addition (to this)",
+      "on top of this",
+      "at this stage",
+      "now",
+      "now that things have come to this"
+    ],
+    "n": [
+      "usu. as 〜は"
+    ]
+  },
+  {
+    "seq": 1725280,
+    "term": "この先",
+    "reading": "このさき",
+    "pos": [
+      "n",
+      "adv",
+      "adj-no"
+    ],
+    "g": [
+      "beyond this point",
+      "ahead",
+      "from now on",
+      "after this",
+      "in the future"
+    ]
+  },
+  {
+    "seq": 1725290,
+    "term": "これこれ",
+    "reading": "これこれ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "this and that",
+      "such and such"
+    ]
+  },
+  {
+    "seq": 1725300,
+    "term": "これ見よがし",
+    "reading": "これみよがし",
+    "pos": [
+      "adj-no",
+      "adj-na"
+    ],
+    "g": [
+      "showy",
+      "ostentatious"
+    ],
+    "n": [
+      "usu. as これ見よがしに"
+    ]
+  },
+  {
+    "seq": 1725320,
+    "term": "この所",
+    "reading": "このところ",
+    "pos": [
+      "exp",
+      "adv",
+      "n",
+      "adj-no"
+    ],
+    "g": [
+      "lately",
+      "recently",
+      "these days"
+    ],
+    "ex": [
+      {
+        "ja": "ええ、このところ野宿ばかりだったものだから、久しぶりにゆっくり出来ました。ありがとう。",
+        "en": "Yes, thanks. Recently I've been roughing it so I was able to get a proper sleep for the first time in a while."
+      }
+    ]
+  },
+  {
+    "seq": 1725330,
+    "term": "こればかり",
+    "reading": "こればかり",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "g": [
+      "only this",
+      "this much",
+      "(this) small amount",
+      "(such a) paltry amount",
+      "only this much",
+      "slightest bit",
+      "(not) in the slightest",
+      "(not) at all"
+    ],
+    "n": [
+      "as こればかりも with neg. verb"
+    ]
+  },
+  {
+    "seq": 1725350,
+    "term": "この程",
+    "reading": "このほど",
+    "pos": [
+      "adv",
+      "n"
+    ],
+    "g": [
+      "the other day",
+      "recently",
+      "this time",
+      "on this occasion"
+    ]
+  },
+  {
+    "seq": 1725360,
+    "term": "この節",
+    "reading": "このせつ",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "g": [
+      "these days",
+      "now",
+      "recently"
+    ]
+  },
+  {
+    "seq": 1725370,
+    "term": "この際",
+    "reading": "このさい",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "g": [
+      "on this occasion",
+      "now",
+      "in these circumstances",
+      "with this opportunity"
+    ]
+  },
+  {
+    "seq": 1725380,
+    "term": "この様",
+    "reading": "このよう",
+    "pos": [
+      "adj-na"
+    ],
+    "g": [
+      "like this",
+      "this sort",
+      "this way"
+    ],
+    "ex": [
+      {
+        "ja": "このような義務があるなんて知らなかった。",
+        "en": "I never knew about such a duty."
+      }
+    ]
+  },
+  {
+    "seq": 1725390,
+    "term": "このまま",
+    "reading": "このまま",
+    "pos": [
+      "exp"
+    ],
+    "g": [
+      "as is",
+      "as it is",
+      "as things are",
+      "like this",
+      "this way",
+      "at this rate"
+    ],
+    "ex": [
+      {
+        "ja": "私たちはこのままやっていくより仕方がない。",
+        "en": "We have no choice but to carry on."
+      }
+    ]
+  },
+  {
+    "seq": 1725420,
+    "term": "紫斑",
+    "reading": "しはん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "purpura",
+      "purple spot"
+    ],
+    "xr": [
+      "purpura"
+    ]
+  },
+  {
+    "seq": 1725440,
+    "term": "ゲンゲ",
+    "reading": "ゲンゲ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Chinese milk vetch (Astragalus sinicus)"
+    ]
+  },
+  {
+    "seq": 1725450,
+    "term": "紫電",
+    "reading": "しでん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "purple lightning",
+      "flash",
+      "swordflash"
+    ]
+  },
+  {
+    "seq": 1725470,
+    "term": "紫檀",
+    "reading": "したん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "rosewood",
+      "red sandalwood"
+    ]
+  },
+  {
+    "seq": 1725480,
+    "term": "紫蘭",
+    "reading": "しらん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Bletilla striata (purple variety of orchid)"
+    ]
+  },
+  {
+    "seq": 1725490,
+    "term": "紫露草",
+    "reading": "むらさきつゆくさ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Ohio spiderwort (Tradescantia ohiensis)"
+    ]
+  },
+  {
+    "seq": 1725500,
+    "term": "雌雄同体",
+    "reading": "しゆうどうたい",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "g": [
+      "hermaphroditism"
+    ]
+  },
+  {
+    "seq": 1725510,
+    "term": "雌雄同株",
+    "reading": "しゆうどうしゅ",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "g": [
+      "monoecy",
+      "monoecism"
+    ]
+  },
+  {
+    "seq": 1725520,
+    "term": "雌雄淘汰",
+    "reading": "しゆうとうた",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "sexual selection"
+    ],
+    "xr": [
+      "sexual selection"
+    ]
+  },
+  {
+    "seq": 1725530,
+    "term": "雌雄異体",
+    "reading": "しゆういたい",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "g": [
+      "gonochorism",
+      "unisexualism"
+    ],
+    "xr": [
+      "hermaphroditism"
+    ]
+  },
+  {
+    "seq": 1725540,
+    "term": "雌雄異株",
+    "reading": "しゆういしゅ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "dioecy",
+      "dioecism"
+    ]
+  },
+  {
+    "seq": 1725550,
+    "term": "雌雄選択",
+    "reading": "しゆうせんたく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "sexual selection"
+    ]
+  },
+  {
+    "seq": 1725560,
+    "term": "雌雄鑑別",
+    "reading": "しゆうかんべつ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "sexing (of chickens, silkworms, etc.)"
+    ]
+  },
+  {
+    "seq": 1725570,
+    "term": "髭面",
+    "reading": "ひげづら",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "bearded face",
+      "unshaven face",
+      "hairy face"
+    ]
+  },
+  {
+    "seq": 1725580,
+    "term": "姿焼き",
+    "reading": "すがたやき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "seafood cooked whole so that it retains its original form"
+    ]
+  },
+  {
+    "seq": 1725590,
+    "term": "資本主義者",
+    "reading": "しほんしゅぎしゃ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "capitalist"
+    ]
+  },
+  {
+    "seq": 1725600,
+    "term": "資本取引",
+    "reading": "しほんとりひき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "capital transaction"
+    ]
+  },
+  {
+    "seq": 1725610,
+    "term": "資本財",
+    "reading": "しほんざい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "capital goods"
+    ]
+  },
+  {
+    "seq": 1725620,
+    "term": "資性",
+    "reading": "しせい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "one's nature",
+      "one's disposition"
+    ]
+  },
+  {
+    "seq": 1725630,
+    "term": "資産再評価",
+    "reading": "しさんさいひょうか",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "revaluation of assets"
+    ]
+  },
+  {
+    "seq": 1725640,
+    "term": "資産負債表",
+    "reading": "しさんふさいひょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "financial statement",
+      "statement of assets"
+    ]
+  },
+  {
+    "seq": 1725650,
+    "term": "資産家",
+    "reading": "しさんか",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "wealthy person"
+    ],
+    "ex": [
+      {
+        "ja": "彼はかなりの資産家だ。",
+        "en": "He is a man of considerable means."
+      }
+    ]
+  },
+  {
+    "seq": 1725660,
+    "term": "資産株",
+    "reading": "しさんかぶ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "income stock"
+    ]
+  },
+  {
+    "seq": 1725670,
+    "term": "資産評価",
+    "reading": "しさんひょうか",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "valuation of assets"
+    ]
+  },
+  {
+    "seq": 1725680,
+    "term": "霽月",
+    "reading": "せいげつ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "moon shining in a rain-cleansed sky"
+    ]
+  },
+  {
+    "seq": 1725690,
+    "term": "姉婿",
+    "reading": "あねむこ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "the husband of one's elder sister"
+    ]
+  },
+  {
+    "seq": 1725700,
+    "term": "姉様人形",
+    "reading": "あねさまにんぎょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "paper doll modeled after a kimono-clad woman"
+    ]
+  },
+  {
+    "seq": 1725710,
+    "term": "柿色",
+    "reading": "かきいろ",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "g": [
+      "reddish-brown",
+      "yellowish-brown",
+      "persimmon color"
+    ]
+  },
+  {
+    "seq": 1725720,
+    "term": "柿渋",
+    "reading": "かきしぶ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "kakishibu"
+    ],
+    "ig": [
+      "astringent persimmon juice used as a dye or to treat wood, paper, etc."
+    ]
+  },
+  {
+    "seq": 1725730,
+    "term": "こけら落とし",
+    "reading": "こけらおとし",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "opening of a new theater (theatre)"
+    ]
+  },
+  {
+    "seq": 1725740,
+    "term": "妻女",
+    "reading": "さいじょ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "one's wife",
+      "one's wife and daughter or daughters"
+    ]
+  },
+  {
+    "seq": 1725750,
+    "term": "妻戸",
+    "reading": "つまど",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "(pair of) wooden doors in the interior of a home",
+      "door to a pavilion in a Heian-period palace"
+    ],
+    "xr": [
+      "manner of Heian-era palatial architecture"
+    ]
+  },
+  {
+    "seq": 1725760,
+    "term": "妻妾",
+    "reading": "さいしょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "one's wife and mistress(es)"
+    ]
+  },
+  {
+    "seq": 1725770,
+    "term": "妻室",
+    "reading": "さいしつ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "wife"
+    ]
+  },
+  {
+    "seq": 1725780,
+    "term": "凄絶",
+    "reading": "せいぜつ",
+    "pos": [
+      "adj-na",
+      "n"
+    ],
+    "g": [
+      "extremely gruesome",
+      "lurid",
+      "violent",
+      "bloody",
+      "fierce"
+    ]
+  },
+  {
+    "seq": 1725790,
+    "term": "自己主義",
+    "reading": "じこしゅぎ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "egoism"
+    ]
+  },
+  {
+    "seq": 1725800,
+    "term": "自己宣伝",
+    "reading": "じこせんでん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "self publicity",
+      "advertising oneself"
+    ],
+    "ex": [
+      {
+        "ja": "彼は自己宣伝に熱心だ。",
+        "en": "He is intent on advertising himself."
+      }
+    ]
+  },
+  {
+    "seq": 1725810,
+    "term": "自己批判",
+    "reading": "じこひはん",
+    "pos": [
+      "n",
+      "vs",
+      "vt",
+      "adj-no"
+    ],
+    "g": [
+      "self-criticism"
+    ]
+  },
+  {
+    "seq": 1725820,
+    "term": "自己保存",
+    "reading": "じこほぞん",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "g": [
+      "self-preservation"
+    ]
+  },
+  {
+    "seq": 1725830,
+    "term": "自己欺瞞",
+    "reading": "じこぎまん",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "g": [
+      "self-deception",
+      "self-deceit"
+    ]
+  },
+  {
+    "seq": 1725840,
+    "term": "自己疎外",
+    "reading": "じこそがい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "self-alienation"
+    ]
+  },
+  {
+    "seq": 1725850,
+    "term": "自己顕示",
+    "reading": "じこけんじ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "making oneself conspicuous",
+      "pressing one's own cause"
+    ]
+  },
+  {
+    "seq": 1725860,
+    "term": "自己顕示欲",
+    "reading": "じこけんじよく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "craving for the limelight"
+    ]
+  },
+  {
+    "seq": 1725870,
+    "term": "自火",
+    "reading": "じか",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "a fire raging in one's own home"
+    ]
+  },
+  {
+    "seq": 1725880,
+    "term": "自失",
+    "reading": "じしつ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "g": [
+      "stupefaction"
+    ]
+  },
+  {
+    "seq": 1725890,
+    "term": "自由主義国家",
+    "reading": "じゆうしゅぎこっか",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "a free nation"
+    ]
+  },
+  {
+    "seq": 1725900,
+    "term": "自由民権論",
+    "reading": "じゆうみんけんろん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "(early Meiji era) democratic rights ideology"
+    ]
+  },
+  {
+    "seq": 1725910,
+    "term": "自由刑",
+    "reading": "じゆうけい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "freedom-restricting punishment",
+      "imprisonment"
+    ]
+  },
+  {
+    "seq": 1725920,
+    "term": "自由労働者",
+    "reading": "じゆうろうどうしゃ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "casual laborer (labourer)",
+      "day laborer (labourer)"
+    ]
+  },
+  {
+    "seq": 1725930,
+    "term": "自由放任",
+    "reading": "じゆうほうにん",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "g": [
+      "laissez-faire",
+      "non-intervention"
+    ]
+  },
+  {
+    "seq": 1725960,
+    "term": "自由港",
+    "reading": "じゆうこう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "a free port"
+    ]
+  },
+  {
+    "seq": 1725970,
+    "term": "自由営業",
+    "reading": "じゆうえいぎょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "unrestricted operations"
+    ]
+  },
+  {
+    "seq": 1725980,
+    "term": "自由結婚",
+    "reading": "じゆうけっこん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "freedom to choose one's marriage partner, parental wishes notwithstanding"
+    ]
+  },
+  {
+    "seq": 1725990,
+    "term": "自由意志",
+    "reading": "じゆういし",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "free will"
+    ]
+  },
+  {
+    "seq": 1726000,
+    "term": "自由詩",
+    "reading": "じゆうし",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "free verse"
+    ]
+  },
+  {
+    "seq": 1726010,
+    "term": "自由権",
+    "reading": "じゆうけん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "civil liberties"
+    ]
+  },
+  {
+    "seq": 1726020,
+    "term": "自由競争",
+    "reading": "じゆうきょうそう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "free competition"
+    ]
+  },
+  {
+    "seq": 1726030,
+    "term": "自用",
+    "reading": "じよう",
+    "pos": [
+      "n",
+      "vs"
+    ],
+    "g": [
+      "for personal or private use",
+      "opinionated"
+    ]
+  },
+  {
+    "seq": 1726040,
+    "term": "自主性",
+    "reading": "じしゅせい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "autonomy",
+      "independence"
+    ]
+  },
+  {
+    "seq": 1726050,
+    "term": "自主流通米",
+    "reading": "じしゅりゅうつうまい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "rice not subject to government controls"
+    ]
+  },
+  {
+    "seq": 1726060,
+    "term": "自主規制",
+    "reading": "じしゅきせい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "voluntary restraints",
+      "self-limitation"
+    ]
+  },
+  {
+    "seq": 1726070,
+    "term": "自主権",
+    "reading": "じしゅけん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "autonomy"
+    ]
+  },
+  {
+    "seq": 1726080,
+    "term": "自在画",
+    "reading": "じざいが",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "freehand drawing"
+    ]
+  },
+  {
+    "seq": 1726090,
+    "term": "自在鉤",
+    "reading": "じざいかぎ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "pothook (for hanging a pot, etc. over a fire)"
+    ]
+  },
+  {
+    "seq": 1726100,
+    "term": "自我実現",
+    "reading": "じがじつげん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "self-realization",
+      "self-realisation"
+    ]
+  },
+  {
+    "seq": 1726110,
+    "term": "自余",
+    "reading": "じよ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "the others",
+      "the remainder"
+    ]
+  },
+  {
+    "seq": 1726120,
+    "term": "自沈",
+    "reading": "じちん",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "g": [
+      "scuttling one's own boat"
+    ]
+  },
+  {
+    "seq": 1726130,
+    "term": "自利",
+    "reading": "じり",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "benefitting oneself",
+      "benefiting oneself"
+    ]
+  },
+  {
+    "seq": 1726140,
+    "term": "自身番",
+    "reading": "じしんばん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "guardhouse (Edo-period city)"
+    ]
+  },
+  {
+    "seq": 1726150,
+    "term": "自画",
+    "reading": "じが",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "picture painted by oneself",
+      "self-portrait"
+    ]
+  },
+  {
+    "seq": 1726160,
+    "term": "自制心",
+    "reading": "じせいしん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "self-control",
+      "self-restraint"
+    ],
+    "ex": [
+      {
+        "ja": "彼は自分の自制心を誇りに思っていた。",
+        "en": "He prided himself on his self-control."
+      }
+    ]
+  },
+  {
+    "seq": 1726170,
+    "term": "自学自習",
+    "reading": "じがくじしゅう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "g": [
+      "teaching oneself",
+      "learning by oneself",
+      "self-study"
+    ]
+  },
+  {
+    "seq": 1726180,
+    "term": "自注",
+    "reading": "じちゅう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "self-annotation of one's writings"
+    ]
+  },
+  {
+    "seq": 1726190,
+    "term": "自治会",
+    "reading": "じちかい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "neighborhood council",
+      "neighbourhood council",
+      "residents' association",
+      "student council"
+    ],
+    "xr": [
+      "student body; student council"
+    ]
+  },
+  {
+    "seq": 1726200,
+    "term": "自治領",
+    "reading": "じちりょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "self-governing dominion"
+    ]
+  },
+  {
+    "seq": 1726210,
+    "term": "自若",
+    "reading": "じじゃく",
+    "pos": [
+      "adj-na",
+      "adj-t"
+    ],
+    "g": [
+      "self-possessed",
+      "composed"
+    ]
+  },
+  {
+    "seq": 1726220,
+    "term": "自邸",
+    "reading": "じてい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "one's residence"
+    ]
+  },
+  {
+    "seq": 1726230,
+    "term": "自重",
+    "reading": "じじゅう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "weight of an (unloaded) vehicle",
+      "dead load",
+      "tare",
+      "one's own weight"
+    ]
+  },
+  {
+    "seq": 1726240,
+    "term": "自乗根",
+    "reading": "じじょうこん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "square root"
+    ]
+  },
+  {
+    "seq": 1726250,
+    "term": "自信満々",
+    "reading": "じしんまんまん",
+    "pos": [
+      "adj-na",
+      "adj-no",
+      "adj-t",
+      "adv-to"
+    ],
+    "g": [
+      "full of confidence",
+      "brimming with (self-)confidence",
+      "having great faith in oneself"
+    ],
+    "ex": [
+      {
+        "ja": "彼は勝てると自信満々だ。",
+        "en": "He flatters himself he will win."
+      }
+    ]
+  },
+  {
+    "seq": 1726260,
+    "term": "自叙",
+    "reading": "じじょ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "g": [
+      "autobiography"
+    ]
+  },
+  {
+    "seq": 1726270,
+    "term": "自負心",
+    "reading": "じふしん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "pride",
+      "self-confidence",
+      "self-esteem",
+      "self-conceit"
+    ],
+    "ex": [
+      {
+        "ja": "その言葉は彼の自負心を傷つけた。",
+        "en": "The words hurt his pride."
+      }
+    ]
+  },
+  {
+    "seq": 1726280,
+    "term": "自浄作用",
+    "reading": "じじょうさよう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "autopurificatory activity (in the natural world)"
+    ]
+  },
+  {
+    "seq": 1726290,
+    "term": "自律神経失調症",
+    "reading": "じりつしんけいしっちょうしょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "autonomic dysfunction",
+      "autonomic failure",
+      "dysautonomia"
+    ]
+  },
+  {
+    "seq": 1726310,
+    "term": "自家中毒",
+    "reading": "じかちゅうどく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "autointoxication",
+      "autotoxemia",
+      "cyclic vomiting syndrome"
+    ],
+    "xr": [
+      "cyclic vomiting syndrome; CVS"
+    ]
+  },
+  {
+    "seq": 1726320,
+    "term": "自家受粉",
+    "reading": "じかじゅふん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "self-pollination"
+    ],
+    "xr": [
+      "cross-pollination"
+    ]
+  },
+  {
+    "seq": 1726330,
+    "term": "自家受精",
+    "reading": "じかじゅせい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "self-fertilization",
+      "autogamy"
+    ],
+    "xr": [
+      "cross-fertilization; allogamy"
+    ]
+  },
+  {
+    "seq": 1726340,
+    "term": "自家薬籠中の物",
+    "reading": "じかやくろうちゅうのもの",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "complete mastery of or over",
+      "at one's beck and call"
+    ]
+  },
+  {
+    "seq": 1726350,
+    "term": "自党",
+    "reading": "じとう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "one's own (political) party"
+    ],
+    "ex": [
+      {
+        "ja": "地方の党員たちは自党に有利な形の選挙区割りをもくろんでいます。",
+        "en": "Local party members are trying to gerrymander the district."
+      }
+    ]
+  },
+  {
+    "seq": 1726360,
+    "term": "自殺的",
+    "reading": "じさつてき",
+    "pos": [
+      "adj-na"
+    ],
+    "g": [
+      "suicidal"
+    ]
+  },
+  {
+    "seq": 1726370,
+    "term": "自殺幇助",
+    "reading": "じさつほうじょ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "(the crime of) aiding and abetting a suicide"
+    ]
+  },
+  {
+    "seq": 1726380,
+    "term": "自書",
+    "reading": "じしょ",
+    "pos": [
+      "n",
+      "vs"
+    ],
+    "g": [
+      "one's own writing"
+    ]
+  },
+  {
+    "seq": 1726390,
+    "term": "自虐",
+    "reading": "じぎゃく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "self-torture",
+      "masochism",
+      "inflicting damage to oneself"
+    ]
+  },
+  {
+    "seq": 1726400,
+    "term": "自記",
+    "reading": "じき",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "g": [
+      "writing oneself",
+      "self-recording (of a machine, instrument, etc.)",
+      "self-registering"
+    ]
+  },
+  {
+    "seq": 1726410,
+    "term": "自記温度計",
+    "reading": "じきおんどけい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "self-registering thermometer"
+    ]
+  },
+  {
+    "seq": 1726420,
+    "term": "自記湿度計",
+    "reading": "じきしつどけい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "self-registering hygrometer"
+    ]
+  },
+  {
+    "seq": 1726430,
+    "term": "自動方向探知機",
+    "reading": "じどうほうこうたんちき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "automatic direction finder",
+      "ADF"
+    ]
+  },
+  {
+    "seq": 1726440,
+    "term": "自動列車停止装置",
+    "reading": "じどうれっしゃていしそうち",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "automatic train stop",
+      "ATS"
+    ]
+  },
+  {
+    "seq": 1726450,
+    "term": "自動列車制御装置",
+    "reading": "じどうれっしゃせいぎょそうち",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "automatic train control",
+      "ATC"
+    ]
+  },
+  {
+    "seq": 1726460,
+    "term": "自動車保険",
+    "reading": "じどうしゃほけん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "automobile insurance"
+    ]
+  },
+  {
+    "seq": 1726470,
+    "term": "自動車税",
+    "reading": "じどうしゃぜい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "automobile tax",
+      "vehicle tax"
+    ]
+  },
+  {
+    "seq": 1726480,
+    "term": "自動車電話",
+    "reading": "じどうしゃでんわ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "car phone",
+      "car telephone"
+    ]
+  },
+  {
+    "seq": 1726490,
+    "term": "自動制御",
+    "reading": "じどうせいぎょ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "g": [
+      "automatic control"
+    ]
+  },
+  {
+    "seq": 1726500,
+    "term": "自動巻き",
+    "reading": "じどうまき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "self-winding watch"
+    ]
+  },
+  {
+    "seq": 1726510,
+    "term": "自動連結機",
+    "reading": "じどうれんけつき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "automatic coupler"
+    ]
+  },
+  {
+    "seq": 1726520,
+    "term": "自動操縦装置",
+    "reading": "じどうそうじゅうそうち",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "autopilot"
+    ]
+  },
+  {
+    "seq": 1726530,
+    "term": "自得",
+    "reading": "じとく",
+    "pos": [
+      "n",
+      "vs"
+    ],
+    "g": [
+      "self-satisfaction",
+      "self-complacency",
+      "complacency",
+      "understanding (on one's own)",
+      "realizing (through one's own ability)",
+      "being paid back for one's deeds"
+    ],
+    "xr": [
+      "paying for one's mistakes; getting one's just deserts; suffering the consequences (of one's own actions); reap what you sow"
+    ]
+  },
+  {
+    "seq": 1726540,
+    "term": "自著",
+    "reading": "じちょ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "one's own literary work"
+    ]
+  },
+  {
+    "seq": 1726550,
+    "term": "自習時間",
+    "reading": "じしゅうじかん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "study time"
+    ]
+  },
+  {
+    "seq": 1726560,
+    "term": "自責点",
+    "reading": "じせきてん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "earned run"
+    ]
+  },
+  {
+    "seq": 1726570,
+    "term": "自転車操業",
+    "reading": "じてんしゃそうぎょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "barely keeping a business going (analogy that a bicycle falls over when its wheels cease rotating)"
+    ]
+  },
+  {
+    "seq": 1726580,
+    "term": "自問自答",
+    "reading": "じもんじとう",
+    "pos": [
+      "n",
+      "vs"
+    ],
+    "g": [
+      "answering one's own question",
+      "wondering to oneself",
+      "soliloquizing",
+      "soliloquising"
+    ]
+  },
+  {
+    "seq": 1726590,
+    "term": "自然人",
+    "reading": "しぜんじん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "natural person",
+      "person unspoiled by civilization",
+      "noble savage",
+      "natural person",
+      "physical person"
+    ],
+    "xr": [
+      "corporation; corporate body; company; legal entity; legal person; juridical person"
+    ]
+  },
+  {
+    "seq": 1726600,
+    "term": "自然力",
+    "reading": "しぜんりょく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "force(s) of nature"
+    ]
+  },
+  {
+    "seq": 1726610,
+    "term": "自然主義者",
+    "reading": "しぜんしゅぎしゃ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "naturalist"
+    ]
+  },
+  {
+    "seq": 1726620,
+    "term": "自然休会",
+    "reading": "しぜんきゅうかい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "spontaneous recess (in the Diet)"
+    ]
+  },
+  {
+    "seq": 1726630,
+    "term": "自然地理学",
+    "reading": "しぜんちりがく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "physical geography"
+    ]
+  },
+  {
+    "seq": 1726640,
+    "term": "自然死",
+    "reading": "しぜんし",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "(dying of) natural causes"
+    ],
+    "xr": [
+      "unnatural death"
+    ]
+  },
+  {
+    "seq": 1726650,
+    "term": "自然法",
+    "reading": "しぜんほう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "natural law"
+    ],
+    "xr": [
+      "positive law (i.e. law made by humans)",
+      "man-made law"
+    ]
+  },
+  {
+    "seq": 1726660,
+    "term": "自然保護",
+    "reading": "しぜんほご",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "nature conservation"
+    ],
+    "ex": [
+      {
+        "ja": "最近になってようやく人々は自然保護の必要性を痛感するようになってきた。",
+        "en": "It is only recently that people have begun to realize the importance of nature conservation."
+      }
+    ]
+  },
+  {
+    "seq": 1726670,
+    "term": "自然美",
+    "reading": "しぜんび",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "natural beauty"
+    ]
+  },
+  {
+    "seq": 1726680,
+    "term": "自然発火",
+    "reading": "しぜんはっか",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "spontaneous combustion"
+    ]
+  },
+  {
+    "seq": 1726690,
+    "term": "自然発生",
+    "reading": "しぜんはっせい",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "g": [
+      "spontaneous generation",
+      "abiogenesis",
+      "natural occurrence",
+      "spontaneous occurrence"
+    ],
+    "ex": [
+      {
+        "ja": "干し草に自然発生的に火がついた。",
+        "en": "A spontaneous fire started in the hay."
+      }
+    ]
+  },
+  {
+    "seq": 1726700,
+    "term": "自然食品",
+    "reading": "しぜんしょくひん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "natural foods",
+      "organic food"
+    ],
+    "ex": [
+      {
+        "ja": "自然食品は体によい。",
+        "en": "Natural food will do you good."
+      }
+    ]
+  },
+  {
+    "seq": 1726710,
+    "term": "自然崇拝",
+    "reading": "しぜんすうはい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "nature worship"
+    ]
+  },
+  {
+    "seq": 1726720,
+    "term": "自然現象",
+    "reading": "しぜんげんしょう",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "g": [
+      "natural phenomenon (phenomena)"
+    ],
+    "ex": [
+      {
+        "ja": "虹は自然現象である。",
+        "en": "A rainbow is a natural phenomenon."
+      }
+    ]
+  },
+  {
+    "seq": 1726730,
+    "term": "自然増収",
+    "reading": "しぜんぞうしゅう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "natural or automatic increase in revenue"
+    ]
+  },
+  {
+    "seq": 1726740,
+    "term": "自然選択",
+    "reading": "しぜんせんたく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "natural selection"
+    ]
+  },
+  {
+    "seq": 1726750,
+    "term": "自然薯",
+    "reading": "じねんじょ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Japanese yam (Dioscorea japonica)"
+    ]
+  },
+  {
+    "seq": 1726760,
+    "term": "自然環境保全法",
+    "reading": "しぜんかんきょうほぜんほう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Nature Conservation Act"
+    ]
+  },
+  {
+    "seq": 1726770,
+    "term": "自然観",
+    "reading": "しぜんかん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "perspective on nature"
+    ]
+  },
+  {
+    "seq": 1726780,
+    "term": "自腹",
+    "reading": "じばら",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "paying one's own way"
+    ]
+  },
+  {
+    "seq": 1726800,
+    "term": "自費出版",
+    "reading": "じひしゅっぱん",
+    "pos": [
+      "n",
+      "vs",
+      "vt",
+      "adj-no"
+    ],
+    "g": [
+      "self-publishing",
+      "publishing at one's own expense"
+    ]
+  },
+  {
+    "seq": 1726810,
+    "term": "ヤケ酒",
+    "reading": "ヤケざけ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "drowning one's cares in drink",
+      "drinking in desperation"
+    ]
+  },
+  {
+    "seq": 1726820,
+    "term": "ヤケ飲み",
+    "reading": "ヤケのみ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "g": [
+      "drowning one's cares in drink"
+    ],
+    "xr": [
+      "drowning one's cares in drink; drinking in desperation"
+    ]
+  },
+  {
+    "seq": 1726830,
+    "term": "自署",
+    "reading": "じしょ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "g": [
+      "signature",
+      "autograph",
+      "signing one's name"
+    ]
+  },
+  {
+    "seq": 1726840,
+    "term": "自慢話",
+    "reading": "じまんばなし",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "boastful speech",
+      "bragging"
+    ],
+    "ex": [
+      {
+        "ja": "あなたの自慢話はもうたくさんだ。",
+        "en": "I've had enough of your boasts."
+      }
+    ]
+  },
+  {
+    "seq": 1726850,
+    "term": "自製",
+    "reading": "じせい",
+    "pos": [
+      "adj-no",
+      "n",
+      "vs",
+      "vt"
+    ],
+    "g": [
+      "made by oneself",
+      "homemade"
+    ]
+  },
+  {
+    "seq": 1726860,
+    "term": "自壊",
+    "reading": "じかい",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "g": [
+      "disintegration",
+      "self-destruction"
+    ]
+  },
+  {
+    "seq": 1726870,
+    "term": "自壊作用",
+    "reading": "じかいさよう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "(the act of) disintegration"
+    ]
+  },
+  {
+    "seq": 1726880,
+    "term": "自衛権",
+    "reading": "じえいけん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "right of self defense",
+      "right of self defence"
+    ]
+  },
+  {
+    "seq": 1726890,
+    "term": "自涜",
+    "reading": "じとく",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "g": [
+      "masturbation"
+    ]
+  },
+  {
+    "seq": 1726900,
+    "term": "自儘",
+    "reading": "じまま",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "selfish(ness)"
+    ]
+  },
+  {
+    "seq": 1726910,
+    "term": "自爆",
+    "reading": "じばく",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "adj-no"
+    ],
+    "g": [
+      "suicide bombing (e.g. crashing one's plane into a target)",
+      "self-destruction",
+      "blowing oneself up"
+    ]
+  },
+  {
+    "seq": 1726920,
+    "term": "自警",
+    "reading": "じけい",
+    "pos": [
+      "n",
+      "vs"
+    ],
+    "g": [
+      "policing (an area, etc.) by oneself",
+      "protecting by oneself",
+      "vigilantism",
+      "cautioning oneself",
+      "taking care",
+      "being careful",
+      "local government police",
+      "municipal police"
+    ],
+    "xr": [
+      "local government police; municipal police"
+    ]
+  },
+  {
+    "seq": 1726930,
+    "term": "自警団",
+    "reading": "じけいだん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "vigilante group",
+      "neighborhood watch",
+      "self-defense group"
+    ]
+  },
+  {
+    "seq": 1726940,
+    "term": "自警団員",
+    "reading": "じけいだんいん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "vigilante",
+      "member of a vigilante group"
+    ]
+  },
+  {
+    "seq": 1726970,
+    "term": "婿取り",
+    "reading": "むことり",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "adopting a son-in-law into one's family",
+      "marrying off one's daughter"
+    ]
+  },
+  {
+    "seq": 1726980,
+    "term": "臣事",
+    "reading": "しんじ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "g": [
+      "serving as a retainer"
+    ]
+  },
+  {
+    "seq": 1726990,
+    "term": "臣服",
+    "reading": "しんぷく",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "g": [
+      "vassalage"
+    ]
+  },
+  {
+    "seq": 1727000,
+    "term": "臣従",
+    "reading": "しんじゅう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "g": [
+      "vassalage"
+    ]
+  },
+  {
+    "seq": 1727010,
+    "term": "臣節",
+    "reading": "しんせつ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "loyalty to one's master"
+    ]
+  },
+  {
+    "seq": 1727020,
+    "term": "臣籍",
+    "reading": "しんせき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "status of a subject"
+    ]
+  },
+  {
+    "seq": 1727030,
+    "term": "臣籍降下",
+    "reading": "しんせきこうか",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "(of members of the Imperial family) becoming subjects of the state"
+    ]
+  },
+  {
+    "seq": 1727040,
+    "term": "堅太り",
+    "reading": "かたぶとり",
+    "pos": [
+      "adj-na",
+      "n"
+    ],
+    "g": [
+      "solidly built person"
+    ]
+  },
+  {
+    "seq": 1727050,
+    "term": "堅木",
+    "reading": "かたぎ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "hardwood"
+    ]
+  },
+  {
+    "seq": 1727070,
+    "term": "堅信礼",
+    "reading": "けんしんれい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "(the Christian sacrament of) confirmation"
+    ]
+  },
+  {
+    "seq": 1727080,
+    "term": "堅炭",
+    "reading": "かたずみ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "hard charcoal"
+    ]
+  },
+  {
+    "seq": 1727090,
+    "term": "鰹木",
+    "reading": "かつおぎ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "log on the roof of a shrine set perpendicular to the ridgepole"
+    ]
+  },
+  {
+    "seq": 1727100,
+    "term": "腎石",
+    "reading": "じんせき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "kidney stone",
+      "renal calculus"
+    ]
+  },
+  {
+    "seq": 1727110,
+    "term": "腎炎",
+    "reading": "じんえん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "nephritis",
+      "inflammation of the kidneys"
+    ]
+  },
+  {
+    "seq": 1727120,
+    "term": "腎臓炎",
+    "reading": "じんぞうえん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "kidney inflammation",
+      "nephritis"
+    ]
+  },
+  {
+    "seq": 1727130,
+    "term": "腎臓病",
+    "reading": "じんぞうびょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "kidney disease",
+      "renal disease",
+      "nephrism"
+    ]
+  },
+  {
+    "seq": 1727140,
+    "term": "腎臓結石",
+    "reading": "じんぞうけっせき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "kidney stone",
+      "renal calculus",
+      "nephrolithiasis"
+    ]
+  },
+  {
+    "seq": 1727150,
+    "term": "緊急事態",
+    "reading": "きんきゅうじたい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "state of emergency",
+      "emergency",
+      "crisis"
+    ],
+    "ex": [
+      {
+        "ja": "その記者は緊急事態のときでも落ち着いていた。",
+        "en": "The journalist was calm even in an emergency."
+      }
+    ]
+  },
+  {
+    "seq": 1727160,
+    "term": "緊急動議",
+    "reading": "きんきゅうどうぎ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "urgent motion"
+    ]
+  },
+  {
+    "seq": 1727170,
+    "term": "緊急避難",
+    "reading": "きんきゅうひなん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "emergency evacuation"
+    ]
+  },
+  {
+    "seq": 1727180,
+    "term": "緊張緩和",
+    "reading": "きんちょうかんわ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "easing of tensions",
+      "detente",
+      "thaw"
+    ],
+    "ex": [
+      {
+        "ja": "大統領の演説は世界の緊張緩和を意図したものだった。",
+        "en": "The President's speech was calculated to ease world tensions."
+      }
+    ]
+  },
+  {
+    "seq": 1727190,
+    "term": "緊縮財政",
+    "reading": "きんしゅくざいせい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "reduced budget",
+      "budgetary austerities"
+    ],
+    "ex": [
+      {
+        "ja": "緊縮財政政策は経済を冷やし過ぎることになるかもしれない。",
+        "en": "The fiscal austerity may lead to an overkill of the economy."
+      }
+    ]
+  },
+  {
+    "seq": 1727200,
+    "term": "賢夫人",
+    "reading": "けんぷじん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "wise wife"
+    ]
+  },
+  {
+    "seq": 1727210,
+    "term": "賢兄",
+    "reading": "けんけい",
+    "pos": [
+      "pn"
+    ],
+    "g": [
+      "wise elder brother",
+      "polite reference to another's older brother, or to one's senior"
+    ]
+  },
+  {
+    "seq": 1727220,
+    "term": "賢主",
+    "reading": "けんしゅ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "wise master"
+    ]
+  },
+  {
+    "seq": 1727230,
+    "term": "賢弟",
+    "reading": "けんてい",
+    "pos": [
+      "pn"
+    ],
+    "g": [
+      "wise younger brother",
+      "polite reference to another's younger brother, or to one's junior"
+    ]
+  },
+  {
+    "seq": 1727240,
+    "term": "賢妻",
+    "reading": "けんさい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "wise (house)wife"
+    ]
+  },
+  {
+    "seq": 1727250,
+    "term": "賢所",
+    "reading": "かしこどころ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "palace sanctuary"
+    ]
+  },
+  {
+    "seq": 1727260,
+    "term": "賢愚",
+    "reading": "けんぐ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "the wise and the foolish"
+    ]
+  },
+  {
+    "seq": 1727270,
+    "term": "賢慮",
+    "reading": "けんりょ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "a wise idea",
+      "polite reference to another's consideration"
+    ]
+  },
+  {
+    "seq": 1727280,
+    "term": "寿司屋",
+    "reading": "すしや",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "sushi shop",
+      "sushi restaurant",
+      "sushi bar"
+    ],
+    "ex": [
+      {
+        "ja": "今すぐ、すし屋さんに行くなんてどうですか。",
+        "en": "How about going to a sushi bar right now?"
+      }
+    ]
+  },
+  {
+    "seq": 1727290,
+    "term": "稽古台",
+    "reading": "けいこだい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "training partner",
+      "training hall (esp. one made of wooden planks and used for dancing practice)"
+    ]
+  },
+  {
+    "seq": 1727300,
+    "term": "稽古事",
+    "reading": "けいこごと",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "accomplishments",
+      "taking lessons (in dance, music, tea ceremony, flower arranging, etc.)"
+    ]
+  },
+  {
+    "seq": 1727310,
+    "term": "稽古着",
+    "reading": "けいこぎ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "training clothes (judo, kendo, etc.)",
+      "practice suit"
+    ]
+  },
+  {
+    "seq": 1727320,
+    "term": "稽首",
+    "reading": "けいしゅ",
+    "pos": [
+      "n",
+      "vs"
+    ],
+    "g": [
+      "bowing to the floor"
+    ]
+  },
+  {
+    "seq": 1727330,
+    "term": "皆伝",
+    "reading": "かいでん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "g": [
+      "initiation into an art or discipline"
+    ]
+  }
+]

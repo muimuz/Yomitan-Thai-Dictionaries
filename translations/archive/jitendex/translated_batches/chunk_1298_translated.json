@@ -1,0 +1,2555 @@
+[
+  {
+    "bank_file": "term_bank_121.json",
+    "bank_index": 1613,
+    "entry_key": "許",
+    "term": "許",
+    "reading": "ばっかし",
+    "seq": 2256550,
+    "g": [
+      "approximately",
+      "about",
+      "only",
+      "nothing but",
+      "just (finished, etc.)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "approximately",
+        "context": {
+          "term": "許",
+          "reading": "ばっかし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "about",
+        "context": {
+          "term": "許",
+          "reading": "ばっかし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "only",
+        "context": {
+          "term": "許",
+          "reading": "ばっかし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "nothing but",
+        "context": {
+          "term": "許",
+          "reading": "ばっかし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "just (finished, etc.)",
+        "context": {
+          "term": "許",
+          "reading": "ばっかし"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "after the -ta form of a verb",
+        "context": {
+          "term": "許",
+          "reading": "ばっかし"
+        }
+      }
+    ],
+    "g_th": [
+      "ประมาณ",
+      "ราว ๆ",
+      "เพียง",
+      "ไม่มีอะไรนอกจาก",
+      "เพิ่ง (ทำเสร็จ เป็นต้น)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "after the -ta form of a verb"
+    ],
+    "n_th": [
+      "ตามหลังรูป -ta ของคำกริยา"
+    ],
+    "xr": [
+      "② approximately; about",
+      "① only; merely; nothing but; no more than",
+      "③ just (finished, etc.)"
+    ],
+    "xr_th": [
+      "② ประมาณ; ราวๆ",
+      "① เพียง; แค่; เท่านั้น",
+      "③ เพิ่ง (ทำเสร็จ เป็นต้น)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 3,
+    "entry_key": "猛り狂う",
+    "term": "猛り狂う",
+    "reading": "たけりくるう",
+    "seq": 2258570,
+    "g": [
+      "to rage",
+      "to rampage"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to rage",
+        "context": {
+          "term": "猛り狂う",
+          "reading": "たけりくるう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to rampage",
+        "context": {
+          "term": "猛り狂う",
+          "reading": "たけりくるう"
+        }
+      }
+    ],
+    "g_th": [
+      "โกรธเกรี้ยว",
+      "อาละวาด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "猛り狂う海の嵐のように一族が激しく走る。",
+        "en": "Clans run wild like a storm in a raging sea."
+      }
+    ],
+    "ex_th": [
+      "ตระกูลต่าง ๆ อาละวาดราวกับพายุในทะเลคลั่ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 4,
+    "entry_key": "たけり狂う",
+    "term": "たけり狂う",
+    "reading": "たけりくるう",
+    "seq": 2258570,
+    "g": [
+      "to rage",
+      "to rampage"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to rage",
+        "context": {
+          "term": "たけり狂う",
+          "reading": "たけりくるう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to rampage",
+        "context": {
+          "term": "たけり狂う",
+          "reading": "たけりくるう"
+        }
+      }
+    ],
+    "g_th": [
+      "โกรธเกรี้ยว",
+      "อาละวาด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "猛り狂う海の嵐のように一族が激しく走る。",
+        "en": "Clans run wild like a storm in a raging sea."
+      }
+    ],
+    "ex_th": [
+      "ตระกูลต่าง ๆ อาละวาดราวกับพายุในทะเลคลั่ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 5,
+    "entry_key": "約まる",
+    "term": "約まる",
+    "reading": "つづまる",
+    "seq": 2258580,
+    "g": [
+      "to compress",
+      "to shrink",
+      "to shorten",
+      "to become simpler",
+      "to be summarized",
+      "to become brief"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to compress",
+        "context": {
+          "term": "約まる",
+          "reading": "つづまる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to shrink",
+        "context": {
+          "term": "約まる",
+          "reading": "つづまる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to shorten",
+        "context": {
+          "term": "約まる",
+          "reading": "つづまる"
+        }
+      }
+    ],
+    "g_th": [
+      "บีบอัด",
+      "หดเล็กลง",
+      "ทำให้สั้นลง",
+      "ง่ายขึ้น",
+      "ถูกสรุป",
+      "สั้นลง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 6,
+    "entry_key": "石にかじりついてでも",
+    "term": "石にかじりついてでも",
+    "reading": "いしにかじりついてでも",
+    "seq": 2258590,
+    "g": [
+      "come hell or high water"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "come hell or high water",
+        "context": {
+          "term": "石にかじりついてでも",
+          "reading": "いしにかじりついてでも"
+        }
+      }
+    ],
+    "g_th": [
+      "ไม่ว่าจะเกิดอะไรขึ้น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "come hell or high water"
+    ],
+    "xr_th": [
+      "ไม่ว่าจะเกิดอะไรขึ้น"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 7,
+    "entry_key": "石に齧りついてでも",
+    "term": "石に齧りついてでも",
+    "reading": "いしにかじりついてでも",
+    "seq": 2258590,
+    "g": [
+      "come hell or high water"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "come hell or high water",
+        "context": {
+          "term": "石に齧りついてでも",
+          "reading": "いしにかじりついてでも"
+        }
+      }
+    ],
+    "g_th": [
+      "ไม่ว่าจะเกิดอะไรขึ้น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "come hell or high water"
+    ],
+    "xr_th": [
+      "ไม่ว่าจะเกิดอะไรขึ้น"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 8,
+    "entry_key": "石に齧り付いてでも",
+    "term": "石に齧り付いてでも",
+    "reading": "いしにかじりついてでも",
+    "seq": 2258590,
+    "g": [
+      "come hell or high water"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "come hell or high water",
+        "context": {
+          "term": "石に齧り付いてでも",
+          "reading": "いしにかじりついてでも"
+        }
+      }
+    ],
+    "g_th": [
+      "ไม่ว่าจะเกิดอะไรขึ้น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "come hell or high water"
+    ],
+    "xr_th": [
+      "ไม่ว่าจะเกิดอะไรขึ้น"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 9,
+    "entry_key": "ひとかどの人間",
+    "term": "ひとかどの人間",
+    "reading": "ひとかどのにんげん",
+    "seq": 2258600,
+    "g": [
+      "someone (important)",
+      "person of importance"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "someone (important)",
+        "context": {
+          "term": "ひとかどの人間",
+          "reading": "ひとかどのにんげん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "person of importance",
+        "context": {
+          "term": "ひとかどの人間",
+          "reading": "ひとかどのにんげん"
+        }
+      }
+    ],
+    "g_th": [
+      "บุคคลสำคัญ",
+      "บุคคลผู้มีความสำคัญ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "someone (important); person of importance"
+    ],
+    "xr_th": [
+      "บุคคลสำคัญ"
+    ],
+    "ex": [
+      {
+        "ja": "彼は自分をひとかどの人間だと思っている。",
+        "en": "He thinks himself better than other people."
+      }
+    ],
+    "ex_th": [
+      "เขาคิดว่าตนเองเหนือกว่าคนอื่น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 10,
+    "entry_key": "一角の人間",
+    "term": "一角の人間",
+    "reading": "ひとかどのにんげん",
+    "seq": 2258600,
+    "g": [
+      "someone (important)",
+      "person of importance"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "someone (important)",
+        "context": {
+          "term": "一角の人間",
+          "reading": "ひとかどのにんげん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "person of importance",
+        "context": {
+          "term": "一角の人間",
+          "reading": "ひとかどのにんげん"
+        }
+      }
+    ],
+    "g_th": [
+      "บุคคลสำคัญ",
+      "บุคคลผู้มีความสำคัญ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "someone (important); person of importance"
+    ],
+    "xr_th": [
+      "บุคคลสำคัญ"
+    ],
+    "ex": [
+      {
+        "ja": "彼は自分をひとかどの人間だと思っている。",
+        "en": "He thinks himself better than other people."
+      }
+    ],
+    "ex_th": [
+      "เขาคิดว่าตนเองเหนือกว่าคนอื่น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 19,
+    "entry_key": "高麗",
+    "term": "高麗",
+    "reading": "こうらい",
+    "seq": 2258630,
+    "g": [
+      "Goryeo (dynasty of Korea; 918-1392 CE)",
+      "Koryŏ",
+      "Korea"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "Korea",
+        "context": {
+          "term": "高麗",
+          "reading": "こうらい"
+        }
+      }
+    ],
+    "g_th": [
+      "โครยอ (ราชวงศ์ของเกาหลี ค.ศ. ๙๑๘-๑๓๙๒)",
+      "โครยอ",
+      "เกาหลี"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 22,
+    "entry_key": "ベント",
+    "term": "ベント",
+    "reading": "ベント",
+    "seq": 2258650,
+    "g": [
+      "vent"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "vent",
+        "context": {
+          "term": "ベント",
+          "reading": "ベント"
+        }
+      }
+    ],
+    "g_th": [
+      "ช่องระบายอากาศ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 23,
+    "entry_key": "一方",
+    "term": "一方",
+    "reading": "ひとかた",
+    "seq": 2258660,
+    "g": [
+      "one person",
+      "ordinary",
+      "common"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "one person",
+        "context": {
+          "term": "一方",
+          "reading": "ひとかた"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "ordinary",
+        "context": {
+          "term": "一方",
+          "reading": "ひとかた"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "common",
+        "context": {
+          "term": "一方",
+          "reading": "ひとかた"
+        }
+      }
+    ],
+    "g_th": [
+      "คนหนึ่งคน",
+      "ธรรมดา",
+      "ทั่วไป"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "often in negative form"
+    ],
+    "n_th": [
+      "มักใช้ในรูปปฏิเสธ"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 24,
+    "entry_key": "み",
+    "term": "み",
+    "reading": "み",
+    "seq": 2258670,
+    "g": [
+      "-ness (as in \"sweetness\")",
+      "-th (as in \"warmth\")",
+      "a touch of",
+      "a tinge of",
+      "place",
+      "alternating between ... and ...",
+      "sometimes ... and sometimes ..."
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "place",
+        "context": {
+          "term": "み",
+          "reading": "み"
+        }
+      }
+    ],
+    "g_th": [
+      "ปัจจัยแสดงสภาวะ เช่น ความหวาน",
+      "ปัจจัยแสดงสภาวะ เช่น ความอบอุ่น",
+      "สัมผัสเล็กน้อยของ",
+      "แต้มสีเล็กน้อยของ",
+      "สถานที่",
+      "สลับระหว่าง...กับ...",
+      "บางครั้ง...และบางครั้ง..."
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "after an adjective stem; nominalizing suffix indicating a quality or feeling; also written with the ateji 味",
+      "after an adjective stem; nominalizing suffix",
+      "as ...み...み; after the -masu stems of verbs with opposite meanings or after the -masu stem and -zu form of the same verb"
+    ],
+    "n_th": [
+      "ตามหลังรากคำคุณศัพท์ เป็นปัจจัยสร้างคำนามบอกคุณสมบัติหรือความรู้สึก และเขียนด้วย 味 ได้",
+      "ตามหลังรากคำคุณศัพท์ เป็นปัจจัยเปลี่ยนเป็นคำนาม",
+      "รูป ...มิ...มิ; ตามหลังรากกริยาสุภาพของคำตรงข้าม หรือรากสุภาพและรูปปฏิเสธของกริยาเดียวกัน"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 26,
+    "entry_key": "味",
+    "term": "味",
+    "reading": "み",
+    "seq": 2258680,
+    "g": [
+      "(sense of) taste",
+      "counter for kinds of food, drink or medicine"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "(sense of) taste",
+        "context": {
+          "term": "味",
+          "reading": "み"
+        }
+      }
+    ],
+    "g_th": [
+      "รสชาติ",
+      "ลักษณนามสำหรับชนิดอาหาร เครื่องดื่ม หรือยา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 27,
+    "entry_key": "ないで",
+    "term": "ないで",
+    "reading": "ないで",
+    "seq": 2258690,
+    "g": [
+      "without doing ...",
+      "don't"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "don't",
+        "context": {
+          "term": "ないで",
+          "reading": "ないで"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "after the -nai stem of a verb",
+        "context": {
+          "term": "ないで",
+          "reading": "ないで"
+        }
+      }
+    ],
+    "g_th": [
+      "โดยไม่ทำ...",
+      "อย่า..."
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "after the -nai stem of a verb",
+      "used in sentence-final position as an indirect prohibition"
+    ],
+    "n_th": [
+      "ตามหลังรากคำกริยารูป -nai",
+      "ใช้ท้ายประโยคเพื่อห้ามอย่างอ้อม ๆ"
+    ],
+    "xr": [
+      "not"
+    ],
+    "xr_th": [
+      "ไม่"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 29,
+    "entry_key": "色々あって",
+    "term": "色々あって",
+    "reading": "いろいろあって",
+    "seq": 2258710,
+    "g": [
+      "what with this and that",
+      "for a number of reasons"
+    ],
+    "g_th": [
+      "มีเรื่องราวต่าง ๆ เกิดขึ้นมากมาย",
+      "เพราะมีเหตุผลหลายประการ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① various; a variety of; all sorts of; many (different)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① various; a variety of; all sorts of; many (different)",
+        "context": {
+          "term": "色々あって",
+          "reading": "いろいろあって"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "It was going to be from Saturday, but, with one thing and another, it ended up being from the new week.",
+        "context": {
+          "term": "色々あって",
+          "reading": "いろいろあって",
+          "japanese_example": "本当は土曜日からの予定が、いろいろあって週明けからってことになった。"
+        }
+      }
+    ],
+    "xr_th": [
+      "① หลากหลาย; นานาชนิด; หลายแบบ"
+    ],
+    "ex": [
+      {
+        "ja": "本当は土曜日からの予定が、いろいろあって週明けからってことになった。",
+        "en": "It was going to be from Saturday, but, with one thing and another, it ended up being from the new week."
+      }
+    ],
+    "ex_th": [
+      "เดิมทีกำหนดว่าจะเริ่มวันเสาร์ แต่มีเรื่องหลายอย่างเกิดขึ้น จึงเลื่อนไปเริ่มสัปดาห์ใหม่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 30,
+    "entry_key": "色色あって",
+    "term": "色色あって",
+    "reading": "いろいろあって",
+    "seq": 2258710,
+    "g": [
+      "what with this and that",
+      "for a number of reasons"
+    ],
+    "g_th": [
+      "มีเรื่องราวต่าง ๆ เกิดขึ้นมากมาย",
+      "เพราะมีเหตุผลหลายประการ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① various; a variety of; all sorts of; many (different)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① various; a variety of; all sorts of; many (different)",
+        "context": {
+          "term": "色色あって",
+          "reading": "いろいろあって"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "It was going to be from Saturday, but, with one thing and another, it ended up being from the new week.",
+        "context": {
+          "term": "色色あって",
+          "reading": "いろいろあって",
+          "japanese_example": "本当は土曜日からの予定が、いろいろあって週明けからってことになった。"
+        }
+      }
+    ],
+    "xr_th": [
+      "① หลากหลาย; นานาชนิด; หลายแบบ"
+    ],
+    "ex": [
+      {
+        "ja": "本当は土曜日からの予定が、いろいろあって週明けからってことになった。",
+        "en": "It was going to be from Saturday, but, with one thing and another, it ended up being from the new week."
+      }
+    ],
+    "ex_th": [
+      "เดิมทีกำหนดว่าจะเริ่มวันเสาร์ แต่มีเรื่องหลายอย่างเกิดขึ้น จึงเลื่อนไปเริ่มสัปดาห์ใหม่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 31,
+    "entry_key": "なんたらかんたら",
+    "term": "なんたらかんたら",
+    "reading": "なんたらかんたら",
+    "seq": 2258720,
+    "g": [
+      "something or other",
+      "what-do-you-call-it",
+      "what-do-you-call-them",
+      "blah blah blah",
+      "yada yada yada"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "something or other",
+        "context": {
+          "term": "なんたらかんたら",
+          "reading": "なんたらかんたら"
+        }
+      }
+    ],
+    "g_th": [
+      "อะไรสักอย่าง",
+      "อะไรนะที่เรียกว่า...",
+      "อะไรนะที่เรียกว่า...",
+      "บลา บลา บลา",
+      "บลา บลา บลา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 32,
+    "entry_key": "限定用法",
+    "term": "限定用法",
+    "reading": "げんていようほう",
+    "seq": 2258730,
+    "g": [
+      "restrictive (use)"
+    ],
+    "g_th": [
+      "การใช้แบบจำกัดความ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "不定詞の形容詞的用法には２種類あり、（１）限定用法、（２）叙述用法。（２）はもちろん主格補語です。",
+        "en": "There are two ways of using the infinitive as an adjective, 1. attributive, 2. predicative. Naturally 2. is a subject complement."
+      }
+    ],
+    "needs": [
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "There are two ways of using the infinitive as an adjective, 1. attributive, 2. predicative. Naturally 2. is a subject complement.",
+        "context": {
+          "term": "限定用法",
+          "reading": "げんていようほう",
+          "japanese_example": "不定詞の形容詞的用法には２種類あり、（１）限定用法、（２）叙述用法。（２）はもちろん主格補語です。"
+        }
+      }
+    ],
+    "ex_th": [
+      "การใช้รูป infinitive เป็นคำคุณศัพท์มีสองแบบ คือ 1. ใช้ขยายคำนาม และ 2. ใช้เป็นภาคแสดง โดยแบบที่ 2 ทำหน้าที่เป็นส่วนเติมเต็มประธาน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 33,
+    "entry_key": "叙述用法",
+    "term": "叙述用法",
+    "reading": "じょじゅつようほう",
+    "seq": 2258740,
+    "g": [
+      "predicative (use)",
+      "descriptive (use)"
+    ],
+    "g_th": [
+      "การใช้เป็นภาคแสดง",
+      "การใช้เพื่อบรรยาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "不定詞の形容詞的用法には２種類あり、（１）限定用法、（２）叙述用法。（２）はもちろん主格補語です。",
+        "en": "There are two ways of using the infinitive as an adjective, 1. attributive, 2. predicative. Naturally 2. is a subject complement."
+      }
+    ],
+    "needs": [
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "There are two ways of using the infinitive as an adjective, 1. attributive, 2. predicative. Naturally 2. is a subject complement.",
+        "context": {
+          "term": "叙述用法",
+          "reading": "じょじゅつようほう",
+          "japanese_example": "不定詞の形容詞的用法には２種類あり、（１）限定用法、（２）叙述用法。（２）はもちろん主格補語です。"
+        }
+      }
+    ],
+    "ex_th": [
+      "การใช้รูป infinitive เป็นคำคุณศัพท์มีสองแบบ คือ 1. ใช้ขยายคำนาม และ 2. ใช้เป็นภาคแสดง โดยแบบที่ 2 ทำหน้าที่เป็นส่วนเติมเต็มประธาน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 38,
+    "entry_key": "パリッと",
+    "term": "パリッと",
+    "reading": "パリッと",
+    "seq": 2258790,
+    "g": [
+      "stylish",
+      "smart",
+      "dapper",
+      "dashing",
+      "spruce",
+      "with a crack",
+      "crisply (e.g. fried, starched)",
+      "tearing off",
+      "ripping off"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "stylish",
+        "context": {
+          "term": "パリッと",
+          "reading": "パリッと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "smart",
+        "context": {
+          "term": "パリッと",
+          "reading": "パリッと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "dapper",
+        "context": {
+          "term": "パリッと",
+          "reading": "パリッと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "dashing",
+        "context": {
+          "term": "パリッと",
+          "reading": "パリッと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "with a crack",
+        "context": {
+          "term": "パリッと",
+          "reading": "パリッと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "tearing off",
+        "context": {
+          "term": "パリッと",
+          "reading": "パリッと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "ripping off",
+        "context": {
+          "term": "パリッと",
+          "reading": "パリッと"
+        }
+      }
+    ],
+    "g_th": [
+      "มีสไตล์",
+      "ดูเนี้ยบ",
+      "แต่งตัวภูมิฐาน",
+      "ดูสง่างาม",
+      "ต้นสปรูซ",
+      "ดังเป๊าะ",
+      "กรอบหรือแข็งเรียบ",
+      "ฉีกออก",
+      "กระชากออก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 39,
+    "entry_key": "パリっと",
+    "term": "パリっと",
+    "reading": "パリっと",
+    "seq": 2258790,
+    "g": [
+      "stylish",
+      "smart",
+      "dapper",
+      "dashing",
+      "spruce",
+      "with a crack",
+      "crisply (e.g. fried, starched)",
+      "tearing off",
+      "ripping off"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "stylish",
+        "context": {
+          "term": "パリっと",
+          "reading": "パリっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "smart",
+        "context": {
+          "term": "パリっと",
+          "reading": "パリっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "dapper",
+        "context": {
+          "term": "パリっと",
+          "reading": "パリっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "dashing",
+        "context": {
+          "term": "パリっと",
+          "reading": "パリっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "with a crack",
+        "context": {
+          "term": "パリっと",
+          "reading": "パリっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "tearing off",
+        "context": {
+          "term": "パリっと",
+          "reading": "パリっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "ripping off",
+        "context": {
+          "term": "パリっと",
+          "reading": "パリっと"
+        }
+      }
+    ],
+    "g_th": [
+      "มีสไตล์",
+      "ดูเนี้ยบ",
+      "แต่งตัวภูมิฐาน",
+      "ดูสง่างาม",
+      "ต้นสปรูซ",
+      "ดังเป๊าะ",
+      "กรอบหรือแข็งเรียบ",
+      "ฉีกออก",
+      "กระชากออก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 40,
+    "entry_key": "ぱりっと",
+    "term": "ぱりっと",
+    "reading": "ぱりっと",
+    "seq": 2258790,
+    "g": [
+      "stylish",
+      "smart",
+      "dapper",
+      "dashing",
+      "spruce",
+      "with a crack",
+      "crisply (e.g. fried, starched)",
+      "tearing off",
+      "ripping off"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "stylish",
+        "context": {
+          "term": "ぱりっと",
+          "reading": "ぱりっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "smart",
+        "context": {
+          "term": "ぱりっと",
+          "reading": "ぱりっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "dapper",
+        "context": {
+          "term": "ぱりっと",
+          "reading": "ぱりっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "dashing",
+        "context": {
+          "term": "ぱりっと",
+          "reading": "ぱりっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "with a crack",
+        "context": {
+          "term": "ぱりっと",
+          "reading": "ぱりっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "tearing off",
+        "context": {
+          "term": "ぱりっと",
+          "reading": "ぱりっと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "ripping off",
+        "context": {
+          "term": "ぱりっと",
+          "reading": "ぱりっと"
+        }
+      }
+    ],
+    "g_th": [
+      "มีสไตล์",
+      "ดูเนี้ยบ",
+      "แต่งตัวภูมิฐาน",
+      "ดูสง่างาม",
+      "ต้นสปรูซ",
+      "ดังเป๊าะ",
+      "กรอบหรือแข็งเรียบ",
+      "ฉีกออก",
+      "กระชากออก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 44,
+    "entry_key": "大箱",
+    "term": "大箱",
+    "reading": "おおばこ",
+    "seq": 2258820,
+    "g": [
+      "large box",
+      "chest"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "chest",
+        "context": {
+          "term": "大箱",
+          "reading": "おおばこ"
+        }
+      }
+    ],
+    "g_th": [
+      "กล่องขนาดใหญ่",
+      "หีบ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "その大箱は幅が３フィートある。",
+        "en": "The chest is three feet wide."
+      }
+    ],
+    "ex_th": [
+      "หน้าอกกว้างสามฟุต"
+    ]
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 59,
+    "entry_key": "なう",
+    "term": "なう",
+    "reading": "なう",
+    "seq": 2258900,
+    "g": [
+      "to do ..."
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to do ...",
+        "context": {
+          "term": "なう",
+          "reading": "なう"
+        }
+      }
+    ],
+    "g_th": [
+      "กำลังทำ..."
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "after a noun or adj. stem"
+    ],
+    "n_th": [
+      "ตามหลังคำนามหรือรากคำคุณศัพท์"
+    ],
+    "xr": [
+      "to trade in (commercial goods); to deal in; to sell",
+      "① to accompany; to go hand in hand with; to be consequent upon"
+    ],
+    "xr_th": [
+      "ค้าขายสินค้า; จำหน่าย",
+      "① ไปด้วยกัน; เกิดควบคู่กัน; เป็นผลสืบเนื่อง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 63,
+    "entry_key": "得体が知れない",
+    "term": "得体が知れない",
+    "reading": "えたいがしれない",
+    "seq": 2258920,
+    "g": [
+      "strange",
+      "unfamiliar",
+      "mysterious",
+      "suspicious",
+      "not knowing the true nature"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "strange",
+        "context": {
+          "term": "得体が知れない",
+          "reading": "えたいがしれない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "unfamiliar",
+        "context": {
+          "term": "得体が知れない",
+          "reading": "えたいがしれない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "mysterious",
+        "context": {
+          "term": "得体が知れない",
+          "reading": "えたいがしれない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "suspicious",
+        "context": {
+          "term": "得体が知れない",
+          "reading": "えたいがしれない"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "strange; unfamiliar; mysterious; suspicious",
+        "context": {
+          "term": "得体が知れない",
+          "reading": "えたいがしれない"
+        }
+      }
+    ],
+    "g_th": [
+      "แปลก",
+      "ไม่คุ้นเคย",
+      "ลึกลับ",
+      "น่าสงสัย",
+      "ไม่รู้ธรรมชาติที่แท้จริง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "strange; unfamiliar; mysterious; suspicious",
+      "nature; character"
+    ],
+    "xr_th": [
+      "แปลก; ไม่คุ้นเคย; ลึกลับ; น่าสงสัย",
+      "นิสัย; อุปนิสัย"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 68,
+    "entry_key": "白んぼ",
+    "term": "白んぼ",
+    "reading": "しろんぼ",
+    "seq": 2258930,
+    "g": [
+      "white person",
+      "whitey",
+      "honkie"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "whitey",
+        "context": {
+          "term": "白んぼ",
+          "reading": "しろんぼ"
+        }
+      }
+    ],
+    "g_th": [
+      "คนผิวขาว",
+      "ไอ้คนขาว (คำเหยียด)",
+      "คนผิวขาว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 69,
+    "entry_key": "白ん坊",
+    "term": "白ん坊",
+    "reading": "しろんぼ",
+    "seq": 2258930,
+    "g": [
+      "white person",
+      "whitey",
+      "honkie"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "whitey",
+        "context": {
+          "term": "白ん坊",
+          "reading": "しろんぼ"
+        }
+      }
+    ],
+    "g_th": [
+      "คนผิวขาว",
+      "ไอ้คนขาว (คำเหยียด)",
+      "คนผิวขาว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 70,
+    "entry_key": "シロンボ",
+    "term": "シロンボ",
+    "reading": "シロンボ",
+    "seq": 2258930,
+    "g": [
+      "white person",
+      "whitey",
+      "honkie"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "whitey",
+        "context": {
+          "term": "シロンボ",
+          "reading": "シロンボ"
+        }
+      }
+    ],
+    "g_th": [
+      "คนผิวขาว",
+      "ไอ้คนขาว (คำเหยียด)",
+      "คนผิวขาว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 71,
+    "entry_key": "垂れ込める",
+    "term": "垂れ込める",
+    "reading": "たれこめる",
+    "seq": 2258940,
+    "g": [
+      "to hang low (over; of clouds, fog, etc.)",
+      "to seclude oneself (behind a curtain, blinds, etc.)"
+    ],
+    "g_th": [
+      "ปกคลุมต่ำ เช่น เมฆหรือหมอก",
+      "เก็บตัวหลังม่านหรือมู่ลี่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "雷雲が谷一面にたれこめていた。",
+        "en": "The storm-clouds brooded over the valley."
+      }
+    ],
+    "needs": [
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "The storm-clouds brooded over the valley.",
+        "context": {
+          "term": "垂れ込める",
+          "reading": "たれこめる",
+          "japanese_example": "雷雲が谷一面にたれこめていた。"
+        }
+      }
+    ],
+    "ex_th": [
+      "เมฆพายุทะมึนปกคลุมหุบเขา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 72,
+    "entry_key": "垂れ籠める",
+    "term": "垂れ籠める",
+    "reading": "たれこめる",
+    "seq": 2258940,
+    "g": [
+      "to hang low (over; of clouds, fog, etc.)",
+      "to seclude oneself (behind a curtain, blinds, etc.)"
+    ],
+    "g_th": [
+      "ปกคลุมต่ำ เช่น เมฆหรือหมอก",
+      "เก็บตัวหลังม่านหรือมู่ลี่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "雷雲が谷一面にたれこめていた。",
+        "en": "The storm-clouds brooded over the valley."
+      }
+    ],
+    "needs": [
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "The storm-clouds brooded over the valley.",
+        "context": {
+          "term": "垂れ籠める",
+          "reading": "たれこめる",
+          "japanese_example": "雷雲が谷一面にたれこめていた。"
+        }
+      }
+    ],
+    "ex_th": [
+      "เมฆพายุทะมึนปกคลุมหุบเขา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 76,
+    "entry_key": "中務省",
+    "term": "中務省",
+    "reading": "なかつかさしょう",
+    "seq": 2258950,
+    "g": [
+      "Ministry of Central Affairs (under the ritsuryō system)"
+    ],
+    "g_th": [
+      "กระทรวงกิจการส่วนกลางในระบบริสึเรียว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "ritsuryō system"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "ritsuryō system",
+        "context": {
+          "term": "中務省",
+          "reading": "なかつかさしょう"
+        }
+      }
+    ],
+    "xr_th": [
+      "ระบบริทสึเรียว (ระบบกฎหมายและการปกครองญี่ปุ่นโบราณ)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 77,
+    "entry_key": "中務省",
+    "term": "中務省",
+    "reading": "ちゅうむしょう",
+    "seq": 2258950,
+    "g": [
+      "Ministry of Central Affairs (under the ritsuryō system)"
+    ],
+    "g_th": [
+      "กระทรวงกิจการส่วนกลางในระบบริสึเรียว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "ritsuryō system"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "ritsuryō system",
+        "context": {
+          "term": "中務省",
+          "reading": "ちゅうむしょう"
+        }
+      }
+    ],
+    "xr_th": [
+      "ระบบริทสึเรียว (ระบบกฎหมายและการปกครองญี่ปุ่นโบราณ)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 78,
+    "entry_key": "中務省",
+    "term": "中務省",
+    "reading": "なかのまつりごとのつかさ",
+    "seq": 2258950,
+    "g": [
+      "Ministry of Central Affairs (under the ritsuryō system)"
+    ],
+    "g_th": [
+      "กระทรวงกิจการส่วนกลางในระบบริสึเรียว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "ritsuryō system"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "ritsuryō system",
+        "context": {
+          "term": "中務省",
+          "reading": "なかのまつりごとのつかさ"
+        }
+      }
+    ],
+    "xr_th": [
+      "ระบบริทสึเรียว (ระบบกฎหมายและการปกครองญี่ปุ่นโบราณ)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 79,
+    "entry_key": "中務省",
+    "term": "中務省",
+    "reading": "なかのつかさ",
+    "seq": 2258950,
+    "g": [
+      "Ministry of Central Affairs (under the ritsuryō system)"
+    ],
+    "g_th": [
+      "กระทรวงกิจการส่วนกลางในระบบริสึเรียว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "ritsuryō system"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "ritsuryō system",
+        "context": {
+          "term": "中務省",
+          "reading": "なかのつかさ"
+        }
+      }
+    ],
+    "xr_th": [
+      "ระบบริทสึเรียว (ระบบกฎหมายและการปกครองญี่ปุ่นโบราณ)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 80,
+    "entry_key": "治部省",
+    "term": "治部省",
+    "reading": "じぶしょう",
+    "seq": 2258960,
+    "g": [
+      "Ministry of Civil Administration (under the ritsuryō system)"
+    ],
+    "g_th": [
+      "กระทรวงการปกครองพลเรือนในระบบริสึเรียว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "ritsuryō system"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "ritsuryō system",
+        "context": {
+          "term": "治部省",
+          "reading": "じぶしょう"
+        }
+      }
+    ],
+    "xr_th": [
+      "ระบบริทสึเรียว (ระบบกฎหมายและการปกครองญี่ปุ่นโบราณ)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 81,
+    "entry_key": "治部省",
+    "term": "治部省",
+    "reading": "おさむるつかさ",
+    "seq": 2258960,
+    "g": [
+      "Ministry of Civil Administration (under the ritsuryō system)"
+    ],
+    "g_th": [
+      "กระทรวงการปกครองพลเรือนในระบบริสึเรียว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "ritsuryō system"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "ritsuryō system",
+        "context": {
+          "term": "治部省",
+          "reading": "おさむるつかさ"
+        }
+      }
+    ],
+    "xr_th": [
+      "ระบบริทสึเรียว (ระบบกฎหมายและการปกครองญี่ปุ่นโบราณ)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 82,
+    "entry_key": "民部省",
+    "term": "民部省",
+    "reading": "みんぶしょう",
+    "seq": 2258970,
+    "g": [
+      "Ministry of Popular Affairs (1869-1871)",
+      "Ministry of Popular Affairs (under the ritsuryō system)"
+    ],
+    "g_th": [
+      "กระทรวงกิจการประชาชน ค.ศ. 1869–1871",
+      "กระทรวงกิจการประชาชนในระบบริสึเรียว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "ritsuryō system"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "ritsuryō system",
+        "context": {
+          "term": "民部省",
+          "reading": "みんぶしょう"
+        }
+      }
+    ],
+    "xr_th": [
+      "ระบบริทสึเรียว (ระบบกฎหมายและการปกครองญี่ปุ่นโบราณ)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 83,
+    "entry_key": "民部省",
+    "term": "民部省",
+    "reading": "たみのつかさ",
+    "seq": 2258970,
+    "g": [
+      "Ministry of Popular Affairs (1869-1871)",
+      "Ministry of Popular Affairs (under the ritsuryō system)"
+    ],
+    "g_th": [
+      "กระทรวงกิจการประชาชน ค.ศ. 1869–1871",
+      "กระทรวงกิจการประชาชนในระบบริสึเรียว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "ritsuryō system"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "ritsuryō system",
+        "context": {
+          "term": "民部省",
+          "reading": "たみのつかさ"
+        }
+      }
+    ],
+    "xr_th": [
+      "ระบบริทสึเรียว (ระบบกฎหมายและการปกครองญี่ปุ่นโบราณ)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 84,
+    "entry_key": "左弁官",
+    "term": "左弁官",
+    "reading": "さべんかん",
+    "seq": 2258980,
+    "g": [
+      "Oversight Department of the Left (overseeing the Ministries of Central Affairs, Ceremonies, Civil Administration and Popular Affairs; ritsuryō system)"
+    ],
+    "g_th": [
+      "กรมกำกับดูแลฝ่ายซ้ายในระบบริสึเรียว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "Oversight Department (under the Department of State of the ritsuryō system)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "Oversight Department (under the Department of State of the ritsuryō system)",
+        "context": {
+          "term": "左弁官",
+          "reading": "さべんかん"
+        }
+      }
+    ],
+    "xr_th": [
+      "กรมกำกับดูแล (สังกัดกรมกิจการรัฐในระบบริทสึเรียว)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 85,
+    "entry_key": "頭に血が上る",
+    "term": "頭に血が上る",
+    "reading": "あたまにちがのぼる",
+    "seq": 2258990,
+    "g": [
+      "to lose one's cool",
+      "to blow one's top",
+      "to flip one's lid",
+      "to get angry"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to lose one's cool",
+        "context": {
+          "term": "頭に血が上る",
+          "reading": "あたまにちがのぼる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to blow one's top",
+        "context": {
+          "term": "頭に血が上る",
+          "reading": "あたまにちがのぼる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to get angry",
+        "context": {
+          "term": "頭に血が上る",
+          "reading": "あたまにちがのぼる"
+        }
+      }
+    ],
+    "g_th": [
+      "เสียการควบคุมอารมณ์",
+      "ระเบิดอารมณ์",
+      "ระเบิดอารมณ์",
+      "โกรธ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 86,
+    "entry_key": "頭に血がのぼる",
+    "term": "頭に血がのぼる",
+    "reading": "あたまにちがのぼる",
+    "seq": 2258990,
+    "g": [
+      "to lose one's cool",
+      "to blow one's top",
+      "to flip one's lid",
+      "to get angry"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to lose one's cool",
+        "context": {
+          "term": "頭に血がのぼる",
+          "reading": "あたまにちがのぼる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to blow one's top",
+        "context": {
+          "term": "頭に血がのぼる",
+          "reading": "あたまにちがのぼる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to get angry",
+        "context": {
+          "term": "頭に血がのぼる",
+          "reading": "あたまにちがのぼる"
+        }
+      }
+    ],
+    "g_th": [
+      "เสียการควบคุมอารมณ์",
+      "ระเบิดอารมณ์",
+      "ระเบิดอารมณ์",
+      "โกรธ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 89,
+    "entry_key": "日本語学",
+    "term": "日本語学",
+    "reading": "にほんごがく",
+    "seq": 2259010,
+    "g": [
+      "Japanese linguistics"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "Japanese linguistics",
+        "context": {
+          "term": "日本語学",
+          "reading": "にほんごがく"
+        }
+      }
+    ],
+    "g_th": [
+      "ภาษาศาสตร์ญี่ปุ่น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 93,
+    "entry_key": "チョソングル",
+    "term": "チョソングル",
+    "reading": "チョソングル",
+    "seq": 2259030,
+    "g": [
+      "hangul script (North Korean name)"
+    ],
+    "g_th": [
+      "อักษรฮันกึล ชื่อเรียกในเกาหลีเหนือ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "hangul (Korean script)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "hangul (Korean script)",
+        "context": {
+          "term": "チョソングル",
+          "reading": "チョソングル"
+        }
+      }
+    ],
+    "xr_th": [
+      "ฮันกึล (อักษรเกาหลี)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 94,
+    "entry_key": "チョソンクル",
+    "term": "チョソンクル",
+    "reading": "チョソンクル",
+    "seq": 2259030,
+    "g": [
+      "hangul script (North Korean name)"
+    ],
+    "g_th": [
+      "อักษรฮันกึล ชื่อเรียกในเกาหลีเหนือ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "hangul (Korean script)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "hangul (Korean script)",
+        "context": {
+          "term": "チョソンクル",
+          "reading": "チョソンクル"
+        }
+      }
+    ],
+    "xr_th": [
+      "ฮันกึล (อักษรเกาหลี)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 95,
+    "entry_key": "真名",
+    "term": "真名",
+    "reading": "まな",
+    "seq": 2259040,
+    "g": [
+      "kanji (as opposed to kana)",
+      "printed style (of writing Chinese characters)",
+      "square style",
+      "block style",
+      "standard style",
+      "real name"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "kanji (as opposed to kana)",
+        "context": {
+          "term": "真名",
+          "reading": "まな"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "printed style (of writing Chinese characters)",
+        "context": {
+          "term": "真名",
+          "reading": "まな"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "square style",
+        "context": {
+          "term": "真名",
+          "reading": "まな"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "block style",
+        "context": {
+          "term": "真名",
+          "reading": "まな"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "standard style",
+        "context": {
+          "term": "真名",
+          "reading": "まな"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "printed style (of writing Chinese characters); square style; block style; standard style",
+        "context": {
+          "term": "真名",
+          "reading": "まな"
+        }
+      }
+    ],
+    "g_th": [
+      "คันจิ (ตรงข้ามกับคานะ)",
+      "รูปแบบตัวพิมพ์ (ของอักษรจีน)",
+      "รูปแบบอักษรเหลี่ยม",
+      "รูปแบบอักษรบล็อก",
+      "รูปแบบมาตรฐาน",
+      "ชื่อจริง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "kana; Japanese syllabaries (i.e. hiragana and katakana)",
+      "printed style (of writing Chinese characters); square style; block style; standard style"
+    ],
+    "xr_th": [
+      "คานะ อักษรพยางค์ญี่ปุ่น ได้แก่ ฮิรางานะและคาตาคานะ",
+      "รูปแบบตัวพิมพ์ (ของอักษรจีน); รูปแบบอักษรเหลี่ยม; รูปแบบอักษรบล็อก; รูปแบบมาตรฐาน"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 339,
+    "entry_key": "貴",
+    "term": "貴",
+    "reading": "き",
+    "seq": 2260030,
+    "g": [
+      "your",
+      "indicates high rank or status",
+      "indicates love and respect (usu. for an older person)"
+    ],
+    "g_th": [
+      "ของคุณ",
+      "แสดงถึงยศหรือตำแหน่งสูง",
+      "แสดงความรักและเคารพ (มักต่อผู้สูงอายุ)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① young nobleman; scion of a noble family",
+      "① elder brother; big brother"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "① elder brother; big brother",
+        "context": {
+          "term": "貴",
+          "reading": "き"
+        }
+      }
+    ],
+    "xr_th": [
+      "① ขุนนางหนุ่ม; ทายาทตระกูลขุนนาง",
+      "① พี่ชาย"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 351,
+    "entry_key": "瑞",
+    "term": "瑞",
+    "reading": "ずい",
+    "seq": 2260070,
+    "g": [
+      "Sweden",
+      "Switzerland"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "Sweden",
+        "context": {
+          "term": "瑞",
+          "reading": "ずい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "Switzerland",
+        "context": {
+          "term": "瑞",
+          "reading": "ずい"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "Sweden",
+        "context": {
+          "term": "瑞",
+          "reading": "ずい"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "Switzerland",
+        "context": {
+          "term": "瑞",
+          "reading": "ずい"
+        }
+      }
+    ],
+    "g_th": [
+      "สวีเดน",
+      "สวิตเซอร์แลนด์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "Sweden",
+      "Switzerland"
+    ],
+    "xr_th": [
+      "สวีเดน",
+      "สวิตเซอร์แลนด์"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 796,
+    "entry_key": "傴僂",
+    "term": "傴僂",
+    "reading": "せむし",
+    "seq": 2262130,
+    "g": [
+      "hunchback",
+      "humpback",
+      "crookback",
+      "rickets"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "hunchback",
+        "context": {
+          "term": "傴僂",
+          "reading": "せむし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "rickets",
+        "context": {
+          "term": "傴僂",
+          "reading": "せむし"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "rickets; rachitis",
+        "context": {
+          "term": "傴僂",
+          "reading": "せむし"
+        }
+      }
+    ],
+    "g_th": [
+      "คนหลังค่อม",
+      "หลังค่อม",
+      "คนหลังค่อม",
+      "โรคกระดูกอ่อน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "bent back; hunchback; stoop",
+      "rickets; rachitis"
+    ],
+    "xr_th": [
+      "หลังค่อม; คนหลังค่อม; ท่าทางงอตัว",
+      "โรคกระดูกอ่อน; โรคราชิติส"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_122.json",
+    "bank_index": 797,
+    "entry_key": "背虫",
+    "term": "背虫",
+    "reading": "せむし",
+    "seq": 2262130,
+    "g": [
+      "hunchback",
+      "humpback",
+      "crookback",
+      "rickets"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "hunchback",
+        "context": {
+          "term": "背虫",
+          "reading": "せむし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "rickets",
+        "context": {
+          "term": "背虫",
+          "reading": "せむし"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "rickets; rachitis",
+        "context": {
+          "term": "背虫",
+          "reading": "せむし"
+        }
+      }
+    ],
+    "g_th": [
+      "คนหลังค่อม",
+      "หลังค่อม",
+      "คนหลังค่อม",
+      "โรคกระดูกอ่อน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "bent back; hunchback; stoop",
+      "rickets; rachitis"
+    ],
+    "xr_th": [
+      "หลังค่อม; คนหลังค่อม; ท่าทางงอตัว",
+      "โรคกระดูกอ่อน; โรคราชิติส"
+    ],
+    "ex": [],
+    "ex_th": []
+  }
+]

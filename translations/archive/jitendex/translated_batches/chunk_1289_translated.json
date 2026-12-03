@@ -1,0 +1,2777 @@
+[
+  {
+    "bank_file": "term_bank_106.json",
+    "bank_index": 1922,
+    "entry_key": "割り勘負け",
+    "term": "割り勘負け",
+    "reading": "わりかんまけ",
+    "seq": 2115170,
+    "g": [
+      "\"loser\" of a meal paid by splitting the bill (i.e. the person who ate the least)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "\"loser\" of a meal paid by splitting the bill (i.e. the person who ate the least)",
+        "context": {
+          "term": "割り勘負け",
+          "reading": "わりかんまけ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "\"winner\" of a meal paid for by splitting the bill (i.e. the person who ate the most)",
+        "context": {
+          "term": "割り勘負け",
+          "reading": "わりかんまけ"
+        }
+      }
+    ],
+    "g_th": [
+      "คนที่เสียเปรียบเวลาเฉลี่ยค่าอาหาร (กินน้อยแต่จ่ายเท่ากัน)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "\"winner\" of a meal paid for by splitting the bill (i.e. the person who ate the most)"
+    ],
+    "xr_th": [
+      "คนที่ได้เปรียบเวลาเฉลี่ยค่าอาหาร (กินเยอะแต่จ่ายเท่ากัน)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_106.json",
+    "bank_index": 1923,
+    "entry_key": "割勘負け",
+    "term": "割勘負け",
+    "reading": "わりかんまけ",
+    "seq": 2115170,
+    "g": [
+      "\"loser\" of a meal paid by splitting the bill (i.e. the person who ate the least)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "\"loser\" of a meal paid by splitting the bill (i.e. the person who ate the least)",
+        "context": {
+          "term": "割勘負け",
+          "reading": "わりかんまけ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "\"winner\" of a meal paid for by splitting the bill (i.e. the person who ate the most)",
+        "context": {
+          "term": "割勘負け",
+          "reading": "わりかんまけ"
+        }
+      }
+    ],
+    "g_th": [
+      "คนที่เสียเปรียบเวลาเฉลี่ยค่าอาหาร (กินน้อยแต่จ่ายเท่ากัน)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "\"winner\" of a meal paid for by splitting the bill (i.e. the person who ate the most)"
+    ],
+    "xr_th": [
+      "คนที่ได้เปรียบเวลาเฉลี่ยค่าอาหาร (กินเยอะแต่จ่ายเท่ากัน)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_107.json",
+    "bank_index": 22,
+    "entry_key": "身元照会先",
+    "term": "身元照会先",
+    "reading": "みもとしょうかいさき",
+    "seq": 2115830,
+    "g": [
+      "reference (e.g. for a job)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "reference (e.g. for a job)",
+        "context": {
+          "term": "身元照会先",
+          "reading": "みもとしょうかいさき"
+        }
+      }
+    ],
+    "g_th": [
+      "บุคคลอ้างอิง (เช่น สำหรับสมัครงาน)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "reference (e.g. for a job)"
+    ],
+    "xr_th": [
+      "บุคคลอ้างอิง (เช่น สำหรับสมัครงาน)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_107.json",
+    "bank_index": 30,
+    "entry_key": "やらざるを得ない",
+    "term": "やらざるを得ない",
+    "reading": "やらざるをえない",
+    "seq": 2115870,
+    "g": [
+      "cannot avoid doing",
+      "cannot help but (do)",
+      "is compelled to do",
+      "(feel) obliged to (do)",
+      "has to do"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "cannot avoid doing",
+        "context": {
+          "term": "やらざるを得ない",
+          "reading": "やらざるをえない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "cannot help but (do)",
+        "context": {
+          "term": "やらざるを得ない",
+          "reading": "やらざるをえない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "is compelled to do",
+        "context": {
+          "term": "やらざるを得ない",
+          "reading": "やらざるをえない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "(feel) obliged to (do)",
+        "context": {
+          "term": "やらざるを得ない",
+          "reading": "やらざるをえない"
+        }
+      }
+    ],
+    "g_th": [
+      "เลี่ยงไม่ได้ที่จะทำ",
+      "อดไม่ได้ที่จะทำ",
+      "ถูกบังคับให้ทำ",
+      "รู้สึกจำเป็นต้องทำ",
+      "จำเป็นต้องทำ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "cannot avoid doing; cannot help but (do); is compelled to do; (feel) obliged to (do); has to do"
+    ],
+    "xr_th": [
+      "หลีกเลี่ยงไม่ได้; อดไม่ได้ที่จะทำ; ถูกบังคับให้ทำ; รู้สึกจำเป็นต้องทำ; ต้องทำ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_107.json",
+    "bank_index": 31,
+    "entry_key": "薫物",
+    "term": "薫物",
+    "reading": "たきもの",
+    "seq": 2115880,
+    "g": [
+      "incense",
+      "mixture of fragrant woods, etc. used for making incense"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "incense",
+        "context": {
+          "term": "薫物",
+          "reading": "たきもの"
+        }
+      }
+    ],
+    "g_th": [
+      "เครื่องหอม",
+      "ส่วนผสมของไม้หอมและสิ่งอื่น ๆ ที่ใช้ทำเครื่องหอม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_107.json",
+    "bank_index": 32,
+    "entry_key": "薫き物",
+    "term": "薫き物",
+    "reading": "たきもの",
+    "seq": 2115880,
+    "g": [
+      "incense",
+      "mixture of fragrant woods, etc. used for making incense"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "incense",
+        "context": {
+          "term": "薫き物",
+          "reading": "たきもの"
+        }
+      }
+    ],
+    "g_th": [
+      "เครื่องหอม",
+      "ส่วนผสมของไม้หอมและสิ่งอื่น ๆ ที่ใช้ทำเครื่องหอม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_107.json",
+    "bank_index": 38,
+    "entry_key": "やり残す",
+    "term": "やり残す",
+    "reading": "やりのこす",
+    "seq": 2115920,
+    "g": [
+      "to leave undone"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to leave undone",
+        "context": {
+          "term": "やり残す",
+          "reading": "やりのこす"
+        }
+      }
+    ],
+    "g_th": [
+      "ทำค้างไว้"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "やり残すことがないように頑張るぞ。",
+        "en": "I'll do my best to have nothing left to do!"
+      }
+    ],
+    "ex_th": [
+      "ฉันจะพยายามทำให้ไม่มีงานค้างเลย!"
+    ]
+  },
+  {
+    "bank_file": "term_bank_107.json",
+    "bank_index": 39,
+    "entry_key": "遣り残す",
+    "term": "遣り残す",
+    "reading": "やりのこす",
+    "seq": 2115920,
+    "g": [
+      "to leave undone"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to leave undone",
+        "context": {
+          "term": "遣り残す",
+          "reading": "やりのこす"
+        }
+      }
+    ],
+    "g_th": [
+      "ทำค้างไว้"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "やり残すことがないように頑張るぞ。",
+        "en": "I'll do my best to have nothing left to do!"
+      }
+    ],
+    "ex_th": [
+      "ฉันจะพยายามทำให้ไม่มีงานค้างเลย!"
+    ]
+  },
+  {
+    "bank_file": "term_bank_107.json",
+    "bank_index": 47,
+    "entry_key": "コスる",
+    "term": "コスる",
+    "reading": "コスる",
+    "seq": 2115950,
+    "g": [
+      "to cosplay",
+      "to dress up in costume (as a character from an anime, manga, etc.)"
+    ],
+    "g_th": [
+      "คอสเพลย์",
+      "แต่งชุดเป็นตัวละคร (จากอนิเมะ มังงะ ฯลฯ)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "cosplay (dressing up as a character from an anime, manga, video game, etc.)"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "cosplay (dressing up as a character from an anime, manga, video game, etc.)",
+        "context": {
+          "term": "コスる",
+          "reading": "コスる"
+        }
+      }
+    ],
+    "xr_th": [
+      "คอสเพลย์ (แต่งตัวเป็นตัวละครจากอนิเมะ มังงะ วิดีโอเกม ฯลฯ)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_107.json",
+    "bank_index": 48,
+    "entry_key": "拒否る",
+    "term": "拒否る",
+    "reading": "きょひる",
+    "seq": 2115960,
+    "g": [
+      "to refuse",
+      "to reject",
+      "to deny"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to refuse",
+        "context": {
+          "term": "拒否る",
+          "reading": "きょひる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to reject",
+        "context": {
+          "term": "拒否る",
+          "reading": "きょひる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to deny",
+        "context": {
+          "term": "拒否る",
+          "reading": "きょひる"
+        }
+      }
+    ],
+    "g_th": [
+      "ปฏิเสธ",
+      "ไม่รับ",
+      "ไม่ยอมรับ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_107.json",
+    "bank_index": 50,
+    "entry_key": "夏山冬里",
+    "term": "夏山冬里",
+    "reading": "なつやまふゆさと",
+    "seq": 2115980,
+    "g": [
+      "pasturing cattle in summer and feeding them indoors during winter",
+      "rotated grazing"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "rotated grazing",
+        "context": {
+          "term": "夏山冬里",
+          "reading": "なつやまふゆさと"
+        }
+      }
+    ],
+    "g_th": [
+      "การปล่อยวัวกินหญ้าในฤดูร้อนและเลี้ยงไว้ในโรงเรือนช่วงฤดูหนาว",
+      "การหมุนเวียนพื้นที่ปล่อยสัตว์กินหญ้า"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "rotated grazing"
+    ],
+    "xr_th": [
+      "การหมุนเวียนพื้นที่ปล่อยสัตว์กินหญ้า"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_107.json",
+    "bank_index": 53,
+    "entry_key": "距",
+    "term": "距",
+    "reading": "きょ",
+    "seq": 2116000,
+    "g": [
+      "tubular nectary",
+      "spur"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "spur",
+        "context": {
+          "term": "距",
+          "reading": "きょ"
+        }
+      }
+    ],
+    "g_th": [
+      "หลอดน้ำหวาน",
+      "เดือยแหลม (เช่น ที่ขาไก่)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_107.json",
+    "bank_index": 61,
+    "entry_key": "おもてなし",
+    "term": "おもてなし",
+    "reading": "おもてなし",
+    "seq": 2116050,
+    "g": [
+      "hospitality",
+      "reception",
+      "treatment",
+      "service",
+      "entertainment",
+      "(light) refreshment",
+      "entertaining with food and drink",
+      "treat"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "hospitality",
+        "context": {
+          "term": "おもてなし",
+          "reading": "おもてなし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "reception",
+        "context": {
+          "term": "おもてなし",
+          "reading": "おもてなし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "treatment",
+        "context": {
+          "term": "おもてなし",
+          "reading": "おもてなし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "service",
+        "context": {
+          "term": "おもてなし",
+          "reading": "おもてなし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "entertainment",
+        "context": {
+          "term": "おもてなし",
+          "reading": "おもてなし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "(light) refreshment",
+        "context": {
+          "term": "おもてなし",
+          "reading": "おもてなし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "treat",
+        "context": {
+          "term": "おもてなし",
+          "reading": "おもてなし"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① hospitality; reception; treatment; service; entertainment",
+        "context": {
+          "term": "おもてなし",
+          "reading": "おもてなし"
+        }
+      }
+    ],
+    "g_th": [
+      "การต้อนรับ",
+      "การรับรอง",
+      "การดูแล",
+      "การบริการ",
+      "ความบันเทิง",
+      "ของว่างและเครื่องดื่ม",
+      "การเลี้ยงรับรองด้วยอาหารและเครื่องดื่ม",
+      "เลี้ยง (อาหารหรือเครื่องดื่ม)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① hospitality; reception; treatment; service; entertainment"
+    ],
+    "xr_th": [
+      "① การต้อนรับ; การรับรอง; การดูแล; การบริการ; ความบันเทิง"
+    ],
+    "ex": [
+      {
+        "ja": "親切なおもてなしありがとうございます。",
+        "en": "Thank you for your kind hospitality."
+      }
+    ],
+    "ex_th": [
+      "ขอบพระคุณสำหรับการต้อนรับขับสู้อันเปี่ยมด้วยไมตรีจิต"
+    ]
+  },
+  {
+    "bank_file": "term_bank_107.json",
+    "bank_index": 62,
+    "entry_key": "お持て成し",
+    "term": "お持て成し",
+    "reading": "おもてなし",
+    "seq": 2116050,
+    "g": [
+      "hospitality",
+      "reception",
+      "treatment",
+      "service",
+      "entertainment",
+      "(light) refreshment",
+      "entertaining with food and drink",
+      "treat"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "hospitality",
+        "context": {
+          "term": "お持て成し",
+          "reading": "おもてなし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "reception",
+        "context": {
+          "term": "お持て成し",
+          "reading": "おもてなし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "treatment",
+        "context": {
+          "term": "お持て成し",
+          "reading": "おもてなし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "service",
+        "context": {
+          "term": "お持て成し",
+          "reading": "おもてなし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "entertainment",
+        "context": {
+          "term": "お持て成し",
+          "reading": "おもてなし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "(light) refreshment",
+        "context": {
+          "term": "お持て成し",
+          "reading": "おもてなし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "treat",
+        "context": {
+          "term": "お持て成し",
+          "reading": "おもてなし"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① hospitality; reception; treatment; service; entertainment",
+        "context": {
+          "term": "お持て成し",
+          "reading": "おもてなし"
+        }
+      }
+    ],
+    "g_th": [
+      "การต้อนรับ",
+      "การรับรอง",
+      "การดูแล",
+      "การบริการ",
+      "ความบันเทิง",
+      "ของว่างและเครื่องดื่ม",
+      "การเลี้ยงรับรองด้วยอาหารและเครื่องดื่ม",
+      "เลี้ยง (อาหารหรือเครื่องดื่ม)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① hospitality; reception; treatment; service; entertainment"
+    ],
+    "xr_th": [
+      "① การต้อนรับ; การรับรอง; การดูแล; การบริการ; ความบันเทิง"
+    ],
+    "ex": [
+      {
+        "ja": "親切なおもてなしありがとうございます。",
+        "en": "Thank you for your kind hospitality."
+      }
+    ],
+    "ex_th": [
+      "ขอบพระคุณสำหรับการต้อนรับขับสู้อันเปี่ยมด้วยไมตรีจิต"
+    ]
+  },
+  {
+    "bank_file": "term_bank_107.json",
+    "bank_index": 74,
+    "entry_key": "土いじり",
+    "term": "土いじり",
+    "reading": "つちいじり",
+    "seq": 2116100,
+    "g": [
+      "playing with dirt",
+      "gardening",
+      "farming (as a hobby)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "gardening",
+        "context": {
+          "term": "土いじり",
+          "reading": "つちいじり"
+        }
+      }
+    ],
+    "g_th": [
+      "การเล่นดิน",
+      "การทำสวน",
+      "การทำเกษตร (เป็นงานอดิเรก)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "making things out of dirt (for fun)"
+    ],
+    "xr_th": [
+      "การเล่นปั้นดินเป็นสิ่งต่าง ๆ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_107.json",
+    "bank_index": 75,
+    "entry_key": "土弄り",
+    "term": "土弄り",
+    "reading": "つちいじり",
+    "seq": 2116100,
+    "g": [
+      "playing with dirt",
+      "gardening",
+      "farming (as a hobby)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "gardening",
+        "context": {
+          "term": "土弄り",
+          "reading": "つちいじり"
+        }
+      }
+    ],
+    "g_th": [
+      "การเล่นดิน",
+      "การทำสวน",
+      "การทำเกษตร (เป็นงานอดิเรก)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "making things out of dirt (for fun)"
+    ],
+    "xr_th": [
+      "การเล่นปั้นดินเป็นสิ่งต่าง ๆ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_107.json",
+    "bank_index": 414,
+    "entry_key": "がっつり",
+    "term": "がっつり",
+    "reading": "がっつり",
+    "seq": 2117660,
+    "g": [
+      "a lot",
+      "a great deal",
+      "plentifully",
+      "properly",
+      "sufficiently",
+      "fully"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "a lot",
+        "context": {
+          "term": "がっつり",
+          "reading": "がっつり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "a great deal",
+        "context": {
+          "term": "がっつり",
+          "reading": "がっつり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "plentifully",
+        "context": {
+          "term": "がっつり",
+          "reading": "がっつり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "properly",
+        "context": {
+          "term": "がっつり",
+          "reading": "がっつり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "sufficiently",
+        "context": {
+          "term": "がっつり",
+          "reading": "がっつり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "fully",
+        "context": {
+          "term": "がっつり",
+          "reading": "がっつり"
+        }
+      }
+    ],
+    "g_th": [
+      "มาก",
+      "อย่างมาก",
+      "อย่างอุดมสมบูรณ์",
+      "อย่างเต็มที่",
+      "อย่างเพียงพอ",
+      "อย่างเต็มเปี่ยม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_107.json",
+    "bank_index": 415,
+    "entry_key": "ガッツリ",
+    "term": "ガッツリ",
+    "reading": "ガッツリ",
+    "seq": 2117660,
+    "g": [
+      "a lot",
+      "a great deal",
+      "plentifully",
+      "properly",
+      "sufficiently",
+      "fully"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "a lot",
+        "context": {
+          "term": "ガッツリ",
+          "reading": "ガッツリ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "a great deal",
+        "context": {
+          "term": "ガッツリ",
+          "reading": "ガッツリ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "plentifully",
+        "context": {
+          "term": "ガッツリ",
+          "reading": "ガッツリ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "properly",
+        "context": {
+          "term": "ガッツリ",
+          "reading": "ガッツリ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "sufficiently",
+        "context": {
+          "term": "ガッツリ",
+          "reading": "ガッツリ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "fully",
+        "context": {
+          "term": "ガッツリ",
+          "reading": "ガッツリ"
+        }
+      }
+    ],
+    "g_th": [
+      "มาก",
+      "อย่างมาก",
+      "อย่างอุดมสมบูรณ์",
+      "อย่างเต็มที่",
+      "อย่างเพียงพอ",
+      "อย่างเต็มเปี่ยม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_107.json",
+    "bank_index": 765,
+    "entry_key": "マジギレ",
+    "term": "マジギレ",
+    "reading": "マジギレ",
+    "seq": 2119290,
+    "g": [
+      "being truly angry",
+      "loosing one's cool entirely",
+      "crashing out"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "loosing one's cool entirely",
+        "context": {
+          "term": "マジギレ",
+          "reading": "マジギレ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "to get angry; to snap; to blow one's top; to lose one's temper; to flip",
+        "context": {
+          "term": "マジギレ",
+          "reading": "マジギレ"
+        }
+      }
+    ],
+    "g_th": [
+      "ความโกรธอย่างแท้จริง",
+      "การระเบิดอารมณ์อย่างเต็มที่",
+      "การหมดแรงจนหลับไป"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "to get angry; to snap; to blow one's top; to lose one's temper; to flip"
+    ],
+    "xr_th": [
+      "โกรธจัด; ระเบิดอารมณ์; เดือดพล่าน; โมโหสุดขีด"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_107.json",
+    "bank_index": 766,
+    "entry_key": "マジ切れ",
+    "term": "マジ切れ",
+    "reading": "マジぎれ",
+    "seq": 2119290,
+    "g": [
+      "being truly angry",
+      "loosing one's cool entirely",
+      "crashing out"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "loosing one's cool entirely",
+        "context": {
+          "term": "マジ切れ",
+          "reading": "マジぎれ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "to get angry; to snap; to blow one's top; to lose one's temper; to flip",
+        "context": {
+          "term": "マジ切れ",
+          "reading": "マジぎれ"
+        }
+      }
+    ],
+    "g_th": [
+      "ความโกรธอย่างแท้จริง",
+      "การระเบิดอารมณ์อย่างเต็มที่",
+      "การหมดแรงจนหลับไป"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "to get angry; to snap; to blow one's top; to lose one's temper; to flip"
+    ],
+    "xr_th": [
+      "โกรธจัด; ระเบิดอารมณ์; เดือดพล่าน; โมโหสุดขีด"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_107.json",
+    "bank_index": 853,
+    "entry_key": "何だ",
+    "term": "何だ",
+    "reading": "なんだ",
+    "seq": 2119750,
+    "g": [
+      "what!",
+      "oh",
+      "what the heck",
+      "what the",
+      "damn",
+      "well",
+      "um",
+      "you know"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "what!",
+        "context": {
+          "term": "何だ",
+          "reading": "なんだ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "oh",
+        "context": {
+          "term": "何だ",
+          "reading": "なんだ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "damn",
+        "context": {
+          "term": "何だ",
+          "reading": "なんだ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "well",
+        "context": {
+          "term": "何だ",
+          "reading": "なんだ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "um",
+        "context": {
+          "term": "何だ",
+          "reading": "なんだ"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "\"Oh? If you're free get the cleaning done.\" \"What's up with that? Don't order your brother around!\"",
+        "context": {
+          "term": "何だ",
+          "reading": "なんだ",
+          "japanese_example": "「そっか。暇なら掃除しといて」「なんだそれ。兄貴をアゴで使うなよ」"
+        }
+      }
+    ],
+    "g_th": [
+      "อะไรนะ!",
+      "อ๋อ",
+      "อะไรกันเนี่ย",
+      "อะไรกันเนี่ย",
+      "ให้ตายสิ",
+      "เอาล่ะ",
+      "เอ่อ",
+      "รู้ไหม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "「そっか。暇なら掃除しといて」「なんだそれ。兄貴をアゴで使うなよ」",
+        "en": "\"Oh? If you're free get the cleaning done.\" \"What's up with that? Don't order your brother around!\""
+      }
+    ],
+    "ex_th": [
+      "“อ๋อ ถ้าว่างก็ทำความสะอาดไว้สิ” “อะไรของพี่เนี่ย อย่ามาใช้พี่ชายตามใจสิ!”"
+    ]
+  },
+  {
+    "bank_file": "term_bank_107.json",
+    "bank_index": 854,
+    "entry_key": "なーんだ",
+    "term": "なーんだ",
+    "reading": "なーんだ",
+    "seq": 2119750,
+    "g": [
+      "what!",
+      "oh",
+      "what the heck",
+      "what the",
+      "damn",
+      "well",
+      "um",
+      "you know"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "what!",
+        "context": {
+          "term": "なーんだ",
+          "reading": "なーんだ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "oh",
+        "context": {
+          "term": "なーんだ",
+          "reading": "なーんだ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "damn",
+        "context": {
+          "term": "なーんだ",
+          "reading": "なーんだ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "well",
+        "context": {
+          "term": "なーんだ",
+          "reading": "なーんだ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "um",
+        "context": {
+          "term": "なーんだ",
+          "reading": "なーんだ"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "\"Oh? If you're free get the cleaning done.\" \"What's up with that? Don't order your brother around!\"",
+        "context": {
+          "term": "なーんだ",
+          "reading": "なーんだ",
+          "japanese_example": "「そっか。暇なら掃除しといて」「なんだそれ。兄貴をアゴで使うなよ」"
+        }
+      }
+    ],
+    "g_th": [
+      "อะไรนะ!",
+      "อ๋อ",
+      "อะไรกันเนี่ย",
+      "อะไรกันเนี่ย",
+      "ให้ตายสิ",
+      "เอาล่ะ",
+      "เอ่อ",
+      "รู้ไหม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "「そっか。暇なら掃除しといて」「なんだそれ。兄貴をアゴで使うなよ」",
+        "en": "\"Oh? If you're free get the cleaning done.\" \"What's up with that? Don't order your brother around!\""
+      }
+    ],
+    "ex_th": [
+      "“อ๋อ ถ้าว่างก็ทำความสะอาดไว้สิ” “อะไรของพี่เนี่ย อย่ามาใช้พี่ชายตามใจสิ!”"
+    ]
+  },
+  {
+    "bank_file": "term_bank_107.json",
+    "bank_index": 855,
+    "entry_key": "なあんだ",
+    "term": "なあんだ",
+    "reading": "なあんだ",
+    "seq": 2119750,
+    "g": [
+      "what!",
+      "oh",
+      "what the heck",
+      "what the",
+      "damn",
+      "well",
+      "um",
+      "you know"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "what!",
+        "context": {
+          "term": "なあんだ",
+          "reading": "なあんだ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "oh",
+        "context": {
+          "term": "なあんだ",
+          "reading": "なあんだ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "damn",
+        "context": {
+          "term": "なあんだ",
+          "reading": "なあんだ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "well",
+        "context": {
+          "term": "なあんだ",
+          "reading": "なあんだ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "um",
+        "context": {
+          "term": "なあんだ",
+          "reading": "なあんだ"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "\"Oh? If you're free get the cleaning done.\" \"What's up with that? Don't order your brother around!\"",
+        "context": {
+          "term": "なあんだ",
+          "reading": "なあんだ",
+          "japanese_example": "「そっか。暇なら掃除しといて」「なんだそれ。兄貴をアゴで使うなよ」"
+        }
+      }
+    ],
+    "g_th": [
+      "อะไรนะ!",
+      "อ๋อ",
+      "อะไรกันเนี่ย",
+      "อะไรกันเนี่ย",
+      "ให้ตายสิ",
+      "เอาล่ะ",
+      "เอ่อ",
+      "รู้ไหม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "「そっか。暇なら掃除しといて」「なんだそれ。兄貴をアゴで使うなよ」",
+        "en": "\"Oh? If you're free get the cleaning done.\" \"What's up with that? Don't order your brother around!\""
+      }
+    ],
+    "ex_th": [
+      "“อ๋อ ถ้าว่างก็ทำความสะอาดไว้สิ” “อะไรของพี่เนี่ย อย่ามาใช้พี่ชายตามใจสิ!”"
+    ]
+  },
+  {
+    "bank_file": "term_bank_107.json",
+    "bank_index": 1393,
+    "entry_key": "え",
+    "term": "え",
+    "reading": "え",
+    "seq": 2122310,
+    "g": [
+      "eh?",
+      "what?",
+      "oh?",
+      "yes",
+      "that's correct",
+      "hey"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "what?",
+        "context": {
+          "term": "え",
+          "reading": "え"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "oh?",
+        "context": {
+          "term": "え",
+          "reading": "え"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "yes",
+        "context": {
+          "term": "え",
+          "reading": "え"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "hey",
+        "context": {
+          "term": "え",
+          "reading": "え"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "at sentence end",
+        "context": {
+          "term": "え",
+          "reading": "え"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 1,
+        "source": "at sentence end",
+        "context": {
+          "term": "え",
+          "reading": "え"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "yes?; no?; isn't it?; is it?",
+        "context": {
+          "term": "え",
+          "reading": "え"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 2,
+        "source": "don't you think?",
+        "context": {
+          "term": "え",
+          "reading": "え"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 3,
+        "source": "① indicates emotion or exclamation",
+        "context": {
+          "term": "え",
+          "reading": "え"
+        }
+      }
+    ],
+    "g_th": [
+      "เอ๊ะ?",
+      "อะไรเหรอ?",
+      "อ้าว?",
+      "ใช่",
+      "ถูกต้องแล้ว",
+      "นี่"
+    ],
+    "ig": [
+      "used for soft emphasis or to soften a statement or request",
+      "strengthens a question, assertion, etc."
+    ],
+    "ig_th": [
+      "ใช้เน้นย้ำอย่างนุ่มนวลหรือลดความแข็งของคำพูดหรือคำขอร้อง",
+      "ช่วยเน้นคำถามหรือการยืนยันให้หนักแน่นขึ้น"
+    ],
+    "n": [
+      "at sentence end",
+      "at sentence end",
+      "after a noun, etc.; when calling out to someone"
+    ],
+    "n_th": [
+      "ใช้ท้ายประโยค",
+      "ใช้ท้ายประโยค",
+      "ใช้หลังคำนาม เป็นต้น เมื่อร้องเรียกใครบางคน"
+    ],
+    "xr": [
+      "① yes; that is correct",
+      "yes?; no?; isn't it?; is it?",
+      "don't you think?",
+      "① indicates emotion or exclamation"
+    ],
+    "xr_th": [
+      "① ใช่; ถูกต้องแล้ว",
+      "ใช่ไหม?; ไม่ใช่หรือ?; จริงไหม?; หรือเปล่า?",
+      "คุณไม่คิดอย่างนั้นหรือ?",
+      "① ใช้แสดงอารมณ์หรืออุทาน"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_107.json",
+    "bank_index": 1609,
+    "entry_key": "ドボドボ",
+    "term": "ドボドボ",
+    "reading": "ドボドボ",
+    "seq": 2123210,
+    "g": [
+      "with glugging (e.g. of liquid being poured, running down)"
+    ],
+    "g_th": [
+      "ด้วยเสียงไหลโครกคราก (เช่น ของเหลวที่ถูกรินหรือไหลลงมา)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "けど、一晩加湿器つけっぱなしで朝になると窓が結露してドボドボ・・・。",
+        "en": "But because the humidifier is on all night, in the morning the condensation pours off the windows."
+      }
+    ],
+    "needs": [
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "But because the humidifier is on all night, in the morning the condensation pours off the windows.",
+        "context": {
+          "term": "ドボドボ",
+          "reading": "ドボドボ",
+          "japanese_example": "けど、一晩加湿器つけっぱなしで朝になると窓が結露してドボドボ・・・。"
+        }
+      }
+    ],
+    "ex_th": [
+      "แต่เพราะเปิดเครื่องเพิ่มความชื้นทิ้งไว้ทั้งคืน พอตอนเช้าหยดน้ำที่เกาะหน้าต่างก็ไหลพรั่งพรูลงมา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_107.json",
+    "bank_index": 1610,
+    "entry_key": "どぼどぼ",
+    "term": "どぼどぼ",
+    "reading": "どぼどぼ",
+    "seq": 2123210,
+    "g": [
+      "with glugging (e.g. of liquid being poured, running down)"
+    ],
+    "g_th": [
+      "ด้วยเสียงไหลโครกคราก (เช่น ของเหลวที่ถูกรินหรือไหลลงมา)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "けど、一晩加湿器つけっぱなしで朝になると窓が結露してドボドボ・・・。",
+        "en": "But because the humidifier is on all night, in the morning the condensation pours off the windows."
+      }
+    ],
+    "needs": [
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "But because the humidifier is on all night, in the morning the condensation pours off the windows.",
+        "context": {
+          "term": "どぼどぼ",
+          "reading": "どぼどぼ",
+          "japanese_example": "けど、一晩加湿器つけっぱなしで朝になると窓が結露してドボドボ・・・。"
+        }
+      }
+    ],
+    "ex_th": [
+      "แต่เพราะเปิดเครื่องเพิ่มความชื้นทิ้งไว้ทั้งคืน พอตอนเช้าหยดน้ำที่เกาะหน้าต่างก็ไหลพรั่งพรูลงมา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_108.json",
+    "bank_index": 6,
+    "entry_key": "気色悪い",
+    "term": "気色悪い",
+    "reading": "きしょくわるい",
+    "seq": 2125090,
+    "g": [
+      "weird",
+      "disgusting",
+      "sickening"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "weird",
+        "context": {
+          "term": "気色悪い",
+          "reading": "きしょくわるい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "disgusting",
+        "context": {
+          "term": "気色悪い",
+          "reading": "きしょくわるい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "sickening",
+        "context": {
+          "term": "気色悪い",
+          "reading": "きしょくわるい"
+        }
+      }
+    ],
+    "g_th": [
+      "แปลกประหลาด",
+      "น่าขยะแขยง",
+      "ชวนคลื่นไส้"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "気色悪い奴だ。",
+        "en": "He gives me the creeps."
+      }
+    ],
+    "ex_th": [
+      "เขาทำให้ฉันขนลุก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_108.json",
+    "bank_index": 10,
+    "entry_key": "気色が悪い",
+    "term": "気色が悪い",
+    "reading": "きしょくがわるい",
+    "seq": 2125100,
+    "g": [
+      "weird",
+      "disgusting"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "weird",
+        "context": {
+          "term": "気色が悪い",
+          "reading": "きしょくがわるい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "disgusting",
+        "context": {
+          "term": "気色が悪い",
+          "reading": "きしょくがわるい"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "weird; disgusting; sickening",
+        "context": {
+          "term": "気色が悪い",
+          "reading": "きしょくがわるい"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "weird; disgusting; sickening",
+        "context": {
+          "term": "気色が悪い",
+          "reading": "きしょくがわるい"
+        }
+      }
+    ],
+    "g_th": [
+      "แปลกประหลาด",
+      "น่าขยะแขยง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "weird; disgusting; sickening",
+      "weird; disgusting; sickening"
+    ],
+    "xr_th": [
+      "แปลกประหลาด; น่าขยะแขยง; ชวนคลื่นไส้",
+      "แปลกประหลาด; น่าขยะแขยง; ชวนคลื่นไส้"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_108.json",
+    "bank_index": 14,
+    "entry_key": "気色の悪い",
+    "term": "気色の悪い",
+    "reading": "きしょくのわるい",
+    "seq": 2125105,
+    "g": [
+      "weird",
+      "disgusting",
+      "sickening"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "weird",
+        "context": {
+          "term": "気色の悪い",
+          "reading": "きしょくのわるい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "disgusting",
+        "context": {
+          "term": "気色の悪い",
+          "reading": "きしょくのわるい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "sickening",
+        "context": {
+          "term": "気色の悪い",
+          "reading": "きしょくのわるい"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "weird; disgusting; sickening",
+        "context": {
+          "term": "気色の悪い",
+          "reading": "きしょくのわるい"
+        }
+      }
+    ],
+    "g_th": [
+      "แปลกประหลาด",
+      "น่าขยะแขยง",
+      "ชวนคลื่นไส้"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "weird; disgusting",
+      "weird; disgusting; sickening"
+    ],
+    "xr_th": [
+      "ประหลาด; น่าขยะแขยง",
+      "แปลกประหลาด; น่าขยะแขยง; ชวนคลื่นไส้"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_108.json",
+    "bank_index": 22,
+    "entry_key": "家電製品",
+    "term": "家電製品",
+    "reading": "かでんせいひん",
+    "seq": 2125120,
+    "g": [
+      "consumer electronics",
+      "home appliances"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "consumer electronics",
+        "context": {
+          "term": "家電製品",
+          "reading": "かでんせいひん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "home appliances",
+        "context": {
+          "term": "家電製品",
+          "reading": "かでんせいひん"
+        }
+      }
+    ],
+    "g_th": [
+      "เครื่องใช้ไฟฟ้าและอุปกรณ์อิเล็กทรอนิกส์สำหรับผู้บริโภค",
+      "เครื่องใช้ภายในบ้าน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "ｉＭａｃは、家電製品みたいな感覚で買われてるんだろうね。",
+        "en": "People are buying iMacs the same way they buy household appliances."
+      }
+    ],
+    "ex_th": [
+      "ผู้คนซื้อคอมพิวเตอร์ไอแม็กเหมือนกับซื้อเครื่องใช้ในบ้าน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_108.json",
+    "bank_index": 23,
+    "entry_key": "保安係",
+    "term": "保安係",
+    "reading": "ほあんがかり",
+    "seq": 2125130,
+    "g": [
+      "store (house) detective",
+      "security (officer)"
+    ],
+    "g_th": [
+      "พนักงานสืบสวนประจำห้าง",
+      "เจ้าหน้าที่รักษาความปลอดภัย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "被告人が審理中に保安係りのピストルを掴み判事を撃った。",
+        "en": "The defendant was about to stand trial when he grabbed the deputy's gun and shot the judge."
+      }
+    ],
+    "needs": [
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "The defendant was about to stand trial when he grabbed the deputy's gun and shot the judge.",
+        "context": {
+          "term": "保安係",
+          "reading": "ほあんがかり",
+          "japanese_example": "被告人が審理中に保安係りのピストルを掴み判事を撃った。"
+        }
+      }
+    ],
+    "ex_th": [
+      "ขณะที่จำเลยกำลังจะเข้ารับการพิจารณาคดี เขาคว้าปืนของเจ้าหน้าที่รักษาความปลอดภัยแล้วยิงผู้พิพากษา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_108.json",
+    "bank_index": 24,
+    "entry_key": "保安係り",
+    "term": "保安係り",
+    "reading": "ほあんがかり",
+    "seq": 2125130,
+    "g": [
+      "store (house) detective",
+      "security (officer)"
+    ],
+    "g_th": [
+      "พนักงานสืบสวนประจำห้าง",
+      "เจ้าหน้าที่รักษาความปลอดภัย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "被告人が審理中に保安係りのピストルを掴み判事を撃った。",
+        "en": "The defendant was about to stand trial when he grabbed the deputy's gun and shot the judge."
+      }
+    ],
+    "needs": [
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "The defendant was about to stand trial when he grabbed the deputy's gun and shot the judge.",
+        "context": {
+          "term": "保安係り",
+          "reading": "ほあんがかり",
+          "japanese_example": "被告人が審理中に保安係りのピストルを掴み判事を撃った。"
+        }
+      }
+    ],
+    "ex_th": [
+      "ขณะที่จำเลยกำลังจะเข้ารับการพิจารณาคดี เขาคว้าปืนของเจ้าหน้าที่รักษาความปลอดภัยแล้วยิงผู้พิพากษา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_108.json",
+    "bank_index": 26,
+    "entry_key": "上下逆さま",
+    "term": "上下逆さま",
+    "reading": "じょうげさかさま",
+    "seq": 2125150,
+    "g": [
+      "upside down"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "upside down",
+        "context": {
+          "term": "上下逆さま",
+          "reading": "じょうげさかさま"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "Bob mounted the portrait in a fancy frame, but it was upside down.",
+        "context": {
+          "term": "上下逆さま",
+          "reading": "じょうげさかさま",
+          "japanese_example": "ボブは装飾された額にその肖像画を収めたけれど、上下さかさまだった。"
+        }
+      }
+    ],
+    "g_th": [
+      "กลับหัว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "ボブは装飾された額にその肖像画を収めたけれど、上下さかさまだった。",
+        "en": "Bob mounted the portrait in a fancy frame, but it was upside down."
+      }
+    ],
+    "ex_th": [
+      "บ็อบใส่ภาพเหมือนลงในกรอบหรู แต่กลับติดภาพกลับหัว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_108.json",
+    "bank_index": 27,
+    "entry_key": "上下さかさま",
+    "term": "上下さかさま",
+    "reading": "じょうげさかさま",
+    "seq": 2125150,
+    "g": [
+      "upside down"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "upside down",
+        "context": {
+          "term": "上下さかさま",
+          "reading": "じょうげさかさま"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "Bob mounted the portrait in a fancy frame, but it was upside down.",
+        "context": {
+          "term": "上下さかさま",
+          "reading": "じょうげさかさま",
+          "japanese_example": "ボブは装飾された額にその肖像画を収めたけれど、上下さかさまだった。"
+        }
+      }
+    ],
+    "g_th": [
+      "กลับหัว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "ボブは装飾された額にその肖像画を収めたけれど、上下さかさまだった。",
+        "en": "Bob mounted the portrait in a fancy frame, but it was upside down."
+      }
+    ],
+    "ex_th": [
+      "บ็อบใส่ภาพเหมือนลงในกรอบหรู แต่กลับติดภาพกลับหัว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_108.json",
+    "bank_index": 28,
+    "entry_key": "上下逆様",
+    "term": "上下逆様",
+    "reading": "じょうげさかさま",
+    "seq": 2125150,
+    "g": [
+      "upside down"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "upside down",
+        "context": {
+          "term": "上下逆様",
+          "reading": "じょうげさかさま"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "Bob mounted the portrait in a fancy frame, but it was upside down.",
+        "context": {
+          "term": "上下逆様",
+          "reading": "じょうげさかさま",
+          "japanese_example": "ボブは装飾された額にその肖像画を収めたけれど、上下さかさまだった。"
+        }
+      }
+    ],
+    "g_th": [
+      "กลับหัว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "ボブは装飾された額にその肖像画を収めたけれど、上下さかさまだった。",
+        "en": "Bob mounted the portrait in a fancy frame, but it was upside down."
+      }
+    ],
+    "ex_th": [
+      "บ็อบใส่ภาพเหมือนลงในกรอบหรู แต่กลับติดภาพกลับหัว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_108.json",
+    "bank_index": 33,
+    "entry_key": "移動労働者",
+    "term": "移動労働者",
+    "reading": "いどうろうどうしゃ",
+    "seq": 2125190,
+    "g": [
+      "itinerant laborer",
+      "migrant worker"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "migrant worker",
+        "context": {
+          "term": "移動労働者",
+          "reading": "いどうろうどうしゃ"
+        }
+      }
+    ],
+    "g_th": [
+      "กรรมกรรับจ้างเร่ร่อน",
+      "แรงงานย้ายถิ่น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_108.json",
+    "bank_index": 38,
+    "entry_key": "コモンロー",
+    "term": "コモンロー",
+    "reading": "コモンロー",
+    "seq": 2125220,
+    "g": [
+      "common law"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "common law",
+        "context": {
+          "term": "コモンロー",
+          "reading": "コモンロー"
+        }
+      }
+    ],
+    "g_th": [
+      "กฎหมายจารีตประเพณี"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "Anglo-American law; common law"
+    ],
+    "xr_th": [
+      "กฎหมายแองโกล-อเมริกัน; กฎหมายจารีตประเพณี"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_108.json",
+    "bank_index": 39,
+    "entry_key": "コモン・ロー",
+    "term": "コモン・ロー",
+    "reading": "コモン・ロー",
+    "seq": 2125220,
+    "g": [
+      "common law"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "common law",
+        "context": {
+          "term": "コモン・ロー",
+          "reading": "コモン・ロー"
+        }
+      }
+    ],
+    "g_th": [
+      "กฎหมายจารีตประเพณี"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "Anglo-American law; common law"
+    ],
+    "xr_th": [
+      "กฎหมายแองโกล-อเมริกัน; กฎหมายจารีตประเพณี"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_108.json",
+    "bank_index": 43,
+    "entry_key": "我に返る",
+    "term": "我に返る",
+    "reading": "われにかえる",
+    "seq": 2125250,
+    "g": [
+      "to come to one's senses",
+      "to calm down"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to come to one's senses",
+        "context": {
+          "term": "我に返る",
+          "reading": "われにかえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to calm down",
+        "context": {
+          "term": "我に返る",
+          "reading": "われにかえる"
+        }
+      }
+    ],
+    "g_th": [
+      "ได้สติ",
+      "สงบลง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "そのとき彼は我に返った。",
+        "en": "Then he came to his senses."
+      }
+    ],
+    "ex_th": [
+      "จากนั้นเขาก็ได้สติ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_108.json",
+    "bank_index": 44,
+    "entry_key": "他ならない",
+    "term": "他ならない",
+    "reading": "ほかならない",
+    "seq": 2125260,
+    "g": [
+      "nothing but",
+      "none other than"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "nothing but",
+        "context": {
+          "term": "他ならない",
+          "reading": "ほかならない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "none other than",
+        "context": {
+          "term": "他ならない",
+          "reading": "ほかならない"
+        }
+      }
+    ],
+    "g_th": [
+      "ไม่มีอื่นใดนอกจาก",
+      "ไม่ใช่ใครอื่นนอกจาก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "usu. as 〜に他ならない"
+    ],
+    "n_th": [
+      "โดยมากใช้ในรูป 〜に他ならない"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "その脱出は全く奇跡に他ならなかった。",
+        "en": "The escape was nothing less than a miracle."
+      }
+    ],
+    "ex_th": [
+      "การหลบหนีครั้งนั้นเป็นปาฏิหาริย์อย่างแท้จริง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_108.json",
+    "bank_index": 45,
+    "entry_key": "外ならない",
+    "term": "外ならない",
+    "reading": "ほかならない",
+    "seq": 2125260,
+    "g": [
+      "nothing but",
+      "none other than"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "nothing but",
+        "context": {
+          "term": "外ならない",
+          "reading": "ほかならない"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "none other than",
+        "context": {
+          "term": "外ならない",
+          "reading": "ほかならない"
+        }
+      }
+    ],
+    "g_th": [
+      "ไม่มีอื่นใดนอกจาก",
+      "ไม่ใช่ใครอื่นนอกจาก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "usu. as 〜に他ならない"
+    ],
+    "n_th": [
+      "โดยมากใช้ในรูป 〜に他ならない"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "その脱出は全く奇跡に他ならなかった。",
+        "en": "The escape was nothing less than a miracle."
+      }
+    ],
+    "ex_th": [
+      "การหลบหนีครั้งนั้นเป็นปาฏิหาริย์อย่างแท้จริง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_108.json",
+    "bank_index": 46,
+    "entry_key": "眉をひそめる",
+    "term": "眉をひそめる",
+    "reading": "まゆをひそめる",
+    "seq": 2125270,
+    "g": [
+      "to knit one's brows (in discomfort, unease, disapproval, etc.)",
+      "to raise one's eyebrows",
+      "to frown"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to frown",
+        "context": {
+          "term": "眉をひそめる",
+          "reading": "まゆをひそめる"
+        }
+      }
+    ],
+    "g_th": [
+      "ขมวดคิ้ว (เพราะไม่สบายใจ กังวล หรือไม่เห็นด้วย)",
+      "เลิกคิ้ว",
+      "ขมวดคิ้ว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "その老婦人はまゆをひそめた。",
+        "en": "The old woman knitted her brows."
+      }
+    ],
+    "ex_th": [
+      "หญิงชราขมวดคิ้ว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_108.json",
+    "bank_index": 47,
+    "entry_key": "眉を顰める",
+    "term": "眉を顰める",
+    "reading": "まゆをひそめる",
+    "seq": 2125270,
+    "g": [
+      "to knit one's brows (in discomfort, unease, disapproval, etc.)",
+      "to raise one's eyebrows",
+      "to frown"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to frown",
+        "context": {
+          "term": "眉を顰める",
+          "reading": "まゆをひそめる"
+        }
+      }
+    ],
+    "g_th": [
+      "ขมวดคิ้ว (เพราะไม่สบายใจ กังวล หรือไม่เห็นด้วย)",
+      "เลิกคิ้ว",
+      "ขมวดคิ้ว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "その老婦人はまゆをひそめた。",
+        "en": "The old woman knitted her brows."
+      }
+    ],
+    "ex_th": [
+      "หญิงชราขมวดคิ้ว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_108.json",
+    "bank_index": 48,
+    "entry_key": "口叩き",
+    "term": "口叩き",
+    "reading": "くちたたき",
+    "seq": 2125280,
+    "g": [
+      "talking a lot",
+      "talkative person"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "talkative person",
+        "context": {
+          "term": "口叩き",
+          "reading": "くちたたき"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "Great talkers are little doers.",
+        "context": {
+          "term": "口叩き",
+          "reading": "くちたたき",
+          "japanese_example": "大口叩きは何もできない。"
+        }
+      }
+    ],
+    "g_th": [
+      "พูดมาก",
+      "คนช่างพูด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "大口叩きは何もできない。",
+        "en": "Great talkers are little doers."
+      }
+    ],
+    "ex_th": [
+      "คนพูดเก่งมักทำจริงน้อย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_108.json",
+    "bank_index": 49,
+    "entry_key": "琉球音階",
+    "term": "琉球音階",
+    "reading": "りゅうきゅうおんかい",
+    "seq": 2125290,
+    "g": [
+      "Okinawan scale (hemitonic pentatonic scale: do, mi, fa, so, ti)"
+    ],
+    "g_th": [
+      "บันไดเสียงโอกินาวะ (เพนทาโทนิกที่มีครึ่งเสียง: โด มี ฟา ซอล ที)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "pentatonic scale"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "pentatonic scale",
+        "context": {
+          "term": "琉球音階",
+          "reading": "りゅうきゅうおんかい"
+        }
+      }
+    ],
+    "xr_th": [
+      "บันไดเสียงห้าเสียง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_108.json",
+    "bank_index": 50,
+    "entry_key": "毛むくじゃら",
+    "term": "毛むくじゃら",
+    "reading": "けむくじゃら",
+    "seq": 2125300,
+    "g": [
+      "densely covered in thick hair",
+      "hairy",
+      "fuzzy"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "hairy",
+        "context": {
+          "term": "毛むくじゃら",
+          "reading": "けむくじゃら"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "fuzzy",
+        "context": {
+          "term": "毛むくじゃら",
+          "reading": "けむくじゃら"
+        }
+      }
+    ],
+    "g_th": [
+      "มีขนหนาปกคลุมหนาแน่น",
+      "มีขนดก",
+      "มีขนนุ่มฟู"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_108.json",
+    "bank_index": 82,
+    "entry_key": "逆捩じを食わせる",
+    "term": "逆捩じを食わせる",
+    "reading": "さかねじをくわせる",
+    "seq": 2125380,
+    "g": [
+      "to retort",
+      "to turn the tables (on someone)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to retort",
+        "context": {
+          "term": "逆捩じを食わせる",
+          "reading": "さかねじをくわせる"
+        }
+      }
+    ],
+    "g_th": [
+      "โต้กลับ",
+      "พลิกสถานการณ์กลับมาได้เปรียบ (เหนือใครบางคน)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_108.json",
+    "bank_index": 83,
+    "entry_key": "逆ねじを食わせる",
+    "term": "逆ねじを食わせる",
+    "reading": "さかねじをくわせる",
+    "seq": 2125380,
+    "g": [
+      "to retort",
+      "to turn the tables (on someone)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to retort",
+        "context": {
+          "term": "逆ねじを食わせる",
+          "reading": "さかねじをくわせる"
+        }
+      }
+    ],
+    "g_th": [
+      "โต้กลับ",
+      "พลิกสถานการณ์กลับมาได้เปรียบ (เหนือใครบางคน)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_108.json",
+    "bank_index": 1031,
+    "entry_key": "目を皿にする",
+    "term": "目を皿にする",
+    "reading": "めをさらにする",
+    "seq": 2129770,
+    "g": [
+      "to open one's eyes wide"
+    ],
+    "g_th": [
+      "เบิกตากว้าง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "to open one's eyes wide"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "to open one's eyes wide",
+        "context": {
+          "term": "目を皿にする",
+          "reading": "めをさらにする"
+        }
+      }
+    ],
+    "xr_th": [
+      "เบิกตากว้าง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_108.json",
+    "bank_index": 1294,
+    "entry_key": "赤い糸",
+    "term": "赤い糸",
+    "reading": "あかいいと",
+    "seq": 2131110,
+    "g": [
+      "red string of fate"
+    ],
+    "g_th": [
+      "ด้ายแดงแห่งโชคชะตา"
+    ],
+    "ig": [
+      "in Japanese folklore, fated lovers were said to be joined by an unseen red string, tied around one little finger of each"
+    ],
+    "needs": [
+      {
+        "field": "ig_th",
+        "index": 0,
+        "source": "in Japanese folklore, fated lovers were said to be joined by an unseen red string, tied around one little finger of each",
+        "context": {
+          "term": "赤い糸",
+          "reading": "あかいいと"
+        }
+      }
+    ],
+    "ig_th": [
+      "ตามตำนานญี่ปุ่น คู่รักที่ถูกลิขิตไว้จะเชื่อมโยงกันด้วยด้ายแดงที่มองไม่เห็น ผูกไว้ที่นิ้วก้อยของแต่ละคน"
+    ],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "red string of fate"
+    ],
+    "xr_th": [
+      "ด้ายแดงแห่งโชคชะตา"
+    ],
+    "ex": [
+      {
+        "ja": "運命の赤い糸でつながってるんだよ。",
+        "en": "We're joined by the red string of fate!"
+      }
+    ],
+    "ex_th": [
+      "พวกเราถูกผูกไว้ด้วยด้ายแดงแห่งโชคชะตา!"
+    ]
+  }
+]

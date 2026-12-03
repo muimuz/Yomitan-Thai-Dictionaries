@@ -1,0 +1,2117 @@
+[
+  {
+    "bank_file": "term_bank_13.json",
+    "bank_index": 2,
+    "entry_key": "握り潰し",
+    "term": "握り潰し",
+    "reading": "にぎりつぶし",
+    "seq": 1152690,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "shelving",
+        "context": {
+          "term": "握り潰し",
+          "reading": "にぎりつぶし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "pigeonholing",
+        "context": {
+          "term": "握り潰し",
+          "reading": "にぎりつぶし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "crushing",
+        "context": {
+          "term": "握り潰し",
+          "reading": "にぎりつぶし"
+        }
+      }
+    ],
+    "g": [
+      "shelving",
+      "pigeonholing",
+      "putting to one side",
+      "strangling",
+      "throttling",
+      "crushing"
+    ],
+    "g_th": [
+      "การพักเรื่องไว้",
+      "การเก็บเรื่องเข้าลิ้นชัก",
+      "การวางทิ้งไว้ไม่ดำเนินการ",
+      "การบีบรัดให้ดับ",
+      "การบีบให้ตาย",
+      "การบีบขยี้"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "② to kill a proposal; to shelve; to table (remove from consideration); to pigeonhole; to smother",
+      "① to crush (with one's hands)"
+    ],
+    "xr_th": [
+      "② การปัดตกข้อเสนอ; การพับเรื่องเก็บไว้; การระงับการพิจารณา; การเก็บเรื่องเงียบ; การระงับเรื่องไว้",
+      "① การบีบขยี้ให้แหลก (ด้วยมือ)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_13.json",
+    "bank_index": 988,
+    "entry_key": "異教",
+    "term": "異教",
+    "reading": "いきょう",
+    "seq": 1157610,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "religion other than one's own",
+        "context": {
+          "term": "異教",
+          "reading": "いきょう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "paganism",
+        "context": {
+          "term": "異教",
+          "reading": "いきょう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "heathenism",
+        "context": {
+          "term": "異教",
+          "reading": "いきょう"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "esp. from a Christian perspective",
+        "context": {
+          "term": "異教",
+          "reading": "いきょう"
+        }
+      }
+    ],
+    "g": [
+      "religion other than one's own",
+      "paganism",
+      "heathenism"
+    ],
+    "g_th": [
+      "ศาสนาอื่นที่ไม่ใช่ศาสนาของตน",
+      "ลัทธินอกศาสนา",
+      "ลัทธินอกรีต"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "esp. from a Christian perspective"
+    ],
+    "n_th": [
+      "โดยเฉพาะเมื่อมองจากมุมมองของศาสนาคริสต์"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_13.json",
+    "bank_index": 1200,
+    "entry_key": "遺言",
+    "term": "遺言",
+    "reading": "ゆいごん",
+    "seq": 1159130,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "will",
+        "context": {
+          "term": "遺言",
+          "reading": "ゆいごん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "testament",
+        "context": {
+          "term": "遺言",
+          "reading": "ゆいごん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "one's dying wish",
+        "context": {
+          "term": "遺言",
+          "reading": "ゆいごん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "one's last words",
+        "context": {
+          "term": "遺言",
+          "reading": "ゆいごん"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "read いごん in legal contexts",
+        "context": {
+          "term": "遺言",
+          "reading": "ゆいごん"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "will",
+        "context": {
+          "term": "遺言",
+          "reading": "ゆいごん"
+        }
+      }
+    ],
+    "g": [
+      "will",
+      "testament",
+      "one's dying wish",
+      "one's last words"
+    ],
+    "g_th": [
+      "พินัยกรรม",
+      "คำสั่งเสีย",
+      "ความปรารถนาสุดท้ายก่อนเสียชีวิต",
+      "คำพูดสุดท้าย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "read いごん in legal contexts"
+    ],
+    "n_th": [
+      "อ่านว่า いごん ในบริบททางกฎหมาย"
+    ],
+    "xr": [
+      "will"
+    ],
+    "xr_th": [
+      "พินัยกรรม"
+    ],
+    "ex": [
+      {
+        "ja": "彼は遺言で妻に全財産を残した。",
+        "en": "He left all his property to his wife in his will."
+      }
+    ],
+    "ex_th": [
+      "เขาทำพินัยกรรมยกทรัพย์สินทั้งหมดไว้ให้แก่ภรรยา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 22,
+    "entry_key": "自己解凍",
+    "term": "自己解凍",
+    "reading": "じこかいとう",
+    "seq": 2360470,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "self-extracting (file)",
+        "context": {
+          "term": "自己解凍",
+          "reading": "じこかいとう"
+        }
+      }
+    ],
+    "g": [
+      "self-extracting (file)"
+    ],
+    "g_th": [
+      "(ไฟล์) ที่แตกไฟล์ได้ด้วยตัวเอง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 32,
+    "entry_key": "自己診断",
+    "term": "自己診断",
+    "reading": "じこしんだん",
+    "seq": 2360540,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "self-examination",
+        "context": {
+          "term": "自己診断",
+          "reading": "じこしんだん"
+        }
+      }
+    ],
+    "g": [
+      "self-diagnosis",
+      "self-examination"
+    ],
+    "g_th": [
+      "การวินิจฉัยตนเอง",
+      "การตรวจสอบตนเอง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 34,
+    "entry_key": "自己相似図形",
+    "term": "自己相似図形",
+    "reading": "じこそうじずけい",
+    "seq": 2360550,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "fractal",
+        "context": {
+          "term": "自己相似図形",
+          "reading": "じこそうじずけい"
+        }
+      }
+    ],
+    "g": [
+      "fractal"
+    ],
+    "g_th": [
+      "แฟร็กทัล"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 56,
+    "entry_key": "自動記録器",
+    "term": "自動記録器",
+    "reading": "じどうきろくき",
+    "seq": 2360720,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "logger",
+        "context": {
+          "term": "自動記録器",
+          "reading": "じどうきろくき"
+        }
+      }
+    ],
+    "g": [
+      "logger"
+    ],
+    "g_th": [
+      "เครื่องบันทึกข้อมูล"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 74,
+    "entry_key": "自動式構内交換機",
+    "term": "自動式構内交換機",
+    "reading": "じどうしきこうないこうかんき",
+    "seq": 2360860,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "PBX",
+        "context": {
+          "term": "自動式構内交換機",
+          "reading": "じどうしきこうないこうかんき"
+        }
+      }
+    ],
+    "g": [
+      "private automatic branch exchange",
+      "private branch exchange",
+      "PABX",
+      "PBX"
+    ],
+    "g_th": [
+      "ชุมสายโทรศัพท์สาขาอัตโนมัติส่วนตัว",
+      "ชุมสายโทรศัพท์ส่วนบุคคล",
+      "ชุมสายโทรศัพท์สาขาอัตโนมัติส่วนตัว",
+      "ชุมสายโทรศัพท์สาขาเอกชน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 81,
+    "entry_key": "自動制御装置",
+    "term": "自動制御装置",
+    "reading": "じどうせいぎょそうち",
+    "seq": 2360900,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "servo",
+        "context": {
+          "term": "自動制御装置",
+          "reading": "じどうせいぎょそうち"
+        }
+      }
+    ],
+    "g": [
+      "automatic controller",
+      "servo"
+    ],
+    "g_th": [
+      "ตัวควบคุมอัตโนมัติ",
+      "เซอร์โว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 90,
+    "entry_key": "自動電圧切替",
+    "term": "自動電圧切替",
+    "reading": "じどうでんあつきりかえ",
+    "seq": 2360960,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "ALS",
+        "context": {
+          "term": "自動電圧切替",
+          "reading": "じどうでんあつきりかえ"
+        }
+      }
+    ],
+    "g": [
+      "automatic line switching",
+      "ALS"
+    ],
+    "g_th": [
+      "การสวิตช์สายอัตโนมัติ",
+      "ALS"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_130.json",
+    "bank_index": 1525,
+    "entry_key": "静止画像",
+    "term": "静止画像",
+    "reading": "せいしがぞう",
+    "seq": 2368700,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "still picture",
+        "context": {
+          "term": "静止画像",
+          "reading": "せいしがぞう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "still frame",
+        "context": {
+          "term": "静止画像",
+          "reading": "せいしがぞう"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "static image; still picture; still frame",
+        "context": {
+          "term": "静止画像",
+          "reading": "せいしがぞう"
+        }
+      }
+    ],
+    "g": [
+      "static image",
+      "still picture",
+      "still frame"
+    ],
+    "g_th": [
+      "ภาพนิ่ง",
+      "ภาพนิ่ง",
+      "เฟรมภาพนิ่ง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "static image; still picture; still frame"
+    ],
+    "xr_th": [
+      "ภาพนิ่ง; ภาพนิ่ง; เฟรมภาพนิ่ง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 4,
+    "entry_key": "相対キー",
+    "term": "相対キー",
+    "reading": "そうたいキー",
+    "seq": 2371140,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "relative key",
+        "context": {
+          "term": "相対キー",
+          "reading": "そうたいキー"
+        }
+      }
+    ],
+    "g": [
+      "relative key"
+    ],
+    "g_th": [
+      "คีย์คู่ญาติ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 39,
+    "entry_key": "窓表示域変換",
+    "term": "窓表示域変換",
+    "reading": "まどひょうじいきへんかん",
+    "seq": 2371290,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "window",
+        "context": {
+          "term": "窓表示域変換",
+          "reading": "まどひょうじいきへんかん"
+        }
+      }
+    ],
+    "g": [
+      "window",
+      "viewport transformation",
+      "viewing transformation"
+    ],
+    "g_th": [
+      "หน้าต่าง (พื้นที่แสดงผล)",
+      "การแปลงวิวพอร์ต",
+      "การแปลงมุมมอง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 47,
+    "entry_key": "サービス総合ディジタル網",
+    "term": "サービス総合ディジタル網",
+    "reading": "サービスそうごうディジタルもう",
+    "seq": 2371320,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "integrated services digital network",
+        "context": {
+          "term": "サービス総合ディジタル網",
+          "reading": "サービスそうごうディジタルもう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "ISDN",
+        "context": {
+          "term": "サービス総合ディジタル網",
+          "reading": "サービスそうごうディジタルもう"
+        }
+      }
+    ],
+    "g": [
+      "integrated services digital network",
+      "ISDN"
+    ],
+    "g_th": [
+      "เครือข่ายดิจิทัลบริการร่วม",
+      "ISDN"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "integrated services digital network; ISDN"
+    ],
+    "xr_th": [
+      "เครือข่ายดิจิทัลบริการร่วม"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 88,
+    "entry_key": "装置座標",
+    "term": "装置座標",
+    "reading": "そうちざひょう",
+    "seq": 2371460,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "DC",
+        "context": {
+          "term": "装置座標",
+          "reading": "そうちざひょう"
+        }
+      }
+    ],
+    "g": [
+      "device coordinate",
+      "DC"
+    ],
+    "g_th": [
+      "พิกัดอุปกรณ์",
+      "DC"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_131.json",
+    "bank_index": 90,
+    "entry_key": "装置座標系",
+    "term": "装置座標系",
+    "reading": "そうちざひょうけい",
+    "seq": 2371470,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "DC",
+        "context": {
+          "term": "装置座標系",
+          "reading": "そうちざひょうけい"
+        }
+      }
+    ],
+    "g": [
+      "device coordinates",
+      "DC"
+    ],
+    "g_th": [
+      "พิกัดอุปกรณ์",
+      "DC"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_132.json",
+    "bank_index": 5,
+    "entry_key": "発信元",
+    "term": "発信元",
+    "reading": "はっしんもと",
+    "seq": 2382170,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "originator",
+        "context": {
+          "term": "発信元",
+          "reading": "はっしんもと"
+        }
+      }
+    ],
+    "g": [
+      "originator"
+    ],
+    "g_th": [
+      "ผู้เริ่มส่ง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_132.json",
+    "bank_index": 9,
+    "entry_key": "発信時刻表示",
+    "term": "発信時刻表示",
+    "reading": "はっしんじこくひょうじ",
+    "seq": 2382190,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "MS",
+        "context": {
+          "term": "発信時刻表示",
+          "reading": "はっしんじこくひょうじ"
+        }
+      }
+    ],
+    "g": [
+      "submission time stamp indication",
+      "MS"
+    ],
+    "g_th": [
+      "ตัวบ่งชี้เวลาส่ง",
+      "MS"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_132.json",
+    "bank_index": 11,
+    "entry_key": "発信者",
+    "term": "発信者",
+    "reading": "はっしんしゃ",
+    "seq": 2382200,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "originator",
+        "context": {
+          "term": "発信者",
+          "reading": "はっしんしゃ"
+        }
+      }
+    ],
+    "g": [
+      "originator"
+    ],
+    "g_th": [
+      "ผู้เริ่มส่ง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_132.json",
+    "bank_index": 53,
+    "entry_key": "判定基準",
+    "term": "判定基準",
+    "reading": "はんていきじゅん",
+    "seq": 2382310,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "criterion",
+        "context": {
+          "term": "判定基準",
+          "reading": "はんていきじゅん"
+        }
+      }
+    ],
+    "g": [
+      "criterion"
+    ],
+    "g_th": [
+      "เกณฑ์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_132.json",
+    "bank_index": 67,
+    "entry_key": "半二重伝送",
+    "term": "半二重伝送",
+    "reading": "はんにじゅうでんそう",
+    "seq": 2382390,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "half-duplex transmission",
+        "context": {
+          "term": "半二重伝送",
+          "reading": "はんにじゅうでんそう"
+        }
+      }
+    ],
+    "g": [
+      "half-duplex transmission"
+    ],
+    "g_th": [
+      "การส่งข้อมูลแบบฮาล์ฟดูเพล็กซ์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_132.json",
+    "bank_index": 68,
+    "entry_key": "半２重伝送",
+    "term": "半２重伝送",
+    "reading": "はんにじゅうでんそう",
+    "seq": 2382390,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "half-duplex transmission",
+        "context": {
+          "term": "半２重伝送",
+          "reading": "はんにじゅうでんそう"
+        }
+      }
+    ],
+    "g": [
+      "half-duplex transmission"
+    ],
+    "g_th": [
+      "การส่งข้อมูลแบบฮาล์ฟดูเพล็กซ์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_133.json",
+    "bank_index": 9,
+    "entry_key": "論理否定演算",
+    "term": "論理否定演算",
+    "reading": "ろんりひていえんざん",
+    "seq": 2393470,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "NOT operation",
+        "context": {
+          "term": "論理否定演算",
+          "reading": "ろんりひていえんざん"
+        }
+      }
+    ],
+    "g": [
+      "NOT operation"
+    ],
+    "g_th": [
+      "การดำเนินการ NOT"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_133.json",
+    "bank_index": 15,
+    "entry_key": "輻輳状態",
+    "term": "輻輳状態",
+    "reading": "ふくそうじょうたい",
+    "seq": 2393520,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "congestion",
+        "context": {
+          "term": "輻輳状態",
+          "reading": "ふくそうじょうたい"
+        }
+      }
+    ],
+    "g": [
+      "congested state (of a network)",
+      "congestion"
+    ],
+    "g_th": [
+      "สภาวะเครือข่ายคับคั่ง",
+      "ความคับคั่ง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_133.json",
+    "bank_index": 18,
+    "entry_key": "読み解く",
+    "term": "読み解く",
+    "reading": "よみとく",
+    "seq": 2393540,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "to decipher",
+        "context": {
+          "term": "読み解く",
+          "reading": "よみとく"
+        }
+      }
+    ],
+    "g": [
+      "to read and understand",
+      "to interpret (e.g. a difficult text)",
+      "to read deeply",
+      "to read carefully",
+      "to analyze",
+      "to decipher",
+      "to decode"
+    ],
+    "g_th": [
+      "อ่านและทำความเข้าใจ",
+      "ตีความ เช่น ข้อความที่เข้าใจยาก",
+      "อ่านอย่างลึกซึ้ง",
+      "อ่านอย่างละเอียด",
+      "วิเคราะห์",
+      "ถอดความ",
+      "ถอดรหัส"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_133.json",
+    "bank_index": 26,
+    "entry_key": "読み飛ばす",
+    "term": "読み飛ばす",
+    "reading": "よみとばす",
+    "seq": 2393560,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to skim",
+        "context": {
+          "term": "読み飛ばす",
+          "reading": "よみとばす"
+        }
+      }
+    ],
+    "g": [
+      "to skip over (while reading)",
+      "to skim"
+    ],
+    "g_th": [
+      "ข้ามไปขณะอ่าน",
+      "อ่านผ่าน ๆ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_133.json",
+    "bank_index": 27,
+    "entry_key": "読みとばす",
+    "term": "読みとばす",
+    "reading": "よみとばす",
+    "seq": 2393560,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to skim",
+        "context": {
+          "term": "読みとばす",
+          "reading": "よみとばす"
+        }
+      }
+    ],
+    "g": [
+      "to skip over (while reading)",
+      "to skim"
+    ],
+    "g_th": [
+      "ข้ามไปขณะอ่าน",
+      "อ่านผ่าน ๆ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_133.json",
+    "bank_index": 28,
+    "entry_key": "読飛ばす",
+    "term": "読飛ばす",
+    "reading": "よみとばす",
+    "seq": 2393560,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to skim",
+        "context": {
+          "term": "読飛ばす",
+          "reading": "よみとばす"
+        }
+      }
+    ],
+    "g": [
+      "to skip over (while reading)",
+      "to skim"
+    ],
+    "g_th": [
+      "ข้ามไปขณะอ่าน",
+      "อ่านผ่าน ๆ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_133.json",
+    "bank_index": 34,
+    "entry_key": "方位磁石",
+    "term": "方位磁石",
+    "reading": "ほういじしゃく",
+    "seq": 2393580,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "compass",
+        "context": {
+          "term": "方位磁石",
+          "reading": "ほういじしゃく"
+        }
+      }
+    ],
+    "g": [
+      "compass"
+    ],
+    "g_th": [
+      "เข็มทิศ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "チャールズウォルコットはハトの方位磁石を探した。",
+        "en": "Charles Walcot investigated the magnetic compass bearing sense in pigeons."
+      }
+    ],
+    "ex_th": [
+      "ชาร์ลส์ วอลคอตศึกษาความสามารถในการรับรู้ทิศทางสนามแม่เหล็กของนกพิราบ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_133.json",
+    "bank_index": 39,
+    "entry_key": "知り尽くす",
+    "term": "知り尽くす",
+    "reading": "しりつくす",
+    "seq": 2393620,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to know thoroughly",
+        "context": {
+          "term": "知り尽くす",
+          "reading": "しりつくす"
+        }
+      }
+    ],
+    "g": [
+      "to know thoroughly",
+      "to have full knowledge of"
+    ],
+    "g_th": [
+      "รู้จักอย่างถ่องแท้",
+      "รู้เรื่อง...อย่างถ่องแท้"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_133.json",
+    "bank_index": 44,
+    "entry_key": "通信経路",
+    "term": "通信経路",
+    "reading": "つうしんけいろ",
+    "seq": 2393630,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "communication channel",
+        "context": {
+          "term": "通信経路",
+          "reading": "つうしんけいろ"
+        }
+      }
+    ],
+    "g": [
+      "communication path",
+      "communication channel"
+    ],
+    "g_th": [
+      "เส้นทางการสื่อสาร",
+      "ช่องทางการสื่อสาร"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_133.json",
+    "bank_index": 52,
+    "entry_key": "ファイアリング",
+    "term": "ファイアリング",
+    "reading": "ファイアリング",
+    "seq": 2393680,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "firing",
+        "context": {
+          "term": "ファイアリング",
+          "reading": "ファイアリング"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "igniting",
+        "context": {
+          "term": "ファイアリング",
+          "reading": "ファイアリング"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "kindling",
+        "context": {
+          "term": "ファイアリング",
+          "reading": "ファイアリング"
+        }
+      }
+    ],
+    "g": [
+      "firing",
+      "igniting",
+      "kindling"
+    ],
+    "g_th": [
+      "การจุดไฟ",
+      "การติดไฟ",
+      "การก่อไฟ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_133.json",
+    "bank_index": 53,
+    "entry_key": "ファイヤリング",
+    "term": "ファイヤリング",
+    "reading": "ファイヤリング",
+    "seq": 2393680,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "firing",
+        "context": {
+          "term": "ファイヤリング",
+          "reading": "ファイヤリング"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "igniting",
+        "context": {
+          "term": "ファイヤリング",
+          "reading": "ファイヤリング"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "kindling",
+        "context": {
+          "term": "ファイヤリング",
+          "reading": "ファイヤリング"
+        }
+      }
+    ],
+    "g": [
+      "firing",
+      "igniting",
+      "kindling"
+    ],
+    "g_th": [
+      "การจุดไฟ",
+      "การติดไฟ",
+      "การก่อไฟ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_133.json",
+    "bank_index": 54,
+    "entry_key": "サスティーン",
+    "term": "サスティーン",
+    "reading": "サスティーン",
+    "seq": 2393690,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "sustain",
+        "context": {
+          "term": "サスティーン",
+          "reading": "サスティーン"
+        }
+      }
+    ],
+    "g": [
+      "sustain"
+    ],
+    "g_th": [
+      "การลากเสียง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_133.json",
+    "bank_index": 55,
+    "entry_key": "サスティン",
+    "term": "サスティン",
+    "reading": "サスティン",
+    "seq": 2393690,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "sustain",
+        "context": {
+          "term": "サスティン",
+          "reading": "サスティン"
+        }
+      }
+    ],
+    "g": [
+      "sustain"
+    ],
+    "g_th": [
+      "การลากเสียง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_133.json",
+    "bank_index": 56,
+    "entry_key": "サステイン",
+    "term": "サステイン",
+    "reading": "サステイン",
+    "seq": 2393690,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "sustain",
+        "context": {
+          "term": "サステイン",
+          "reading": "サステイン"
+        }
+      }
+    ],
+    "g": [
+      "sustain"
+    ],
+    "g_th": [
+      "การลากเสียง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_133.json",
+    "bank_index": 60,
+    "entry_key": "裁判所庁舎",
+    "term": "裁判所庁舎",
+    "reading": "さいばんしょちょうしゃ",
+    "seq": 2393730,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "court; courthouse",
+        "context": {
+          "term": "裁判所庁舎",
+          "reading": "さいばんしょちょうしゃ"
+        }
+      }
+    ],
+    "g": [
+      "courthouse"
+    ],
+    "g_th": [
+      "ที่ทำการศาล"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "court; courthouse"
+    ],
+    "xr_th": [
+      "ศาล; อาคารศาล"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_133.json",
+    "bank_index": 64,
+    "entry_key": "死刑宣告",
+    "term": "死刑宣告",
+    "reading": "しけいせんこく",
+    "seq": 2393740,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "death sentence",
+        "context": {
+          "term": "死刑宣告",
+          "reading": "しけいせんこく"
+        }
+      }
+    ],
+    "g": [
+      "death sentence"
+    ],
+    "g_th": [
+      "คำพิพากษาประหารชีวิต"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "death sentence"
+    ],
+    "xr_th": [
+      "โทษประหารชีวิต"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_133.json",
+    "bank_index": 66,
+    "entry_key": "訴追者",
+    "term": "訴追者",
+    "reading": "そついしゃ",
+    "seq": 2393750,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "prosecutor",
+        "context": {
+          "term": "訴追者",
+          "reading": "そついしゃ"
+        }
+      }
+    ],
+    "g": [
+      "prosecutor"
+    ],
+    "g_th": [
+      "อัยการ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_133.json",
+    "bank_index": 74,
+    "entry_key": "デカ",
+    "term": "デカ",
+    "reading": "デカ",
+    "seq": 2393800,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "10^1",
+        "context": {
+          "term": "デカ",
+          "reading": "デカ"
+        }
+      }
+    ],
+    "g": [
+      "deca-",
+      "10^1"
+    ],
+    "g_th": [
+      "เดคา-",
+      "10¹"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_133.json",
+    "bank_index": 82,
+    "entry_key": "足が重い",
+    "term": "足が重い",
+    "reading": "あしがおもい",
+    "seq": 2393870,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "reluctant",
+        "context": {
+          "term": "足が重い",
+          "reading": "あしがおもい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "unwilling",
+        "context": {
+          "term": "足が重い",
+          "reading": "あしがおもい"
+        }
+      }
+    ],
+    "g": [
+      "heavy-footed",
+      "slow of foot",
+      "reluctant",
+      "disinclined",
+      "unwilling"
+    ],
+    "g_th": [
+      "เดินเสียงดัง",
+      "เดินช้า",
+      "ไม่เต็มใจ",
+      "ไม่เต็มใจ",
+      "ไม่ยินดี"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "reluctant to; not inclined to; disinclined; unwilling"
+    ],
+    "xr_th": [
+      "ลังเล; ไม่โน้มเอียง; ไม่เต็มใจ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_133.json",
+    "bank_index": 86,
+    "entry_key": "いい加減にしろ",
+    "term": "いい加減にしろ",
+    "reading": "いいかげんにしろ",
+    "seq": 2393900,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "cut it out!",
+        "context": {
+          "term": "いい加減にしろ",
+          "reading": "いいかげんにしろ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "shape up!; act properly!",
+        "context": {
+          "term": "いい加減にしろ",
+          "reading": "いいかげんにしろ"
+        }
+      }
+    ],
+    "g": [
+      "that's enough!",
+      "cut it out!",
+      "get a life!"
+    ],
+    "g_th": [
+      "พอได้แล้ว!",
+      "เลิกทำได้แล้ว!",
+      "ทำตัวให้มันดี ๆ หน่อย!"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "shape up!; act properly!"
+    ],
+    "xr_th": [
+      "ทำตัวให้ดีขึ้น!; ประพฤติตัวให้เหมาะสม!"
+    ],
+    "ex": [
+      {
+        "ja": "いい加減にしろっつの。恵子さん、嫌がってるだろ。",
+        "en": "I said 'Quit it'. Can't you see Keiko hates that?"
+      }
+    ],
+    "ex_th": [
+      "บอกว่าให้พอได้แล้วไงล่ะ คุณเคโกะเขาไม่ชอบอยู่นะ เห็นไหม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_133.json",
+    "bank_index": 93,
+    "entry_key": "訳する",
+    "term": "訳する",
+    "reading": "やくする",
+    "seq": 2393930,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to translate",
+        "context": {
+          "term": "訳する",
+          "reading": "やくする"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to interpret",
+        "context": {
+          "term": "訳する",
+          "reading": "やくする"
+        }
+      }
+    ],
+    "g": [
+      "to translate",
+      "to interpret"
+    ],
+    "g_th": [
+      "แปล",
+      "ตีความ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_133.json",
+    "bank_index": 271,
+    "entry_key": "ないと",
+    "term": "ないと",
+    "reading": "ないと",
+    "seq": 2394710,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "is indispensable",
+        "context": {
+          "term": "ないと",
+          "reading": "ないと"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① have to (verb); must (verb)",
+        "context": {
+          "term": "ないと",
+          "reading": "ないと"
+        }
+      }
+    ],
+    "g": [
+      "have to (do, be)",
+      "must (do, be)",
+      "is indispensable",
+      "is absolutely necessary"
+    ],
+    "g_th": [
+      "ต้องทำ; ต้องเป็น",
+      "ต้องทำ; ต้องเป็น",
+      "ขาดไม่ได้",
+      "จำเป็นอย่างยิ่ง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "at sentence end; after the -nai stem of a verb or adjective",
+      "at sentence end; after the -nai stem of a verb or adjective"
+    ],
+    "n_th": [
+      "วางท้ายประโยค หรือหลังรากปฏิเสธของกริยาหรือคำคุณศัพท์",
+      "วางท้ายประโยค หรือหลังรากปฏิเสธของกริยาหรือคำคุณศัพท์"
+    ],
+    "xr": [
+      "① have to (verb); must (verb)",
+      "② is indispensable; absolutely necessary"
+    ],
+    "xr_th": [
+      "① ต้อง (ทำกริยา); จำเป็นต้อง (ทำกริยา)",
+      "② ขาดไม่ได้; จำเป็นอย่างยิ่ง"
+    ],
+    "ex": [
+      {
+        "ja": "もう行かないと。",
+        "en": "Got to go now."
+      }
+    ],
+    "ex_th": [
+      "ต้องไปแล้ว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_133.json",
+    "bank_index": 477,
+    "entry_key": "ビッチ",
+    "term": "ビッチ",
+    "reading": "ビッチ",
+    "seq": 2395870,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "slut",
+        "context": {
+          "term": "ビッチ",
+          "reading": "ビッチ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "bitch",
+        "context": {
+          "term": "ビッチ",
+          "reading": "ビッチ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "witch",
+        "context": {
+          "term": "ビッチ",
+          "reading": "ビッチ"
+        }
+      }
+    ],
+    "g": [
+      "slut",
+      "floozie",
+      "ho",
+      "easy lay",
+      "bitch",
+      "witch",
+      "overbearing woman"
+    ],
+    "g_th": [
+      "หญิงสำส่อน",
+      "หญิงสำส่อน",
+      "โฮ (คำอุทาน)",
+      "คนที่ยอมมีเพศสัมพันธ์ได้ง่าย",
+      "นังสารเลว",
+      "แม่มด",
+      "ผู้หญิงวางอำนาจ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_133.json",
+    "bank_index": 1177,
+    "entry_key": "流線",
+    "term": "流線",
+    "reading": "りゅうせん",
+    "seq": 2399470,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "motion lines",
+        "context": {
+          "term": "流線",
+          "reading": "りゅうせん"
+        }
+      }
+    ],
+    "g": [
+      "streamline",
+      "speed lines",
+      "motion lines"
+    ],
+    "g_th": [
+      "ทำให้มีประสิทธิภาพ",
+      "เส้นแสดงความเร็ว",
+      "เส้นแสดงการเคลื่อนไหว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_134.json",
+    "bank_index": 22,
+    "entry_key": "技術的解決策",
+    "term": "技術的解決策",
+    "reading": "ぎじゅつてきかいけつさく",
+    "seq": 2403640,
+    "needs": [
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "A fault common to scientists is mistakenly believing that every problem has a technical solution.",
+        "context": {
+          "term": "技術的解決策",
+          "reading": "ぎじゅつてきかいけつさく",
+          "japanese_example": "科学者の通弊は、あらゆる問題に技術的解決策があると誤認すること。"
+        }
+      }
+    ],
+    "g": [
+      "technological solution",
+      "technical answer"
+    ],
+    "g_th": [
+      "แนวทางแก้ปัญหาทางเทคโนโลยี",
+      "คำตอบทางเทคนิค"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "科学者の通弊は、あらゆる問題に技術的解決策があると誤認すること。",
+        "en": "A fault common to scientists is mistakenly believing that every problem has a technical solution."
+      }
+    ],
+    "ex_th": [
+      "ข้อผิดพลาดที่พบได้ทั่วไปในหมู่นักวิทยาศาสตร์คือการเข้าใจผิดว่าทุกปัญหามีวิธีแก้ทางเทคนิค"
+    ]
+  },
+  {
+    "bank_file": "term_bank_134.json",
+    "bank_index": 23,
+    "entry_key": "喫煙コーナー",
+    "term": "喫煙コーナー",
+    "reading": "きつえんコーナー",
+    "seq": 2403650,
+    "needs": [
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "The compromise which permits a smoker to smoke in the smoking corner was born after heated discussion.",
+        "context": {
+          "term": "喫煙コーナー",
+          "reading": "きつえんコーナー",
+          "japanese_example": "激論の後、喫煙者に喫煙コーナーでの喫煙を許す妥協案が生まれた。"
+        }
+      }
+    ],
+    "g": [
+      "smoking corner"
+    ],
+    "g_th": [
+      "มุมสูบบุหรี่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "激論の後、喫煙者に喫煙コーナーでの喫煙を許す妥協案が生まれた。",
+        "en": "The compromise which permits a smoker to smoke in the smoking corner was born after heated discussion."
+      }
+    ],
+    "ex_th": [
+      "หลังจากถกเถียงกันอย่างดุเดือด ก็ได้ข้อประนีประนอมที่อนุญาตให้ผู้สูบบุหรี่สูบได้ในมุมสูบบุหรี่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_134.json",
+    "bank_index": 24,
+    "entry_key": "泣いても笑っても",
+    "term": "泣いても笑っても",
+    "reading": "ないてもわらっても",
+    "seq": 2403660,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "in any event",
+        "context": {
+          "term": "泣いても笑っても",
+          "reading": "ないてもわらっても"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "in any case",
+        "context": {
+          "term": "泣いても笑っても",
+          "reading": "ないてもわらっても"
+        }
+      }
+    ],
+    "g": [
+      "whether you like it or not",
+      "no matter what one may do",
+      "in any event",
+      "in any case"
+    ],
+    "g_th": [
+      "ไม่ว่าคุณจะชอบหรือไม่",
+      "ไม่ว่าจะทำอย่างไร",
+      "ไม่ว่าอย่างไรก็ตาม",
+      "ไม่ว่ากรณีใด"
+    ],
+    "ig": [
+      "whether you laugh or cry"
+    ],
+    "ig_th": [
+      "ไม่ว่าจะหัวเราะหรือร้องไห้"
+    ],
+    "n": [
+      "used when something is drawing near or coming to an end"
+    ],
+    "n_th": [
+      "ใช้เมื่อบางสิ่งกำลังใกล้เข้ามาหรือกำลังจะสิ้นสุด"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "泣いても笑ってもあと一日。",
+        "en": "There is only one day left, whether we like it or not."
+      }
+    ],
+    "ex_th": [
+      "ไม่ว่าเราจะชอบหรือไม่ ก็เหลือเวลาอีกเพียงหนึ่งวัน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_134.json",
+    "bank_index": 25,
+    "entry_key": "一升",
+    "term": "一升",
+    "reading": "ひとます",
+    "seq": 2403670,
+    "needs": [
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "Begin to write, leaving one space blank.",
+        "context": {
+          "term": "一升",
+          "reading": "ひとます",
+          "japanese_example": "１ます空けて書き出しなさい。"
+        }
+      }
+    ],
+    "g": [
+      "one square on a grid",
+      "one cell of a grid"
+    ],
+    "g_th": [
+      "หนึ่งช่องสี่เหลี่ยมในตาราง",
+      "หนึ่งช่องในตาราง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "１ます空けて書き出しなさい。",
+        "en": "Begin to write, leaving one space blank."
+      }
+    ],
+    "ex_th": [
+      "เริ่มเขียนโดยเว้นว่างไว้หนึ่งช่อง"
+    ]
+  }
+]

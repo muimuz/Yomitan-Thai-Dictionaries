@@ -1,0 +1,4499 @@
+[
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1713,
+    "entry_key": "山地帯",
+    "seq": 2579850,
+    "term": "山地帯",
+    "reading": "さんちたい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "montane zone",
+      "mountain zone"
+    ],
+    "g_th": [
+      "เขตภูเขาสูง",
+      "เขตภูเขา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1715,
+    "entry_key": "震度階級",
+    "seq": 2579860,
+    "term": "震度階級",
+    "reading": "しんどかいきゅう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "seismic intensity scale"
+    ],
+    "n": [
+      "the Japanese scale ranges from level 0 (\"imperceptible\") to level 7 (\"disastrous\")"
+    ],
+    "xr": [
+      "seismic intensity"
+    ],
+    "g_th": [
+      "มาตรวัดความรุนแรงแผ่นดินไหว"
+    ],
+    "n_th": [
+      "มาตรวัดญี่ปุ่นมีระดับตั้งแต่ 0 ซึ่งแทบไม่รู้สึก ไปจนถึง 7 ซึ่งร้ายแรงมาก"
+    ],
+    "xr_th": [
+      "ความรุนแรงของแผ่นดินไหว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1716,
+    "entry_key": "緩急記号",
+    "seq": 2579870,
+    "term": "緩急記号",
+    "reading": "かんきゅうきごう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "tempo indication",
+      "tempo marking",
+      "(a) tempo"
+    ],
+    "xr": [
+      "tempo marking; tempo indication"
+    ],
+    "g_th": [
+      "เครื่องหมายกำหนดจังหวะ",
+      "เครื่องหมายกำหนดจังหวะ",
+      "จังหวะ"
+    ],
+    "xr_th": [
+      "เครื่องหมายกำหนดจังหวะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1718,
+    "entry_key": "ゴホン",
+    "seq": 2579880,
+    "term": "ゴホン",
+    "reading": "ゴホン",
+    "pos": [
+      "int"
+    ],
+    "g": [
+      "cough",
+      "ahem"
+    ],
+    "g_th": [
+      "ไอ",
+      "แฮ่ม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1719,
+    "entry_key": "ごほん",
+    "seq": 2579880,
+    "term": "ごほん",
+    "reading": "ごほん",
+    "pos": [
+      "int"
+    ],
+    "g": [
+      "cough",
+      "ahem"
+    ],
+    "g_th": [
+      "ไอ",
+      "แฮ่ม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1720,
+    "entry_key": "コホン",
+    "seq": 2579880,
+    "term": "コホン",
+    "reading": "コホン",
+    "pos": [
+      "int"
+    ],
+    "g": [
+      "cough",
+      "ahem"
+    ],
+    "g_th": [
+      "ไอ",
+      "แฮ่ม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1721,
+    "entry_key": "こほん",
+    "seq": 2579880,
+    "term": "こほん",
+    "reading": "こほん",
+    "pos": [
+      "int"
+    ],
+    "g": [
+      "cough",
+      "ahem"
+    ],
+    "g_th": [
+      "ไอ",
+      "แฮ่ม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1722,
+    "entry_key": "大和政権",
+    "seq": 2579890,
+    "term": "大和政権",
+    "reading": "やまとせいけん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Yamato court"
+    ],
+    "xr": [
+      "Yamato state; Yamato polity"
+    ],
+    "g_th": [
+      "ราชสำนักยามาโตะ"
+    ],
+    "xr_th": [
+      "รัฐยามาโตะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1723,
+    "entry_key": "ヤマト政権",
+    "seq": 2579890,
+    "term": "ヤマト政権",
+    "reading": "ヤマトせいけん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Yamato court"
+    ],
+    "xr": [
+      "Yamato state; Yamato polity"
+    ],
+    "g_th": [
+      "ราชสำนักยามาโตะ"
+    ],
+    "xr_th": [
+      "รัฐยามาโตะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1726,
+    "entry_key": "大化前代",
+    "seq": 2579900,
+    "term": "大化前代",
+    "reading": "たいかぜんだい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "period in the sixth and seventh centuries prior to the Taika reform"
+    ],
+    "g_th": [
+      "ช่วงศตวรรษที่หกและเจ็ดก่อนการปฏิรูปไทกะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1727,
+    "entry_key": "ご本",
+    "seq": 2579910,
+    "term": "ご本",
+    "reading": "ごほん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "book"
+    ],
+    "xr": [
+      "① book; volume; script"
+    ],
+    "g_th": [
+      "หนังสือ"
+    ],
+    "xr_th": [
+      "① หนังสือ; เล่ม; บทเขียน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1728,
+    "entry_key": "御本",
+    "seq": 2579910,
+    "term": "御本",
+    "reading": "ごほん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "book"
+    ],
+    "xr": [
+      "① book; volume; script"
+    ],
+    "g_th": [
+      "หนังสือ"
+    ],
+    "xr_th": [
+      "① หนังสือ; เล่ม; บทเขียน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1729,
+    "entry_key": "トランクイロ",
+    "seq": 2579920,
+    "term": "トランクイロ",
+    "reading": "トランクイロ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "tranquillo"
+    ],
+    "g_th": [
+      "อย่างสงบ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1730,
+    "entry_key": "トランキロ",
+    "seq": 2579920,
+    "term": "トランキロ",
+    "reading": "トランキロ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "tranquillo"
+    ],
+    "g_th": [
+      "อย่างสงบ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1731,
+    "entry_key": "トランクィロ",
+    "seq": 2579920,
+    "term": "トランクィロ",
+    "reading": "トランクィロ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "tranquillo"
+    ],
+    "g_th": [
+      "อย่างสงบ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1732,
+    "entry_key": "トランクィッロ",
+    "seq": 2579920,
+    "term": "トランクィッロ",
+    "reading": "トランクィッロ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "tranquillo"
+    ],
+    "g_th": [
+      "อย่างสงบ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1733,
+    "entry_key": "雲級図",
+    "seq": 2579930,
+    "term": "雲級図",
+    "reading": "うんきゅうず",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cloud atlas"
+    ],
+    "g_th": [
+      "แอตลาสเมฆ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1735,
+    "entry_key": "あえか",
+    "seq": 2579940,
+    "term": "あえか",
+    "reading": "あえか",
+    "pos": [
+      "adj-na"
+    ],
+    "g": [
+      "delicate",
+      "gentle",
+      "fleeting"
+    ],
+    "g_th": [
+      "ละเอียดอ่อน",
+      "อ่อนโยน",
+      "ชั่วครู่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1736,
+    "entry_key": "上枝",
+    "seq": 2579960,
+    "term": "上枝",
+    "reading": "うわえだ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "upper branches of a tree"
+    ],
+    "xr": [
+      "lower branches of a tree"
+    ],
+    "g_th": [
+      "กิ่งไม้ส่วนบน"
+    ],
+    "xr_th": [
+      "กิ่งไม้ส่วนล่าง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1737,
+    "entry_key": "上枝",
+    "seq": 2579960,
+    "term": "上枝",
+    "reading": "うわえ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "upper branches of a tree"
+    ],
+    "xr": [
+      "lower branches of a tree"
+    ],
+    "g_th": [
+      "กิ่งไม้ส่วนบน"
+    ],
+    "xr_th": [
+      "กิ่งไม้ส่วนล่าง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1738,
+    "entry_key": "上枝",
+    "seq": 2579960,
+    "term": "上枝",
+    "reading": "ほつえ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "upper branches of a tree"
+    ],
+    "xr": [
+      "lower branches of a tree"
+    ],
+    "g_th": [
+      "กิ่งไม้ส่วนบน"
+    ],
+    "xr_th": [
+      "กิ่งไม้ส่วนล่าง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1739,
+    "entry_key": "秀つ枝",
+    "seq": 2579960,
+    "term": "秀つ枝",
+    "reading": "ほつえ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "upper branches of a tree"
+    ],
+    "xr": [
+      "lower branches of a tree"
+    ],
+    "g_th": [
+      "กิ่งไม้ส่วนบน"
+    ],
+    "xr_th": [
+      "กิ่งไม้ส่วนล่าง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1740,
+    "entry_key": "下枝",
+    "seq": 2579970,
+    "term": "下枝",
+    "reading": "したえだ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "lower branches of a tree"
+    ],
+    "xr": [
+      "upper branches of a tree"
+    ],
+    "g_th": [
+      "กิ่งไม้ส่วนล่าง"
+    ],
+    "xr_th": [
+      "กิ่งไม้ส่วนบน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1741,
+    "entry_key": "下枝",
+    "seq": 2579970,
+    "term": "下枝",
+    "reading": "したえ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "lower branches of a tree"
+    ],
+    "xr": [
+      "upper branches of a tree"
+    ],
+    "g_th": [
+      "กิ่งไม้ส่วนล่าง"
+    ],
+    "xr_th": [
+      "กิ่งไม้ส่วนบน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1742,
+    "entry_key": "下枝",
+    "seq": 2579970,
+    "term": "下枝",
+    "reading": "しずえ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "lower branches of a tree"
+    ],
+    "xr": [
+      "upper branches of a tree"
+    ],
+    "g_th": [
+      "กิ่งไม้ส่วนล่าง"
+    ],
+    "xr_th": [
+      "กิ่งไม้ส่วนบน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1743,
+    "entry_key": "外山",
+    "seq": 2579980,
+    "term": "外山",
+    "reading": "とやま",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "nearby mountain",
+      "mountain near a human settlement"
+    ],
+    "g_th": [
+      "ภูเขาใกล้เคียง",
+      "ภูเขาใกล้ชุมชน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1744,
+    "entry_key": "友千鳥",
+    "seq": 2579990,
+    "term": "友千鳥",
+    "reading": "ともちどり",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "flocking plovers",
+      "flock of plovers"
+    ],
+    "xr": [
+      "plover"
+    ],
+    "g_th": [
+      "ฝูงนกหัวโต",
+      "ฝูงนกหัวโต"
+    ],
+    "xr_th": [
+      "นกหัวโต"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1745,
+    "entry_key": "友鵆",
+    "seq": 2579990,
+    "term": "友鵆",
+    "reading": "ともちどり",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "flocking plovers",
+      "flock of plovers"
+    ],
+    "xr": [
+      "plover"
+    ],
+    "g_th": [
+      "ฝูงนกหัวโต",
+      "ฝูงนกหัวโต"
+    ],
+    "xr_th": [
+      "นกหัวโต"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1746,
+    "entry_key": "千草色",
+    "seq": 2580000,
+    "term": "千草色",
+    "reading": "ちぐさいろ",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "g": [
+      "light greenish-blue"
+    ],
+    "g_th": [
+      "สีเขียวอมฟ้าอ่อน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1747,
+    "entry_key": "幾重にも",
+    "seq": 2580010,
+    "term": "幾重にも",
+    "reading": "いくえにも",
+    "pos": [
+      "adv"
+    ],
+    "g": [
+      "repeatedly",
+      "over and over again",
+      "several layers deep",
+      "layer upon layer",
+      "row upon row",
+      "(folding) several times"
+    ],
+    "g_th": [
+      "ซ้ำไปซ้ำมา",
+      "ซ้ำแล้วซ้ำเล่า",
+      "ลึกลงไปหลายชั้น",
+      "ซ้อนกันหลายชั้น",
+      "เรียงเป็นแถวซ้อนกัน",
+      "หลายทบ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1748,
+    "entry_key": "いく重にも",
+    "seq": 2580010,
+    "term": "いく重にも",
+    "reading": "いくえにも",
+    "pos": [
+      "adv"
+    ],
+    "g": [
+      "repeatedly",
+      "over and over again",
+      "several layers deep",
+      "layer upon layer",
+      "row upon row",
+      "(folding) several times"
+    ],
+    "g_th": [
+      "ซ้ำไปซ้ำมา",
+      "ซ้ำแล้วซ้ำเล่า",
+      "ลึกลงไปหลายชั้น",
+      "ซ้อนกันหลายชั้น",
+      "เรียงเป็นแถวซ้อนกัน",
+      "หลายทบ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1749,
+    "entry_key": "千重",
+    "seq": 2580020,
+    "term": "千重",
+    "reading": "ちえ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "many layers",
+      "many piles"
+    ],
+    "g_th": [
+      "หลายชั้น",
+      "กองซ้อนหลายกอง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1750,
+    "entry_key": "垂乳女",
+    "seq": 2580030,
+    "term": "垂乳女",
+    "reading": "たらちめ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "mother"
+    ],
+    "xr": [
+      "mother; father; parents"
+    ],
+    "g_th": [
+      "แม่"
+    ],
+    "xr_th": [
+      "แม่; พ่อ; ผู้ปกครอง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1751,
+    "entry_key": "足乳女",
+    "seq": 2580030,
+    "term": "足乳女",
+    "reading": "たらちめ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "mother"
+    ],
+    "xr": [
+      "mother; father; parents"
+    ],
+    "g_th": [
+      "แม่"
+    ],
+    "xr_th": [
+      "แม่; พ่อ; ผู้ปกครอง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1752,
+    "entry_key": "垂乳根",
+    "seq": 2580040,
+    "term": "垂乳根",
+    "reading": "たらちね",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "mother",
+      "father",
+      "parents"
+    ],
+    "g_th": [
+      "แม่",
+      "พ่อ",
+      "พ่อแม่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1754,
+    "entry_key": "田の面",
+    "seq": 2580050,
+    "term": "田の面",
+    "reading": "たのも",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "surface of a rice paddy"
+    ],
+    "g_th": [
+      "ผิวนาข้าว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1755,
+    "entry_key": "田の面",
+    "seq": 2580050,
+    "term": "田の面",
+    "reading": "たのむ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "surface of a rice paddy"
+    ],
+    "g_th": [
+      "ผิวนาข้าว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1756,
+    "entry_key": "敷島の道",
+    "seq": 2580060,
+    "term": "敷島の道",
+    "reading": "しきしまのみち",
+    "pos": [
+      "exp",
+      "n"
+    ],
+    "g": [
+      "the art of classical Japanese poetry"
+    ],
+    "g_th": [
+      "ศิลปะการประพันธ์บทกวีญี่ปุ่นคลาสสิก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1758,
+    "entry_key": "大和国家",
+    "seq": 2580070,
+    "term": "大和国家",
+    "reading": "やまとこっか",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Yamato state",
+      "Yamato polity"
+    ],
+    "ig": [
+      "earliest known Japanese polity founded between the 4th and 7th centuries"
+    ],
+    "g_th": [
+      "รัฐยามาโตะ",
+      "รัฐยามาโตะ"
+    ],
+    "ig_th": [
+      "รัฐญี่ปุ่นยุคแรกสุดที่รู้จัก ก่อตั้งระหว่างศตวรรษที่สี่ถึงเจ็ด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1760,
+    "entry_key": "敷島",
+    "seq": 2580080,
+    "term": "敷島",
+    "reading": "しきしま",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Yamato (province)",
+      "Japan",
+      "the art of classical Japanese poetry"
+    ],
+    "xr": [
+      "② Yamato (former province located in present-day Nara Prefecture)",
+      "the art of classical Japanese poetry"
+    ],
+    "g_th": [
+      "แคว้นยามาโตะ",
+      "ประเทศญี่ปุ่น",
+      "ศิลปะการประพันธ์บทกวีญี่ปุ่นคลาสสิก"
+    ],
+    "xr_th": [
+      "② ยามาโตะ แคว้นเดิมซึ่งปัจจุบันคือจังหวัดนาระ",
+      "ศิลปะการประพันธ์บทกวีญี่ปุ่นคลาสสิก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1761,
+    "entry_key": "磯城島",
+    "seq": 2580080,
+    "term": "磯城島",
+    "reading": "しきしま",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Yamato (province)",
+      "Japan",
+      "the art of classical Japanese poetry"
+    ],
+    "xr": [
+      "② Yamato (former province located in present-day Nara Prefecture)",
+      "the art of classical Japanese poetry"
+    ],
+    "g_th": [
+      "แคว้นยามาโตะ",
+      "ประเทศญี่ปุ่น",
+      "ศิลปะการประพันธ์บทกวีญี่ปุ่นคลาสสิก"
+    ],
+    "xr_th": [
+      "② ยามาโตะ แคว้นเดิมซึ่งปัจจุบันคือจังหวัดนาระ",
+      "ศิลปะการประพันธ์บทกวีญี่ปุ่นคลาสสิก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1764,
+    "entry_key": "早蕨",
+    "seq": 2580090,
+    "term": "早蕨",
+    "reading": "さわらび",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "freshly budded bracken"
+    ],
+    "xr": [
+      "bracken"
+    ],
+    "g_th": [
+      "เฟิร์นก้านดำที่เพิ่งแตกยอด"
+    ],
+    "xr_th": [
+      "เฟิร์นก้านดำ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1765,
+    "entry_key": "小夜嵐",
+    "seq": 2580100,
+    "term": "小夜嵐",
+    "reading": "さよあらし",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "strong nighttime wind"
+    ],
+    "g_th": [
+      "ลมกลางคืนที่พัดแรง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1766,
+    "entry_key": "差し含む",
+    "seq": 2580110,
+    "term": "差し含む",
+    "reading": "さしぐむ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "to be moved to tears"
+    ],
+    "xr": [
+      "to have tears in one's eyes; to be moved to tears"
+    ],
+    "g_th": [
+      "ซาบซึ้งจนน้ำตาคลอ"
+    ],
+    "xr_th": [
+      "น้ำตาคลอ; ซาบซึ้งจนน้ำตาไหล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1767,
+    "entry_key": "差しぐむ",
+    "seq": 2580110,
+    "term": "差しぐむ",
+    "reading": "さしぐむ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "to be moved to tears"
+    ],
+    "xr": [
+      "to have tears in one's eyes; to be moved to tears"
+    ],
+    "g_th": [
+      "ซาบซึ้งจนน้ำตาคลอ"
+    ],
+    "xr_th": [
+      "น้ำตาคลอ; ซาบซึ้งจนน้ำตาไหล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1768,
+    "entry_key": "ぐむ",
+    "seq": 2580120,
+    "term": "ぐむ",
+    "reading": "ぐむ",
+    "pos": [
+      "suf",
+      "v5m"
+    ],
+    "g": [
+      "to appear",
+      "to start to appear",
+      "to show signs of appearing"
+    ],
+    "n": [
+      "after a noun"
+    ],
+    "xr": [
+      "to bud; to sprout",
+      "to have tears in one's eyes; to be moved to tears"
+    ],
+    "g_th": [
+      "ปรากฏ",
+      "เริ่มปรากฏ",
+      "เริ่มมีเค้าปรากฏ"
+    ],
+    "n_th": [
+      "ใช้ต่อท้ายคำนาม"
+    ],
+    "xr_th": [
+      "แตกหน่อ; ผลิยอด",
+      "น้ำตาคลอ; ซาบซึ้งจนน้ำตาไหล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1769,
+    "entry_key": "耀う",
+    "seq": 2580130,
+    "term": "耀う",
+    "reading": "かがよう",
+    "pos": [
+      "v5u",
+      "vi"
+    ],
+    "g": [
+      "to shimmer",
+      "to sparkle"
+    ],
+    "g_th": [
+      "ระยิบระยับ",
+      "ส่องประกาย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1770,
+    "entry_key": "赫う",
+    "seq": 2580130,
+    "term": "赫う",
+    "reading": "かがよう",
+    "pos": [
+      "v5u",
+      "vi"
+    ],
+    "g": [
+      "to shimmer",
+      "to sparkle"
+    ],
+    "g_th": [
+      "ระยิบระยับ",
+      "ส่องประกาย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1771,
+    "entry_key": "乙女子",
+    "seq": 2580140,
+    "term": "乙女子",
+    "reading": "おとめご",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "girl",
+      "maiden"
+    ],
+    "xr": [
+      "(young) girl; maiden; young lady"
+    ],
+    "g_th": [
+      "เด็กหญิง",
+      "หญิงสาว"
+    ],
+    "xr_th": [
+      "เด็กสาว; หญิงสาว; สุภาพสตรีวัยเยาว์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1772,
+    "entry_key": "少女子",
+    "seq": 2580140,
+    "term": "少女子",
+    "reading": "おとめご",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "girl",
+      "maiden"
+    ],
+    "xr": [
+      "(young) girl; maiden; young lady"
+    ],
+    "g_th": [
+      "เด็กหญิง",
+      "หญิงสาว"
+    ],
+    "xr_th": [
+      "เด็กสาว; หญิงสาว; สุภาพสตรีวัยเยาว์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1773,
+    "entry_key": "奥つ城所",
+    "seq": 2580160,
+    "term": "奥つ城所",
+    "reading": "おくつきどころ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "graveyard",
+      "cemetery"
+    ],
+    "g_th": [
+      "สุสาน",
+      "สุสาน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1775,
+    "entry_key": "後ろ影",
+    "seq": 2580170,
+    "term": "後ろ影",
+    "reading": "うしろかげ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "form of a retreating person's body"
+    ],
+    "g_th": [
+      "รูปร่างของคนที่กำลังถอยห่าง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1776,
+    "entry_key": "弥",
+    "seq": 2580180,
+    "term": "弥",
+    "reading": "いや",
+    "pos": [
+      "adv"
+    ],
+    "g": [
+      "more and more",
+      "increasingly",
+      "extremely",
+      "very"
+    ],
+    "xr": [
+      "① more and more; all the more; increasingly"
+    ],
+    "g_th": [
+      "มากขึ้นเรื่อยๆ",
+      "มากขึ้นเรื่อยๆ",
+      "อย่างยิ่งยวด",
+      "มาก"
+    ],
+    "xr_th": [
+      "① มากขึ้นเรื่อย ๆ; ยิ่งขึ้น; เพิ่มขึ้น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1777,
+    "entry_key": "弥",
+    "seq": 2580180,
+    "term": "弥",
+    "reading": "いよ",
+    "pos": [
+      "adv"
+    ],
+    "g": [
+      "more and more",
+      "increasingly",
+      "extremely",
+      "very"
+    ],
+    "xr": [
+      "① more and more; all the more; increasingly"
+    ],
+    "g_th": [
+      "มากขึ้นเรื่อยๆ",
+      "มากขึ้นเรื่อยๆ",
+      "อย่างยิ่งยวด",
+      "มาก"
+    ],
+    "xr_th": [
+      "① มากขึ้นเรื่อย ๆ; ยิ่งขึ้น; เพิ่มขึ้น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1778,
+    "entry_key": "弥",
+    "seq": 2580180,
+    "term": "弥",
+    "reading": "よ",
+    "pos": [
+      "adv"
+    ],
+    "g": [
+      "more and more",
+      "increasingly",
+      "extremely",
+      "very"
+    ],
+    "xr": [
+      "① more and more; all the more; increasingly"
+    ],
+    "g_th": [
+      "มากขึ้นเรื่อยๆ",
+      "มากขึ้นเรื่อยๆ",
+      "อย่างยิ่งยวด",
+      "มาก"
+    ],
+    "xr_th": [
+      "① มากขึ้นเรื่อย ๆ; ยิ่งขึ้น; เพิ่มขึ้น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1779,
+    "entry_key": "弥",
+    "seq": 2580180,
+    "term": "弥",
+    "reading": "いよよ",
+    "pos": [
+      "adv"
+    ],
+    "g": [
+      "more and more",
+      "increasingly",
+      "extremely",
+      "very"
+    ],
+    "xr": [
+      "① more and more; all the more; increasingly"
+    ],
+    "g_th": [
+      "มากขึ้นเรื่อยๆ",
+      "มากขึ้นเรื่อยๆ",
+      "อย่างยิ่งยวด",
+      "มาก"
+    ],
+    "xr_th": [
+      "① มากขึ้นเรื่อย ๆ; ยิ่งขึ้น; เพิ่มขึ้น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1780,
+    "entry_key": "愈",
+    "seq": 2580180,
+    "term": "愈",
+    "reading": "いよよ",
+    "pos": [
+      "adv"
+    ],
+    "g": [
+      "more and more",
+      "increasingly",
+      "extremely",
+      "very"
+    ],
+    "xr": [
+      "① more and more; all the more; increasingly"
+    ],
+    "g_th": [
+      "มากขึ้นเรื่อยๆ",
+      "มากขึ้นเรื่อยๆ",
+      "อย่างยิ่งยวด",
+      "มาก"
+    ],
+    "xr_th": [
+      "① มากขึ้นเรื่อย ๆ; ยิ่งขึ้น; เพิ่มขึ้น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1782,
+    "entry_key": "息吹く",
+    "seq": 2580190,
+    "term": "息吹く",
+    "reading": "いぶく",
+    "pos": [
+      "v5k",
+      "vi"
+    ],
+    "g": [
+      "to breathe"
+    ],
+    "g_th": [
+      "หายใจ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1783,
+    "entry_key": "気吹く",
+    "seq": 2580190,
+    "term": "気吹く",
+    "reading": "いぶく",
+    "pos": [
+      "v5k",
+      "vi"
+    ],
+    "g": [
+      "to breathe"
+    ],
+    "g_th": [
+      "หายใจ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1784,
+    "entry_key": "息吹く",
+    "seq": 2580190,
+    "term": "息吹く",
+    "reading": "いふく",
+    "pos": [
+      "v5k",
+      "vi"
+    ],
+    "g": [
+      "to breathe"
+    ],
+    "g_th": [
+      "หายใจ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1785,
+    "entry_key": "気吹く",
+    "seq": 2580190,
+    "term": "気吹く",
+    "reading": "いふく",
+    "pos": [
+      "v5k",
+      "vi"
+    ],
+    "g": [
+      "to breathe"
+    ],
+    "g_th": [
+      "หายใจ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1787,
+    "entry_key": "新玉の",
+    "seq": 2580200,
+    "term": "新玉の",
+    "reading": "あらたまの",
+    "pos": [
+      "exp",
+      "adj-f"
+    ],
+    "g": [
+      "welcome (new year, new spring, etc.)"
+    ],
+    "g_th": [
+      "ต้อนรับ เช่น ปีใหม่หรือฤดูใบไม้ผลิ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1788,
+    "entry_key": "荒玉の",
+    "seq": 2580200,
+    "term": "荒玉の",
+    "reading": "あらたまの",
+    "pos": [
+      "exp",
+      "adj-f"
+    ],
+    "g": [
+      "welcome (new year, new spring, etc.)"
+    ],
+    "g_th": [
+      "ต้อนรับ เช่น ปีใหม่หรือฤดูใบไม้ผลิ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1789,
+    "entry_key": "朝まだき",
+    "seq": 2580210,
+    "term": "朝まだき",
+    "reading": "あさまだき",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "g": [
+      "early morning (before the break of dawn)"
+    ],
+    "g_th": [
+      "เช้ามืดก่อนฟ้าสาง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1790,
+    "entry_key": "浅茅",
+    "seq": 2580220,
+    "term": "浅茅",
+    "reading": "あさじ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "sparsely growing cogon grass",
+      "short cogon grass"
+    ],
+    "n": [
+      "often used in literature as an example of a bleak landscape"
+    ],
+    "xr": [
+      "cogon grass (Imperata cylindrica)"
+    ],
+    "g_th": [
+      "หญ้าคาขึ้นห่าง ๆ",
+      "หญ้าคาเตี้ย"
+    ],
+    "n_th": [
+      "มักใช้ในวรรณกรรมเป็นภาพแทนภูมิทัศน์อันเวิ้งว้าง"
+    ],
+    "xr_th": [
+      "หญ้าคา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1791,
+    "entry_key": "浅茅",
+    "seq": 2580220,
+    "term": "浅茅",
+    "reading": "あさぢ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "sparsely growing cogon grass",
+      "short cogon grass"
+    ],
+    "n": [
+      "often used in literature as an example of a bleak landscape"
+    ],
+    "xr": [
+      "cogon grass (Imperata cylindrica)"
+    ],
+    "g_th": [
+      "หญ้าคาขึ้นห่าง ๆ",
+      "หญ้าคาเตี้ย"
+    ],
+    "n_th": [
+      "มักใช้ในวรรณกรรมเป็นภาพแทนภูมิทัศน์อันเวิ้งว้าง"
+    ],
+    "xr_th": [
+      "หญ้าคา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1793,
+    "entry_key": "朝寒",
+    "seq": 2580230,
+    "term": "朝寒",
+    "reading": "あささむ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "morning cold",
+      "morning chill"
+    ],
+    "xr": [
+      "night cold; chill of night; cold night"
+    ],
+    "g_th": [
+      "ความหนาวเย็นยามเช้า",
+      "อากาศเย็นยามเช้า"
+    ],
+    "xr_th": [
+      "อากาศหนาวกลางคืน; ความเย็นยามค่ำ; คืนที่หนาวเย็น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1794,
+    "entry_key": "緩急車",
+    "seq": 2580240,
+    "term": "緩急車",
+    "reading": "かんきゅうしゃ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "brake van",
+      "guard's van",
+      "caboose"
+    ],
+    "g_th": [
+      "ตู้เบรกท้ายขบวน",
+      "ตู้ยามท้ายขบวนรถไฟ",
+      "ตู้ท้ายขบวนรถไฟ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1795,
+    "entry_key": "鴛鴦茶",
+    "seq": 2580250,
+    "term": "鴛鴦茶",
+    "reading": "えんおうちゃ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "drink of black tea mixed with coffee"
+    ],
+    "g_th": [
+      "เครื่องดื่มชาดำผสมกาแฟ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1796,
+    "entry_key": "ユンヨンチャー",
+    "seq": 2580250,
+    "term": "ユンヨンチャー",
+    "reading": "ユンヨンチャー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "drink of black tea mixed with coffee"
+    ],
+    "g_th": [
+      "เครื่องดื่มชาดำผสมกาแฟ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1797,
+    "entry_key": "大阪事件",
+    "seq": 2580260,
+    "term": "大阪事件",
+    "reading": "おおさかじけん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Osaka Incident (plot by Oi Kentaro and the Liberal Party to support a Korean uprising; 1885)"
+    ],
+    "g_th": [
+      "เหตุการณ์โอซากะ แผนของโออิ เค็นทาโรและพรรคเสรีนิยมเพื่อสนับสนุนการกบฏในเกาหลี ค.ศ. 1885"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1798,
+    "entry_key": "大阪会議",
+    "seq": 2580270,
+    "term": "大阪会議",
+    "reading": "おおさかかいぎ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Osaka Conference"
+    ],
+    "ig": [
+      "meeting held by the leaders of the Meiji Restoration in Osaka to discuss the formation of a representative assembly (January-February, 1875)"
+    ],
+    "g_th": [
+      "การประชุมโอซากะ"
+    ],
+    "ig_th": [
+      "การประชุมผู้นำการปฏิรูปเมจิที่โอซากะเพื่อหารือการจัดตั้งสภาผู้แทน มกราคมถึงกุมภาพันธ์ ค.ศ. 1875"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1800,
+    "entry_key": "平城",
+    "seq": 2580280,
+    "term": "平城",
+    "reading": "ひらじろ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "castle on the plains"
+    ],
+    "xr": [
+      "mountain castle"
+    ],
+    "g_th": [
+      "ปราสาทในที่ราบ"
+    ],
+    "xr_th": [
+      "ปราสาทภูเขา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1801,
+    "entry_key": "平城",
+    "seq": 2580280,
+    "term": "平城",
+    "reading": "ひらじょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "castle on the plains"
+    ],
+    "xr": [
+      "mountain castle"
+    ],
+    "g_th": [
+      "ปราสาทในที่ราบ"
+    ],
+    "xr_th": [
+      "ปราสาทภูเขา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1802,
+    "entry_key": "平山城",
+    "seq": 2580290,
+    "term": "平山城",
+    "reading": "ひらやまじろ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "castle on a hill in the plains",
+      "flatland-mountain castle"
+    ],
+    "xr": [
+      "castle on the plains",
+      "mountain castle"
+    ],
+    "g_th": [
+      "ปราสาทบนเนินในที่ราบ",
+      "ปราสาทบนที่ราบและภูเขา"
+    ],
+    "xr_th": [
+      "ปราสาทในที่ราบ",
+      "ปราสาทภูเขา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1803,
+    "entry_key": "平山城",
+    "seq": 2580290,
+    "term": "平山城",
+    "reading": "ひらさんじょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "castle on a hill in the plains",
+      "flatland-mountain castle"
+    ],
+    "xr": [
+      "castle on the plains",
+      "mountain castle"
+    ],
+    "g_th": [
+      "ปราสาทบนเนินในที่ราบ",
+      "ปราสาทบนที่ราบและภูเขา"
+    ],
+    "xr_th": [
+      "ปราสาทในที่ราบ",
+      "ปราสาทภูเขา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1804,
+    "entry_key": "監",
+    "seq": 2580300,
+    "term": "監",
+    "reading": "げん",
+    "pos": [
+      "n",
+      "n-suf"
+    ],
+    "g": [
+      "special Nara-period administrative division for areas containing a detached palace (Yoshino and Izumi)",
+      "secretary"
+    ],
+    "ig": [
+      "third highest-ranking officials in the Dazaifu"
+    ],
+    "xr": [
+      "dazaifu (under the ritsuryō system, governmental office with jurisdiction over Kyushu, Iki and Tsushima)"
+    ],
+    "g_th": [
+      "เขตปกครองพิเศษสมัยนาระสำหรับพื้นที่ที่มีพระราชวังแยก เช่น โยชิโนะและอิซุมิ",
+      "เลขานุการ"
+    ],
+    "ig_th": [
+      "เจ้าหน้าที่ระดับสูงอันดับสามของดาไซฟุ"
+    ],
+    "xr_th": [
+      "ดาไซฟุ หน่วยงานปกครองคิวชู อิกิ และสึชิมะในระบบริสึเรียว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1805,
+    "entry_key": "四畿内",
+    "seq": 2580310,
+    "term": "四畿内",
+    "reading": "しきない",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Four Home Provinces (Yamato, Yamashiro, Settsu, and Kawachi; made obsolete in 757)"
+    ],
+    "xr": [
+      "the Five Home Provinces (Yamato, Yamashiro, Settsu, Kawachi, and Izumi)"
+    ],
+    "g_th": [
+      "สี่แคว้นใกล้เมืองหลวง ได้แก่ ยามาโตะ ยามาชิโระ เซ็ตสึ และคาวาจิ ยกเลิกในปี 757"
+    ],
+    "xr_th": [
+      "ห้าแคว้นใกล้เมืองหลวง ได้แก่ ยามาโตะ ยามาชิโระ เซ็ตสึ คาวาจิ และอิซุมิ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1807,
+    "entry_key": "日露和親条約",
+    "seq": 2580320,
+    "term": "日露和親条約",
+    "reading": "にちろわしんじょうやく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Treaty of Shimoda (1855)"
+    ],
+    "ig": [
+      "treaty initiating official relations between Russia and Japan"
+    ],
+    "g_th": [
+      "สนธิสัญญาชิโมดะ ค.ศ. 1855"
+    ],
+    "ig_th": [
+      "สนธิสัญญาเริ่มต้นความสัมพันธ์ทางการทูตระหว่างรัสเซียกับญี่ปุ่น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1809,
+    "entry_key": "樺太千島交換条約",
+    "seq": 2580330,
+    "term": "樺太千島交換条約",
+    "reading": "からふとちしまこうかんじょうやく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Treaty of Saint Petersburg (1875)"
+    ],
+    "ig": [
+      "Russo-Japanese treaty in which Japan exchanged Sakhalin for the Kuril Islands"
+    ],
+    "g_th": [
+      "สนธิสัญญาเซนต์ปีเตอร์สเบิร์ก ค.ศ. 1875"
+    ],
+    "ig_th": [
+      "สนธิสัญญารัสเซียกับญี่ปุ่นที่ญี่ปุ่นแลกซาคาลินกับหมู่เกาะคูริล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1810,
+    "entry_key": "樺太・千島交換条約",
+    "seq": 2580330,
+    "term": "樺太・千島交換条約",
+    "reading": "からふと・ちしまこうかんじょうやく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Treaty of Saint Petersburg (1875)"
+    ],
+    "ig": [
+      "Russo-Japanese treaty in which Japan exchanged Sakhalin for the Kuril Islands"
+    ],
+    "g_th": [
+      "สนธิสัญญาเซนต์ปีเตอร์สเบิร์ก ค.ศ. 1875"
+    ],
+    "ig_th": [
+      "สนธิสัญญารัสเซียกับญี่ปุ่นที่ญี่ปุ่นแลกซาคาลินกับหมู่เกาะคูริล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1817,
+    "entry_key": "金属端子",
+    "seq": 2580340,
+    "term": "金属端子",
+    "reading": "きんぞくたんし",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "metal terminal"
+    ],
+    "g_th": [
+      "ขั้วโลหะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1819,
+    "entry_key": "裏スジ",
+    "seq": 2580350,
+    "term": "裏スジ",
+    "reading": "うらスジ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "urasuji",
+      "side fork",
+      "frenulum",
+      "frenulum of prepuce of penis"
+    ],
+    "g_th": [
+      "อุระซูจิ",
+      "ทางแยกด้านข้าง",
+      "พังผืดใต้ลิ้น",
+      "พังผืดใต้หนังหุ้มปลายอวัยวะเพศชาย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1820,
+    "entry_key": "裏筋",
+    "seq": 2580350,
+    "term": "裏筋",
+    "reading": "うらすじ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "urasuji",
+      "side fork",
+      "frenulum",
+      "frenulum of prepuce of penis"
+    ],
+    "g_th": [
+      "อุระซูจิ",
+      "ทางแยกด้านข้าง",
+      "พังผืดใต้ลิ้น",
+      "พังผืดใต้หนังหุ้มปลายอวัยวะเพศชาย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1821,
+    "entry_key": "ウラスジ",
+    "seq": 2580350,
+    "term": "ウラスジ",
+    "reading": "ウラスジ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "urasuji",
+      "side fork",
+      "frenulum",
+      "frenulum of prepuce of penis"
+    ],
+    "g_th": [
+      "อุระซูจิ",
+      "ทางแยกด้านข้าง",
+      "พังผืดใต้ลิ้น",
+      "พังผืดใต้หนังหุ้มปลายอวัยวะเพศชาย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1822,
+    "entry_key": "少監",
+    "seq": 2580360,
+    "term": "少監",
+    "reading": "しょうげん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "inspector (of the Dazaifu)"
+    ],
+    "xr": [
+      "② 3rd grade official (ritsuryō system); assistant district officer; inspector",
+      "dazaifu (under the ritsuryō system, governmental office with jurisdiction over Kyushu, Iki and Tsushima)"
+    ],
+    "g_th": [
+      "ผู้ตรวจการดาไซฟุ"
+    ],
+    "xr_th": [
+      "② ข้าราชการชั้นสามในระบบริตสึเรียว; ผู้ช่วยเจ้าหน้าที่เขต; ผู้ตรวจการ",
+      "ดาไซฟุ หน่วยงานปกครองคิวชู อิกิ และสึชิมะในระบบริสึเรียว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1823,
+    "entry_key": "三角コーナー",
+    "seq": 2580370,
+    "term": "三角コーナー",
+    "reading": "さんかくコーナー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "triangular sink tidy (usu. used to strain waste)"
+    ],
+    "g_th": [
+      "ตะแกรงกรองเศษอาหารทรงสามเหลี่ยมสำหรับอ่างล้างจาน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1824,
+    "entry_key": "迦具土神",
+    "seq": 2580380,
+    "term": "迦具土神",
+    "reading": "かぐつちのかみ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Kagutsuchi"
+    ],
+    "ig": [
+      "fire deity who burned to death his mother Izanami during childbirth (and was therefore beheaded by his father Izanagi)"
+    ],
+    "xr": [
+      "Izanami-no-Mikoto; Izanami",
+      "Izanagi-no-Mikoto; Izanagi"
+    ],
+    "g_th": [
+      "คางุตสึจิ"
+    ],
+    "ig_th": [
+      "เทพแห่งไฟผู้เผามารดาอิซานามิจนสิ้นพระชนม์ระหว่างคลอด จึงถูกอิซานางิผู้เป็นบิดาตัดศีรษะ"
+    ],
+    "xr_th": [
+      "อิซานามิ โนะ มิโคโตะ; อิซานามิ",
+      "อิซานางิ โนะ มิโคโตะ; อิซานางิ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1826,
+    "entry_key": "台割表",
+    "seq": 2580390,
+    "term": "台割表",
+    "reading": "だいわりひょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "draft of magazine's content (a table showing the allocation of each page)"
+    ],
+    "g_th": [
+      "ร่างเนื้อหานิตยสาร เป็นตารางจัดสรรเนื้อหาแต่ละหน้า"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1827,
+    "entry_key": "台割り表",
+    "seq": 2580390,
+    "term": "台割り表",
+    "reading": "だいわりひょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "draft of magazine's content (a table showing the allocation of each page)"
+    ],
+    "g_th": [
+      "ร่างเนื้อหานิตยสาร เป็นตารางจัดสรรเนื้อหาแต่ละหน้า"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1830,
+    "entry_key": "軻遇突智",
+    "seq": 2580400,
+    "term": "軻遇突智",
+    "reading": "かぐつち",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Kagutsuchi"
+    ],
+    "ig": [
+      "fire deity who burned to death his mother Izanami during childbirth (and was therefore beheaded by his father Izanagi)"
+    ],
+    "xr": [
+      "Kagutsuchi"
+    ],
+    "g_th": [
+      "คางุตสึจิ"
+    ],
+    "ig_th": [
+      "เทพแห่งไฟผู้เผามารดาอิซานามิจนสิ้นพระชนม์ระหว่างคลอด จึงถูกอิซานางิผู้เป็นบิดาตัดศีรษะ"
+    ],
+    "xr_th": [
+      "คางุตสึจิ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1832,
+    "entry_key": "火結神",
+    "seq": 2580410,
+    "term": "火結神",
+    "reading": "ほむすびのかみ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Kagutsuchi"
+    ],
+    "ig": [
+      "fire deity who burned to death his mother Izanami during childbirth (and was therefore beheaded by his father Izanagi)"
+    ],
+    "xr": [
+      "Kagutsuchi"
+    ],
+    "g_th": [
+      "คางุตสึจิ"
+    ],
+    "ig_th": [
+      "เทพแห่งไฟผู้เผามารดาอิซานามิจนสิ้นพระชนม์ระหว่างคลอด จึงถูกอิซานางิผู้เป็นบิดาตัดศีรษะ"
+    ],
+    "xr_th": [
+      "คางุตสึจิ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1833,
+    "entry_key": "火産霊神",
+    "seq": 2580410,
+    "term": "火産霊神",
+    "reading": "ほむすびのかみ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Kagutsuchi"
+    ],
+    "ig": [
+      "fire deity who burned to death his mother Izanami during childbirth (and was therefore beheaded by his father Izanagi)"
+    ],
+    "xr": [
+      "Kagutsuchi"
+    ],
+    "g_th": [
+      "คางุตสึจิ"
+    ],
+    "ig_th": [
+      "เทพแห่งไฟผู้เผามารดาอิซานามิจนสิ้นพระชนม์ระหว่างคลอด จึงถูกอิซานางิผู้เป็นบิดาตัดศีรษะ"
+    ],
+    "xr_th": [
+      "คางุตสึจิ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1842,
+    "entry_key": "火之夜芸速男神",
+    "seq": 2580420,
+    "term": "火之夜芸速男神",
+    "reading": "ひのやぎはやおのかみ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Kagutsuchi"
+    ],
+    "ig": [
+      "fire deity who burned to death his mother Izanami during childbirth (and was therefore beheaded by his father Izanagi)"
+    ],
+    "xr": [
+      "Kagutsuchi"
+    ],
+    "g_th": [
+      "คางุตสึจิ"
+    ],
+    "ig_th": [
+      "เทพแห่งไฟผู้เผามารดาอิซานามิจนสิ้นพระชนม์ระหว่างคลอด จึงถูกอิซานางิผู้เป็นบิดาตัดศีรษะ"
+    ],
+    "xr_th": [
+      "คางุตสึจิ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1846,
+    "entry_key": "日孁",
+    "seq": 2580430,
+    "term": "日孁",
+    "reading": "ひるめ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Amaterasu Ōmikami (sun goddess)"
+    ],
+    "xr": [
+      "Amaterasu Ōmikami (sun goddess)"
+    ],
+    "g_th": [
+      "เทพีอามาเทราสึ โอมิคามิ"
+    ],
+    "xr_th": [
+      "เทพีอามาเทราสึ โอมิคามิ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1847,
+    "entry_key": "日霊",
+    "seq": 2580430,
+    "term": "日霊",
+    "reading": "ひるめ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Amaterasu Ōmikami (sun goddess)"
+    ],
+    "xr": [
+      "Amaterasu Ōmikami (sun goddess)"
+    ],
+    "g_th": [
+      "เทพีอามาเทราสึ โอมิคามิ"
+    ],
+    "xr_th": [
+      "เทพีอามาเทราสึ โอมิคามิ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1848,
+    "entry_key": "日女",
+    "seq": 2580430,
+    "term": "日女",
+    "reading": "ひるめ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Amaterasu Ōmikami (sun goddess)"
+    ],
+    "xr": [
+      "Amaterasu Ōmikami (sun goddess)"
+    ],
+    "g_th": [
+      "เทพีอามาเทราสึ โอมิคามิ"
+    ],
+    "xr_th": [
+      "เทพีอามาเทราสึ โอมิคามิ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1850,
+    "entry_key": "大日孁貴",
+    "seq": 2580440,
+    "term": "大日孁貴",
+    "reading": "おおひるめのむち",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Amaterasu Ōmikami (sun goddess)"
+    ],
+    "xr": [
+      "Amaterasu Ōmikami (sun goddess)"
+    ],
+    "g_th": [
+      "เทพีอามาเทราสึ โอมิคามิ"
+    ],
+    "xr_th": [
+      "เทพีอามาเทราสึ โอมิคามิ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1851,
+    "entry_key": "貴",
+    "seq": 2580450,
+    "term": "貴",
+    "reading": "むち",
+    "pos": [
+      "n",
+      "n-suf"
+    ],
+    "g": [
+      "lord",
+      "god",
+      "goddess"
+    ],
+    "ig": [
+      "honorific title for deities (and high-ranking people)"
+    ],
+    "g_th": [
+      "เจ้านาย",
+      "เทพเจ้า",
+      "เทพธิดา"
+    ],
+    "ig_th": [
+      "คำนำหน้ายกย่องเทพเจ้าและบุคคลชั้นสูง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1852,
+    "entry_key": "大国主命",
+    "seq": 2580460,
+    "term": "大国主命",
+    "reading": "おおくにぬしのみこと",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Okuninushi"
+    ],
+    "ig": [
+      "deity of magic and medicine later viewed as equivalent to Daikokuten and celebrated at Izumo Grand Shrine"
+    ],
+    "xr": [
+      "② Daikokuten"
+    ],
+    "g_th": [
+      "โอคุนินุชิ"
+    ],
+    "ig_th": [
+      "เทพแห่งเวทมนตร์และการแพทย์ ซึ่งภายหลังถือว่าเทียบเท่าไดโคคุเท็นและบูชาที่ศาลเจ้าใหญ่อิซุโมะ"
+    ],
+    "xr_th": [
+      "② ไดโคคุเท็น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1854,
+    "entry_key": "大国主神",
+    "seq": 2580470,
+    "term": "大国主神",
+    "reading": "おおくにぬしのかみ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Okuninushi"
+    ],
+    "ig": [
+      "deity of magic and medicine later viewed as equivalent to Daikokuten and celebrated at Izumo Grand Shrine"
+    ],
+    "xr": [
+      "② Daikokuten"
+    ],
+    "g_th": [
+      "โอคุนินุชิ"
+    ],
+    "ig_th": [
+      "เทพแห่งเวทมนตร์และการแพทย์ ซึ่งภายหลังถือว่าเทียบเท่าไดโคคุเท็นและบูชาที่ศาลเจ้าใหญ่อิซุโมะ"
+    ],
+    "xr_th": [
+      "② ไดโคคุเท็น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1858,
+    "entry_key": "大己貴神",
+    "seq": 2580480,
+    "term": "大己貴神",
+    "reading": "おおなむちのかみ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Okuninushi"
+    ],
+    "ig": [
+      "deity of magic and medicine later viewed as equivalent to Daikokuten and celebrated at Izumo Grand Shrine"
+    ],
+    "xr": [
+      "Okuninushi"
+    ],
+    "g_th": [
+      "โอคุนินุชิ"
+    ],
+    "ig_th": [
+      "เทพแห่งเวทมนตร์และการแพทย์ ซึ่งภายหลังถือว่าเทียบเท่าไดโคคุเท็นและบูชาที่ศาลเจ้าใหญ่อิซุโมะ"
+    ],
+    "xr_th": [
+      "โอคุนินุชิ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1859,
+    "entry_key": "大穴牟遅神",
+    "seq": 2580480,
+    "term": "大穴牟遅神",
+    "reading": "おおなむちのかみ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Okuninushi"
+    ],
+    "ig": [
+      "deity of magic and medicine later viewed as equivalent to Daikokuten and celebrated at Izumo Grand Shrine"
+    ],
+    "xr": [
+      "Okuninushi"
+    ],
+    "g_th": [
+      "โอคุนินุชิ"
+    ],
+    "ig_th": [
+      "เทพแห่งเวทมนตร์และการแพทย์ ซึ่งภายหลังถือว่าเทียบเท่าไดโคคุเท็นและบูชาที่ศาลเจ้าใหญ่อิซุโมะ"
+    ],
+    "xr_th": [
+      "โอคุนินุชิ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1860,
+    "entry_key": "大汝神",
+    "seq": 2580480,
+    "term": "大汝神",
+    "reading": "おおなむちのかみ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Okuninushi"
+    ],
+    "ig": [
+      "deity of magic and medicine later viewed as equivalent to Daikokuten and celebrated at Izumo Grand Shrine"
+    ],
+    "xr": [
+      "Okuninushi"
+    ],
+    "g_th": [
+      "โอคุนินุชิ"
+    ],
+    "ig_th": [
+      "เทพแห่งเวทมนตร์และการแพทย์ ซึ่งภายหลังถือว่าเทียบเท่าไดโคคุเท็นและบูชาที่ศาลเจ้าใหญ่อิซุโมะ"
+    ],
+    "xr_th": [
+      "โอคุนินุชิ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1861,
+    "entry_key": "大己貴神",
+    "seq": 2580480,
+    "term": "大己貴神",
+    "reading": "おおあなむちのかみ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Okuninushi"
+    ],
+    "ig": [
+      "deity of magic and medicine later viewed as equivalent to Daikokuten and celebrated at Izumo Grand Shrine"
+    ],
+    "xr": [
+      "Okuninushi"
+    ],
+    "g_th": [
+      "โอคุนินุชิ"
+    ],
+    "ig_th": [
+      "เทพแห่งเวทมนตร์และการแพทย์ ซึ่งภายหลังถือว่าเทียบเท่าไดโคคุเท็นและบูชาที่ศาลเจ้าใหญ่อิซุโมะ"
+    ],
+    "xr_th": [
+      "โอคุนินุชิ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1862,
+    "entry_key": "大穴牟遅神",
+    "seq": 2580480,
+    "term": "大穴牟遅神",
+    "reading": "おおあなむちのかみ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Okuninushi"
+    ],
+    "ig": [
+      "deity of magic and medicine later viewed as equivalent to Daikokuten and celebrated at Izumo Grand Shrine"
+    ],
+    "xr": [
+      "Okuninushi"
+    ],
+    "g_th": [
+      "โอคุนินุชิ"
+    ],
+    "ig_th": [
+      "เทพแห่งเวทมนตร์และการแพทย์ ซึ่งภายหลังถือว่าเทียบเท่าไดโคคุเท็นและบูชาที่ศาลเจ้าใหญ่อิซุโมะ"
+    ],
+    "xr_th": [
+      "โอคุนินุชิ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1868,
+    "entry_key": "大穴牟遅命",
+    "seq": 2580490,
+    "term": "大穴牟遅命",
+    "reading": "おおあなむちのみこと",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Okuninushi"
+    ],
+    "ig": [
+      "deity of magic and medicine later viewed as equivalent to Daikokuten and celebrated at Izumo Grand Shrine"
+    ],
+    "xr": [
+      "Okuninushi"
+    ],
+    "g_th": [
+      "โอคุนินุชิ"
+    ],
+    "ig_th": [
+      "เทพแห่งเวทมนตร์และการแพทย์ ซึ่งภายหลังถือว่าเทียบเท่าไดโคคุเท็นและบูชาที่ศาลเจ้าใหญ่อิซุโมะ"
+    ],
+    "xr_th": [
+      "โอคุนินุชิ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1870,
+    "entry_key": "天正大判",
+    "seq": 2580500,
+    "term": "天正大判",
+    "reading": "てんしょうおおばん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "tenshō ōban"
+    ],
+    "ig": [
+      "oval gold coin struck by Toyotomi Hideyoshi in 1588"
+    ],
+    "g_th": [
+      "เหรียญเท็นโชโอบัง"
+    ],
+    "ig_th": [
+      "เหรียญทองรูปวงรีที่โทโยโทมิ ฮิเดโยชิผลิตในปี 1588"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1871,
+    "entry_key": "八十神",
+    "seq": 2580510,
+    "term": "八十神",
+    "reading": "やそがみ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "many gods",
+      "many deities",
+      "many kami"
+    ],
+    "g_th": [
+      "เทพเจ้าหลายองค์",
+      "เทพเจ้ามากมาย",
+      "คามิมากมาย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1873,
+    "entry_key": "出雲系神話",
+    "seq": 2580520,
+    "term": "出雲系神話",
+    "reading": "いずもけいしんわ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Izumo mythology"
+    ],
+    "g_th": [
+      "ตำนานอิซุโมะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1875,
+    "entry_key": "一分判金",
+    "seq": 2580530,
+    "term": "一分判金",
+    "reading": "いちぶばんきん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "ichibubankin"
+    ],
+    "ig": [
+      "Edo-period rectangular gold coin worth one quarter ryō"
+    ],
+    "xr": [
+      "ichibukin",
+      "④ ryō"
+    ],
+    "g_th": [
+      "อิจิบุบังคิน"
+    ],
+    "ig_th": [
+      "เหรียญทองสี่เหลี่ยมสมัยเอโดะ มูลค่าหนึ่งในสี่เรียว"
+    ],
+    "xr_th": [
+      "อิจิบุคิน",
+      "④ เรียว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1876,
+    "entry_key": "寛永通宝",
+    "seq": 2580540,
+    "term": "寛永通宝",
+    "reading": "かんえいつうほう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "copper coin (Edo period)"
+    ],
+    "g_th": [
+      "เหรียญทองแดงสมัยเอโดะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1880,
+    "entry_key": "ガラルファ",
+    "seq": 2580550,
+    "term": "ガラルファ",
+    "reading": "ガラルファ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "doctor fish (Garra rufa)",
+      "nibble fish",
+      "kangal fish",
+      "reddish log sucker"
+    ],
+    "g_th": [
+      "ปลาหมอที่กินผิวหนัง",
+      "ปลานิบเบิล",
+      "ปลาคังกัล",
+      "ปลาดูดไม้สีแดงเรื่อ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1881,
+    "entry_key": "ガラ・ルファ",
+    "seq": 2580550,
+    "term": "ガラ・ルファ",
+    "reading": "ガラ・ルファ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "doctor fish (Garra rufa)",
+      "nibble fish",
+      "kangal fish",
+      "reddish log sucker"
+    ],
+    "g_th": [
+      "ปลาหมอที่กินผิวหนัง",
+      "ปลานิบเบิล",
+      "ปลาคังกัล",
+      "ปลาดูดไม้สีแดงเรื่อ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1882,
+    "entry_key": "川千鳥",
+    "seq": 2580560,
+    "term": "川千鳥",
+    "reading": "かわちどり",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "plover on the riverside",
+      "plovers near a river"
+    ],
+    "g_th": [
+      "นกหัวโตริมแม่น้ำ",
+      "นกหัวโตใกล้แม่น้ำ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1883,
+    "entry_key": "群千鳥",
+    "seq": 2580570,
+    "term": "群千鳥",
+    "reading": "むらちどり",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "flocking plovers",
+      "flock of plovers"
+    ],
+    "g_th": [
+      "ฝูงนกหัวโต",
+      "ฝูงนกหัวโต"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1884,
+    "entry_key": "青きな粉",
+    "seq": 2580580,
+    "term": "青きな粉",
+    "reading": "あおきなこ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "soy flour made from parched green soybeans"
+    ],
+    "xr": [
+      "kinako; roasted soybean flour; roasted soy flour"
+    ],
+    "g_th": [
+      "แป้งถั่วเหลืองทำจากถั่วแระคั่ว"
+    ],
+    "xr_th": [
+      "คินาโกะ; แป้งถั่วเหลืองคั่ว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1885,
+    "entry_key": "青黄な粉",
+    "seq": 2580580,
+    "term": "青黄な粉",
+    "reading": "あおきなこ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "soy flour made from parched green soybeans"
+    ],
+    "xr": [
+      "kinako; roasted soybean flour; roasted soy flour"
+    ],
+    "g_th": [
+      "แป้งถั่วเหลืองทำจากถั่วแระคั่ว"
+    ],
+    "xr_th": [
+      "คินาโกะ; แป้งถั่วเหลืองคั่ว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1886,
+    "entry_key": "青黄粉",
+    "seq": 2580580,
+    "term": "青黄粉",
+    "reading": "あおきなこ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "soy flour made from parched green soybeans"
+    ],
+    "xr": [
+      "kinako; roasted soybean flour; roasted soy flour"
+    ],
+    "g_th": [
+      "แป้งถั่วเหลืองทำจากถั่วแระคั่ว"
+    ],
+    "xr_th": [
+      "คินาโกะ; แป้งถั่วเหลืองคั่ว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1887,
+    "entry_key": "青黄な粉",
+    "seq": 2580580,
+    "term": "青黄な粉",
+    "reading": "あおぎなこ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "soy flour made from parched green soybeans"
+    ],
+    "xr": [
+      "kinako; roasted soybean flour; roasted soy flour"
+    ],
+    "g_th": [
+      "แป้งถั่วเหลืองทำจากถั่วแระคั่ว"
+    ],
+    "xr_th": [
+      "คินาโกะ; แป้งถั่วเหลืองคั่ว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1888,
+    "entry_key": "青黄粉",
+    "seq": 2580580,
+    "term": "青黄粉",
+    "reading": "あおぎなこ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "soy flour made from parched green soybeans"
+    ],
+    "xr": [
+      "kinako; roasted soybean flour; roasted soy flour"
+    ],
+    "g_th": [
+      "แป้งถั่วเหลืองทำจากถั่วแระคั่ว"
+    ],
+    "xr_th": [
+      "คินาโกะ; แป้งถั่วเหลืองคั่ว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1896,
+    "entry_key": "うぐいす餅",
+    "seq": 2580590,
+    "term": "うぐいす餅",
+    "reading": "うぐいすもち",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "mochi filled with red bean paste and topped with green soy flour"
+    ],
+    "xr": [
+      "mochi"
+    ],
+    "g_th": [
+      "โมจิไส้ถั่วแดงโรยแป้งถั่วเหลืองเขียว"
+    ],
+    "xr_th": [
+      "โมจิ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1897,
+    "entry_key": "鶯餅",
+    "seq": 2580590,
+    "term": "鶯餅",
+    "reading": "うぐいすもち",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "mochi filled with red bean paste and topped with green soy flour"
+    ],
+    "xr": [
+      "mochi"
+    ],
+    "g_th": [
+      "โมจิไส้ถั่วแดงโรยแป้งถั่วเหลืองเขียว"
+    ],
+    "xr_th": [
+      "โมจิ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1898,
+    "entry_key": "鴬餅",
+    "seq": 2580590,
+    "term": "鴬餅",
+    "reading": "うぐいすもち",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "mochi filled with red bean paste and topped with green soy flour"
+    ],
+    "xr": [
+      "mochi"
+    ],
+    "g_th": [
+      "โมจิไส้ถั่วแดงโรยแป้งถั่วเหลืองเขียว"
+    ],
+    "xr_th": [
+      "โมจิ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1902,
+    "entry_key": "魂迎え鳥",
+    "seq": 2580600,
+    "term": "魂迎え鳥",
+    "reading": "たまむかえどり",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "lesser cuckoo (Cuculus poliocephalus)"
+    ],
+    "xr": [
+      "lesser cuckoo (Cuculus poliocephalus)"
+    ],
+    "g_th": [
+      "นกกาเหว่าน้อย"
+    ],
+    "xr_th": [
+      "นกกาเหว่าน้อย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1903,
+    "entry_key": "子規忌",
+    "seq": 2580610,
+    "term": "子規忌",
+    "reading": "しきき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "anniversary of Shiki Masaoka's death (September 19)"
+    ],
+    "g_th": [
+      "วันครบรอบการเสียชีวิตของมาซาโอกะ ชิกิ วันที่ 19 กันยายน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1904,
+    "entry_key": "八雲",
+    "seq": 2580620,
+    "term": "八雲",
+    "reading": "やくも",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "thick clouds",
+      "classical Japanese poetry"
+    ],
+    "xr": [
+      "waka"
+    ],
+    "g_th": [
+      "เมฆหนาทึบ",
+      "บทกวีญี่ปุ่นคลาสสิก"
+    ],
+    "xr_th": [
+      "วากะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1905,
+    "entry_key": "衣々",
+    "seq": 2580630,
+    "term": "衣々",
+    "reading": "きぬぎぬ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "the morning after a couple have slept together",
+      "parting ways the morning after having slept together",
+      "the next morning"
+    ],
+    "g_th": [
+      "เช้าวันถัดจากที่คู่รักร่วมหลับนอน",
+      "การแยกจากกันในเช้าหลังจากร่วมหลับนอน",
+      "เช้าวันถัดไป"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1906,
+    "entry_key": "衣衣",
+    "seq": 2580630,
+    "term": "衣衣",
+    "reading": "きぬぎぬ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "the morning after a couple have slept together",
+      "parting ways the morning after having slept together",
+      "the next morning"
+    ],
+    "g_th": [
+      "เช้าวันถัดจากที่คู่รักร่วมหลับนอน",
+      "การแยกจากกันในเช้าหลังจากร่วมหลับนอน",
+      "เช้าวันถัดไป"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1907,
+    "entry_key": "後朝",
+    "seq": 2580630,
+    "term": "後朝",
+    "reading": "きぬぎぬ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "the morning after a couple have slept together",
+      "parting ways the morning after having slept together",
+      "the next morning"
+    ],
+    "g_th": [
+      "เช้าวันถัดจากที่คู่รักร่วมหลับนอน",
+      "การแยกจากกันในเช้าหลังจากร่วมหลับนอน",
+      "เช้าวันถัดไป"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1908,
+    "entry_key": "後朝",
+    "seq": 2580630,
+    "term": "後朝",
+    "reading": "こうちょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "the morning after a couple have slept together",
+      "parting ways the morning after having slept together",
+      "the next morning"
+    ],
+    "g_th": [
+      "เช้าวันถัดจากที่คู่รักร่วมหลับนอน",
+      "การแยกจากกันในเช้าหลังจากร่วมหลับนอน",
+      "เช้าวันถัดไป"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1909,
+    "entry_key": "後朝",
+    "seq": 2580630,
+    "term": "後朝",
+    "reading": "ごちょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "the morning after a couple have slept together",
+      "parting ways the morning after having slept together",
+      "the next morning"
+    ],
+    "g_th": [
+      "เช้าวันถัดจากที่คู่รักร่วมหลับนอน",
+      "การแยกจากกันในเช้าหลังจากร่วมหลับนอน",
+      "เช้าวันถัดไป"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1910,
+    "entry_key": "後の朝",
+    "seq": 2580640,
+    "term": "後の朝",
+    "reading": "のちのあした",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "the morning after (having slept together)"
+    ],
+    "g_th": [
+      "เช้าวันถัดจากการร่วมหลับนอน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1911,
+    "entry_key": "後の朝",
+    "seq": 2580640,
+    "term": "後の朝",
+    "reading": "のちのあさ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "the morning after (having slept together)"
+    ],
+    "g_th": [
+      "เช้าวันถัดจากการร่วมหลับนอน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1912,
+    "entry_key": "枯葎",
+    "seq": 2580650,
+    "term": "枯葎",
+    "reading": "かれむぐら",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "creeping plant withered in the winter cold"
+    ],
+    "g_th": [
+      "เถาวัลย์เลื้อยที่เหี่ยวจากความหนาวในฤดูหนาว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1913,
+    "entry_key": "役者絵",
+    "seq": 2580660,
+    "term": "役者絵",
+    "reading": "やくしゃえ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "actor print",
+      "yakusha-e"
+    ],
+    "ig": [
+      "ukiyo-e print of kabuki actors"
+    ],
+    "xr": [
+      "ukiyo-e; ukiyoe"
+    ],
+    "g_th": [
+      "ภาพพิมพ์นักแสดง",
+      "ภาพพิมพ์นักแสดงคาบูกิ"
+    ],
+    "ig_th": [
+      "ภาพพิมพ์อุกิโยะเอะของนักแสดงคาบูกิ"
+    ],
+    "xr_th": [
+      "ภาพอุกิโยะเอะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1917,
+    "entry_key": "絵草紙屋",
+    "seq": 2580670,
+    "term": "絵草紙屋",
+    "reading": "えぞうしや",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "ezōshi shop"
+    ],
+    "ig": [
+      "Edo-period shop selling picture books, wood prints, etc."
+    ],
+    "xr": [
+      "ezōshi (Edo-period illustrated story book)"
+    ],
+    "g_th": [
+      "ร้านขายหนังสือภาพเอโซชิ"
+    ],
+    "ig_th": [
+      "ร้านขายหนังสือภาพและภาพพิมพ์ไม้สมัยเอโดะ"
+    ],
+    "xr_th": [
+      "เอโซชิ หนังสือนิทานภาพสมัยเอโดะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1918,
+    "entry_key": "絵双紙屋",
+    "seq": 2580670,
+    "term": "絵双紙屋",
+    "reading": "えぞうしや",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "ezōshi shop"
+    ],
+    "ig": [
+      "Edo-period shop selling picture books, wood prints, etc."
+    ],
+    "xr": [
+      "ezōshi (Edo-period illustrated story book)"
+    ],
+    "g_th": [
+      "ร้านขายหนังสือภาพเอโซชิ"
+    ],
+    "ig_th": [
+      "ร้านขายหนังสือภาพและภาพพิมพ์ไม้สมัยเอโดะ"
+    ],
+    "xr_th": [
+      "เอโซชิ หนังสือนิทานภาพสมัยเอโดะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1923,
+    "entry_key": "割れ窓理論",
+    "seq": 2580680,
+    "term": "割れ窓理論",
+    "reading": "われまどりろん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "broken windows theory"
+    ],
+    "ig": [
+      "criminological theory stating that serious crime can be prevented by maintaining the good physical condition of an urban environment"
+    ],
+    "g_th": [
+      "ทฤษฎีกระจกแตก"
+    ],
+    "ig_th": [
+      "ทฤษฎีอาชญาวิทยาที่เชื่อว่าป้องกันอาชญากรรมร้ายแรงได้ด้วยการดูแลสภาพแวดล้อมเมืองให้ดี"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1924,
+    "entry_key": "苗代時",
+    "seq": 2580690,
+    "term": "苗代時",
+    "reading": "なわしろどき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "time to prepare a rice nursery"
+    ],
+    "g_th": [
+      "ช่วงเตรียมแปลงเพาะกล้าข้าว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1925,
+    "entry_key": "門涼み",
+    "seq": 2580700,
+    "term": "門涼み",
+    "reading": "かどすずみ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "stepping outside to cool down",
+      "cooling down outside the gate"
+    ],
+    "g_th": [
+      "ออกไปข้างนอกเพื่อคลายร้อน",
+      "การออกไปคลายร้อนนอกประตู"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1926,
+    "entry_key": "門凉み",
+    "seq": 2580700,
+    "term": "門凉み",
+    "reading": "かどすずみ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "stepping outside to cool down",
+      "cooling down outside the gate"
+    ],
+    "g_th": [
+      "ออกไปข้างนอกเพื่อคลายร้อน",
+      "การออกไปคลายร้อนนอกประตู"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1927,
+    "entry_key": "お山",
+    "seq": 2580710,
+    "term": "お山",
+    "reading": "おやま",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "mountain"
+    ],
+    "xr": [
+      "① mountain; hill"
+    ],
+    "g_th": [
+      "ภูเขา"
+    ],
+    "xr_th": [
+      "① ภูเขา; เนินเขา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1928,
+    "entry_key": "御山",
+    "seq": 2580710,
+    "term": "御山",
+    "reading": "おやま",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "mountain"
+    ],
+    "xr": [
+      "① mountain; hill"
+    ],
+    "g_th": [
+      "ภูเขา"
+    ],
+    "xr_th": [
+      "① ภูเขา; เนินเขา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1929,
+    "entry_key": "通宝",
+    "seq": 2580720,
+    "term": "通宝",
+    "reading": "つうほう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "currency"
+    ],
+    "n": [
+      "used primarily on ancient Japanese coins"
+    ],
+    "g_th": [
+      "เงินตรา"
+    ],
+    "n_th": [
+      "ใช้เป็นหลักบนเหรียญญี่ปุ่นโบราณ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1931,
+    "entry_key": "知は力なり",
+    "seq": 2580730,
+    "term": "知は力なり",
+    "reading": "ちはちからなり",
+    "pos": [
+      "exp"
+    ],
+    "g": [
+      "knowledge is power"
+    ],
+    "g_th": [
+      "ความรู้คือพลัง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1932,
+    "entry_key": "人を見て法を説け",
+    "seq": 2580740,
+    "term": "人を見て法を説け",
+    "reading": "ひとをみてほうをとけ",
+    "pos": [
+      "exp"
+    ],
+    "g": [
+      "suit your speech to the audience"
+    ],
+    "g_th": [
+      "พูดให้เหมาะกับผู้ฟัง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1933,
+    "entry_key": "人を見て法を説け",
+    "seq": 2580740,
+    "term": "人を見て法を説け",
+    "reading": "にんをみてほうをとけ",
+    "pos": [
+      "exp"
+    ],
+    "g": [
+      "suit your speech to the audience"
+    ],
+    "g_th": [
+      "พูดให้เหมาะกับผู้ฟัง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1935,
+    "entry_key": "保冷剤",
+    "seq": 2580750,
+    "term": "保冷剤",
+    "reading": "ほれいざい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "refrigerant",
+      "thermal gel",
+      "ice pack",
+      "cold pack"
+    ],
+    "g_th": [
+      "สารทำความเย็น",
+      "เจลระบายความร้อน",
+      "แผ่นประคบเย็น",
+      "ถุงประคบเย็น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1937,
+    "entry_key": "一分判",
+    "seq": 2580760,
+    "term": "一分判",
+    "reading": "いちぶばん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "ichibuban"
+    ],
+    "ig": [
+      "Edo-period rectangular coin (usu. gold) worth a quarter ryō"
+    ],
+    "xr": [
+      "④ ryō",
+      "ichibubankin"
+    ],
+    "g_th": [
+      "อิจิบุบัง"
+    ],
+    "ig_th": [
+      "เหรียญทองสี่เหลี่ยมสมัยเอโดะ มูลค่าหนึ่งในสี่เรียว"
+    ],
+    "xr_th": [
+      "④ เรียว",
+      "อิจิบุบังคิน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1938,
+    "entry_key": "べそを作る",
+    "seq": 2580770,
+    "term": "べそを作る",
+    "reading": "べそをつくる",
+    "pos": [
+      "exp",
+      "v5r"
+    ],
+    "g": [
+      "to be ready to cry",
+      "to be on the point of tears"
+    ],
+    "xr": [
+      "to be ready to cry; to be on the point of tears"
+    ],
+    "g_th": [
+      "พร้อมจะร้องไห้",
+      "ใกล้จะร้องไห้"
+    ],
+    "xr_th": [
+      "ใกล้จะร้องไห้; ทำท่าจะร้อง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1939,
+    "entry_key": "縦ロール",
+    "seq": 2580780,
+    "term": "縦ロール",
+    "reading": "たてロール",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "ringlets (hairstyle)",
+      "ringlet curls",
+      "sausage curls"
+    ],
+    "g_th": [
+      "ทรงผมหยิกเป็นวง",
+      "ผมหยิกเป็นวง",
+      "ผมหยิกเป็นลอนคล้ายไส้กรอก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1941,
+    "entry_key": "金座",
+    "seq": 2580790,
+    "term": "金座",
+    "reading": "きんざ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Edo-period gold mint"
+    ],
+    "g_th": [
+      "โรงกษาปณ์ทองคำสมัยเอโดะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1942,
+    "entry_key": "強弱法",
+    "seq": 2580800,
+    "term": "強弱法",
+    "reading": "きょうじゃくほう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "dynamics"
+    ],
+    "g_th": [
+      "พลศาสตร์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1943,
+    "entry_key": "台割れ",
+    "seq": 2580810,
+    "term": "台割れ",
+    "reading": "だいわれ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "a fall below a certain level (of a stock price, etc.)"
+    ],
+    "xr": [
+      "a rise above a certain level (of a stock price, etc.)",
+      "⑤ level (e.g. price level); mark; range; decade (of one's life)"
+    ],
+    "g_th": [
+      "ราคาหุ้นลดต่ำกว่าระดับหนึ่ง"
+    ],
+    "xr_th": [
+      "ราคาหุ้นเพิ่มสูงกว่าระดับหนึ่ง",
+      "⑤ ระดับ เช่น ระดับราคา; เครื่องหมาย; ช่วง; วัยสิบปี"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1945,
+    "entry_key": "名寄せ",
+    "seq": 2580820,
+    "term": "名寄せ",
+    "reading": "なよせ",
+    "pos": [
+      "n",
+      "vs"
+    ],
+    "g": [
+      "collation of accounts held by the same person (by financial institutions)",
+      "aggregation of names, addresses, etc.",
+      "merging related records"
+    ],
+    "g_th": [
+      "การตรวจเทียบบัญชีหลายบัญชีของบุคคลเดียวกันโดยสถาบันการเงิน",
+      "การรวบรวมชื่อ ที่อยู่ และข้อมูลอื่น ๆ",
+      "การรวมระเบียนที่เกี่ยวข้องกัน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1946,
+    "entry_key": "名寄",
+    "seq": 2580820,
+    "term": "名寄",
+    "reading": "なよせ",
+    "pos": [
+      "n",
+      "vs"
+    ],
+    "g": [
+      "collation of accounts held by the same person (by financial institutions)",
+      "aggregation of names, addresses, etc.",
+      "merging related records"
+    ],
+    "g_th": [
+      "การตรวจเทียบบัญชีหลายบัญชีของบุคคลเดียวกันโดยสถาบันการเงิน",
+      "การรวบรวมชื่อ ที่อยู่ และข้อมูลอื่น ๆ",
+      "การรวมระเบียนที่เกี่ยวข้องกัน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1947,
+    "entry_key": "弾道学",
+    "seq": 2580830,
+    "term": "弾道学",
+    "reading": "だんどうがく",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "g": [
+      "ballistics"
+    ],
+    "g_th": [
+      "วิถีกระสุน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1951,
+    "entry_key": "弾道ミサイル",
+    "seq": 2580840,
+    "term": "弾道ミサイル",
+    "reading": "だんどうミサイル",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "ballistic missile"
+    ],
+    "g_th": [
+      "ขีปนาวุธทิ้งตัว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1953,
+    "entry_key": "弾道ミサイル防衛",
+    "seq": 2580860,
+    "term": "弾道ミサイル防衛",
+    "reading": "だんどうミサイルぼうえい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "ballistic missile defence",
+      "ballistic missile defense"
+    ],
+    "g_th": [
+      "การป้องกันขีปนาวุธทิ้งตัว",
+      "การป้องกันขีปนาวุธทิ้งตัว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1957,
+    "entry_key": "弾道トランジスタ",
+    "seq": 2580870,
+    "term": "弾道トランジスタ",
+    "reading": "だんどうトランジスタ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "ballistic transistor"
+    ],
+    "g_th": [
+      "ทรานซิสเตอร์ขีปนาวุธ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1959,
+    "entry_key": "潜水艦発射弾道ミサイル",
+    "seq": 2580880,
+    "term": "潜水艦発射弾道ミサイル",
+    "reading": "せんすいかんはっしゃだんどうミサイル",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "submarine-launched ballistic missile",
+      "SLBM"
+    ],
+    "g_th": [
+      "ขีปนาวุธทิ้งตัวจากเรือดำน้ำ",
+      "ขีปนาวุธทิ้งตัวจากเรือดำน้ำ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1967,
+    "entry_key": "飛翔体",
+    "seq": 2580890,
+    "term": "飛翔体",
+    "reading": "ひしょうたい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "flying object (e.g. rocket, missile)",
+      "projectile"
+    ],
+    "g_th": [
+      "วัตถุบินได้ เช่น จรวดหรือขีปนาวุธ",
+      "วัตถุพุ่ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1971,
+    "entry_key": "弾道ミサイル破壊措置命令",
+    "seq": 2580900,
+    "term": "弾道ミサイル破壊措置命令",
+    "reading": "だんどうミサイルはかいそちめいれい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "ballistic-missile shoot-down order",
+      "order to shoot down a ballistic missile"
+    ],
+    "xr": [
+      "shoot-down order (e.g. for ballistic missile)"
+    ],
+    "g_th": [
+      "คำสั่งยิงสกัดขีปนาวุธทิ้งตัว",
+      "คำสั่งยิงสกัดขีปนาวุธทิ้งตัว"
+    ],
+    "xr_th": [
+      "คำสั่งยิงสกัด เช่น ขีปนาวุธทิ้งตัว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1975,
+    "entry_key": "破壊措置命令",
+    "seq": 2580910,
+    "term": "破壊措置命令",
+    "reading": "はかいそちめいれい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "shoot-down order (e.g. for ballistic missile)"
+    ],
+    "xr": [
+      "ballistic-missile shoot-down order; order to shoot down a ballistic missile"
+    ],
+    "g_th": [
+      "คำสั่งยิงสกัด เช่น ขีปนาวุธทิ้งตัว"
+    ],
+    "xr_th": [
+      "คำสั่งยิงสกัดขีปนาวุธทิ้งตัว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1977,
+    "entry_key": "中距離弾道ミサイル",
+    "seq": 2580920,
+    "term": "中距離弾道ミサイル",
+    "reading": "ちゅうきょりだんどうミサイル",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "intermediate-range ballistic missile",
+      "IRBM"
+    ],
+    "g_th": [
+      "ขีปนาวุธทิ้งตัวพิสัยกลาง",
+      "ขีปนาวุธพิสัยกลาง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1979,
+    "entry_key": "ＩＲＢＭ",
+    "seq": 2580930,
+    "term": "ＩＲＢＭ",
+    "reading": "アイ・アール・ビー・エム",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "intermediate-range ballistic missile",
+      "IRBM"
+    ],
+    "xr": [
+      "intermediate-range ballistic missile; IRBM"
+    ],
+    "g_th": [
+      "ขีปนาวุธทิ้งตัวพิสัยกลาง",
+      "ขีปนาวุธพิสัยกลาง"
+    ],
+    "xr_th": [
+      "ขีปนาวุธทิ้งตัวพิสัยกลาง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1981,
+    "entry_key": "ＩＣＢＭ",
+    "seq": 2580940,
+    "term": "ＩＣＢＭ",
+    "reading": "アイ・シー・ビー・エム",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "intercontinental ballistic missile",
+      "ICBM"
+    ],
+    "xr": [
+      "Intercontinental Ballistic Missile; ICBM"
+    ],
+    "g_th": [
+      "ขีปนาวุธทิ้งตัวข้ามทวีป",
+      "ขีปนาวุธข้ามทวีป"
+    ],
+    "xr_th": [
+      "ขีปนาวุธทิ้งตัวข้ามทวีป"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1983,
+    "entry_key": "ＳＬＢＭ",
+    "seq": 2580950,
+    "term": "ＳＬＢＭ",
+    "reading": "エス・エル・ビー・エム",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "submarine-launched ballistic missile",
+      "SLBM"
+    ],
+    "xr": [
+      "submarine-launched ballistic missile; SLBM"
+    ],
+    "g_th": [
+      "ขีปนาวุธทิ้งตัวจากเรือดำน้ำ",
+      "ขีปนาวุธทิ้งตัวจากเรือดำน้ำ"
+    ],
+    "xr_th": [
+      "ขีปนาวุธทิ้งตัวจากเรือดำน้ำ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1985,
+    "entry_key": "テポドン",
+    "seq": 2580960,
+    "term": "テポドン",
+    "reading": "テポドン",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Taepodong",
+      "Taep'o-dong"
+    ],
+    "ig": [
+      "North Korean ballistic missile"
+    ],
+    "g_th": [
+      "แทโพดง",
+      "แทโพดง"
+    ],
+    "ig_th": [
+      "ขีปนาวุธทิ้งตัวของเกาหลีเหนือ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1986,
+    "entry_key": "情にもろい",
+    "seq": 2580970,
+    "term": "情にもろい",
+    "reading": "じょうにもろい",
+    "pos": [
+      "exp",
+      "adj-i"
+    ],
+    "g": [
+      "soft-hearted",
+      "susceptible",
+      "sentimental",
+      "tender-hearted"
+    ],
+    "g_th": [
+      "ใจอ่อน",
+      "อ่อนไหว",
+      "อ่อนไหวทางอารมณ์",
+      "ใจอ่อน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1987,
+    "entry_key": "情に脆い",
+    "seq": 2580970,
+    "term": "情に脆い",
+    "reading": "じょうにもろい",
+    "pos": [
+      "exp",
+      "adj-i"
+    ],
+    "g": [
+      "soft-hearted",
+      "susceptible",
+      "sentimental",
+      "tender-hearted"
+    ],
+    "g_th": [
+      "ใจอ่อน",
+      "อ่อนไหว",
+      "อ่อนไหวทางอารมณ์",
+      "ใจอ่อน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1988,
+    "entry_key": "満腹感",
+    "seq": 2580980,
+    "term": "満腹感",
+    "reading": "まんぷくかん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "feeling of a full stomach after a meal",
+      "satisfaction of having a full stomach"
+    ],
+    "g_th": [
+      "ความรู้สึกอิ่มท้องหลังอาหาร",
+      "ความพึงพอใจจากการอิ่มท้อง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1990,
+    "entry_key": "璆鏘",
+    "seq": 2581000,
+    "term": "璆鏘",
+    "reading": "きゅうそう",
+    "pos": [
+      "adj-t",
+      "adv-to"
+    ],
+    "g": [
+      "echoing beautifully (of the sound produced by striking together jewels or metals)"
+    ],
+    "ig": [
+      "beautiful (of a melody, etc.)"
+    ],
+    "g_th": [
+      "เสียงกังวานไพเราะเมื่ออัญมณีหรือโลหะกระทบกัน"
+    ],
+    "ig_th": [
+      "ไพเราะ เช่น ทำนองเพลง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1991,
+    "entry_key": "きゅう鏘",
+    "seq": 2581000,
+    "term": "きゅう鏘",
+    "reading": "きゅうそう",
+    "pos": [
+      "adj-t",
+      "adv-to"
+    ],
+    "g": [
+      "echoing beautifully (of the sound produced by striking together jewels or metals)"
+    ],
+    "ig": [
+      "beautiful (of a melody, etc.)"
+    ],
+    "g_th": [
+      "เสียงกังวานไพเราะเมื่ออัญมณีหรือโลหะกระทบกัน"
+    ],
+    "ig_th": [
+      "ไพเราะ เช่น ทำนองเพลง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1992,
+    "entry_key": "霊台",
+    "seq": 2581010,
+    "term": "霊台",
+    "reading": "れいだい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "observatory for astronomy, cloud-watching, etc.",
+      "astronomical expert",
+      "place where the soul is located"
+    ],
+    "xr": [
+      "astronomical expert",
+      "(ritsuryō system) teacher responsible for training in astronomy, astrology, calendar-making, etc."
+    ],
+    "g_th": [
+      "หอดูดาวและสังเกตเมฆ",
+      "ผู้เชี่ยวชาญดาราศาสตร์",
+      "สถานที่สถิตของวิญญาณ"
+    ],
+    "xr_th": [
+      "ผู้เชี่ยวชาญดาราศาสตร์",
+      "อาจารย์ผู้สอนดาราศาสตร์ โหราศาสตร์ และการทำปฏิทินในระบบริตสึเรียว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 1996,
+    "entry_key": "霊台方寸",
+    "seq": 2581020,
+    "term": "霊台方寸",
+    "reading": "れいだいほうすん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "heart",
+      "soul"
+    ],
+    "g_th": [
+      "หัวใจ",
+      "วิญญาณ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_150.json",
+    "bank_index": 0,
+    "entry_key": "澆季",
+    "seq": 2581030,
+    "term": "澆季",
+    "reading": "ぎょうき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "frivolous age",
+      "degenerate period in history",
+      "decadent age"
+    ],
+    "g_th": [
+      "ยุคเหลาะแหละ",
+      "ช่วงเวลาเสื่อมถอยในประวัติศาสตร์",
+      "ยุคเสื่อมโทรม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_150.json",
+    "bank_index": 1,
+    "entry_key": "尺縑",
+    "seq": 2581040,
+    "term": "尺縑",
+    "reading": "せっけん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "small amount of silk (i.e. only one foot of cloth)",
+      "unimportant painting",
+      "trivial work of art"
+    ],
+    "g_th": [
+      "ผ้าไหมปริมาณน้อย แค่ประมาณหนึ่งฟุต",
+      "ภาพวาดที่ไม่สำคัญ",
+      "งานศิลปะเล็กน้อย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_150.json",
+    "bank_index": 2,
+    "entry_key": "尺けん",
+    "seq": 2581040,
+    "term": "尺けん",
+    "reading": "せっけん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "small amount of silk (i.e. only one foot of cloth)",
+      "unimportant painting",
+      "trivial work of art"
+    ],
+    "g_th": [
+      "ผ้าไหมปริมาณน้อย แค่ประมาณหนึ่งฟุต",
+      "ภาพวาดที่ไม่สำคัญ",
+      "งานศิลปะเล็กน้อย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_150.json",
+    "bank_index": 3,
+    "entry_key": "霊台郎",
+    "seq": 2581050,
+    "term": "霊台郎",
+    "reading": "れいだいろう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "astronomical expert"
+    ],
+    "xr": [
+      "(ritsuryō system) teacher responsible for training in astronomy, astrology, calendar-making, etc."
+    ],
+    "g_th": [
+      "ผู้เชี่ยวชาญดาราศาสตร์"
+    ],
+    "xr_th": [
+      "อาจารย์ผู้สอนดาราศาสตร์ โหราศาสตร์ และการทำปฏิทินในระบบริตสึเรียว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_150.json",
+    "bank_index": 11,
+    "entry_key": "天文博士",
+    "seq": 2581060,
+    "term": "天文博士",
+    "reading": "てんもんはかせ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "(ritsuryō system) teacher responsible for training in astronomy, astrology, calendar-making, etc."
+    ],
+    "g_th": [
+      "อาจารย์ผู้สอนดาราศาสตร์ โหราศาสตร์ และการทำปฏิทินในระบบริตสึเรียว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_150.json",
+    "bank_index": 12,
+    "entry_key": "翼状針",
+    "seq": 2581070,
+    "term": "翼状針",
+    "reading": "よくじょうしん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "butterfly needle",
+      "winged needle"
+    ],
+    "g_th": [
+      "เข็มปีกผีเสื้อ",
+      "เข็มปีกผีเสื้อ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_150.json",
+    "bank_index": 14,
+    "entry_key": "夏い",
+    "seq": 2581080,
+    "term": "夏い",
+    "reading": "なつい",
+    "pos": [
+      "adj-i"
+    ],
+    "g": [
+      "blisteringly hot",
+      "relentlessly hot",
+      "scorching"
+    ],
+    "n": [
+      "from 夏 and 熱い"
+    ],
+    "g_th": [
+      "ร้อนระอุ",
+      "ร้อนอย่างไม่ลดละ",
+      "ร้อนจัด"
+    ],
+    "n_th": [
+      "มาจาก 夏 และ 熱い"
+    ]
+  },
+  {
+    "bank_file": "term_bank_150.json",
+    "bank_index": 15,
+    "entry_key": "離婚劇",
+    "seq": 2581090,
+    "term": "離婚劇",
+    "reading": "りこんげき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "problematic divorce"
+    ],
+    "ig": [
+      "divorce drama"
+    ],
+    "g_th": [
+      "การหย่าร้างที่มีปัญหา"
+    ],
+    "ig_th": [
+      "ละครดราม่าการหย่าร้าง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_150.json",
+    "bank_index": 16,
+    "entry_key": "懐い",
+    "seq": 2581100,
+    "term": "懐い",
+    "reading": "なつい",
+    "pos": [
+      "adj-i"
+    ],
+    "g": [
+      "dear (old)",
+      "fondly remembered",
+      "beloved",
+      "missed",
+      "nostalgic"
+    ],
+    "xr": [
+      "dear (old); fondly remembered; beloved; missed; nostalgic"
+    ],
+    "g_th": [
+      "ชวนให้นึกถึงวันเก่า ๆ",
+      "เป็นที่ระลึกถึงด้วยความรัก",
+      "ที่รักยิ่ง",
+      "พลาดไป",
+      "ชวนให้คิดถึงอดีต"
+    ],
+    "xr_th": [
+      "เป็นที่รัก; ระลึกถึงด้วยความรัก; คิดถึง; ชวนให้หวนหา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_150.json",
+    "bank_index": 18,
+    "entry_key": "代位弁済",
+    "seq": 2581110,
+    "term": "代位弁済",
+    "reading": "だいいべんさい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "subrogation",
+      "subrogated performance",
+      "payment in subrogation"
+    ],
+    "g_th": [
+      "การรับช่วงสิทธิ",
+      "การปฏิบัติหน้าที่แทน",
+      "การชำระเงินแทน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_150.json",
+    "bank_index": 20,
+    "entry_key": "台替わり",
+    "seq": 2581120,
+    "term": "台替わり",
+    "reading": "だいがわり",
+    "pos": [
+      "n",
+      "vs"
+    ],
+    "g": [
+      "a rise above a certain level (of a stock price, etc.)"
+    ],
+    "xr": [
+      "a fall below a certain level (of a stock price, etc.)"
+    ],
+    "g_th": [
+      "ราคาหุ้นเพิ่มสูงกว่าระดับหนึ่ง"
+    ],
+    "xr_th": [
+      "ราคาหุ้นลดต่ำกว่าระดับหนึ่ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_150.json",
+    "bank_index": 21,
+    "entry_key": "台替り",
+    "seq": 2581120,
+    "term": "台替り",
+    "reading": "だいがわり",
+    "pos": [
+      "n",
+      "vs"
+    ],
+    "g": [
+      "a rise above a certain level (of a stock price, etc.)"
+    ],
+    "xr": [
+      "a fall below a certain level (of a stock price, etc.)"
+    ],
+    "g_th": [
+      "ราคาหุ้นเพิ่มสูงกว่าระดับหนึ่ง"
+    ],
+    "xr_th": [
+      "ราคาหุ้นลดต่ำกว่าระดับหนึ่ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_150.json",
+    "bank_index": 24,
+    "entry_key": "台割り",
+    "seq": 2581130,
+    "term": "台割り",
+    "reading": "だいわり",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "draft of a magazine's content (usu. a table showing the allocation of each page)"
+    ],
+    "g_th": [
+      "ร่างเนื้อหานิตยสาร โดยมากเป็นตารางจัดสรรเนื้อหาแต่ละหน้า"
+    ]
+  },
+  {
+    "bank_file": "term_bank_150.json",
+    "bank_index": 25,
+    "entry_key": "台割",
+    "seq": 2581130,
+    "term": "台割",
+    "reading": "だいわり",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "draft of a magazine's content (usu. a table showing the allocation of each page)"
+    ],
+    "g_th": [
+      "ร่างเนื้อหานิตยสาร โดยมากเป็นตารางจัดสรรเนื้อหาแต่ละหน้า"
+    ]
+  },
+  {
+    "bank_file": "term_bank_150.json",
+    "bank_index": 28,
+    "entry_key": "肉縁",
+    "seq": 2581140,
+    "term": "肉縁",
+    "reading": "にくえん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "blood relation",
+      "blood relative"
+    ],
+    "xr": [
+      "① blood relationship; consanguinity"
+    ],
+    "g_th": [
+      "ความสัมพันธ์ทางสายเลือด",
+      "ญาติทางสายเลือด"
+    ],
+    "xr_th": [
+      "① ความสัมพันธ์ทางสายเลือด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_150.json",
+    "bank_index": 30,
+    "entry_key": "そぼ降る",
+    "seq": 2581150,
+    "term": "そぼ降る",
+    "reading": "そぼふる",
+    "pos": [
+      "v5r"
+    ],
+    "g": [
+      "to drizzle (rain)"
+    ],
+    "g_th": [
+      "ฝนตกปรอย ๆ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_150.json",
+    "bank_index": 31,
+    "entry_key": "そぼそぼ",
+    "seq": 2581160,
+    "term": "そぼそぼ",
+    "reading": "そぼそぼ",
+    "pos": [
+      "adv",
+      "adv-to"
+    ],
+    "g": [
+      "drizzling (rain)"
+    ],
+    "xr": [
+      "① drizzling (rain)"
+    ],
+    "g_th": [
+      "ฝนตกปรอย ๆ"
+    ],
+    "xr_th": [
+      "① ฝนตกปรอย ๆ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_150.json",
+    "bank_index": 32,
+    "entry_key": "ＵＳＢバスパワー",
+    "seq": 2581180,
+    "term": "ＵＳＢバスパワー",
+    "reading": "ユーエスビーバスパワー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "USB bus power"
+    ],
+    "g_th": [
+      "พลังงานจากบัสยูเอสบี"
+    ]
+  },
+  {
+    "bank_file": "term_bank_150.json",
+    "bank_index": 33,
+    "entry_key": "ケツの穴が小さい",
+    "seq": 2581200,
+    "term": "ケツの穴が小さい",
+    "reading": "ケツのあながちいさい",
+    "pos": [
+      "exp",
+      "adj-f"
+    ],
+    "g": [
+      "small-minded",
+      "petty",
+      "cowardly",
+      "chicken-hearted"
+    ],
+    "g_th": [
+      "ใจแคบ",
+      "ใจแคบ",
+      "ขี้ขลาด",
+      "ขี้ขลาด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_150.json",
+    "bank_index": 34,
+    "entry_key": "尻の穴が小さい",
+    "seq": 2581200,
+    "term": "尻の穴が小さい",
+    "reading": "けつのあながちいさい",
+    "pos": [
+      "exp",
+      "adj-f"
+    ],
+    "g": [
+      "small-minded",
+      "petty",
+      "cowardly",
+      "chicken-hearted"
+    ],
+    "g_th": [
+      "ใจแคบ",
+      "ใจแคบ",
+      "ขี้ขลาด",
+      "ขี้ขลาด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_150.json",
+    "bank_index": 35,
+    "entry_key": "額髪",
+    "seq": 2581210,
+    "term": "額髪",
+    "reading": "ひたいがみ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "forelock",
+      "hair on top of the head"
+    ],
+    "g_th": [
+      "ปอยผมหน้าผาก",
+      "ผมบนกระหม่อม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_150.json",
+    "bank_index": 36,
+    "entry_key": "額髪",
+    "seq": 2581210,
+    "term": "額髪",
+    "reading": "ぬかがみ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "forelock",
+      "hair on top of the head"
+    ],
+    "g_th": [
+      "ปอยผมหน้าผาก",
+      "ผมบนกระหม่อม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_150.json",
+    "bank_index": 38,
+    "entry_key": "蔓荊",
+    "seq": 2581220,
+    "term": "蔓荊",
+    "reading": "はまごう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "beach vitex (Vitex rotundifolia)",
+      "round-leaf vitex"
+    ],
+    "g_th": [
+      "ไวเท็กซ์ชายหาด",
+      "ไวเท็กซ์ใบกลม"
+    ]
+  }
+]

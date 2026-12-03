@@ -1,0 +1,1372 @@
+[
+  {
+    "bank_index": 90,
+    "headword": "だが",
+    "category": "中級編",
+    "explanation_en": "A conjunction that expresses something that is contrasted with what is expressed in the previous sentence.",
+    "meaning_en": "But; however; yet; nevertheless",
+    "connection_en": "S1 informal | だが、S2 informal | | \n | あの人の話は面白い。だが、内容がない。 | His talk is interesting, but there is no content |",
+    "examples": [
+      {
+        "section": "例文A",
+        "ja": "(ksa).　日本の経済力は伸びている。だが、いつまで続くかは分からない。",
+        "en": "Japanese economic power is growing, but we can't tell how long it will last."
+      },
+      {
+        "section": "例文B",
+        "ja": "(ksb).　都会の生活は便利だ。だが、ストレスが多すぎる。",
+        "en": "Urban life is convenient. But there are too many stresses."
+      },
+      {
+        "section": "例文B",
+        "ja": "(a).　私は彼女とは初めて会った。だが、前から知っていたような親しみを感じた。",
+        "en": "I met her for the first time; but I felt close to her as if I had known her for a long time."
+      },
+      {
+        "section": "例文B",
+        "ja": "(b).　山本は医者に何度も煙草を辞めるように言われた。だが、辞める気はないらしい。",
+        "en": "Yamamoto was told by his doctor to quit smoking, but he doesn't seem to have any intention of quitting."
+      },
+      {
+        "section": "例文B",
+        "ja": "(c).　あの人には才能がある。だが、その才能を使っていない。",
+        "en": "He is talented, but he is not using his talents."
+      },
+      {
+        "section": "例文B",
+        "ja": "(d).　今日の試験のために寝ないで勉強した。だが、さっぱり出来なかった。",
+        "en": "I studied hard for today's exam without sleeping, but I couldn't do it at all."
+      },
+      {
+        "section": "例文B",
+        "ja": "(e).　妹はよく勉強するし、頭もいい。だが、成績はなぜかよくない。",
+        "en": "My younger sister studies hard and she is intelligent, but somehow her grades are not good."
+      }
+    ],
+    "raw_payload": [
+      "だが",
+      "だが",
+      "",
+      "",
+      0,
+      [
+        "文法項目 | だが | 中級編 \n [解説] \n  A conjunction that expresses something that is contrasted with what is expressed in the previous sentence. \n\n [意味]\n But; however; yet; nevertheless \n\n [例文A] \n  (ksa).　日本の経済力は伸びている。だが、いつまで続くかは分からない。\n Japanese economic power is growing, but we can't tell how long it will last.\n \n \n[例文B]\n (ksb).　都会の生活は便利だ。だが、ストレスが多すぎる。\n Urban life is convenient. But there are too many stresses.\n \n (a).　私は彼女とは初めて会った。だが、前から知っていたような親しみを感じた。\n I met her for the first time; but I felt close to her as if I had known her for a long time.\n \n (b).　山本は医者に何度も煙草を辞めるように言われた。だが、辞める気はないらしい。\n Yamamoto was told by his doctor to quit smoking, but he doesn't seem to have any intention of quitting.\n \n (c).　あの人には才能がある。だが、その才能を使っていない。\n He is talented, but he is not using his talents.\n \n (d).　今日の試験のために寝ないで勉強した。だが、さっぱり出来なかった。\n I studied hard for today's exam without sleeping, but I couldn't do it at all.\n \n (e).　妹はよく勉強するし、頭もいい。だが、成績はなぜかよくない。\n My younger sister studies hard and she is intelligent, but somehow her grades are not good.\n \n\n [接続] \n \nS1 informal | だが、S2 informal | | \n | あの人の話は面白い。だが、内容がない。 | His talk is interesting, but there is no content | \n "
+      ],
+      0,
+      "DOJG中級編"
+    ]
+  },
+  {
+    "bank_index": 91,
+    "headword": "だからと言って",
+    "category": "中級編",
+    "explanation_en": "A coordinate conjunction indicating that even if one accepts a premise expressed in the preceding sentence(s) one cannot jump to an expected conclusion from the premise.",
+    "meaning_en": "However, it doesn't follow from this that ~; but it doesn't mean that ~; because of that",
+    "connection_en": "S1 | (S2…) だからと言って Sn | Where Sn often ends with わけではない or とは限らない | \n | 彼は若い。経験も浅い。だからと言って教えられない {わけではない/とは限らない}。 | He is young. He has little experience. But it doesn’t follow from this that he cannot teach |",
+    "examples": [
+      {
+        "section": "例文A",
+        "ja": "(ksa).　チェンさんは日本語が苦手だ。テストではいつも半分も出来ない。だからと言って、頭が悪いわけではない。",
+        "en": "Mr. Cheng is not good at Japanese. On a test he cannot even finish half of it. But it doesn't follow from this that he is not smart."
+      },
+      {
+        "section": "例文B",
+        "ja": "(ksb).　吉田さんは日本人だ。しかも、小説家だ。だからと言って、日本語が教えられるとは限らない。",
+        "en": "Ms. Yoshida is Japanese. And she is a novelist. But she may not be able to teach Japanese."
+      },
+      {
+        "section": "例文B",
+        "ja": "(a).　ジョンは奥さんのことをちっとも褒めない。時々口をきかないこともある。だからと言って、奥さんを愛していないわけではない。",
+        "en": "John does not praise his wife at all. Sometimes he doesn't talk with her. But it doesn't mean that he doesn't love her."
+      },
+      {
+        "section": "例文B",
+        "ja": "(b).　僕は毎日運動をしている。食べ物にも注意している。しかし、だからと言って、長生きする保証はない。",
+        "en": "I am doing exercise every day. I am also paying attention to what I eat. But it doesn't guarantee that I will live long."
+      },
+      {
+        "section": "例文B",
+        "ja": "(c).　日本人は集団行動が好きだと言われる。何をするにも一緒にやる。しかし、だからと言って、個人行動が全くないわけではない。",
+        "en": "They say that Japanese like group activities. Whatever they do, they do together. But it is not the case that there are no individual activities."
+      },
+      {
+        "section": "例文B",
+        "ja": "(d).　魚は健康にいい。しかし、だからと言って、魚ばかり食べていたら、体に悪いはずだ。",
+        "en": "Fish is good for you. But if you ate nothing but fish, it would be bad for you."
+      },
+      {
+        "section": "例文B",
+        "ja": "(e).　日本語はよく難しい言語だと言われる。文法が複雑だし、漢字を覚えるのも大変だ。だからと言って、外国人が学べないわけではない。",
+        "en": "Japanese is often said to be difficult. The grammar is complex and kanji are hard to memorize. But that doesn't mean foreigners cannot learn it."
+      }
+    ],
+    "raw_payload": [
+      "だからと言って",
+      "だからといって",
+      "",
+      "",
+      0,
+      [
+        "文法項目 | だからと言って | 中級編 \n [解説] \n  A coordinate conjunction indicating that even if one accepts a premise expressed in the preceding sentence(s) one cannot jump to an expected conclusion from the premise. \n\n [意味]\n However, it doesn't follow from this that ~; but it doesn't mean that ~; because of that \n\n [例文A] \n  (ksa).　チェンさんは日本語が苦手だ。テストではいつも半分も出来ない。だからと言って、頭が悪いわけではない。\n Mr. Cheng is not good at Japanese. On a test he cannot even finish half of it. But it doesn't follow from this that he is not smart.\n \n \n[例文B]\n (ksb).　吉田さんは日本人だ。しかも、小説家だ。だからと言って、日本語が教えられるとは限らない。\n Ms. Yoshida is Japanese. And she is a novelist. But she may not be able to teach Japanese.\n \n (a).　ジョンは奥さんのことをちっとも褒めない。時々口をきかないこともある。だからと言って、奥さんを愛していないわけではない。\n John does not praise his wife at all. Sometimes he doesn't talk with her. But it doesn't mean that he doesn't love her.\n \n (b).　僕は毎日運動をしている。食べ物にも注意している。しかし、だからと言って、長生きする保証はない。\n I am doing exercise every day. I am also paying attention to what I eat. But it doesn't guarantee that I will live long.\n \n (c).　日本人は集団行動が好きだと言われる。何をするにも一緒にやる。しかし、だからと言って、個人行動が全くないわけではない。\n They say that Japanese like group activities. Whatever they do, they do together. But it is not the case that there are no individual activities.\n \n (d).　魚は健康にいい。しかし、だからと言って、魚ばかり食べていたら、体に悪いはずだ。\n Fish is good for you. But if you ate nothing but fish, it would be bad for you.\n \n (e).　日本語はよく難しい言語だと言われる。文法が複雑だし、漢字を覚えるのも大変だ。だからと言って、外国人が学べないわけではない。\n Japanese is often said to be difficult. The grammar is complex and kanji are hard to memorize. But that doesn't mean foreigners cannot learn it.\n \n\n [接続] \n \nS1 | (S2…) だからと言って Sn | Where Sn often ends with わけではない or とは限らない | \n | 彼は若い。経験も浅い。だからと言って教えられない {わけではない/とは限らない}。 | He is young. He has little experience. But it doesn’t follow from this that he cannot teach | \n "
+      ],
+      0,
+      "DOJG中級編"
+    ]
+  },
+  {
+    "bank_index": 92,
+    "headword": "だけで",
+    "category": "中級編",
+    "explanation_en": "A phrase which expresses the idea that just doing something is enough for something.",
+    "meaning_en": "Just V-ing is enough; can just ~; just by V-ing",
+    "connection_en": "V informal | だけで | | \n | {読む/読んだ} だけで | Just by reading |",
+    "examples": [
+      {
+        "section": "例文A",
+        "ja": "(ksa).　君はここに座っているだけでよい。",
+        "en": "You can just sit (literally: be sitting) here."
+      },
+      {
+        "section": "例文B",
+        "ja": "(ksb).　私は筆跡を見ただけで誰が書いたか分かった。",
+        "en": "I knew who wrote it just by looking at the handwriting."
+      },
+      {
+        "section": "例文B",
+        "ja": "(a).　この植木は二週間に一度水をやるだけでよい。",
+        "en": "Watering just once every other week is enough for this plant."
+      },
+      {
+        "section": "例文B",
+        "ja": "(b).　この用紙にサインしていただくだけで結構です。",
+        "en": "It will be enough if you just sign this form."
+      },
+      {
+        "section": "例文B",
+        "ja": "(c).　本当に来るだけでいいんですか。",
+        "en": "Are you sure that I don't have to do anything except attend?"
+      },
+      {
+        "section": "例文B",
+        "ja": "(d).　その会議では私はただ座っているだけでよかった。",
+        "en": "At that meeting all I had to do was sit there."
+      },
+      {
+        "section": "例文B",
+        "ja": "(e).　村上君は一週間勉強しただけであの試験に通ったそうだ。",
+        "en": "I heard that Murakami passed that exam just by studying for one week."
+      },
+      {
+        "section": "例文B",
+        "ja": "(f).　お金を入れてボタンを押すだけで暖かいラーメンが出てくる自動販売機がある。",
+        "en": "There is a vending machine which serves hot ramen (literally: from which hot ramen comes out) just by inserting coins and pushing a button."
+      },
+      {
+        "section": "例文B",
+        "ja": "(g).　頭金一万円を払うだけで品物をお届けします。",
+        "en": "If you just pay 10,000 yen as deposit, we'll deliver the product."
+      },
+      {
+        "section": "例文B",
+        "ja": "(h).　聞くだけで胸が悪くなるような話だ。",
+        "en": "Just hearing that story makes me sick. (literally: It is a story that makes me sick just by hearing it.)"
+      }
+    ],
+    "raw_payload": [
+      "だけで",
+      "だけで",
+      "",
+      "",
+      0,
+      [
+        "文法項目 | だけで | 中級編 \n [解説] \n  A phrase which expresses the idea that just doing something is enough for something. \n\n [意味]\n Just V-ing is enough; can just ~; just by V-ing \n\n [例文A] \n  (ksa).　君はここに座っているだけでよい。\n You can just sit (literally: be sitting) here.\n \n \n[例文B]\n (ksb).　私は筆跡を見ただけで誰が書いたか分かった。\n I knew who wrote it just by looking at the handwriting.\n \n (a).　この植木は二週間に一度水をやるだけでよい。\n Watering just once every other week is enough for this plant.\n \n (b).　この用紙にサインしていただくだけで結構です。\n It will be enough if you just sign this form.\n \n (c).　本当に来るだけでいいんですか。\n Are you sure that I don't have to do anything except attend?\n \n (d).　その会議では私はただ座っているだけでよかった。\n At that meeting all I had to do was sit there.\n \n (e).　村上君は一週間勉強しただけであの試験に通ったそうだ。\n I heard that Murakami passed that exam just by studying for one week.\n \n (f).　お金を入れてボタンを押すだけで暖かいラーメンが出てくる自動販売機がある。\n There is a vending machine which serves hot ramen (literally: from which hot ramen comes out) just by inserting coins and pushing a button.\n \n (g).　頭金一万円を払うだけで品物をお届けします。\n If you just pay 10,000 yen as deposit, we'll deliver the product.\n \n (h).　聞くだけで胸が悪くなるような話だ。\n Just hearing that story makes me sick. (literally: It is a story that makes me sick just by hearing it.)\n \n\n [接続] \n \nV informal | だけで | | \n | {読む/読んだ} だけで | Just by reading | \n "
+      ],
+      0,
+      "DOJG中級編"
+    ]
+  },
+  {
+    "bank_index": 93,
+    "headword": "だらけ",
+    "category": "中級編",
+    "explanation_en": "A suffix that indicates that something/someone is covered or filled with something undesirable.",
+    "meaning_en": "Full of; filled with; covered with",
+    "connection_en": "(i) Noun1 | だらけのNoun2 | | \n | ごみだらけの部屋 | A room filled with rubbish | \n(ii) Noun1はNoun2 | だらけだ | | \n | 部屋はごみだらけだ | The room is full of rubbish |",
+    "examples": [
+      {
+        "section": "例文A",
+        "ja": "(ksa).　スミスさんはいつも泥だらけの靴を履いています。",
+        "en": "Mr. Smith is always wearing shoes covered with mud."
+      },
+      {
+        "section": "例文B",
+        "ja": "(ksb).　この作文は間違いだらけです。",
+        "en": "This composition is full of mistakes."
+      },
+      {
+        "section": "例文B",
+        "ja": "(a).　長いこと掃除をしていなかったらしく、床も机の上もほこりだらけだった。",
+        "en": "Apparently they have not cleaned the room for a long time and the floor and the tables were covered with dust."
+      },
+      {
+        "section": "例文B",
+        "ja": "(b).　病院に担ぎ込んだ時、その男の顔は血だらけだった。",
+        "en": "When we carried him into the hospital, the man's face was covered with blood."
+      },
+      {
+        "section": "例文B",
+        "ja": "(c).　泥だらけの足で入って来ないで。",
+        "en": "Don't come in with muddy feet."
+      },
+      {
+        "section": "例文B",
+        "ja": "(d).　借金だらけの生活をしています。",
+        "en": "I am living a life with many debts."
+      },
+      {
+        "section": "例文B",
+        "ja": "(e).　この貝は砂だらけで食べにくい。",
+        "en": "This seashell contains a lot of sand, so eating is difficult."
+      }
+    ],
+    "raw_payload": [
+      "だらけ",
+      "だらけ",
+      "",
+      "",
+      0,
+      [
+        "文法項目 | だらけ | 中級編 \n [解説] \n  A suffix that indicates that something/someone is covered or filled with something undesirable. \n\n [意味]\n Full of; filled with; covered with \n\n [例文A] \n  (ksa).　スミスさんはいつも泥だらけの靴を履いています。\n Mr. Smith is always wearing shoes covered with mud.\n \n \n[例文B]\n (ksb).　この作文は間違いだらけです。\n This composition is full of mistakes.\n \n (a).　長いこと掃除をしていなかったらしく、床も机の上もほこりだらけだった。\n Apparently they have not cleaned the room for a long time and the floor and the tables were covered with dust.\n \n (b).　病院に担ぎ込んだ時、その男の顔は血だらけだった。\n When we carried him into the hospital, the man's face was covered with blood.\n \n (c).　泥だらけの足で入って来ないで。\n Don't come in with muddy feet.\n \n (d).　借金だらけの生活をしています。\n I am living a life with many debts.\n \n (e).　この貝は砂だらけで食べにくい。\n This seashell contains a lot of sand, so eating is difficult.\n \n\n [接続] \n \n(i) Noun1 | だらけのNoun2 | | \n | ごみだらけの部屋 | A room filled with rubbish | \n(ii) Noun1はNoun2 | だらけだ | | \n | 部屋はごみだらけだ | The room is full of rubbish | \n "
+      ],
+      0,
+      "DOJG中級編"
+    ]
+  },
+  {
+    "bank_index": 94,
+    "headword": "で",
+    "category": "中級編",
+    "explanation_en": "A particle which indicates a basic quantity, for each of which certain amount is associated.",
+    "meaning_en": "For; per",
+    "connection_en": "",
+    "examples": [
+      {
+        "section": "例文A",
+        "ja": "(ks).　この翻訳は一ページで二千円お払いします。",
+        "en": "We will pay 2.000 yen per page for this translation."
+      },
+      {
+        "section": "例文B",
+        "ja": "(a).　このアルバイトは一時間で千円払ってくれます。",
+        "en": "They will pay me 1,000 yen per hour for this part-time job."
+      },
+      {
+        "section": "例文B",
+        "ja": "(b).　昨日は一日で本を五百ページ読んだ。",
+        "en": "Yesterday I read 500 pages in a day."
+      },
+      {
+        "section": "例文B",
+        "ja": "(c).　食べて飲んで、五人で、七万ぐらいでした。",
+        "en": "We ate and drank and it cost us about 70,000 yen for five persons."
+      },
+      {
+        "section": "例文B",
+        "ja": "(d).　この林檎は一山で二百円です。",
+        "en": "These apples are 200 yen for one pile."
+      }
+    ],
+    "raw_payload": [
+      "で",
+      "で",
+      "",
+      "",
+      0,
+      [
+        "文法項目 | で | 中級編 \n [解説] \n  A particle which indicates a basic quantity, for each of which certain amount is associated. \n\n [意味]\n For; per \n\n [例文A] \n  (ks).　この翻訳は一ページで二千円お払いします。\n We will pay 2.000 yen per page for this translation.\n \n \n[例文B]\n (a).　このアルバイトは一時間で千円払ってくれます。\n They will pay me 1,000 yen per hour for this part-time job.\n \n (b).　昨日は一日で本を五百ページ読んだ。\n Yesterday I read 500 pages in a day.\n \n (c).　食べて飲んで、五人で、七万ぐらいでした。\n We ate and drank and it cost us about 70,000 yen for five persons.\n \n (d).　この林檎は一山で二百円です。\n These apples are 200 yen for one pile.\n \n "
+      ],
+      0,
+      "DOJG中級編"
+    ]
+  },
+  {
+    "bank_index": 95,
+    "headword": "であろう",
+    "category": "中級編",
+    "explanation_en": "An auxiliary which indicates the writer's conjecture which is not based on any particular information or evidence.",
+    "meaning_en": "Probably",
+    "connection_en": "Sinformal | であろう | | \n | {話す/話した} であろう | Will probably talk/probably talked | \n | {高い/高かった} であろう | Is/was probably expensive | \n | {静か/静かだった} であろう | Is/was probably quiet | \n | {先生/先生だった } であろう | Is/was probably a teacher | \nException | {Adjective な stem/Noun}であろう | |",
+    "examples": [
+      {
+        "section": "例文A",
+        "ja": "(ks).　日本経済は今後も成長を続けるであろう。",
+        "en": "The Japanese economy will probably still keep growing (literally: from now on, too)."
+      },
+      {
+        "section": "例文B",
+        "ja": "(a).　このようなブームはもう二度と起こらないであろう。",
+        "en": "Such a boom will probably not happen again."
+      },
+      {
+        "section": "例文B",
+        "ja": "(b).　この次に起こる地震は非常に大きいであろうと予想される。",
+        "en": "It is expected that the next earthquake will (probably) be very strong."
+      },
+      {
+        "section": "例文B",
+        "ja": "(c).　その交渉は極めて困難であろう。",
+        "en": "That negotiation will probably be very difficult."
+      },
+      {
+        "section": "例文B",
+        "ja": "(d).　この辺りは昔、湖だったであろうと思われる。",
+        "en": "I think that this area was probably a lake a long time ago."
+      }
+    ],
+    "raw_payload": [
+      "であろう",
+      "であろう",
+      "",
+      "",
+      0,
+      [
+        "文法項目 | であろう | 中級編 \n [解説] \n  An auxiliary which indicates the writer's conjecture which is not based on any particular information or evidence. \n\n [意味]\n Probably \n\n [例文A] \n  (ks).　日本経済は今後も成長を続けるであろう。\n The Japanese economy will probably still keep growing (literally: from now on, too).\n \n \n[例文B]\n (a).　このようなブームはもう二度と起こらないであろう。\n Such a boom will probably not happen again.\n \n (b).　この次に起こる地震は非常に大きいであろうと予想される。\n It is expected that the next earthquake will (probably) be very strong.\n \n (c).　その交渉は極めて困難であろう。\n That negotiation will probably be very difficult.\n \n (d).　この辺りは昔、湖だったであろうと思われる。\n I think that this area was probably a lake a long time ago.\n \n\n [接続] \n \nSinformal | であろう | | \n | {話す/話した} であろう | Will probably talk/probably talked | \n | {高い/高かった} であろう | Is/was probably expensive | \n | {静か/静かだった} であろう | Is/was probably quiet | \n | {先生/先生だった } であろう | Is/was probably a teacher | \nException | {Adjective な stem/Noun}であろう | | \n "
+      ],
+      0,
+      "DOJG中級編"
+    ]
+  },
+  {
+    "bank_index": 96,
+    "headword": "である",
+    "category": "中級編",
+    "explanation_en": "A copula which is used in formal writing and formal speech.",
+    "meaning_en": "Be",
+    "connection_en": "(i) Noun | である | | \n | 先生である | Be a teacher | \n(ii) Adjective な stem | である | | \n | 静かである | Be quiet |",
+    "examples": [
+      {
+        "section": "例文A",
+        "ja": "(ksa).　「坊っちゃん」は漱石の初期の代表作である。",
+        "en": "Botchan is representative of Soseki's early work."
+      },
+      {
+        "section": "例文B",
+        "ja": "(ksb).　今年の水不足は極めて深刻である。",
+        "en": "The water shortage this year is extremely serious."
+      },
+      {
+        "section": "例文B",
+        "ja": "(a).　人間は考える葦である。",
+        "en": "“Man is a thinking reed.”"
+      },
+      {
+        "section": "例文B",
+        "ja": "(b).　日本語があいまいな言語であるというのは誤りである。",
+        "en": "(The idea) that Japanese is an ambiguous language is wrong."
+      },
+      {
+        "section": "例文B",
+        "ja": "(c).　大型車に一人で乗るのは不経済である。",
+        "en": "Using a big car for one person is uneconomical."
+      },
+      {
+        "section": "例文B",
+        "ja": "(d).　彼に何度も手紙を書いたが無駄であった。",
+        "en": "I wrote him many letters but it was useless."
+      },
+      {
+        "section": "例文B",
+        "ja": "(e).　日本語では文脈から分かることは原則として言わないのである。",
+        "en": "In principle, in Japanese we do not say what is understood from context."
+      },
+      {
+        "section": "例文B",
+        "ja": "(f).　彼らが出来ないのは練習していないからである。",
+        "en": "It is because they haven't practiced that they can't do it."
+      }
+    ],
+    "raw_payload": [
+      "である",
+      "である",
+      "",
+      "",
+      0,
+      [
+        "文法項目 | である | 中級編 \n [解説] \n  A copula which is used in formal writing and formal speech. \n\n [意味]\n Be \n\n [例文A] \n  (ksa).　「坊っちゃん」は漱石の初期の代表作である。\n Botchan is representative of Soseki's early work.\n \n \n[例文B]\n (ksb).　今年の水不足は極めて深刻である。\n The water shortage this year is extremely serious.\n \n (a).　人間は考える葦である。\n “Man is a thinking reed.”\n \n (b).　日本語があいまいな言語であるというのは誤りである。\n (The idea) that Japanese is an ambiguous language is wrong.\n \n (c).　大型車に一人で乗るのは不経済である。\n Using a big car for one person is uneconomical.\n \n (d).　彼に何度も手紙を書いたが無駄であった。\n I wrote him many letters but it was useless.\n \n (e).　日本語では文脈から分かることは原則として言わないのである。\n In principle, in Japanese we do not say what is understood from context.\n \n (f).　彼らが出来ないのは練習していないからである。\n It is because they haven't practiced that they can't do it.\n \n\n [接続] \n \n(i) Noun | である | | \n | 先生である | Be a teacher | \n(ii) Adjective な stem | である | | \n | 静かである | Be quiet | \n "
+      ],
+      0,
+      "DOJG中級編"
+    ]
+  },
+  {
+    "bank_index": 97,
+    "headword": "どころか",
+    "category": "中級編",
+    "explanation_en": "A conjunction indicating that someone/something is very far from an expected state.",
+    "meaning_en": "Far from; not just; even",
+    "connection_en": "(i) {Vinformal /Adjective い} informal nonpast | どころか | | \n | 食べるどころか | Far from eating | \n | 大きいどころか | Far from being big | \n(ii) {Adjective な stem (な)/Noun} | どころか | | \n | 元気(な)どころか | Far from being healthy | \n | 病気どころか | Far from being ill |",
+    "examples": [
+      {
+        "section": "例文A",
+        "ja": "(ksa).　私は日本語が話せるどころか、一度も勉強したことがありません。",
+        "en": "I am far from being able to speak Japanese. I haven't studied it at all."
+      },
+      {
+        "section": "例文B",
+        "ja": "(ksb).　ジムは日本語の会話が出来ないどころか、簡単なあいさつも出来ない。",
+        "en": "Jim is not just unable to converse in Japanese; he cannot even make simple greetings."
+      },
+      {
+        "section": "例文B",
+        "ja": "(a).　スミスさんは日本語の新聞が読めるどころか、平仮名も知らない。",
+        "en": "Mr. Smith is far from being able to read a Japanese newspaper; he doesn't even know hiragana."
+      },
+      {
+        "section": "例文B",
+        "ja": "(b).　ジョンソンさんは漢字が書けないどころか、平仮名も書けない。",
+        "en": "Mr. Johnson is not just unable to write kanji; he cannot write even hiragana."
+      },
+      {
+        "section": "例文B",
+        "ja": "(c).　スミスさんは日本語が書けないどころか、日本語で小説が書けるぐらいだ。",
+        "en": "Mr. Smith is far from being unable to write Japanese; he can even write a novel in Japanese."
+      },
+      {
+        "section": "例文B",
+        "ja": "(d).　クラークさんは刺し身が食べられるどころか、納豆まで食べられる。",
+        "en": "Mr. Clark is not just able to eat sashimi; he can even eat nattou."
+      },
+      {
+        "section": "例文B",
+        "ja": "(e).　あの人は本を読むどころか、新間も読まない。",
+        "en": "He is far from reading books; he doesn't even read newspapers."
+      },
+      {
+        "section": "例文B",
+        "ja": "(f).　父は運動をするどころか、家から一歩も出ない。",
+        "en": "My father is far from doing exercises; he doesn't even step out of the house."
+      },
+      {
+        "section": "例文B",
+        "ja": "(g).　今年の八月は暑いどころか、寒かった。",
+        "en": "This August was far from being hot; it was cold."
+      },
+      {
+        "section": "例文B",
+        "ja": "(h).　私の父は丈夫(な)どころか、寝たきりです。",
+        "en": "My father is far from being healthy; he is bedridden."
+      },
+      {
+        "section": "例文B",
+        "ja": "(i).　食事はご馳走どころか、豚のえさみたいだった。",
+        "en": "The meal was far from being a feast; it was like food for pigs."
+      }
+    ],
+    "raw_payload": [
+      "どころか",
+      "どころか",
+      "",
+      "",
+      0,
+      [
+        "文法項目 | どころか | 中級編 \n [解説] \n  A conjunction indicating that someone/something is very far from an expected state. \n\n [意味]\n Far from; not just; even \n\n [例文A] \n  (ksa).　私は日本語が話せるどころか、一度も勉強したことがありません。\n I am far from being able to speak Japanese. I haven't studied it at all.\n \n \n[例文B]\n (ksb).　ジムは日本語の会話が出来ないどころか、簡単なあいさつも出来ない。\n Jim is not just unable to converse in Japanese; he cannot even make simple greetings.\n \n (a).　スミスさんは日本語の新聞が読めるどころか、平仮名も知らない。\n Mr. Smith is far from being able to read a Japanese newspaper; he doesn't even know hiragana.\n \n (b).　ジョンソンさんは漢字が書けないどころか、平仮名も書けない。\n Mr. Johnson is not just unable to write kanji; he cannot write even hiragana.\n \n (c).　スミスさんは日本語が書けないどころか、日本語で小説が書けるぐらいだ。\n Mr. Smith is far from being unable to write Japanese; he can even write a novel in Japanese.\n \n (d).　クラークさんは刺し身が食べられるどころか、納豆まで食べられる。\n Mr. Clark is not just able to eat sashimi; he can even eat nattou.\n \n (e).　あの人は本を読むどころか、新間も読まない。\n He is far from reading books; he doesn't even read newspapers.\n \n (f).　父は運動をするどころか、家から一歩も出ない。\n My father is far from doing exercises; he doesn't even step out of the house.\n \n (g).　今年の八月は暑いどころか、寒かった。\n This August was far from being hot; it was cold.\n \n (h).　私の父は丈夫(な)どころか、寝たきりです。\n My father is far from being healthy; he is bedridden.\n \n (i).　食事はご馳走どころか、豚のえさみたいだった。\n The meal was far from being a feast; it was like food for pigs.\n \n\n [接続] \n \n(i) {Vinformal /Adjective い} informal nonpast | どころか | | \n | 食べるどころか | Far from eating | \n | 大きいどころか | Far from being big | \n(ii) {Adjective な stem (な)/Noun} | どころか | | \n | 元気(な)どころか | Far from being healthy | \n | 病気どころか | Far from being ill | \n "
+      ],
+      0,
+      "DOJG中級編"
+    ]
+  },
+  {
+    "bank_index": 98,
+    "headword": "どうも",
+    "category": "中級編",
+    "explanation_en": "An adverb to indicate that one cannot make a definite statement about something due to lack of hard evidence.",
+    "meaning_en": "I don't know why but; I cannot manage to; just; from what I gather; seem; no matter how ~; I gather that ~; for some reason",
+    "connection_en": "(i) どうも~ | {V /Adjective (い/な)} negative | | \n | どうも話せない | No matter how one tries, someone can’t talk | \n | どうも食べられない | No matter how one tries, someone doesn’t eat | \n | どうもよくない | I don’t know why but something isn’t good | \n | どうも上手じゃない | I don’t know why, but someone is not good at something | \n(ii) どうも~ | {V /Adjective い} informal {らしい/ようだ} | | \n | どうも話す{らしい/ようだ} | I gather that someone is going to talk | \n | どうも食べる{らしい/ようだ} | I gather that someone is going to eat | \n | どうも高い{らしい/ようだ} | I gather that something is expensive | \n(iii) どうも~ | Adjective な stem {らしい/ようだ} or Adjective な stem だった{らしい/ようだ} | | \n | どうも静か{らしい/ようだ} | I gather that something is quiet |",
+    "examples": [
+      {
+        "section": "例文A",
+        "ja": "(ksa).　この文の意昧がどうもよく分からない。",
+        "en": "I tried, but I cannot understand the meaning of this Japanese sentence very well."
+      },
+      {
+        "section": "例文B",
+        "ja": "(ksb).　鈴木さんはどうも京都大学に入りたいらしい。",
+        "en": "I gather that Mr. Suzuki wants to enter Kyoto University."
+      },
+      {
+        "section": "例文B",
+        "ja": "(ksc).　あの先生の授業はどうも面白くない。",
+        "en": "I don't know why, but that instructor's class is uninteresting."
+      },
+      {
+        "section": "例文B",
+        "ja": "(a).　このごろどうも体の詞子がよくないんです。",
+        "en": "I don't know why, but lately I don't feel very good."
+      },
+      {
+        "section": "例文B",
+        "ja": "(b).　あの人の日本語はどうも聞きにくい。",
+        "en": "I don't know why, but his Japanese is hard to listen to."
+      },
+      {
+        "section": "例文B",
+        "ja": "(c).　先生、この間題の意味がどうもつかめないんです。",
+        "en": "Professor, I can't manage to grasp the intent of this problem."
+      },
+      {
+        "section": "例文B",
+        "ja": "(d).　こんな田舎に住むのはどうも不便だ。",
+        "en": "It is just inconvenient to live in such countryside."
+      },
+      {
+        "section": "例文B",
+        "ja": "(e).　うちの子はテレビばかり見て、どうも本を読まない。",
+        "en": "I don't know why, but our kids are always watching TV and do not read books."
+      },
+      {
+        "section": "例文B",
+        "ja": "(f).　あの先生はどうも厳しいようだ。",
+        "en": "That teacher seems strict to me."
+      },
+      {
+        "section": "例文B",
+        "ja": "(g).　ジョンは日本語を話すのは上手だが、読むのはどうも下手なようです。",
+        "en": "John is good at speaking Japanese but for some reason he seems poor at reading it."
+      },
+      {
+        "section": "例文B",
+        "ja": "(h).　その男がどうも犯人に違いないと思っていたが、やっぱりそうだった。",
+        "en": "I gathered that he must be the one who did it, and my guess was right."
+      },
+      {
+        "section": "例文B",
+        "ja": "(i).　父は症状からしてどうもがんになったらしい。",
+        "en": "Judging from the symptoms my father seems to have cancer."
+      },
+      {
+        "section": "例文B",
+        "ja": "(j).　彼女が今朝電車の中で僕に言ったことがどうも気になった。",
+        "en": "What she said to me this morning in the train somehow bothered me."
+      }
+    ],
+    "raw_payload": [
+      "どうも",
+      "どうも",
+      "",
+      "",
+      0,
+      [
+        "文法項目 | どうも | 中級編 \n [解説] \n  An adverb to indicate that one cannot make a definite statement about something due to lack of hard evidence. \n\n [意味]\n I don't know why but; I cannot manage to; just; from what I gather; seem; no matter how ~; I gather that ~; for some reason \n\n [例文A] \n  (ksa).　この文の意昧がどうもよく分からない。\n I tried, but I cannot understand the meaning of this Japanese sentence very well.\n \n \n[例文B]\n (ksb).　鈴木さんはどうも京都大学に入りたいらしい。\n I gather that Mr. Suzuki wants to enter Kyoto University.\n \n (ksc).　あの先生の授業はどうも面白くない。\n I don't know why, but that instructor's class is uninteresting.\n \n (a).　このごろどうも体の詞子がよくないんです。\n I don't know why, but lately I don't feel very good.\n \n (b).　あの人の日本語はどうも聞きにくい。\n I don't know why, but his Japanese is hard to listen to.\n \n (c).　先生、この間題の意味がどうもつかめないんです。\n Professor, I can't manage to grasp the intent of this problem.\n \n (d).　こんな田舎に住むのはどうも不便だ。\n It is just inconvenient to live in such countryside.\n \n (e).　うちの子はテレビばかり見て、どうも本を読まない。\n I don't know why, but our kids are always watching TV and do not read books.\n \n (f).　あの先生はどうも厳しいようだ。\n That teacher seems strict to me.\n \n (g).　ジョンは日本語を話すのは上手だが、読むのはどうも下手なようです。\n John is good at speaking Japanese but for some reason he seems poor at reading it.\n \n (h).　その男がどうも犯人に違いないと思っていたが、やっぱりそうだった。\n I gathered that he must be the one who did it, and my guess was right.\n \n (i).　父は症状からしてどうもがんになったらしい。\n Judging from the symptoms my father seems to have cancer.\n \n (j).　彼女が今朝電車の中で僕に言ったことがどうも気になった。\n What she said to me this morning in the train somehow bothered me.\n \n\n [接続] \n \n(i) どうも~ | {V /Adjective (い/な)} negative | | \n | どうも話せない | No matter how one tries, someone can’t talk | \n | どうも食べられない | No matter how one tries, someone doesn’t eat | \n | どうもよくない | I don’t know why but something isn’t good | \n | どうも上手じゃない | I don’t know why, but someone is not good at something | \n(ii) どうも~ | {V /Adjective い} informal {らしい/ようだ} | | \n | どうも話す{らしい/ようだ} | I gather that someone is going to talk | \n | どうも食べる{らしい/ようだ} | I gather that someone is going to eat | \n | どうも高い{らしい/ようだ} | I gather that something is expensive | \n(iii) どうも~ | Adjective な stem {らしい/ようだ} or Adjective な stem だった{らしい/ようだ} | | \n | どうも静か{らしい/ようだ} | I gather that something is quiet | \n "
+      ],
+      0,
+      "DOJG中級編"
+    ]
+  },
+  {
+    "bank_index": 99,
+    "headword": "どんなに",
+    "category": "中級編",
+    "explanation_en": "どんなに~（こと）か - A structure that indicates an exclamation about the degree to which an action or state takes/took place.",
+    "meaning_en": "How ~ (!)",
+    "connection_en": "(i) | どんなに～(こと)か | | \n | どんなに難しいことか。 | How difficult something is! | \n(ii) | どんなに～か Predicate | | \n | どんなに面白いか知らない。 | Someone doesn’t know how interesting something is |",
+    "examples": [
+      {
+        "section": "例文A",
+        "ja": "(ksa).　兄は病気が治ってどんなに嬉しかったことか。",
+        "en": "How glad my elder brother was when he recovered from his illness!"
+      },
+      {
+        "section": "例文B",
+        "ja": "(ksb).　父は母をどんなに愛していたことか。",
+        "en": "How dearly my father loved my mother!"
+      },
+      {
+        "section": "例文B",
+        "ja": "(ksc).　日本へ行くまで日本がどんなに狭いか分からなかった。",
+        "en": "I didn't realise how small Japan was until I got to Japan."
+      },
+      {
+        "section": "例文B",
+        "ja": "(a).　英夫は由美子に結婚を断られた時にどんなに残念に思ったことか。",
+        "en": "How disappointed Hideo must have felt when Yumiko refused to marry him."
+      },
+      {
+        "section": "例文B",
+        "ja": "(b).　勉強が嫌いだった良夫には大学に入るのがどんなに難しかったか。",
+        "en": "For Yoshio, who didn't like to study, how hard it was to enter college!"
+      },
+      {
+        "section": "例文B",
+        "ja": "(c).　圭子はどんなにフランスに留学したかったことか！",
+        "en": "How strongly Keiko wanted to go to France!"
+      },
+      {
+        "section": "例文B",
+        "ja": "(d).　学生達はその厳しい先生をどんなに強く憎んだことか！",
+        "en": "How strongly the students hated their strict teacher!"
+      },
+      {
+        "section": "例文B",
+        "ja": "(e).　駅前のアパートはどんなに便利だったことか！",
+        "en": "How convenient my apartment right in front of the station was!"
+      },
+      {
+        "section": "例文B",
+        "ja": "(f).　一郎は親のもとを離れた時、親がどんなに寂しがったか分からなかった。",
+        "en": "Ichiro didn't realise how lonely his parents must have felt when he left them."
+      }
+    ],
+    "raw_payload": [
+      "どんなに",
+      "どんなに",
+      "",
+      "",
+      0,
+      [
+        "文法項目 | どんなに | 中級編 \n [解説] \n  どんなに~（こと）か - A structure that indicates an exclamation about the degree to which an action or state takes/took place. \n\n [意味]\n How ~ (!) \n\n [例文A] \n  (ksa).　兄は病気が治ってどんなに嬉しかったことか。\n How glad my elder brother was when he recovered from his illness!\n \n \n[例文B]\n (ksb).　父は母をどんなに愛していたことか。\n How dearly my father loved my mother!\n \n (ksc).　日本へ行くまで日本がどんなに狭いか分からなかった。\n I didn't realise how small Japan was until I got to Japan.\n \n (a).　英夫は由美子に結婚を断られた時にどんなに残念に思ったことか。\n How disappointed Hideo must have felt when Yumiko refused to marry him.\n \n (b).　勉強が嫌いだった良夫には大学に入るのがどんなに難しかったか。\n For Yoshio, who didn't like to study, how hard it was to enter college!\n \n (c).　圭子はどんなにフランスに留学したかったことか！\n How strongly Keiko wanted to go to France!\n \n (d).　学生達はその厳しい先生をどんなに強く憎んだことか！\n How strongly the students hated their strict teacher!\n \n (e).　駅前のアパートはどんなに便利だったことか！\n How convenient my apartment right in front of the station was!\n \n (f).　一郎は親のもとを離れた時、親がどんなに寂しがったか分からなかった。\n Ichiro didn't realise how lonely his parents must have felt when he left them.\n \n\n [接続] \n \n(i) | どんなに～(こと)か | | \n | どんなに難しいことか。 | How difficult something is! | \n(ii) | どんなに～か Predicate | | \n | どんなに面白いか知らない。 | Someone doesn’t know how interesting something is | \n "
+      ],
+      0,
+      "DOJG中級編"
+    ]
+  },
+  {
+    "bank_index": 100,
+    "headword": "どうせ",
+    "category": "中級編",
+    "explanation_en": "An adverb that indicates the speaker/writer's feeling that no matter what s/he does or how s/he does it, the situation will not change.",
+    "meaning_en": "In any case; anyway; at all events; after all; at all",
+    "connection_en": "",
+    "examples": [
+      {
+        "section": "例文A",
+        "ja": "(ksa).　受けても、どうせ、駄目だから、文部省の留学生試験を受けないことにしました。",
+        "en": "I decided not to try for the Education Ministry's Scholarship, because I'd be doomed to failure."
+      },
+      {
+        "section": "例文B",
+        "ja": "(ksb).　どうせ外国旅行をするんなら、若いうちにした方がいい。",
+        "en": "If you make a trip abroad at all, it's better to do it when you are young."
+      },
+      {
+        "section": "例文B",
+        "ja": "(a).　どうせこんな沢山の宿題、出来るわけがないから、遊ぶことにしたよ。",
+        "en": "I cannot do this much homework anyway, so I've decided to play."
+      },
+      {
+        "section": "例文B",
+        "ja": "(b).　人間はどうせ死ぬんだから、あくせく働いても仕方がない。",
+        "en": "Since we humans are bound to die, it is no use working hard."
+      },
+      {
+        "section": "例文B",
+        "ja": "(c).　どうせ捨てられるのに、どうして彼の後を追うの?",
+        "en": "Why are you following him, when you are well aware that you are going to be dumped after all?"
+      },
+      {
+        "section": "例文B",
+        "ja": "(d).　どうせあの女性とは結婚出来ないよ。早くあきらめた方がいいよ。",
+        "en": "You cannot marry that woman anyway. You'd better give her up as soon as possible."
+      },
+      {
+        "section": "例文B",
+        "ja": "(e).　Ａ：君はこんなことが分からないのかい? Ｂ：どうせ私は馬鹿ですよ。",
+        "en": "A: Don't you understand this simple matter? B: I'm stupid, as you know."
+      },
+      {
+        "section": "例文B",
+        "ja": "(f).　どうせ来週日本へ行きますから、その辞書は日本で買います。",
+        "en": "I'm going to Japan next week anyway, so I'll buy that dictionary over there."
+      }
+    ],
+    "raw_payload": [
+      "どうせ",
+      "どうせ",
+      "",
+      "",
+      0,
+      [
+        "文法項目 | どうせ | 中級編 \n [解説] \n  An adverb that indicates the speaker/writer's feeling that no matter what s/he does or how s/he does it, the situation will not change. \n\n [意味]\n In any case; anyway; at all events; after all; at all \n\n [例文A] \n  (ksa).　受けても、どうせ、駄目だから、文部省の留学生試験を受けないことにしました。\n I decided not to try for the Education Ministry's Scholarship, because I'd be doomed to failure.\n \n \n[例文B]\n (ksb).　どうせ外国旅行をするんなら、若いうちにした方がいい。\n If you make a trip abroad at all, it's better to do it when you are young.\n \n (a).　どうせこんな沢山の宿題、出来るわけがないから、遊ぶことにしたよ。\n I cannot do this much homework anyway, so I've decided to play.\n \n (b).　人間はどうせ死ぬんだから、あくせく働いても仕方がない。\n Since we humans are bound to die, it is no use working hard.\n \n (c).　どうせ捨てられるのに、どうして彼の後を追うの?\n Why are you following him, when you are well aware that you are going to be dumped after all?\n \n (d).　どうせあの女性とは結婚出来ないよ。早くあきらめた方がいいよ。\n You cannot marry that woman anyway. You'd better give her up as soon as possible.\n \n (e).　Ａ：君はこんなことが分からないのかい? Ｂ：どうせ私は馬鹿ですよ。\n A: Don't you understand this simple matter? B: I'm stupid, as you know.\n \n (f).　どうせ来週日本へ行きますから、その辞書は日本で買います。\n I'm going to Japan next week anyway, so I'll buy that dictionary over there.\n \n "
+      ],
+      0,
+      "DOJG中級編"
+    ]
+  },
+  {
+    "bank_index": 101,
+    "headword": "風に",
+    "category": "中級編",
+    "explanation_en": "With an appearance/style/tone/manner of ~.",
+    "meaning_en": "In ~ manner; after ~ style; a la ~; like",
+    "connection_en": "(i) {Noun/こんな/そんな/あんな/どんな} | 風に | Like {Noun/this/that/that ~ over there}, in what manner? | \n | 西洋風に | In Western style | \n | こんな風に | Like this | \n(ii) Sinformal | という風に | Like | \n | 行かないという風に(聞いている) | (I hear) that someone doesn’t go there | \n | 今日はデート、明日はコンサートという風に | Like a date one day and a concert the next |",
+    "examples": [
+      {
+        "section": "例文A",
+        "ja": "(ksa).　私の家の庭は日本風に大きい石が置いてあります。",
+        "en": "The yard of my house has big rocks arranged in Japanese style."
+      },
+      {
+        "section": "例文B",
+        "ja": "(ksb).　あんな風に勉強していたらいい成績は取れないだろう。",
+        "en": "If he studies like that, he won't get good grades."
+      },
+      {
+        "section": "例文B",
+        "ja": "(ksc).　私は先生に頭がいいんだからもっと勉強しろという風によく言われた。",
+        "en": "I was often told by my teacher that I have to study harder because I am smart."
+      },
+      {
+        "section": "例文B",
+        "ja": "(a).　Ａ：これはどんな風に持ったらいいんですか。 Ｂ：こんな風に持って下さい。",
+        "en": "A: How should I hold this? B: Please hold it like this."
+      },
+      {
+        "section": "例文B",
+        "ja": "(b).　あんな風に毎日飲んでいたら、きっと病気になるでしょう。",
+        "en": "If he keeps drinking like that every day, he will surely become ill."
+      },
+      {
+        "section": "例文B",
+        "ja": "(c).　このカレーライスはインド風に、とても辛くしてあります。",
+        "en": "We have made this curried rice very spicy like an Indian version."
+      },
+      {
+        "section": "例文B",
+        "ja": "(d).　ジェミーが日本風のお辞儀をした時にはびっくりした。",
+        "en": "I was surprised when Jemmy bowed in Japanese style."
+      },
+      {
+        "section": "例文B",
+        "ja": "(e).　京子は、今日はお花、あすはダンスという風に、毎日何かを習いに行っている。",
+        "en": "Kyoko goes out every day to take lessons, like flower arrangement one day and dance, the next."
+      },
+      {
+        "section": "例文B",
+        "ja": "(f).　お母さんが入院なさったという風に人から伺いましたが、いかがですか。",
+        "en": "I heard that your mother has been hospitalized, but how is she?"
+      },
+      {
+        "section": "例文B",
+        "ja": "(g).　教育改善のためなら、いくらお金を使ってもいい、という風になればいいんですがね。",
+        "en": "I wish things could change in such a way that we can spend as much money as we want to, if it is for educational improvement."
+      }
+    ],
+    "raw_payload": [
+      "風に",
+      "ふうに",
+      "",
+      "",
+      0,
+      [
+        "文法項目 | 風に | 中級編 \n [解説] \n  With an appearance/style/tone/manner of ~. \n\n [意味]\n In ~ manner; after ~ style; a la ~; like \n\n [例文A] \n  (ksa).　私の家の庭は日本風に大きい石が置いてあります。\n The yard of my house has big rocks arranged in Japanese style.\n \n \n[例文B]\n (ksb).　あんな風に勉強していたらいい成績は取れないだろう。\n If he studies like that, he won't get good grades.\n \n (ksc).　私は先生に頭がいいんだからもっと勉強しろという風によく言われた。\n I was often told by my teacher that I have to study harder because I am smart.\n \n (a).　Ａ：これはどんな風に持ったらいいんですか。 Ｂ：こんな風に持って下さい。\n A: How should I hold this? B: Please hold it like this.\n \n (b).　あんな風に毎日飲んでいたら、きっと病気になるでしょう。\n If he keeps drinking like that every day, he will surely become ill.\n \n (c).　このカレーライスはインド風に、とても辛くしてあります。\n We have made this curried rice very spicy like an Indian version.\n \n (d).　ジェミーが日本風のお辞儀をした時にはびっくりした。\n I was surprised when Jemmy bowed in Japanese style.\n \n (e).　京子は、今日はお花、あすはダンスという風に、毎日何かを習いに行っている。\n Kyoko goes out every day to take lessons, like flower arrangement one day and dance, the next.\n \n (f).　お母さんが入院なさったという風に人から伺いましたが、いかがですか。\n I heard that your mother has been hospitalized, but how is she?\n \n (g).　教育改善のためなら、いくらお金を使ってもいい、という風になればいいんですがね。\n I wish things could change in such a way that we can spend as much money as we want to, if it is for educational improvement.\n \n\n [接続] \n \n(i) {Noun/こんな/そんな/あんな/どんな} | 風に | Like {Noun/this/that/that ~ over there}, in what manner? | \n | 西洋風に | In Western style | \n | こんな風に | Like this | \n(ii) Sinformal | という風に | Like | \n | 行かないという風に(聞いている) | (I hear) that someone doesn’t go there | \n | 今日はデート、明日はコンサートという風に | Like a date one day and a concert the next | \n "
+      ],
+      0,
+      "DOJG中級編"
+    ]
+  },
+  {
+    "bank_index": 102,
+    "headword": "がち",
+    "category": "中級編",
+    "explanation_en": "A suffix to express an undesirable tendency in someone or something.",
+    "meaning_en": "Tend to; be prone to; be apt to; be liable to; be subject to; often",
+    "connection_en": "(i) Vます | がちだ | | \n | 忘れがちだ | Tend to forget | \n(ii) Noun | がちだ | | \n | 留守がちだ | Tend not to be home |",
+    "examples": [
+      {
+        "section": "例文A",
+        "ja": "(ksa).　田中君は最近授業を休みがちだ。",
+        "en": "Tanaka tends to miss classes these days."
+      },
+      {
+        "section": "例文B",
+        "ja": "(ksb).　それは日本に短期間滞在した外国人にありがちな誤解だ。",
+        "en": "That's the kind of misunderstanding which foreigners who stay in Japan for a short period of time are subject to."
+      },
+      {
+        "section": "例文B",
+        "ja": "(ksc).　私は小さい時病気がちでした。",
+        "en": "I was often ill when I was very young."
+      },
+      {
+        "section": "例文B",
+        "ja": "(ksd).　この辺りは昼間留守がちの家が多い。",
+        "en": "Around here many people are often away from their houses during the day. (literally: Around here there are many houses which residents are often away from during the day.)"
+      },
+      {
+        "section": "例文B",
+        "ja": "(a).　夏はややもすると塩分が不足しがちだ。",
+        "en": "Our bodies are apt to lack salt in the summer."
+      },
+      {
+        "section": "例文B",
+        "ja": "(b).　この時計は最近遅れがちだ。",
+        "en": "This watch tends to lose time these days."
+      },
+      {
+        "section": "例文B",
+        "ja": "(c).　人はともすると自分の都合いいように物事を考えがちだ。",
+        "en": "People tend to think (about things) in a way that suits themselves."
+      },
+      {
+        "section": "例文B",
+        "ja": "(d).　若いうちはとかく物事一途に考えがちだ。",
+        "en": "Young people tend to think (about things) too seriously and narrow-mindedly."
+      },
+      {
+        "section": "例文B",
+        "ja": "(e).　私は最近週末もうちを空けがちです。",
+        "en": "These days I seldom stay home even on weekends."
+      },
+      {
+        "section": "例文B",
+        "ja": "(f).　これはアメリカ人の学生が犯しがちな間違いだ。",
+        "en": "This is the kind of mistake which American students are apt to make."
+      },
+      {
+        "section": "例文B",
+        "ja": "(g).　明日は曇りがちの天気でしょう。",
+        "en": "It will be mostly cloudy tomorrow."
+      },
+      {
+        "section": "例文B",
+        "ja": "(h).　私のクラスには病気がちの学生が何人かいる。",
+        "en": "There are some students in my class who often get ill."
+      },
+      {
+        "section": "例文B",
+        "ja": "(i).　彼女は遠慮がちに話した。",
+        "en": "She talked hesitantly (literally: with a tendency to hesitate)."
+      }
+    ],
+    "raw_payload": [
+      "がち",
+      "がち",
+      "",
+      "",
+      0,
+      [
+        "文法項目 | がち | 中級編 \n [解説] \n  A suffix to express an undesirable tendency in someone or something. \n\n [意味]\n Tend to; be prone to; be apt to; be liable to; be subject to; often \n\n [例文A] \n  (ksa).　田中君は最近授業を休みがちだ。\n Tanaka tends to miss classes these days.\n \n \n[例文B]\n (ksb).　それは日本に短期間滞在した外国人にありがちな誤解だ。\n That's the kind of misunderstanding which foreigners who stay in Japan for a short period of time are subject to.\n \n (ksc).　私は小さい時病気がちでした。\n I was often ill when I was very young.\n \n (ksd).　この辺りは昼間留守がちの家が多い。\n Around here many people are often away from their houses during the day. (literally: Around here there are many houses which residents are often away from during the day.)\n \n (a).　夏はややもすると塩分が不足しがちだ。\n Our bodies are apt to lack salt in the summer.\n \n (b).　この時計は最近遅れがちだ。\n This watch tends to lose time these days.\n \n (c).　人はともすると自分の都合いいように物事を考えがちだ。\n People tend to think (about things) in a way that suits themselves.\n \n (d).　若いうちはとかく物事一途に考えがちだ。\n Young people tend to think (about things) too seriously and narrow-mindedly.\n \n (e).　私は最近週末もうちを空けがちです。\n These days I seldom stay home even on weekends.\n \n (f).　これはアメリカ人の学生が犯しがちな間違いだ。\n This is the kind of mistake which American students are apt to make.\n \n (g).　明日は曇りがちの天気でしょう。\n It will be mostly cloudy tomorrow.\n \n (h).　私のクラスには病気がちの学生が何人かいる。\n There are some students in my class who often get ill.\n \n (i).　彼女は遠慮がちに話した。\n She talked hesitantly (literally: with a tendency to hesitate).\n \n\n [接続] \n \n(i) Vます | がちだ | | \n | 忘れがちだ | Tend to forget | \n(ii) Noun | がちだ | | \n | 留守がちだ | Tend not to be home | \n "
+      ],
+      0,
+      "DOJG中級編"
+    ]
+  },
+  {
+    "bank_index": 103,
+    "headword": "がたい",
+    "category": "中級編",
+    "explanation_en": "An auxiliary adjective which expresses the idea that for someone to do something is virtually impossible or impossible.",
+    "meaning_en": "Cannot; un—able; can hardly; difficult to; impossible",
+    "connection_en": "Vます | がたい | | \n | 信じがたい | Hard to believe; unbelievable |",
+    "examples": [
+      {
+        "section": "例文A",
+        "ja": "(ksa).　彼のしたことは許しがたい。",
+        "en": "What he did is unforgivable."
+      },
+      {
+        "section": "例文B",
+        "ja": "(ksb).　この旅行は私にとって忘れがたい思い出になるだろう。",
+        "en": "This trip will be an unforgettable one (literally: memory) for me."
+      },
+      {
+        "section": "例文B",
+        "ja": "(a).　彼の行為は理解しがたい。",
+        "en": "His behaviour is hard to understand."
+      },
+      {
+        "section": "例文B",
+        "ja": "(b).　あの先生は偉すぎて私には近寄りがたい。",
+        "en": "That professor is so respected that I can hardly approach him."
+      },
+      {
+        "section": "例文B",
+        "ja": "(c).　この二つの作品は甲乙付けがたい。",
+        "en": "Between these two works, it is hard to say that one is better than the other."
+      },
+      {
+        "section": "例文B",
+        "ja": "(d).　このプロジェクトは成功したとは言いがたい。",
+        "en": "It is hard to say that this project was a success."
+      },
+      {
+        "section": "例文B",
+        "ja": "(e).　ジョーンズ氏は得がたい人物だ。",
+        "en": "Mr. Jones is an irreplaceable person (literally: a person hard to get)."
+      },
+      {
+        "section": "例文B",
+        "ja": "(f).　我々は彼の犯行に関する動かしがたい証拠をつかんだ。",
+        "en": "We obtained an indisputable piece of evidence concerning his crime."
+      },
+      {
+        "section": "例文B",
+        "ja": "(g).　私は過去に彼から耐えがたい屈辱を受けた。",
+        "en": "I was intolerably humiliated by him in the past. (literally: received an intolerable humiliation from him.)"
+      }
+    ],
+    "raw_payload": [
+      "がたい",
+      "がたい",
+      "",
+      "",
+      0,
+      [
+        "文法項目 | がたい | 中級編 \n [解説] \n  An auxiliary adjective which expresses the idea that for someone to do something is virtually impossible or impossible. \n\n [意味]\n Cannot; un—able; can hardly; difficult to; impossible \n\n [例文A] \n  (ksa).　彼のしたことは許しがたい。\n What he did is unforgivable.\n \n \n[例文B]\n (ksb).　この旅行は私にとって忘れがたい思い出になるだろう。\n This trip will be an unforgettable one (literally: memory) for me.\n \n (a).　彼の行為は理解しがたい。\n His behaviour is hard to understand.\n \n (b).　あの先生は偉すぎて私には近寄りがたい。\n That professor is so respected that I can hardly approach him.\n \n (c).　この二つの作品は甲乙付けがたい。\n Between these two works, it is hard to say that one is better than the other.\n \n (d).　このプロジェクトは成功したとは言いがたい。\n It is hard to say that this project was a success.\n \n (e).　ジョーンズ氏は得がたい人物だ。\n Mr. Jones is an irreplaceable person (literally: a person hard to get).\n \n (f).　我々は彼の犯行に関する動かしがたい証拠をつかんだ。\n We obtained an indisputable piece of evidence concerning his crime.\n \n (g).　私は過去に彼から耐えがたい屈辱を受けた。\n I was intolerably humiliated by him in the past. (literally: received an intolerable humiliation from him.)\n \n\n [接続] \n \nVます | がたい | | \n | 信じがたい | Hard to believe; unbelievable | \n "
+      ],
+      0,
+      "DOJG中級編"
+    ]
+  },
+  {
+    "bank_index": 104,
+    "headword": "逆に",
+    "category": "中級編",
+    "explanation_en": "An adverb to introduce an event which takes place contrary to one's expectation/intention, or an action or event which is converse to that stated in the preceding sentence or clause.",
+    "meaning_en": "Contrary to one's expectation; contrary to one's intention; conversely",
+    "connection_en": "",
+    "examples": [
+      {
+        "section": "例文A",
+        "ja": "(ksa).　薬を飲んだら、逆に熱が出た。",
+        "en": "Contrary to expectations, when I took medicine, I got a fever."
+      },
+      {
+        "section": "例文B",
+        "ja": "(ksb).　叱られると思ったのに、逆にほめられた。",
+        "en": "I expected to be scolded but, contrary to my expectation, I was praised."
+      },
+      {
+        "section": "例文B",
+        "ja": "(ksc).　会話を強調すると文法が不正確になる。逆に文法を強調すると話せなくなる。",
+        "en": "1. If we emphasize conversation, their grammar becomes inaccurate. 2. Conversely, if we emphasize grammar, they are (literally: become) unable to speak."
+      },
+      {
+        "section": "例文B",
+        "ja": "(a).　しばらく練習をしなかったら、逆に成績が伸びた。",
+        "en": "I didn't practice for some time; then, contrary to expectations, my performance improved."
+      },
+      {
+        "section": "例文B",
+        "ja": "(b).　寝すぎると、元気にならないで、逆に疲れてしまう。",
+        "en": "If you sleep too much, you don't feel well; instead (literally: conversely), you feel tired."
+      },
+      {
+        "section": "例文B",
+        "ja": "(c).　文句を言ってやろうと思っていたら、逆に文句を言われてしまった。",
+        "en": "I was thinking of complaining; then, contrary to my intention, I had to listen to complaints."
+      },
+      {
+        "section": "例文B",
+        "ja": "(d).　一生懸命仕事をしたのに、逆に仲間に嫌われてしまった。",
+        "en": "I worked very hard, but, contrary to expectations, my peers hated me."
+      },
+      {
+        "section": "例文B",
+        "ja": "(e).　ガールフレンドを喜ばせようとしたのに、逆に怒らせてしまった。",
+        "en": "I tried to please my girlfriend, but, contrary to my intention, I made her angry."
+      },
+      {
+        "section": "例文B",
+        "ja": "(f).　その試験に落ちるだろうと思っていたのに、逆に一番で通ってしまった。",
+        "en": "I was expecting to fail the exam, but, contrary to my expectation, I passed it in first place."
+      },
+      {
+        "section": "例文B",
+        "ja": "(g).　人に親切にすることは一般にいいことだと考えられている。しかし、親切にすることが、逆に人を傷つけることもある。",
+        "en": "In general, being kind to people is considered to be a good thing. However, contrary to one's intention, being kind sometimes hurts people."
+      },
+      {
+        "section": "例文B",
+        "ja": "(h).　この子は優しくすると付け上がる。逆に厳しくするとすぐ泣く。",
+        "en": "If I try to be gentle to the boy, he takes advantage of my gentleness. Conversely, if I try to be strict, he cries readily."
+      },
+      {
+        "section": "例文B",
+        "ja": "(i).　いい演技をする為には緊張しすぎてはいけない。しかし、逆にリラックスしすぎてもいい演技は出来ない。",
+        "en": "In order to perform well, you mustn't be too tense. But, conversely, if you are too relaxed, you cannot perform well, either."
+      }
+    ],
+    "raw_payload": [
+      "逆に",
+      "ぎゃくに",
+      "",
+      "",
+      0,
+      [
+        "文法項目 | 逆に | 中級編 \n [解説] \n  An adverb to introduce an event which takes place contrary to one's expectation/intention, or an action or event which is converse to that stated in the preceding sentence or clause. \n\n [意味]\n Contrary to one's expectation; contrary to one's intention; conversely \n\n [例文A] \n  (ksa).　薬を飲んだら、逆に熱が出た。\n Contrary to expectations, when I took medicine, I got a fever.\n \n \n[例文B]\n (ksb).　叱られると思ったのに、逆にほめられた。\n I expected to be scolded but, contrary to my expectation, I was praised.\n \n (ksc).　会話を強調すると文法が不正確になる。逆に文法を強調すると話せなくなる。\n 1. If we emphasize conversation, their grammar becomes inaccurate. 2. Conversely, if we emphasize grammar, they are (literally: become) unable to speak.\n \n (a).　しばらく練習をしなかったら、逆に成績が伸びた。\n I didn't practice for some time; then, contrary to expectations, my performance improved.\n \n (b).　寝すぎると、元気にならないで、逆に疲れてしまう。\n If you sleep too much, you don't feel well; instead (literally: conversely), you feel tired.\n \n (c).　文句を言ってやろうと思っていたら、逆に文句を言われてしまった。\n I was thinking of complaining; then, contrary to my intention, I had to listen to complaints.\n \n (d).　一生懸命仕事をしたのに、逆に仲間に嫌われてしまった。\n I worked very hard, but, contrary to expectations, my peers hated me.\n \n (e).　ガールフレンドを喜ばせようとしたのに、逆に怒らせてしまった。\n I tried to please my girlfriend, but, contrary to my intention, I made her angry.\n \n (f).　その試験に落ちるだろうと思っていたのに、逆に一番で通ってしまった。\n I was expecting to fail the exam, but, contrary to my expectation, I passed it in first place.\n \n (g).　人に親切にすることは一般にいいことだと考えられている。しかし、親切にすることが、逆に人を傷つけることもある。\n In general, being kind to people is considered to be a good thing. However, contrary to one's intention, being kind sometimes hurts people.\n \n (h).　この子は優しくすると付け上がる。逆に厳しくするとすぐ泣く。\n If I try to be gentle to the boy, he takes advantage of my gentleness. Conversely, if I try to be strict, he cries readily.\n \n (i).　いい演技をする為には緊張しすぎてはいけない。しかし、逆にリラックスしすぎてもいい演技は出来ない。\n In order to perform well, you mustn't be too tense. But, conversely, if you are too relaxed, you cannot perform well, either.\n \n "
+      ],
+      0,
+      "DOJG中級編"
+    ]
+  },
+  {
+    "bank_index": 105,
+    "headword": "ほど",
+    "category": "中級編",
+    "explanation_en": "A particle which indicates the extent or the degree to which someone/something does something or is in some state.",
+    "meaning_en": "The ~, the ~; as; to the extent",
+    "connection_en": "(i) Noun | ほど | | \n | 君ほど | As you | \n(ii) Demonstrative | ほど | | \n | それほど | To that extent | \n(iii) Sinformal | ほど | | \n | 家が倒れるほど | To the extent that houses would fall down |",
+    "examples": [
+      {
+        "section": "例文A",
+        "ja": "(ksa).　この音楽は舞台に近いほど聞きやすい。",
+        "en": "The closer (you sit) to the stage, the easier this music is to hear."
+      },
+      {
+        "section": "例文B",
+        "ja": "(ksb).　上空に行くほど酸素が薄くなる。",
+        "en": "Oxygen is less dense at higher altitudes. (literally: Oxygen becomes thinner as you go higher / the extent to which you go higher in the air.)"
+      },
+      {
+        "section": "例文B",
+        "ja": "(ksc).　私は難しい仕事ほどやる気が出てくる。",
+        "en": "I get more motivated by a harder job."
+      },
+      {
+        "section": "例文B",
+        "ja": "(a).　子供は小言を言うほど反発するものだ。",
+        "en": "The more you nag children, the more they disobey you."
+      },
+      {
+        "section": "例文B",
+        "ja": "(b).　私は静かなほど落ち着かない。",
+        "en": "The quieter it is, the more uneasy I feel."
+      },
+      {
+        "section": "例文B",
+        "ja": "(c).　駅に近くなるほど家賃が高くなる。",
+        "en": "The closer to the station, the higher the rent."
+      },
+      {
+        "section": "例文B",
+        "ja": "(d).　運動するほど体の調子が変になる。",
+        "en": "The more I exercise, the worse I feel."
+      },
+      {
+        "section": "例文B",
+        "ja": "(e).　元気な人ほど無理をしがちだ。",
+        "en": "Stronger people tend to strain themselves more."
+      },
+      {
+        "section": "例文B",
+        "ja": "(f).　あまり働かない者ほど不平が多い。",
+        "en": "Lazier people complain more."
+      }
+    ],
+    "raw_payload": [
+      "ほど",
+      "ほど",
+      "",
+      "",
+      0,
+      [
+        "文法項目 | ほど | 中級編 \n [解説] \n  A particle which indicates the extent or the degree to which someone/something does something or is in some state. \n\n [意味]\n The ~, the ~; as; to the extent \n\n [例文A] \n  (ksa).　この音楽は舞台に近いほど聞きやすい。\n The closer (you sit) to the stage, the easier this music is to hear.\n \n \n[例文B]\n (ksb).　上空に行くほど酸素が薄くなる。\n Oxygen is less dense at higher altitudes. (literally: Oxygen becomes thinner as you go higher / the extent to which you go higher in the air.)\n \n (ksc).　私は難しい仕事ほどやる気が出てくる。\n I get more motivated by a harder job.\n \n (a).　子供は小言を言うほど反発するものだ。\n The more you nag children, the more they disobey you.\n \n (b).　私は静かなほど落ち着かない。\n The quieter it is, the more uneasy I feel.\n \n (c).　駅に近くなるほど家賃が高くなる。\n The closer to the station, the higher the rent.\n \n (d).　運動するほど体の調子が変になる。\n The more I exercise, the worse I feel.\n \n (e).　元気な人ほど無理をしがちだ。\n Stronger people tend to strain themselves more.\n \n (f).　あまり働かない者ほど不平が多い。\n Lazier people complain more.\n \n\n [接続] \n \n(i) Noun | ほど | | \n | 君ほど | As you | \n(ii) Demonstrative | ほど | | \n | それほど | To that extent | \n(iii) Sinformal | ほど | | \n | 家が倒れるほど | To the extent that houses would fall down | \n "
+      ],
+      0,
+      "DOJG中級編"
+    ]
+  },
+  {
+    "bank_index": 106,
+    "headword": "以外",
+    "category": "中級編",
+    "explanation_en": "A dependent noun which means \"something/someone other than\".",
+    "meaning_en": "Other than; except (for); but; besides; as well as",
+    "connection_en": "(i) Noun | 以外(のNoun) | | \n | コーヒー以外(の飲み物) | (drinks) other than coffee | \n(ii) Sinformal | 以外 | だ after Adjective な stem and Noun changes to である | \n | 勉強する以外 | Besides studying | \n | 高い以外 | Besides the fact that something is expensive | \n | 便利である以外 | Besides the fact that something is convenient | \n | 先生である以外 | Besides the fact that someone is a teacher |",
+    "examples": [
+      {
+        "section": "例文A",
+        "ja": "(ksa).　山田さん以外の人はみんなそのことを知っています。",
+        "en": "Everybody except Yamada knows it."
+      },
+      {
+        "section": "例文B",
+        "ja": "(ksb).　日本語以外に何か外国語が話せますか。",
+        "en": "Can you speak any foreign language besides Japanese?"
+      },
+      {
+        "section": "例文B",
+        "ja": "(ksc).　私には酒を飲む以外に何も楽しみがない。",
+        "en": "I have nothing to enjoy other than drinking."
+      },
+      {
+        "section": "例文B",
+        "ja": "(a).　私は日本酒以外の酒は飲まない。",
+        "en": "I do not drink any alcohol but sake."
+      },
+      {
+        "section": "例文B",
+        "ja": "(b).　我々の会社では現在オーストラリア以外の国と取引はない。",
+        "en": "At present our company is not dealing with any countries but Australia."
+      },
+      {
+        "section": "例文B",
+        "ja": "(c).　アメリカ以外の国からも沢山研究者が来た。",
+        "en": "Many researchers came from countries other than America, too."
+      },
+      {
+        "section": "例文B",
+        "ja": "(d).　原因はこれ以外に考えられない。",
+        "en": "I can't think of any causes other than this."
+      },
+      {
+        "section": "例文B",
+        "ja": "(e).　私は散歩以外にも毎日軽い運動をしている。",
+        "en": "I take (other) light exercise every day as well as taking a walk."
+      },
+      {
+        "section": "例文B",
+        "ja": "(f).　ここで待っている以外ない。",
+        "en": "There is nothing to do but wait here. (literally: There is no other way but waiting here.)"
+      },
+      {
+        "section": "例文B",
+        "ja": "(g).　安い以外に何かいいことがありますか。",
+        "en": "Is there any merit besides the price (literally: besides the fact that it is cheap)?"
+      },
+      {
+        "section": "例文B",
+        "ja": "(h).　この分は少し漢字の間違いがあるが、それ以外は完全だ。",
+        "en": "This sentence (or passage) contains a few kanji mistakes, but other than that, it is perfect."
+      },
+      {
+        "section": "例文B",
+        "ja": "(i).　従業員以外立入禁止。{Door sign}",
+        "en": "{Door sign} Employees only. ..literally- Entry of those other than employees is prohibited.)"
+      }
+    ],
+    "raw_payload": [
+      "以外",
+      "いがい",
+      "",
+      "",
+      0,
+      [
+        "文法項目 | 以外 | 中級編 \n [解説] \n  A dependent noun which means \"something/someone other than\". \n\n [意味]\n Other than; except (for); but; besides; as well as \n\n [例文A] \n  (ksa).　山田さん以外の人はみんなそのことを知っています。\n Everybody except Yamada knows it.\n \n \n[例文B]\n (ksb).　日本語以外に何か外国語が話せますか。\n Can you speak any foreign language besides Japanese?\n \n (ksc).　私には酒を飲む以外に何も楽しみがない。\n I have nothing to enjoy other than drinking.\n \n (a).　私は日本酒以外の酒は飲まない。\n I do not drink any alcohol but sake.\n \n (b).　我々の会社では現在オーストラリア以外の国と取引はない。\n At present our company is not dealing with any countries but Australia.\n \n (c).　アメリカ以外の国からも沢山研究者が来た。\n Many researchers came from countries other than America, too.\n \n (d).　原因はこれ以外に考えられない。\n I can't think of any causes other than this.\n \n (e).　私は散歩以外にも毎日軽い運動をしている。\n I take (other) light exercise every day as well as taking a walk.\n \n (f).　ここで待っている以外ない。\n There is nothing to do but wait here. (literally: There is no other way but waiting here.)\n \n (g).　安い以外に何かいいことがありますか。\n Is there any merit besides the price (literally: besides the fact that it is cheap)?\n \n (h).　この分は少し漢字の間違いがあるが、それ以外は完全だ。\n This sentence (or passage) contains a few kanji mistakes, but other than that, it is perfect.\n \n (i).　従業員以外立入禁止。{Door sign}\n {Door sign} Employees only. ..literally- Entry of those other than employees is prohibited.)\n \n\n [接続] \n \n(i) Noun | 以外(のNoun) | | \n | コーヒー以外(の飲み物) | (drinks) other than coffee | \n(ii) Sinformal | 以外 | だ after Adjective な stem and Noun changes to である | \n | 勉強する以外 | Besides studying | \n | 高い以外 | Besides the fact that something is expensive | \n | 便利である以外 | Besides the fact that something is convenient | \n | 先生である以外 | Besides the fact that someone is a teacher | \n "
+      ],
+      0,
+      "DOJG中級編"
+    ]
+  },
+  {
+    "bank_index": 107,
+    "headword": "以上",
+    "category": "中級編",
+    "explanation_en": "以上（は）A conjunction indicating the speaker/writer's feeling that there should be a very strong logical/natural connection between wht precedes the conjunction and what follows it.",
+    "meaning_en": "Since; now that; once; if ~ at all; as long as; so long as",
+    "connection_en": "(i) Vinformal | 以上(は) | | \n | 先生である以上は | As long as someone is a teacher |",
+    "examples": [
+      {
+        "section": "例文A",
+        "ja": "(ksa).　日本に来た以上（は）、日本語をしっかり勉強したい。",
+        "en": "Since I came to Japan, I would like to study Japanese hard."
+      },
+      {
+        "section": "例文B",
+        "ja": "(ksb).　学生である以上（は）、勉強すべきだ。",
+        "en": "So long as you are a student, you should study."
+      },
+      {
+        "section": "例文B",
+        "ja": "(a).　日本語を始めた以上、よく話せて、聞けて、読めて、書けるようになるまで頑張ります。",
+        "en": "Now that I have begun to study Japanese, I will hang in there until I can speak and understand what I hear, and read and write well."
+      },
+      {
+        "section": "例文B",
+        "ja": "(b).　新車を買う以上は、出来るだけ燃費のいいのを買いたいです。",
+        "en": "If I buy a new car at all, I would like to buy one with good gas mileage."
+      },
+      {
+        "section": "例文B",
+        "ja": "(c).　親である以上、子供の教育に関心があるのは当然でしょう。",
+        "en": "If you are any sort of parent, you should be interested in your child's education."
+      },
+      {
+        "section": "例文B",
+        "ja": "(d).　貰った以上は、あなたが何と言おうと、私の物です。",
+        "en": "Now that you have given this to me, it is mine, no matter what you say."
+      },
+      {
+        "section": "例文B",
+        "ja": "(e).　体をよく動かしている以上は、人間の体は衰えないらしい。",
+        "en": "So long as you are very active, your body seems to stay strong."
+      },
+      {
+        "section": "例文B",
+        "ja": "(f).　人と約束した以上は、それを守らなければならない。",
+        "en": "Once you have made a promise to someone, you have to keep it."
+      }
+    ],
+    "raw_payload": [
+      "以上",
+      "いじょう",
+      "",
+      "",
+      0,
+      [
+        "文法項目 | 以上 | 中級編 \n [解説] \n  以上（は）A conjunction indicating the speaker/writer's feeling that there should be a very strong logical/natural connection between wht precedes the conjunction and what follows it. \n\n [意味]\n Since; now that; once; if ~ at all; as long as; so long as \n\n [例文A] \n  (ksa).　日本に来た以上（は）、日本語をしっかり勉強したい。\n Since I came to Japan, I would like to study Japanese hard.\n \n \n[例文B]\n (ksb).　学生である以上（は）、勉強すべきだ。\n So long as you are a student, you should study.\n \n (a).　日本語を始めた以上、よく話せて、聞けて、読めて、書けるようになるまで頑張ります。\n Now that I have begun to study Japanese, I will hang in there until I can speak and understand what I hear, and read and write well.\n \n (b).　新車を買う以上は、出来るだけ燃費のいいのを買いたいです。\n If I buy a new car at all, I would like to buy one with good gas mileage.\n \n (c).　親である以上、子供の教育に関心があるのは当然でしょう。\n If you are any sort of parent, you should be interested in your child's education.\n \n (d).　貰った以上は、あなたが何と言おうと、私の物です。\n Now that you have given this to me, it is mine, no matter what you say.\n \n (e).　体をよく動かしている以上は、人間の体は衰えないらしい。\n So long as you are very active, your body seems to stay strong.\n \n (f).　人と約束した以上は、それを守らなければならない。\n Once you have made a promise to someone, you have to keep it.\n \n\n [接続] \n \n(i) Vinformal | 以上(は) | | \n | 先生である以上は | As long as someone is a teacher | \n "
+      ],
+      0,
+      "DOJG中級編"
+    ]
+  },
+  {
+    "bank_index": 108,
+    "headword": "いかにも",
+    "category": "中級編",
+    "explanation_en": "An adverb that indicates the speaker/writer's emotive conviction.",
+    "meaning_en": "Really; truly; indeed",
+    "connection_en": "",
+    "examples": [
+      {
+        "section": "例文A",
+        "ja": "(ksa).　アメリカ人の目から見ると、日本の社会はいかにも閉鎖的だ。",
+        "en": "From an American perspective, Japanese society is indeed closed."
+      },
+      {
+        "section": "例文B",
+        "ja": "(ksb).　外は雪が降っていて、いかにも寒そうだ。",
+        "en": "It is snowing outside, and it looks really cold."
+      },
+      {
+        "section": "例文B",
+        "ja": "(ksc).　彼の書斎の本棚には古今東西の本が詰まっていて、いかにも学者の部屋らしい。",
+        "en": "The bookshelves of his study room are packed with books of all ages and countries, and it surely looks like a scholar's room."
+      },
+      {
+        "section": "例文B",
+        "ja": "(ksd).　先生は最近いかにもお忙しいよう / 様子だ。",
+        "en": "These days the professor appears to be really busy."
+      },
+      {
+        "section": "例文B",
+        "ja": "(kse).　日本人は集団行動がいかにも好きではあるが、個人行動をしないわけではない。",
+        "en": "The Japanese indeed like group behaviour, but it is not the case that they do not behave individually."
+      },
+      {
+        "section": "例文B",
+        "ja": "(ksf).　彼はいかにも紳士であるかのように振る舞っているが、なかなかの策士だ。",
+        "en": "He is behaving as if he were truly a gentleman, but he is quite calculated."
+      },
+      {
+        "section": "例文B",
+        "ja": "(a).　彼の発想はいかにも日本的だ。",
+        "en": "His manner of thinking is very Japanese."
+      },
+      {
+        "section": "例文B",
+        "ja": "(b).　その教授の知識はいかにも百科全書的だ。",
+        "en": "The professor's knowledge is really encyclopaedic."
+      },
+      {
+        "section": "例文B",
+        "ja": "(c).　デーヴィッドは文部省の奨学金が貰えて、いかにも嬉しそうだった。",
+        "en": "David was able to get a Ministry of Education scholarship and he looked really happy about it."
+      },
+      {
+        "section": "例文B",
+        "ja": "(d).　父は退院して、いかにも元気そうになった。",
+        "en": "My father left the hospital and became really healthy-looking."
+      },
+      {
+        "section": "例文B",
+        "ja": "(e).　彼女は明るく、陽気で、いかにもアメリカ人らしい。",
+        "en": "She is light-hearted and cheerful, and is truly like an American."
+      },
+      {
+        "section": "例文B",
+        "ja": "(f).　僕の大学の友人はいかにも金持ちらしく、いつも洒落た物を着ている。",
+        "en": "A friend of mine in college appears to be truly rich, and is always wearing fancy clothes."
+      },
+      {
+        "section": "例文B",
+        "ja": "(g).　ジョンは恋人と別れて、いかにも落ち込んでいるようだった。",
+        "en": "John split up with his girlfriend and looked truly depressed."
+      },
+      {
+        "section": "例文B",
+        "ja": "(h).　みゆきは母を失って、いかにも悲しんでいる様子だった。",
+        "en": "Miyuki lost her mother and looked really saddened."
+      },
+      {
+        "section": "例文B",
+        "ja": "(i).　いかにもおっしゃる通りです。",
+        "en": "It is exactly as you have said."
+      },
+      {
+        "section": "例文B",
+        "ja": "(j).　日本語はいかにも難しい言語ではあるが、マスター出来ないわけではない。",
+        "en": "Japanese is indeed a difficult language, but it is not the case that you cannot master it."
+      }
+    ],
+    "raw_payload": [
+      "いかにも",
+      "いかにも",
+      "",
+      "",
+      0,
+      [
+        "文法項目 | いかにも | 中級編 \n [解説] \n  An adverb that indicates the speaker/writer's emotive conviction. \n\n [意味]\n Really; truly; indeed \n\n [例文A] \n  (ksa).　アメリカ人の目から見ると、日本の社会はいかにも閉鎖的だ。\n From an American perspective, Japanese society is indeed closed.\n \n \n[例文B]\n (ksb).　外は雪が降っていて、いかにも寒そうだ。\n It is snowing outside, and it looks really cold.\n \n (ksc).　彼の書斎の本棚には古今東西の本が詰まっていて、いかにも学者の部屋らしい。\n The bookshelves of his study room are packed with books of all ages and countries, and it surely looks like a scholar's room.\n \n (ksd).　先生は最近いかにもお忙しいよう / 様子だ。\n These days the professor appears to be really busy.\n \n (kse).　日本人は集団行動がいかにも好きではあるが、個人行動をしないわけではない。\n The Japanese indeed like group behaviour, but it is not the case that they do not behave individually.\n \n (ksf).　彼はいかにも紳士であるかのように振る舞っているが、なかなかの策士だ。\n He is behaving as if he were truly a gentleman, but he is quite calculated.\n \n (a).　彼の発想はいかにも日本的だ。\n His manner of thinking is very Japanese.\n \n (b).　その教授の知識はいかにも百科全書的だ。\n The professor's knowledge is really encyclopaedic.\n \n (c).　デーヴィッドは文部省の奨学金が貰えて、いかにも嬉しそうだった。\n David was able to get a Ministry of Education scholarship and he looked really happy about it.\n \n (d).　父は退院して、いかにも元気そうになった。\n My father left the hospital and became really healthy-looking.\n \n (e).　彼女は明るく、陽気で、いかにもアメリカ人らしい。\n She is light-hearted and cheerful, and is truly like an American.\n \n (f).　僕の大学の友人はいかにも金持ちらしく、いつも洒落た物を着ている。\n A friend of mine in college appears to be truly rich, and is always wearing fancy clothes.\n \n (g).　ジョンは恋人と別れて、いかにも落ち込んでいるようだった。\n John split up with his girlfriend and looked truly depressed.\n \n (h).　みゆきは母を失って、いかにも悲しんでいる様子だった。\n Miyuki lost her mother and looked really saddened.\n \n (i).　いかにもおっしゃる通りです。\n It is exactly as you have said.\n \n (j).　日本語はいかにも難しい言語ではあるが、マスター出来ないわけではない。\n Japanese is indeed a difficult language, but it is not the case that you cannot master it.\n \n "
+      ],
+      0,
+      "DOJG中級編"
+    ]
+  },
+  {
+    "bank_index": 109,
+    "headword": "一方で",
+    "category": "中級編",
+    "explanation_en": "一方で（は） ~ 他方で（は）A structure used to describe two concurring, contrastive actions/states of someone or something.",
+    "meaning_en": "On the one hand ~, on the other hand",
+    "connection_en": "Nounは | 一方ではS1 Conjunction,他方ではS2 | | \n | この薬は、一方では症状を軽くするが、他方では強い副作用がある | This medicine, on (the) one hand, alleviates symptoms but on the other hand, it has strong side effects |",
+    "examples": [
+      {
+        "section": "例文A",
+        "ja": "(ks).　神田先生は、一方では大学で物理学を教えながら、他方では日本語の研究をなさっている。",
+        "en": "Professor Kanda teaches physics at college on the one hand and does research on Japanese language on the other."
+      },
+      {
+        "section": "例文B",
+        "ja": "(a).　あの男は、一方では静かな日本画を描いたりしているが、他方ではサッカーのような激しいスポーツをしている。",
+        "en": "That man draws quiet Japanese paintings on the one hand, but plays a very competitive sport like soccer on the other."
+      },
+      {
+        "section": "例文B",
+        "ja": "(b).　Ｘ氏は、一方で慈善事業をやりながら、他方でかなりあくどい商売をしているという噂だ。",
+        "en": "On one hand, Mr. X is engaged in charities, but, on the other hand, rumour has it that he is engaged in a ruthless business."
+      },
+      {
+        "section": "例文B",
+        "ja": "(c).　あの大統領は、一方では減税を約束しておきながら、他方では側近の税金の無駄使いをあまり重要視していない。",
+        "en": "The President has promised tax-cuts. But on the other hand he doesn't think much about waste of taxpayers' money by his entourage."
+      },
+      {
+        "section": "例文B",
+        "ja": "(d).　留守番電話は、一方ではかかる方にもかける方にも便利な面もあるが、他方ではお互いに直接話が出来ないから、不自然な面もある。",
+        "en": "The answering machine is, on the one hand, very convenient for both a person who calls and a person who is called, but, on the other hand, unnatural because you can't talk directly with the other person."
+      },
+      {
+        "section": "例文B",
+        "ja": "(e).　ストレスは、一方では害になることもあるが、他方では生活のいい刺激にもなるそうだ。",
+        "en": "It is said that stress is sometimes harmful for humans, but, on the other hand, it also seems to be a good stimulus for human life."
+      },
+      {
+        "section": "例文B",
+        "ja": "(f).　外国生活は、一方では新しい文化に接することが出来て楽しい面もあるが、他方ではカルチャーショックで大変困ることもある。",
+        "en": "Life in a foreign country is, on the one hand, enjoyable because one can encounter new culture, but, on the other hand, it is sometimes hard because of culture shock."
+      }
+    ],
+    "raw_payload": [
+      "一方で",
+      "いっぽうで",
+      "",
+      "",
+      0,
+      [
+        "文法項目 | 一方で | 中級編 \n [解説] \n  一方で（は） ~ 他方で（は）A structure used to describe two concurring, contrastive actions/states of someone or something. \n\n [意味]\n On the one hand ~, on the other hand \n\n [例文A] \n  (ks).　神田先生は、一方では大学で物理学を教えながら、他方では日本語の研究をなさっている。\n Professor Kanda teaches physics at college on the one hand and does research on Japanese language on the other.\n \n \n[例文B]\n (a).　あの男は、一方では静かな日本画を描いたりしているが、他方ではサッカーのような激しいスポーツをしている。\n That man draws quiet Japanese paintings on the one hand, but plays a very competitive sport like soccer on the other.\n \n (b).　Ｘ氏は、一方で慈善事業をやりながら、他方でかなりあくどい商売をしているという噂だ。\n On one hand, Mr. X is engaged in charities, but, on the other hand, rumour has it that he is engaged in a ruthless business.\n \n (c).　あの大統領は、一方では減税を約束しておきながら、他方では側近の税金の無駄使いをあまり重要視していない。\n The President has promised tax-cuts. But on the other hand he doesn't think much about waste of taxpayers' money by his entourage.\n \n (d).　留守番電話は、一方ではかかる方にもかける方にも便利な面もあるが、他方ではお互いに直接話が出来ないから、不自然な面もある。\n The answering machine is, on the one hand, very convenient for both a person who calls and a person who is called, but, on the other hand, unnatural because you can't talk directly with the other person.\n \n (e).　ストレスは、一方では害になることもあるが、他方では生活のいい刺激にもなるそうだ。\n It is said that stress is sometimes harmful for humans, but, on the other hand, it also seems to be a good stimulus for human life.\n \n (f).　外国生活は、一方では新しい文化に接することが出来て楽しい面もあるが、他方ではカルチャーショックで大変困ることもある。\n Life in a foreign country is, on the one hand, enjoyable because one can encounter new culture, but, on the other hand, it is sometimes hard because of culture shock.\n \n\n [接続] \n \nNounは | 一方ではS1 Conjunction,他方ではS2 | | \n | この薬は、一方では症状を軽くするが、他方では強い副作用がある | This medicine, on (the) one hand, alleviates symptoms but on the other hand, it has strong side effects | \n "
+      ],
+      0,
+      "DOJG中級編"
+    ]
+  }
+]

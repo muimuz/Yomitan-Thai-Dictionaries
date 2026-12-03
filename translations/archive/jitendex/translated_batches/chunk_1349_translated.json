@@ -1,0 +1,3145 @@
+[
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1042,
+    "entry_key": "数撃ちゃ当たる",
+    "term": "数撃ちゃ当たる",
+    "reading": "かずうちゃあたる",
+    "seq": 2873285,
+    "needs": [
+      {
+        "field": "ig_th",
+        "index": 0,
+        "source": "if you fire enough shots, some will hit the target",
+        "context": {
+          "term": "数撃ちゃ当たる",
+          "reading": "かずうちゃあたる"
+        }
+      }
+    ],
+    "g": [
+      "even the unskilled can succeed by a fluke given enough tries"
+    ],
+    "g_th": [
+      "แม้คนไร้ฝีมือก็อาจสำเร็จโดยบังเอิญได้หากลองมากพอ"
+    ],
+    "ig": [
+      "if you fire enough shots, some will hit the target"
+    ],
+    "ig_th": [
+      "ยิงให้มากพอ เดี๋ยวก็มีบางนัดเข้าเป้า"
+    ],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "even the unskilled can succeed by a fluke given enough tries"
+    ],
+    "xr_th": [
+      "แม้คนไร้ฝีมือก็อาจสำเร็จโดยบังเอิญได้หากลองมากพอ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1050,
+    "entry_key": "ネイルショップ",
+    "term": "ネイルショップ",
+    "reading": "ネイルショップ",
+    "seq": 2873286,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "beauty salon specializing in nail polish, etc.",
+        "context": {
+          "term": "ネイルショップ",
+          "reading": "ネイルショップ"
+        }
+      }
+    ],
+    "g": [
+      "nail salon",
+      "beauty salon specializing in nail polish, etc."
+    ],
+    "g_th": [
+      "ร้านทำเล็บ",
+      "ร้านเสริมสวยที่เชี่ยวชาญด้านการทาเล็บ เป็นต้น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1051,
+    "entry_key": "ネイル・ショップ",
+    "term": "ネイル・ショップ",
+    "reading": "ネイル・ショップ",
+    "seq": 2873286,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "beauty salon specializing in nail polish, etc.",
+        "context": {
+          "term": "ネイル・ショップ",
+          "reading": "ネイル・ショップ"
+        }
+      }
+    ],
+    "g": [
+      "nail salon",
+      "beauty salon specializing in nail polish, etc."
+    ],
+    "g_th": [
+      "ร้านทำเล็บ",
+      "ร้านเสริมสวยที่เชี่ยวชาญด้านการทาเล็บ เป็นต้น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1052,
+    "entry_key": "うちの子",
+    "term": "うちの子",
+    "reading": "うちのこ",
+    "seq": 2873287,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "one's own original character (affectionate)",
+        "context": {
+          "term": "うちの子",
+          "reading": "うちのこ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "one's pet",
+        "context": {
+          "term": "うちの子",
+          "reading": "うちのこ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "original character (as opposed to one from an existing work)",
+        "context": {
+          "term": "うちの子",
+          "reading": "うちのこ"
+        }
+      }
+    ],
+    "g": [
+      "one's own original character (affectionate)",
+      "one's child",
+      "one's pet"
+    ],
+    "g_th": [
+      "ตัวละครต้นฉบับที่ตนสร้างขึ้น (เรียกด้วยความเอ็นดู)",
+      "ลูกของตน",
+      "สัตว์เลี้ยงของตน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "original character (as opposed to one from an existing work)"
+    ],
+    "xr_th": [
+      "ตัวละครต้นฉบับที่สร้างขึ้นเอง (ไม่ใช่ตัวละครจากผลงานที่มีอยู่)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1053,
+    "entry_key": "ウチの子",
+    "term": "ウチの子",
+    "reading": "ウチのこ",
+    "seq": 2873287,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "one's own original character (affectionate)",
+        "context": {
+          "term": "ウチの子",
+          "reading": "ウチのこ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "one's pet",
+        "context": {
+          "term": "ウチの子",
+          "reading": "ウチのこ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "original character (as opposed to one from an existing work)",
+        "context": {
+          "term": "ウチの子",
+          "reading": "ウチのこ"
+        }
+      }
+    ],
+    "g": [
+      "one's own original character (affectionate)",
+      "one's child",
+      "one's pet"
+    ],
+    "g_th": [
+      "ตัวละครต้นฉบับที่ตนสร้างขึ้น (เรียกด้วยความเอ็นดู)",
+      "ลูกของตน",
+      "สัตว์เลี้ยงของตน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "original character (as opposed to one from an existing work)"
+    ],
+    "xr_th": [
+      "ตัวละครต้นฉบับที่สร้างขึ้นเอง (ไม่ใช่ตัวละครจากผลงานที่มีอยู่)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1058,
+    "entry_key": "消え物",
+    "term": "消え物",
+    "reading": "きえもの",
+    "seq": 2873288,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "single-use theatrical prop",
+        "context": {
+          "term": "消え物",
+          "reading": "きえもの"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "consumable gift (e.g. foodstuffs, cleaning supplies)",
+        "context": {
+          "term": "消え物",
+          "reading": "きえもの"
+        }
+      }
+    ],
+    "g": [
+      "single-use theatrical prop",
+      "consumable gift (e.g. foodstuffs, cleaning supplies)"
+    ],
+    "g_th": [
+      "อุปกรณ์ประกอบฉากที่ใช้แล้วหมดไป",
+      "ของขวัญที่ใช้แล้วหมดไป (เช่น อาหารหรืออุปกรณ์ทำความสะอาด)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1059,
+    "entry_key": "海賦",
+    "term": "海賦",
+    "reading": "かいぶ",
+    "seq": 2873289,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "ocean-themed decorative pattern",
+        "context": {
+          "term": "海賦",
+          "reading": "かいぶ"
+        }
+      }
+    ],
+    "g": [
+      "ocean-themed decorative pattern"
+    ],
+    "g_th": [
+      "ลวดลายตกแต่งธีมทะเล"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1060,
+    "entry_key": "海部",
+    "term": "海部",
+    "reading": "かいぶ",
+    "seq": 2873289,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "ocean-themed decorative pattern",
+        "context": {
+          "term": "海部",
+          "reading": "かいぶ"
+        }
+      }
+    ],
+    "g": [
+      "ocean-themed decorative pattern"
+    ],
+    "g_th": [
+      "ลวดลายตกแต่งธีมทะเล"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1063,
+    "entry_key": "毒血",
+    "term": "毒血",
+    "reading": "どくち",
+    "seq": 2873290,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "infected blood",
+        "context": {
+          "term": "毒血",
+          "reading": "どくち"
+        }
+      }
+    ],
+    "g": [
+      "infected blood"
+    ],
+    "g_th": [
+      "เลือดที่ติดเชื้อ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1064,
+    "entry_key": "懸濁物",
+    "term": "懸濁物",
+    "reading": "けんだくぶつ",
+    "seq": 2873291,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "suspended matter",
+        "context": {
+          "term": "懸濁物",
+          "reading": "けんだくぶつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "suspended substance",
+        "context": {
+          "term": "懸濁物",
+          "reading": "けんだくぶつ"
+        }
+      }
+    ],
+    "g": [
+      "suspended matter",
+      "suspended substance",
+      "suspended particles"
+    ],
+    "g_th": [
+      "สารแขวนลอย",
+      "สารแขวนลอย",
+      "อนุภาคแขวนลอย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1065,
+    "entry_key": "懸濁物食",
+    "term": "懸濁物食",
+    "reading": "けんだくぶつしょく",
+    "seq": 2873292,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "suspension feeding",
+        "context": {
+          "term": "懸濁物食",
+          "reading": "けんだくぶつしょく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "feeding on particles suspended in water",
+        "context": {
+          "term": "懸濁物食",
+          "reading": "けんだくぶつしょく"
+        }
+      }
+    ],
+    "g": [
+      "suspension feeding",
+      "feeding on particles suspended in water"
+    ],
+    "g_th": [
+      "การกินอาหารโดยกรองอนุภาคที่แขวนลอยในน้ำ",
+      "การกินอนุภาคที่แขวนลอยอยู่ในน้ำ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1066,
+    "entry_key": "空き教室",
+    "term": "空き教室",
+    "reading": "あききょうしつ",
+    "seq": 2873296,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "empty classroom",
+        "context": {
+          "term": "空き教室",
+          "reading": "あききょうしつ"
+        }
+      }
+    ],
+    "g": [
+      "empty classroom"
+    ],
+    "g_th": [
+      "ห้องเรียนว่าง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1068,
+    "entry_key": "探し",
+    "term": "探し",
+    "reading": "さがし",
+    "seq": 2873300,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "search",
+        "context": {
+          "term": "探し",
+          "reading": "さがし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "searching",
+        "context": {
+          "term": "探し",
+          "reading": "さがし"
+        }
+      }
+    ],
+    "g": [
+      "search",
+      "searching",
+      "looking for"
+    ],
+    "g_th": [
+      "การค้นหา",
+      "การค้นหา",
+      "กำลังค้นหา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1069,
+    "entry_key": "捜し",
+    "term": "捜し",
+    "reading": "さがし",
+    "seq": 2873300,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "search",
+        "context": {
+          "term": "捜し",
+          "reading": "さがし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "searching",
+        "context": {
+          "term": "捜し",
+          "reading": "さがし"
+        }
+      }
+    ],
+    "g": [
+      "search",
+      "searching",
+      "looking for"
+    ],
+    "g_th": [
+      "การค้นหา",
+      "การค้นหา",
+      "กำลังค้นหา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1071,
+    "entry_key": "しだく",
+    "term": "しだく",
+    "reading": "しだく",
+    "seq": 2873301,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to crush",
+        "context": {
+          "term": "しだく",
+          "reading": "しだく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to trample",
+        "context": {
+          "term": "しだく",
+          "reading": "しだく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to break up",
+        "context": {
+          "term": "しだく",
+          "reading": "しだく"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "usu. after a verb stem",
+        "context": {
+          "term": "しだく",
+          "reading": "しだく"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① to crumple (up); to wrinkle",
+        "context": {
+          "term": "しだく",
+          "reading": "しだく"
+        }
+      }
+    ],
+    "g": [
+      "to crush",
+      "to trample",
+      "to break up",
+      "to disarrange"
+    ],
+    "g_th": [
+      "บดขยี้",
+      "เหยียบย่ำ",
+      "ทำให้แตกเป็นชิ้น",
+      "ทำให้ไม่เป็นระเบียบ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "usu. after a verb stem"
+    ],
+    "n_th": [
+      "มักใช้ตามหลังก้านคำกริยา"
+    ],
+    "xr": [
+      "① to crumple (up); to wrinkle"
+    ],
+    "xr_th": [
+      "① ขยำให้ยับ; ทำให้ย่น"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1072,
+    "entry_key": "拉く",
+    "term": "拉く",
+    "reading": "しだく",
+    "seq": 2873301,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to crush",
+        "context": {
+          "term": "拉く",
+          "reading": "しだく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to trample",
+        "context": {
+          "term": "拉く",
+          "reading": "しだく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to break up",
+        "context": {
+          "term": "拉く",
+          "reading": "しだく"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "usu. after a verb stem",
+        "context": {
+          "term": "拉く",
+          "reading": "しだく"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① to crumple (up); to wrinkle",
+        "context": {
+          "term": "拉く",
+          "reading": "しだく"
+        }
+      }
+    ],
+    "g": [
+      "to crush",
+      "to trample",
+      "to break up",
+      "to disarrange"
+    ],
+    "g_th": [
+      "บดขยี้",
+      "เหยียบย่ำ",
+      "ทำให้แตกเป็นชิ้น",
+      "ทำให้ไม่เป็นระเบียบ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "usu. after a verb stem"
+    ],
+    "n_th": [
+      "มักใช้ตามหลังก้านคำกริยา"
+    ],
+    "xr": [
+      "① to crumple (up); to wrinkle"
+    ],
+    "xr_th": [
+      "① ขยำให้ยับ; ทำให้ย่น"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1073,
+    "entry_key": "付ける",
+    "term": "付ける",
+    "reading": "づける",
+    "seq": 2873302,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to give ... to",
+        "context": {
+          "term": "付ける",
+          "reading": "づける"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to endow with ...",
+        "context": {
+          "term": "付ける",
+          "reading": "づける"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to make ...",
+        "context": {
+          "term": "付ける",
+          "reading": "づける"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to cause to function as ...",
+        "context": {
+          "term": "付ける",
+          "reading": "づける"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "after a noun",
+        "context": {
+          "term": "付ける",
+          "reading": "づける"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① to attach; to join; to connect; to add; to append; to affix; to stick; to glue; to fasten; to sew on; to apply (ointment); to put against",
+        "context": {
+          "term": "付ける",
+          "reading": "づける"
+        }
+      }
+    ],
+    "g": [
+      "to give ... to",
+      "to endow with ...",
+      "to make ...",
+      "to cause to function as ..."
+    ],
+    "g_th": [
+      "มอบ...ให้",
+      "ทำให้มี...; มอบ...ให้",
+      "ทำให้เป็น...",
+      "ทำให้ทำหน้าที่เป็น..."
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "after a noun"
+    ],
+    "n_th": [
+      "ใช้ตามหลังคำนาม"
+    ],
+    "xr": [
+      "① to attach; to join; to connect; to add; to append; to affix; to stick; to glue; to fasten; to sew on; to apply (ointment); to put against"
+    ],
+    "xr_th": [
+      "① ติด; เชื่อม; ต่อ; เพิ่ม; แนบต่อท้าย; แปะ; ติดกาว; ยึด; เย็บติด; ทา (ขี้ผึ้ง); วางแนบกับ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1074,
+    "entry_key": "附ける",
+    "term": "附ける",
+    "reading": "づける",
+    "seq": 2873302,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to give ... to",
+        "context": {
+          "term": "附ける",
+          "reading": "づける"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to endow with ...",
+        "context": {
+          "term": "附ける",
+          "reading": "づける"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to make ...",
+        "context": {
+          "term": "附ける",
+          "reading": "づける"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to cause to function as ...",
+        "context": {
+          "term": "附ける",
+          "reading": "づける"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "after a noun",
+        "context": {
+          "term": "附ける",
+          "reading": "づける"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① to attach; to join; to connect; to add; to append; to affix; to stick; to glue; to fasten; to sew on; to apply (ointment); to put against",
+        "context": {
+          "term": "附ける",
+          "reading": "づける"
+        }
+      }
+    ],
+    "g": [
+      "to give ... to",
+      "to endow with ...",
+      "to make ...",
+      "to cause to function as ..."
+    ],
+    "g_th": [
+      "มอบ...ให้",
+      "ทำให้มี...; มอบ...ให้",
+      "ทำให้เป็น...",
+      "ทำให้ทำหน้าที่เป็น..."
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "after a noun"
+    ],
+    "n_th": [
+      "ใช้ตามหลังคำนาม"
+    ],
+    "xr": [
+      "① to attach; to join; to connect; to add; to append; to affix; to stick; to glue; to fasten; to sew on; to apply (ointment); to put against"
+    ],
+    "xr_th": [
+      "① ติด; เชื่อม; ต่อ; เพิ่ม; แนบต่อท้าย; แปะ; ติดกาว; ยึด; เย็บติด; ทา (ขี้ผึ้ง); วางแนบกับ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1075,
+    "entry_key": "懸濁物質",
+    "term": "懸濁物質",
+    "reading": "けんだくぶっしつ",
+    "seq": 2873303,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "suspended matter",
+        "context": {
+          "term": "懸濁物質",
+          "reading": "けんだくぶっしつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "suspended substance",
+        "context": {
+          "term": "懸濁物質",
+          "reading": "けんだくぶっしつ"
+        }
+      }
+    ],
+    "g": [
+      "suspended matter",
+      "suspended substance",
+      "suspended particles"
+    ],
+    "g_th": [
+      "สารแขวนลอย",
+      "สารแขวนลอย",
+      "อนุภาคแขวนลอย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1076,
+    "entry_key": "差し出し",
+    "term": "差し出し",
+    "reading": "さしだし",
+    "seq": 2873304,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "sending",
+        "context": {
+          "term": "差し出し",
+          "reading": "さしだし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "mailing",
+        "context": {
+          "term": "差し出し",
+          "reading": "さしだし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "posting (a letter or parcel)",
+        "context": {
+          "term": "差し出し",
+          "reading": "さしだし"
+        }
+      }
+    ],
+    "g": [
+      "sending",
+      "mailing",
+      "posting (a letter or parcel)"
+    ],
+    "g_th": [
+      "การส่ง",
+      "การส่งทางไปรษณีย์",
+      "การส่งจดหมายหรือพัสดุ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1077,
+    "entry_key": "差出し",
+    "term": "差出し",
+    "reading": "さしだし",
+    "seq": 2873304,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "sending",
+        "context": {
+          "term": "差出し",
+          "reading": "さしだし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "mailing",
+        "context": {
+          "term": "差出し",
+          "reading": "さしだし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "posting (a letter or parcel)",
+        "context": {
+          "term": "差出し",
+          "reading": "さしだし"
+        }
+      }
+    ],
+    "g": [
+      "sending",
+      "mailing",
+      "posting (a letter or parcel)"
+    ],
+    "g_th": [
+      "การส่ง",
+      "การส่งทางไปรษณีย์",
+      "การส่งจดหมายหรือพัสดุ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1078,
+    "entry_key": "差出",
+    "term": "差出",
+    "reading": "さしだし",
+    "seq": 2873304,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "sending",
+        "context": {
+          "term": "差出",
+          "reading": "さしだし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "mailing",
+        "context": {
+          "term": "差出",
+          "reading": "さしだし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "posting (a letter or parcel)",
+        "context": {
+          "term": "差出",
+          "reading": "さしだし"
+        }
+      }
+    ],
+    "g": [
+      "sending",
+      "mailing",
+      "posting (a letter or parcel)"
+    ],
+    "g_th": [
+      "การส่ง",
+      "การส่งทางไปรษณีย์",
+      "การส่งจดหมายหรือพัสดุ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1079,
+    "entry_key": "お客",
+    "term": "お客",
+    "reading": "おきゃく",
+    "seq": 2873305,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "guest",
+        "context": {
+          "term": "お客",
+          "reading": "おきゃく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "visitor",
+        "context": {
+          "term": "お客",
+          "reading": "おきゃく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "customer",
+        "context": {
+          "term": "お客",
+          "reading": "おきゃく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "client",
+        "context": {
+          "term": "お客",
+          "reading": "おきゃく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "invitation (to a gathering)",
+        "context": {
+          "term": "お客",
+          "reading": "おきゃく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "easy mark",
+        "context": {
+          "term": "お客",
+          "reading": "おきゃく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "sucker",
+        "context": {
+          "term": "お客",
+          "reading": "おきゃく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "party",
+        "context": {
+          "term": "お客",
+          "reading": "おきゃく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "banquet",
+        "context": {
+          "term": "お客",
+          "reading": "おきゃく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "reception",
+        "context": {
+          "term": "お客",
+          "reading": "おきゃく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 11,
+        "source": "feast",
+        "context": {
+          "term": "お客",
+          "reading": "おきゃく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 12,
+        "source": "dinner",
+        "context": {
+          "term": "お客",
+          "reading": "おきゃく"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "esp. Kōchi dialect",
+        "context": {
+          "term": "お客",
+          "reading": "おきゃく"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① guest; visitor",
+        "context": {
+          "term": "お客",
+          "reading": "おきゃく"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "party; banquet; reception; feast; dinner",
+        "context": {
+          "term": "お客",
+          "reading": "おきゃく"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "Do you have guests for dinner?",
+        "context": {
+          "term": "お客",
+          "reading": "おきゃく",
+          "japanese_example": "夕食にお客を招いていますか。"
+        }
+      }
+    ],
+    "g": [
+      "guest",
+      "visitor",
+      "customer",
+      "client",
+      "entertaining guests",
+      "invitation (to a gathering)",
+      "easy mark",
+      "sucker",
+      "party",
+      "banquet",
+      "reception",
+      "feast",
+      "dinner"
+    ],
+    "g_th": [
+      "แขก",
+      "ผู้มาเยือน",
+      "ลูกค้า",
+      "ผู้รับบริการ",
+      "การรับรองแขก",
+      "คำเชิญ (ให้ไปร่วมงาน)",
+      "เหยื่อที่หลอกได้ง่าย",
+      "คนที่ถูกหลอกได้ง่าย",
+      "งานเลี้ยง",
+      "งานเลี้ยงใหญ่",
+      "งานเลี้ยงรับรอง",
+      "งานเลี้ยงอาหาร",
+      "อาหารค่ำ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "esp. Kōchi dialect"
+    ],
+    "n_th": [
+      "โดยเฉพาะในภาษาถิ่นโคจิ"
+    ],
+    "xr": [
+      "① guest; visitor",
+      "party; banquet; reception; feast; dinner"
+    ],
+    "xr_th": [
+      "① แขก; ผู้มาเยือน",
+      "งานเลี้ยง; งานเลี้ยงใหญ่; งานเลี้ยงรับรอง; งานเลี้ยงอาหาร; อาหารค่ำ"
+    ],
+    "ex": [
+      {
+        "ja": "夕食にお客を招いていますか。",
+        "en": "Do you have guests for dinner?"
+      }
+    ],
+    "ex_th": [
+      "คืนนี้คุณมีแขกมารับประทานอาหารค่ำหรือเปล่า?"
+    ]
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1081,
+    "entry_key": "あわわ",
+    "term": "あわわ",
+    "reading": "あわわ",
+    "seq": 2873306,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "oh no!",
+        "context": {
+          "term": "あわわ",
+          "reading": "あわわ"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "flustered or panicking",
+        "context": {
+          "term": "あわわ",
+          "reading": "あわわ"
+        }
+      }
+    ],
+    "g": [
+      "aah!",
+      "oh no!"
+    ],
+    "g_th": [
+      "เฮ้อ!",
+      "แย่แล้ว!"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "flustered or panicking"
+    ],
+    "n_th": [
+      "ลนลานหรือตื่นตระหนก"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1082,
+    "entry_key": "アワワ",
+    "term": "アワワ",
+    "reading": "アワワ",
+    "seq": 2873306,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "oh no!",
+        "context": {
+          "term": "アワワ",
+          "reading": "アワワ"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "flustered or panicking",
+        "context": {
+          "term": "アワワ",
+          "reading": "アワワ"
+        }
+      }
+    ],
+    "g": [
+      "aah!",
+      "oh no!"
+    ],
+    "g_th": [
+      "เฮ้อ!",
+      "แย่แล้ว!"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "flustered or panicking"
+    ],
+    "n_th": [
+      "ลนลานหรือตื่นตระหนก"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1083,
+    "entry_key": "物欲しい",
+    "term": "物欲しい",
+    "reading": "ものほしい",
+    "seq": 2873307,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "wanting something",
+        "context": {
+          "term": "物欲しい",
+          "reading": "ものほしい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "longing to have something",
+        "context": {
+          "term": "物欲しい",
+          "reading": "ものほしい"
+        }
+      }
+    ],
+    "g": [
+      "wanting something",
+      "longing to have something"
+    ],
+    "g_th": [
+      "อยากได้บางสิ่ง",
+      "ปรารถนาที่จะได้บางสิ่ง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1084,
+    "entry_key": "巡らせる",
+    "term": "巡らせる",
+    "reading": "めぐらせる",
+    "seq": 2873308,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to encircle",
+        "context": {
+          "term": "巡らせる",
+          "reading": "めぐらせる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to rotate",
+        "context": {
+          "term": "巡らせる",
+          "reading": "めぐらせる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "to spin",
+        "context": {
+          "term": "巡らせる",
+          "reading": "めぐらせる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "to think over",
+        "context": {
+          "term": "巡らせる",
+          "reading": "めぐらせる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "to consider",
+        "context": {
+          "term": "巡らせる",
+          "reading": "めぐらせる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "to ponder",
+        "context": {
+          "term": "巡らせる",
+          "reading": "めぐらせる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "to work out",
+        "context": {
+          "term": "巡らせる",
+          "reading": "めぐらせる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "to devise",
+        "context": {
+          "term": "巡らせる",
+          "reading": "めぐらせる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 11,
+        "source": "to plan",
+        "context": {
+          "term": "巡らせる",
+          "reading": "めぐらせる"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① to enclose (with); to surround (with); to encircle",
+        "context": {
+          "term": "巡らせる",
+          "reading": "めぐらせる"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "② to turn (one's head, heel, etc.); to rotate; to spin",
+        "context": {
+          "term": "巡らせる",
+          "reading": "めぐらせる"
+        }
+      }
+    ],
+    "g": [
+      "to enclose (with)",
+      "to surround (with)",
+      "to encircle",
+      "to turn (one's head, heel, etc.)",
+      "to rotate",
+      "to spin",
+      "to think over",
+      "to consider",
+      "to ponder",
+      "to work out",
+      "to devise",
+      "to plan"
+    ],
+    "g_th": [
+      "ล้อมรอบ (ด้วย)",
+      "โอบล้อม (ด้วย)",
+      "ล้อมรอบ",
+      "หัน (ศีรษะ ส้นเท้า ฯลฯ)",
+      "หมุน",
+      "หมุนคว้าง",
+      "คิดทบทวน",
+      "พิจารณา",
+      "ครุ่นคิด",
+      "คิดหาคำตอบ",
+      "คิดวางแผน",
+      "วางแผน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① to enclose (with); to surround (with); to encircle",
+      "② to turn (one's head, heel, etc.); to rotate; to spin",
+      "③ to think over; to consider; to ponder; to work out; to devise; to plan"
+    ],
+    "xr_th": [
+      "① ล้อม (ด้วย); โอบล้อม (ด้วย); ล้อมรอบ",
+      "② หัน (ศีรษะ ส้นเท้า เป็นต้น); หมุน; หมุนคว้าง",
+      "③ คิดทบทวน; พิจารณา; ไตร่ตรอง; คิดหาวิธี; วางแผน"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1085,
+    "entry_key": "廻らせる",
+    "term": "廻らせる",
+    "reading": "めぐらせる",
+    "seq": 2873308,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to encircle",
+        "context": {
+          "term": "廻らせる",
+          "reading": "めぐらせる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to rotate",
+        "context": {
+          "term": "廻らせる",
+          "reading": "めぐらせる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "to spin",
+        "context": {
+          "term": "廻らせる",
+          "reading": "めぐらせる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "to think over",
+        "context": {
+          "term": "廻らせる",
+          "reading": "めぐらせる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "to consider",
+        "context": {
+          "term": "廻らせる",
+          "reading": "めぐらせる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "to ponder",
+        "context": {
+          "term": "廻らせる",
+          "reading": "めぐらせる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "to work out",
+        "context": {
+          "term": "廻らせる",
+          "reading": "めぐらせる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "to devise",
+        "context": {
+          "term": "廻らせる",
+          "reading": "めぐらせる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 11,
+        "source": "to plan",
+        "context": {
+          "term": "廻らせる",
+          "reading": "めぐらせる"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① to enclose (with); to surround (with); to encircle",
+        "context": {
+          "term": "廻らせる",
+          "reading": "めぐらせる"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "② to turn (one's head, heel, etc.); to rotate; to spin",
+        "context": {
+          "term": "廻らせる",
+          "reading": "めぐらせる"
+        }
+      }
+    ],
+    "g": [
+      "to enclose (with)",
+      "to surround (with)",
+      "to encircle",
+      "to turn (one's head, heel, etc.)",
+      "to rotate",
+      "to spin",
+      "to think over",
+      "to consider",
+      "to ponder",
+      "to work out",
+      "to devise",
+      "to plan"
+    ],
+    "g_th": [
+      "ล้อมรอบ (ด้วย)",
+      "โอบล้อม (ด้วย)",
+      "ล้อมรอบ",
+      "หัน (ศีรษะ ส้นเท้า ฯลฯ)",
+      "หมุน",
+      "หมุนคว้าง",
+      "คิดทบทวน",
+      "พิจารณา",
+      "ครุ่นคิด",
+      "คิดหาคำตอบ",
+      "คิดวางแผน",
+      "วางแผน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① to enclose (with); to surround (with); to encircle",
+      "② to turn (one's head, heel, etc.); to rotate; to spin",
+      "③ to think over; to consider; to ponder; to work out; to devise; to plan"
+    ],
+    "xr_th": [
+      "① ล้อม (ด้วย); โอบล้อม (ด้วย); ล้อมรอบ",
+      "② หัน (ศีรษะ ส้นเท้า เป็นต้น); หมุน; หมุนคว้าง",
+      "③ คิดทบทวน; พิจารณา; ไตร่ตรอง; คิดหาวิธี; วางแผน"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1086,
+    "entry_key": "回らせる",
+    "term": "回らせる",
+    "reading": "めぐらせる",
+    "seq": 2873308,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to encircle",
+        "context": {
+          "term": "回らせる",
+          "reading": "めぐらせる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to rotate",
+        "context": {
+          "term": "回らせる",
+          "reading": "めぐらせる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "to spin",
+        "context": {
+          "term": "回らせる",
+          "reading": "めぐらせる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "to think over",
+        "context": {
+          "term": "回らせる",
+          "reading": "めぐらせる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "to consider",
+        "context": {
+          "term": "回らせる",
+          "reading": "めぐらせる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "to ponder",
+        "context": {
+          "term": "回らせる",
+          "reading": "めぐらせる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "to work out",
+        "context": {
+          "term": "回らせる",
+          "reading": "めぐらせる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "to devise",
+        "context": {
+          "term": "回らせる",
+          "reading": "めぐらせる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 11,
+        "source": "to plan",
+        "context": {
+          "term": "回らせる",
+          "reading": "めぐらせる"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① to enclose (with); to surround (with); to encircle",
+        "context": {
+          "term": "回らせる",
+          "reading": "めぐらせる"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "② to turn (one's head, heel, etc.); to rotate; to spin",
+        "context": {
+          "term": "回らせる",
+          "reading": "めぐらせる"
+        }
+      }
+    ],
+    "g": [
+      "to enclose (with)",
+      "to surround (with)",
+      "to encircle",
+      "to turn (one's head, heel, etc.)",
+      "to rotate",
+      "to spin",
+      "to think over",
+      "to consider",
+      "to ponder",
+      "to work out",
+      "to devise",
+      "to plan"
+    ],
+    "g_th": [
+      "ล้อมรอบ (ด้วย)",
+      "โอบล้อม (ด้วย)",
+      "ล้อมรอบ",
+      "หัน (ศีรษะ ส้นเท้า ฯลฯ)",
+      "หมุน",
+      "หมุนคว้าง",
+      "คิดทบทวน",
+      "พิจารณา",
+      "ครุ่นคิด",
+      "คิดหาคำตอบ",
+      "คิดวางแผน",
+      "วางแผน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① to enclose (with); to surround (with); to encircle",
+      "② to turn (one's head, heel, etc.); to rotate; to spin",
+      "③ to think over; to consider; to ponder; to work out; to devise; to plan"
+    ],
+    "xr_th": [
+      "① ล้อม (ด้วย); โอบล้อม (ด้วย); ล้อมรอบ",
+      "② หัน (ศีรษะ ส้นเท้า เป็นต้น); หมุน; หมุนคว้าง",
+      "③ คิดทบทวน; พิจารณา; ไตร่ตรอง; คิดหาวิธี; วางแผน"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1087,
+    "entry_key": "繞らせる",
+    "term": "繞らせる",
+    "reading": "めぐらせる",
+    "seq": 2873308,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to encircle",
+        "context": {
+          "term": "繞らせる",
+          "reading": "めぐらせる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to rotate",
+        "context": {
+          "term": "繞らせる",
+          "reading": "めぐらせる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "to spin",
+        "context": {
+          "term": "繞らせる",
+          "reading": "めぐらせる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "to think over",
+        "context": {
+          "term": "繞らせる",
+          "reading": "めぐらせる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "to consider",
+        "context": {
+          "term": "繞らせる",
+          "reading": "めぐらせる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "to ponder",
+        "context": {
+          "term": "繞らせる",
+          "reading": "めぐらせる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "to work out",
+        "context": {
+          "term": "繞らせる",
+          "reading": "めぐらせる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "to devise",
+        "context": {
+          "term": "繞らせる",
+          "reading": "めぐらせる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 11,
+        "source": "to plan",
+        "context": {
+          "term": "繞らせる",
+          "reading": "めぐらせる"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① to enclose (with); to surround (with); to encircle",
+        "context": {
+          "term": "繞らせる",
+          "reading": "めぐらせる"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "② to turn (one's head, heel, etc.); to rotate; to spin",
+        "context": {
+          "term": "繞らせる",
+          "reading": "めぐらせる"
+        }
+      }
+    ],
+    "g": [
+      "to enclose (with)",
+      "to surround (with)",
+      "to encircle",
+      "to turn (one's head, heel, etc.)",
+      "to rotate",
+      "to spin",
+      "to think over",
+      "to consider",
+      "to ponder",
+      "to work out",
+      "to devise",
+      "to plan"
+    ],
+    "g_th": [
+      "ล้อมรอบ (ด้วย)",
+      "โอบล้อม (ด้วย)",
+      "ล้อมรอบ",
+      "หัน (ศีรษะ ส้นเท้า ฯลฯ)",
+      "หมุน",
+      "หมุนคว้าง",
+      "คิดทบทวน",
+      "พิจารณา",
+      "ครุ่นคิด",
+      "คิดหาคำตอบ",
+      "คิดวางแผน",
+      "วางแผน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① to enclose (with); to surround (with); to encircle",
+      "② to turn (one's head, heel, etc.); to rotate; to spin",
+      "③ to think over; to consider; to ponder; to work out; to devise; to plan"
+    ],
+    "xr_th": [
+      "① ล้อม (ด้วย); โอบล้อม (ด้วย); ล้อมรอบ",
+      "② หัน (ศีรษะ ส้นเท้า เป็นต้น); หมุน; หมุนคว้าง",
+      "③ คิดทบทวน; พิจารณา; ไตร่ตรอง; คิดหาวิธี; วางแผน"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1088,
+    "entry_key": "不可抗",
+    "term": "不可抗",
+    "reading": "ふかこう",
+    "seq": 2873309,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "irresistible",
+        "context": {
+          "term": "不可抗",
+          "reading": "ふかこう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "inevitable",
+        "context": {
+          "term": "不可抗",
+          "reading": "ふかこう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "uncontrollable",
+        "context": {
+          "term": "不可抗",
+          "reading": "ふかこう"
+        }
+      }
+    ],
+    "g": [
+      "irresistible",
+      "inevitable",
+      "uncontrollable"
+    ],
+    "g_th": [
+      "ต้านทานไม่ได้",
+      "หลีกเลี่ยงไม่ได้",
+      "ควบคุมไม่ได้"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1089,
+    "entry_key": "肉抜き",
+    "term": "肉抜き",
+    "reading": "にくぬき",
+    "seq": 2873310,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "hollowing out",
+        "context": {
+          "term": "肉抜き",
+          "reading": "にくぬき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "shaving-off weight",
+        "context": {
+          "term": "肉抜き",
+          "reading": "にくぬき"
+        }
+      }
+    ],
+    "g": [
+      "hollowing out",
+      "shaving-off weight"
+    ],
+    "g_th": [
+      "การคว้านให้กลวง",
+      "การตัดแต่งเพื่อลดน้ำหนัก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1091,
+    "entry_key": "ホモ嫌悪",
+    "term": "ホモ嫌悪",
+    "reading": "ホモけんお",
+    "seq": 2873311,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "homophobia",
+        "context": {
+          "term": "ホモ嫌悪",
+          "reading": "ホモけんお"
+        }
+      }
+    ],
+    "g": [
+      "homophobia"
+    ],
+    "g_th": [
+      "ความเกลียดกลัวคนรักเพศเดียวกัน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "homophobia"
+    ],
+    "xr_th": [
+      "ความเกลียดกลัวคนรักเพศเดียวกัน"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1093,
+    "entry_key": "通信機",
+    "term": "通信機",
+    "reading": "つうしんき",
+    "seq": 2873312,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "transceiver",
+        "context": {
+          "term": "通信機",
+          "reading": "つうしんき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "press aircraft (used by newspapers for news gathering and transporting dispatches)",
+        "context": {
+          "term": "通信機",
+          "reading": "つうしんき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "dispatch plane",
+        "context": {
+          "term": "通信機",
+          "reading": "つうしんき"
+        }
+      }
+    ],
+    "g": [
+      "communications device",
+      "communications equipment",
+      "transceiver",
+      "press aircraft (used by newspapers for news gathering and transporting dispatches)",
+      "dispatch plane"
+    ],
+    "g_th": [
+      "อุปกรณ์สื่อสาร",
+      "อุปกรณ์สื่อสาร",
+      "เครื่องรับส่งสัญญาณ",
+      "เครื่องบินข่าว (หนังสือพิมพ์ใช้รวบรวมข่าวและขนส่งข่าวสาร)",
+      "เครื่องบินขนส่งข่าวสาร"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1096,
+    "entry_key": "指導会",
+    "term": "指導会",
+    "reading": "しどうかい",
+    "seq": 2873313,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "workshop",
+        "context": {
+          "term": "指導会",
+          "reading": "しどうかい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "training session",
+        "context": {
+          "term": "指導会",
+          "reading": "しどうかい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "instructional meeting",
+        "context": {
+          "term": "指導会",
+          "reading": "しどうかい"
+        }
+      }
+    ],
+    "g": [
+      "workshop",
+      "training session",
+      "instructional meeting"
+    ],
+    "g_th": [
+      "การอบรมเชิงปฏิบัติการ",
+      "การฝึกอบรม",
+      "การประชุมให้คำแนะนำ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1100,
+    "entry_key": "コピー人間",
+    "term": "コピー人間",
+    "reading": "コピーにんげん",
+    "seq": 2873315,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "cloned human being",
+        "context": {
+          "term": "コピー人間",
+          "reading": "コピーにんげん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "clone",
+        "context": {
+          "term": "コピー人間",
+          "reading": "コピーにんげん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "copycat",
+        "context": {
+          "term": "コピー人間",
+          "reading": "コピーにんげん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "person constantly imitating others",
+        "context": {
+          "term": "コピー人間",
+          "reading": "コピーにんげん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "characterless person",
+        "context": {
+          "term": "コピー人間",
+          "reading": "コピーにんげん"
+        }
+      }
+    ],
+    "g": [
+      "cloned human being",
+      "clone",
+      "copycat",
+      "person constantly imitating others",
+      "characterless person"
+    ],
+    "g_th": [
+      "มนุษย์ที่ถูกโคลน",
+      "โคลน; สิ่งมีชีวิตที่ถูกโคลน",
+      "ผู้เลียนแบบ",
+      "คนที่เลียนแบบผู้อื่นอยู่เสมอ",
+      "คนไร้เอกลักษณ์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1101,
+    "entry_key": "読み進める",
+    "term": "読み進める",
+    "reading": "よみすすめる",
+    "seq": 2873317,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to read on",
+        "context": {
+          "term": "読み進める",
+          "reading": "よみすすめる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to continue reading",
+        "context": {
+          "term": "読み進める",
+          "reading": "よみすすめる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to read further",
+        "context": {
+          "term": "読み進める",
+          "reading": "よみすすめる"
+        }
+      }
+    ],
+    "g": [
+      "to read on",
+      "to continue reading",
+      "to read further"
+    ],
+    "g_th": [
+      "อ่านต่อ",
+      "อ่านต่อเนื่อง",
+      "อ่านต่อไป"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1103,
+    "entry_key": "したら",
+    "term": "したら",
+    "reading": "したら",
+    "seq": 2873318,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "then",
+        "context": {
+          "term": "したら",
+          "reading": "したら"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "in that case",
+        "context": {
+          "term": "したら",
+          "reading": "したら"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "if so",
+        "context": {
+          "term": "したら",
+          "reading": "したら"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "then; and (then); in that case; if so",
+        "context": {
+          "term": "したら",
+          "reading": "したら"
+        }
+      }
+    ],
+    "g": [
+      "then",
+      "in that case",
+      "if so"
+    ],
+    "g_th": [
+      "ถ้าอย่างนั้น",
+      "ในกรณีนั้น",
+      "ถ้าเป็นเช่นนั้น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "then; and (then); in that case; if so"
+    ],
+    "xr_th": [
+      "ถ้าอย่างนั้น; แล้วก็; ในกรณีนั้น; ถ้าเป็นเช่นนั้น"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1106,
+    "entry_key": "翼肢動物",
+    "term": "翼肢動物",
+    "reading": "よくしどうぶつ",
+    "seq": 2873321,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "aliped",
+        "context": {
+          "term": "翼肢動物",
+          "reading": "よくしどうぶつ"
+        }
+      }
+    ],
+    "g": [
+      "aliped"
+    ],
+    "g_th": [
+      "สัตว์ที่มีเท้าคล้ายปีก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1107,
+    "entry_key": "ヨモギギク",
+    "term": "ヨモギギク",
+    "reading": "ヨモギギク",
+    "seq": 2873322,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "tansy (Tanacetum vulgare)",
+        "context": {
+          "term": "ヨモギギク",
+          "reading": "ヨモギギク"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "common tansy",
+        "context": {
+          "term": "ヨモギギク",
+          "reading": "ヨモギギク"
+        }
+      }
+    ],
+    "g": [
+      "tansy (Tanacetum vulgare)",
+      "common tansy"
+    ],
+    "g_th": [
+      "แทนซี (Tanacetum vulgare)",
+      "แทนซีทั่วไป"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1108,
+    "entry_key": "よもぎ菊",
+    "term": "よもぎ菊",
+    "reading": "よもぎぎく",
+    "seq": 2873322,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "tansy (Tanacetum vulgare)",
+        "context": {
+          "term": "よもぎ菊",
+          "reading": "よもぎぎく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "common tansy",
+        "context": {
+          "term": "よもぎ菊",
+          "reading": "よもぎぎく"
+        }
+      }
+    ],
+    "g": [
+      "tansy (Tanacetum vulgare)",
+      "common tansy"
+    ],
+    "g_th": [
+      "แทนซี (Tanacetum vulgare)",
+      "แทนซีทั่วไป"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1109,
+    "entry_key": "蓬菊",
+    "term": "蓬菊",
+    "reading": "よもぎぎく",
+    "seq": 2873322,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "tansy (Tanacetum vulgare)",
+        "context": {
+          "term": "蓬菊",
+          "reading": "よもぎぎく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "common tansy",
+        "context": {
+          "term": "蓬菊",
+          "reading": "よもぎぎく"
+        }
+      }
+    ],
+    "g": [
+      "tansy (Tanacetum vulgare)",
+      "common tansy"
+    ],
+    "g_th": [
+      "แทนซี (Tanacetum vulgare)",
+      "แทนซีทั่วไป"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1110,
+    "entry_key": "艾菊",
+    "term": "艾菊",
+    "reading": "よもぎぎく",
+    "seq": 2873322,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "tansy (Tanacetum vulgare)",
+        "context": {
+          "term": "艾菊",
+          "reading": "よもぎぎく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "common tansy",
+        "context": {
+          "term": "艾菊",
+          "reading": "よもぎぎく"
+        }
+      }
+    ],
+    "g": [
+      "tansy (Tanacetum vulgare)",
+      "common tansy"
+    ],
+    "g_th": [
+      "แทนซี (Tanacetum vulgare)",
+      "แทนซีทั่วไป"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1111,
+    "entry_key": "共用栓",
+    "term": "共用栓",
+    "reading": "きょうようせん",
+    "seq": 2873323,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "shared tap",
+        "context": {
+          "term": "共用栓",
+          "reading": "きょうようせん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "common tap",
+        "context": {
+          "term": "共用栓",
+          "reading": "きょうようせん"
+        }
+      }
+    ],
+    "g": [
+      "shared tap",
+      "common tap"
+    ],
+    "g_th": [
+      "ก๊อกน้ำที่ใช้ร่วมกัน",
+      "ก๊อกน้ำส่วนกลาง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1112,
+    "entry_key": "捏ねくる",
+    "term": "捏ねくる",
+    "reading": "こねくる",
+    "seq": 2873324,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to knead",
+        "context": {
+          "term": "捏ねくる",
+          "reading": "こねくる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to quibble",
+        "context": {
+          "term": "捏ねくる",
+          "reading": "こねくる"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① to knead; to mix with fingers",
+        "context": {
+          "term": "捏ねくる",
+          "reading": "こねくる"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "② to quibble; to argue for argument's sake",
+        "context": {
+          "term": "捏ねくる",
+          "reading": "こねくる"
+        }
+      }
+    ],
+    "g": [
+      "to knead",
+      "to mix with fingers",
+      "to quibble",
+      "to argue for argument's sake"
+    ],
+    "g_th": [
+      "นวด; คลึง",
+      "คลุกเคล้าด้วยนิ้ว",
+      "หาเรื่องโต้แย้งหยุมหยิม",
+      "เถียงเอาชนะ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① to knead; to mix with fingers",
+      "② to quibble; to argue for argument's sake"
+    ],
+    "xr_th": [
+      "① นวด; คลุกเคล้าด้วยนิ้วมือ",
+      "② หาเรื่องโต้แย้งหยุมหยิม; โต้เถียงเพียงเพื่อจะเถียง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1114,
+    "entry_key": "掻き攫う",
+    "term": "掻き攫う",
+    "reading": "かきさらう",
+    "seq": 2873327,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to carry off",
+        "context": {
+          "term": "掻き攫う",
+          "reading": "かきさらう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to swipe",
+        "context": {
+          "term": "掻き攫う",
+          "reading": "かきさらう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to nab",
+        "context": {
+          "term": "掻き攫う",
+          "reading": "かきさらう"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① to snatch (and run); to carry off; to swipe; to nab",
+        "context": {
+          "term": "掻き攫う",
+          "reading": "かきさらう"
+        }
+      }
+    ],
+    "g": [
+      "to snatch (and run)",
+      "to carry off",
+      "to swipe",
+      "to nab"
+    ],
+    "g_th": [
+      "ฉกชิงวิ่งราว",
+      "ฉุดหรือพาตัวไป",
+      "ฉกฉวย",
+      "คว้าตัวไป"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① to snatch (and run); to carry off; to swipe; to nab"
+    ],
+    "xr_th": [
+      "① ฉกแล้วหนี; ฉุดหรือพาตัวไป; ฉกฉวย; คว้าตัวไป"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1115,
+    "entry_key": "搔き攫う",
+    "term": "搔き攫う",
+    "reading": "かきさらう",
+    "seq": 2873327,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to carry off",
+        "context": {
+          "term": "搔き攫う",
+          "reading": "かきさらう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to swipe",
+        "context": {
+          "term": "搔き攫う",
+          "reading": "かきさらう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to nab",
+        "context": {
+          "term": "搔き攫う",
+          "reading": "かきさらう"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① to snatch (and run); to carry off; to swipe; to nab",
+        "context": {
+          "term": "搔き攫う",
+          "reading": "かきさらう"
+        }
+      }
+    ],
+    "g": [
+      "to snatch (and run)",
+      "to carry off",
+      "to swipe",
+      "to nab"
+    ],
+    "g_th": [
+      "ฉกชิงวิ่งราว",
+      "ฉุดหรือพาตัวไป",
+      "ฉกฉวย",
+      "คว้าตัวไป"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① to snatch (and run); to carry off; to swipe; to nab"
+    ],
+    "xr_th": [
+      "① ฉกแล้วหนี; ฉุดหรือพาตัวไป; ฉกฉวย; คว้าตัวไป"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1119,
+    "entry_key": "小奏鳴曲",
+    "term": "小奏鳴曲",
+    "reading": "しょうそうめいきょく",
+    "seq": 2873328,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "sonatina",
+        "context": {
+          "term": "小奏鳴曲",
+          "reading": "しょうそうめいきょく"
+        }
+      }
+    ],
+    "g": [
+      "sonatina"
+    ],
+    "g_th": [
+      "โซนาตินา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "sonatina"
+    ],
+    "xr_th": [
+      "โซนาตินา"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1120,
+    "entry_key": "楽式",
+    "term": "楽式",
+    "reading": "がくしき",
+    "seq": 2873329,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "musical style",
+        "context": {
+          "term": "楽式",
+          "reading": "がくしき"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "musical form",
+        "context": {
+          "term": "楽式",
+          "reading": "がくしき"
+        }
+      }
+    ],
+    "g": [
+      "musical form",
+      "musical style"
+    ],
+    "g_th": [
+      "คีตลักษณ์ (รูปแบบทางดนตรี)",
+      "รูปแบบดนตรี"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "musical form"
+    ],
+    "xr_th": [
+      "รูปแบบบทเพลง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_219.json",
+    "bank_index": 1122,
+    "entry_key": "ヴィルレー",
+    "term": "ヴィルレー",
+    "reading": "ヴィルレー",
+    "seq": 2873330,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "virelai",
+        "context": {
+          "term": "ヴィルレー",
+          "reading": "ヴィルレー"
+        }
+      }
+    ],
+    "g": [
+      "virelai"
+    ],
+    "g_th": [
+      "วิเรเล (รูปแบบเพลงและบทกวีฝรั่งเศสยุคกลาง)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  }
+]

@@ -1,0 +1,2633 @@
+[
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 89,
+    "entry_key": "ハウスメイド",
+    "term": "ハウスメイド",
+    "reading": "ハウスメイド",
+    "seq": 2570690,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "housemaid",
+        "context": {
+          "term": "ハウスメイド",
+          "reading": "ハウスメイド"
+        }
+      }
+    ],
+    "g": [
+      "housemaid"
+    ],
+    "g_th": [
+      "สาวใช้ในบ้าน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "domestic help; domestic helper; domestic servant; maid"
+    ],
+    "xr_th": [
+      "คนช่วยงานบ้าน; แม่บ้าน; คนรับใช้; สาวใช้"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 90,
+    "entry_key": "ハウスメード",
+    "term": "ハウスメード",
+    "reading": "ハウスメード",
+    "seq": 2570690,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "housemaid",
+        "context": {
+          "term": "ハウスメード",
+          "reading": "ハウスメード"
+        }
+      }
+    ],
+    "g": [
+      "housemaid"
+    ],
+    "g_th": [
+      "สาวใช้ในบ้าน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "domestic help; domestic helper; domestic servant; maid"
+    ],
+    "xr_th": [
+      "คนช่วยงานบ้าน; แม่บ้าน; คนรับใช้; สาวใช้"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 806,
+    "entry_key": "強情っぱり",
+    "term": "強情っぱり",
+    "reading": "ごうじょうっぱり",
+    "seq": 2574750,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "stubbornness",
+        "context": {
+          "term": "強情っぱり",
+          "reading": "ごうじょうっぱり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "obstinacy",
+        "context": {
+          "term": "強情っぱり",
+          "reading": "ごうじょうっぱり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "stubborn person",
+        "context": {
+          "term": "強情っぱり",
+          "reading": "ごうじょうっぱり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "obstinate person",
+        "context": {
+          "term": "強情っぱり",
+          "reading": "ごうじょうっぱり"
+        }
+      }
+    ],
+    "g": [
+      "stubbornness",
+      "obstinacy",
+      "stubborn person",
+      "obstinate person"
+    ],
+    "g_th": [
+      "ความดื้อรั้น",
+      "ความดื้อดึง",
+      "คนดื้อรั้น",
+      "คนดื้อดึง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 807,
+    "entry_key": "強情っ張り",
+    "term": "強情っ張り",
+    "reading": "ごうじょうっぱり",
+    "seq": 2574750,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "stubbornness",
+        "context": {
+          "term": "強情っ張り",
+          "reading": "ごうじょうっぱり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "obstinacy",
+        "context": {
+          "term": "強情っ張り",
+          "reading": "ごうじょうっぱり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "stubborn person",
+        "context": {
+          "term": "強情っ張り",
+          "reading": "ごうじょうっぱり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "obstinate person",
+        "context": {
+          "term": "強情っ張り",
+          "reading": "ごうじょうっぱり"
+        }
+      }
+    ],
+    "g": [
+      "stubbornness",
+      "obstinacy",
+      "stubborn person",
+      "obstinate person"
+    ],
+    "g_th": [
+      "ความดื้อรั้น",
+      "ความดื้อดึง",
+      "คนดื้อรั้น",
+      "คนดื้อดึง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_149.json",
+    "bank_index": 808,
+    "entry_key": "剛情張",
+    "term": "剛情張",
+    "reading": "ごうじょうっぱり",
+    "seq": 2574750,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "stubbornness",
+        "context": {
+          "term": "剛情張",
+          "reading": "ごうじょうっぱり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "obstinacy",
+        "context": {
+          "term": "剛情張",
+          "reading": "ごうじょうっぱり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "stubborn person",
+        "context": {
+          "term": "剛情張",
+          "reading": "ごうじょうっぱり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "obstinate person",
+        "context": {
+          "term": "剛情張",
+          "reading": "ごうじょうっぱり"
+        }
+      }
+    ],
+    "g": [
+      "stubbornness",
+      "obstinacy",
+      "stubborn person",
+      "obstinate person"
+    ],
+    "g_th": [
+      "ความดื้อรั้น",
+      "ความดื้อดึง",
+      "คนดื้อรั้น",
+      "คนดื้อดึง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_15.json",
+    "bank_index": 1,
+    "entry_key": "運転士",
+    "term": "運転士",
+    "reading": "うんてんし",
+    "seq": 1172840,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "officer",
+        "context": {
+          "term": "運転士",
+          "reading": "うんてんし"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "mate; navigation officer",
+        "context": {
+          "term": "運転士",
+          "reading": "うんてんし"
+        }
+      }
+    ],
+    "g": [
+      "(professional) driver (of a taxi, train, etc.)",
+      "motorman",
+      "mate (on a ship)",
+      "officer"
+    ],
+    "g_th": [
+      "พนักงานขับรถ (มืออาชีพ เช่น รถแท็กซี่ รถไฟ ฯลฯ)",
+      "พนักงานขับรถไฟ",
+      "ต้นหนเรือ",
+      "นายทหารเรือ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "mate; navigation officer"
+    ],
+    "xr_th": [
+      "ต้นหนเรือ; เจ้าหน้าที่นำร่อง"
+    ],
+    "ex": [
+      {
+        "ja": "彼は運転士として鉄道で働いている。",
+        "en": "He works on the railroad as a driver."
+      }
+    ],
+    "ex_th": [
+      "เขาทำงานที่บริษัทรถไฟในตำแหน่งพนักงานขับรถไฟ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_15.json",
+    "bank_index": 161,
+    "entry_key": "映る",
+    "term": "映る",
+    "reading": "うつる",
+    "seq": 1173710,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to harmonize with",
+        "context": {
+          "term": "映る",
+          "reading": "うつる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to come out (of a photo)",
+        "context": {
+          "term": "映る",
+          "reading": "うつる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to be projected",
+        "context": {
+          "term": "映る",
+          "reading": "うつる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "to appear (to someone)",
+        "context": {
+          "term": "映る",
+          "reading": "うつる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "to seem",
+        "context": {
+          "term": "映る",
+          "reading": "うつる"
+        }
+      }
+    ],
+    "g": [
+      "to be reflected",
+      "to harmonize with",
+      "to harmonise with",
+      "to come out (of a photo)",
+      "to be projected",
+      "to be displayed (on a screen)",
+      "to appear (to someone)",
+      "to seem",
+      "to strike one as"
+    ],
+    "g_th": [
+      "สะท้อนให้เห็น",
+      "เข้ากันได้กับ",
+      "สอดคล้องกลมกลืน",
+      "ปรากฏในภาพถ่าย",
+      "ถูกฉาย",
+      "ปรากฏขึ้น (บนหน้าจอ)",
+      "ปรากฏแก่สายตา",
+      "ดูเหมือนว่า",
+      "ทำให้รู้สึกว่า"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "自分の姿を鏡にうつして見なさい。",
+        "en": "Look at yourself in the mirror."
+      }
+    ],
+    "ex_th": [
+      "ลองส่องดูรูปลักษณ์ของตัวเองในกระจกสิ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_15.json",
+    "bank_index": 1066,
+    "entry_key": "鉛製",
+    "term": "鉛製",
+    "reading": "なまりせい",
+    "seq": 1178530,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "leaden",
+        "context": {
+          "term": "鉛製",
+          "reading": "なまりせい"
+        }
+      }
+    ],
+    "g": [
+      "leaden",
+      "made of lead"
+    ],
+    "g_th": [
+      "หนักอึ้งเหมือนตะกั่ว",
+      "ที่หล่อจากตะกั่ว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_15.json",
+    "bank_index": 1067,
+    "entry_key": "鉛製",
+    "term": "鉛製",
+    "reading": "えんせい",
+    "seq": 1178530,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "leaden",
+        "context": {
+          "term": "鉛製",
+          "reading": "えんせい"
+        }
+      }
+    ],
+    "g": [
+      "leaden",
+      "made of lead"
+    ],
+    "g_th": [
+      "หนักอึ้งเหมือนตะกั่ว",
+      "ที่หล่อจากตะกั่ว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_15.json",
+    "bank_index": 1215,
+    "entry_key": "凹ませる",
+    "term": "凹ませる",
+    "reading": "へこませる",
+    "seq": 1179170,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to dent",
+        "context": {
+          "term": "凹ませる",
+          "reading": "へこませる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to make hollow",
+        "context": {
+          "term": "凹ませる",
+          "reading": "へこませる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to depress (a surface)",
+        "context": {
+          "term": "凹ませる",
+          "reading": "へこませる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to humiliate",
+        "context": {
+          "term": "凹ませる",
+          "reading": "へこませる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "to put someone in their place",
+        "context": {
+          "term": "凹ませる",
+          "reading": "へこませる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "to silence (in an argument)",
+        "context": {
+          "term": "凹ませる",
+          "reading": "へこませる"
+        }
+      }
+    ],
+    "g": [
+      "to dent",
+      "to indent",
+      "to make hollow",
+      "to depress (a surface)",
+      "to humiliate",
+      "to put someone in their place",
+      "to silence (in an argument)"
+    ],
+    "g_th": [
+      "ทำให้บุบ",
+      "ทำให้เป็นรอยบุ๋ม",
+      "ทำให้กลวง",
+      "ทำให้พื้นผิวยุบ",
+      "ทำให้อับอาย",
+      "สั่งสอนให้รู้ที่ต่ำที่สูง",
+      "ทำให้อีกฝ่ายเถียงไม่ออก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_15.json",
+    "bank_index": 1347,
+    "entry_key": "応じる",
+    "term": "応じる",
+    "reading": "おうじる",
+    "seq": 1179830,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to respond",
+        "context": {
+          "term": "応じる",
+          "reading": "おうじる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to answer",
+        "context": {
+          "term": "応じる",
+          "reading": "おうじる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to reply",
+        "context": {
+          "term": "応じる",
+          "reading": "おうじる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to accept (an invitation, offer, etc.)",
+        "context": {
+          "term": "応じる",
+          "reading": "おうじる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to comply with (a request, etc.)",
+        "context": {
+          "term": "応じる",
+          "reading": "おうじる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "to meet (a demand, etc.)",
+        "context": {
+          "term": "応じる",
+          "reading": "おうじる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "to apply (in response to recruitment)",
+        "context": {
+          "term": "応じる",
+          "reading": "おうじる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "to suit",
+        "context": {
+          "term": "応じる",
+          "reading": "おうじる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "to match",
+        "context": {
+          "term": "応じる",
+          "reading": "おうじる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "to be appropriate to (the circumstances, one's abilities, etc.)",
+        "context": {
+          "term": "応じる",
+          "reading": "おうじる"
+        }
+      }
+    ],
+    "g": [
+      "to respond",
+      "to answer",
+      "to reply",
+      "to accept (an invitation, offer, etc.)",
+      "to comply with (a request, etc.)",
+      "to meet (a demand, etc.)",
+      "to apply (in response to recruitment)",
+      "to suit",
+      "to match",
+      "to be appropriate to (the circumstances, one's abilities, etc.)"
+    ],
+    "g_th": [
+      "ตอบสนอง",
+      "ตอบ",
+      "ตอบกลับ",
+      "ตอบรับ (คำเชิญ ข้อเสนอ ฯลฯ)",
+      "ปฏิบัติตาม (คำขอ ฯลฯ)",
+      "ตอบสนอง (ข้อเรียกร้อง ฯลฯ)",
+      "สมัครตามประกาศรับสมัคร",
+      "เหมาะกับ",
+      "เข้ากันกับ",
+      "เหมาะสมกับ (สถานการณ์ ความสามารถ ฯลฯ)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_15.json",
+    "bank_index": 1888,
+    "entry_key": "黄金色",
+    "term": "黄金色",
+    "reading": "こがねいろ",
+    "seq": 1181900,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "golden",
+        "context": {
+          "term": "黄金色",
+          "reading": "こがねいろ"
+        }
+      }
+    ],
+    "g": [
+      "golden",
+      "gold-colored",
+      "gold-coloured",
+      "honey-colored",
+      "honey-coloured"
+    ],
+    "g_th": [
+      "สีทอง",
+      "สีทอง",
+      "สีเหมือนทองคำ",
+      "สีเหลืองอมน้ำผึ้ง",
+      "สีเหลืองอมน้ำผึ้ง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_15.json",
+    "bank_index": 1989,
+    "entry_key": "黄白",
+    "term": "黄白",
+    "reading": "こうはく",
+    "seq": 1182260,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "money",
+        "context": {
+          "term": "黄白",
+          "reading": "こうはく"
+        }
+      }
+    ],
+    "g": [
+      "yellow and white",
+      "gold and silver",
+      "money",
+      "cash"
+    ],
+    "g_th": [
+      "สีเหลืองและสีขาว",
+      "ทองคำและเงิน",
+      "เงิน",
+      "เงินสด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_15.json",
+    "bank_index": 1990,
+    "entry_key": "黄白",
+    "term": "黄白",
+    "reading": "おうびゃく",
+    "seq": 1182260,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "money",
+        "context": {
+          "term": "黄白",
+          "reading": "おうびゃく"
+        }
+      }
+    ],
+    "g": [
+      "yellow and white",
+      "gold and silver",
+      "money",
+      "cash"
+    ],
+    "g_th": [
+      "สีเหลืองและสีขาว",
+      "ทองคำและเงิน",
+      "เงิน",
+      "เงินสด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_150.json",
+    "bank_index": 0,
+    "entry_key": "魂迎え鳥",
+    "term": "魂迎え鳥",
+    "reading": "たまむかえどり",
+    "seq": 2580600,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "lesser cuckoo (Cuculus poliocephalus)",
+        "context": {
+          "term": "魂迎え鳥",
+          "reading": "たまむかえどり"
+        }
+      }
+    ],
+    "g": [
+      "lesser cuckoo (Cuculus poliocephalus)"
+    ],
+    "g_th": [
+      "นกกาเหว่าน้อย (Cuculus poliocephalus)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "lesser cuckoo (Cuculus poliocephalus)"
+    ],
+    "xr_th": [
+      "นกกาเหว่าน้อย"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_150.json",
+    "bank_index": 2,
+    "entry_key": "八雲",
+    "term": "八雲",
+    "reading": "やくも",
+    "seq": 2580620,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "waka",
+        "context": {
+          "term": "八雲",
+          "reading": "やくも"
+        }
+      }
+    ],
+    "g": [
+      "thick clouds",
+      "classical Japanese poetry"
+    ],
+    "g_th": [
+      "เมฆหนาทึบ",
+      "บทกวีญี่ปุ่นคลาสสิก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "waka"
+    ],
+    "xr_th": [
+      "วากะ (กวีนิพนธ์ญี่ปุ่นโบราณ)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_150.json",
+    "bank_index": 11,
+    "entry_key": "役者絵",
+    "term": "役者絵",
+    "reading": "やくしゃえ",
+    "seq": 2580660,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "ukiyo-e; ukiyoe",
+        "context": {
+          "term": "役者絵",
+          "reading": "やくしゃえ"
+        }
+      }
+    ],
+    "g": [
+      "actor print",
+      "yakusha-e"
+    ],
+    "g_th": [
+      "ภาพพิมพ์นักแสดง",
+      "ภาพพิมพ์นักแสดงคาบูกิ"
+    ],
+    "ig": [
+      "ukiyo-e print of kabuki actors"
+    ],
+    "ig_th": [
+      "ภาพพิมพ์อุกิโยะเอะของนักแสดงคาบูกิ"
+    ],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "ukiyo-e; ukiyoe"
+    ],
+    "xr_th": [
+      "ภาพพิมพ์อุกิโยะเอะ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_150.json",
+    "bank_index": 25,
+    "entry_key": "お山",
+    "term": "お山",
+    "reading": "おやま",
+    "seq": 2580710,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "mountain",
+        "context": {
+          "term": "お山",
+          "reading": "おやま"
+        }
+      }
+    ],
+    "g": [
+      "mountain"
+    ],
+    "g_th": [
+      "ภูเขา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① mountain; hill"
+    ],
+    "xr_th": [
+      "① ภูเขา; เนินเขา"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_150.json",
+    "bank_index": 26,
+    "entry_key": "御山",
+    "term": "御山",
+    "reading": "おやま",
+    "seq": 2580710,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "mountain",
+        "context": {
+          "term": "御山",
+          "reading": "おやま"
+        }
+      }
+    ],
+    "g": [
+      "mountain"
+    ],
+    "g_th": [
+      "ภูเขา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① mountain; hill"
+    ],
+    "xr_th": [
+      "① ภูเขา; เนินเขา"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_150.json",
+    "bank_index": 27,
+    "entry_key": "通宝",
+    "term": "通宝",
+    "reading": "つうほう",
+    "seq": 2580720,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "currency",
+        "context": {
+          "term": "通宝",
+          "reading": "つうほう"
+        }
+      }
+    ],
+    "g": [
+      "currency"
+    ],
+    "g_th": [
+      "เงินตรา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "used primarily on ancient Japanese coins"
+    ],
+    "n_th": [
+      "ใช้เป็นหลักบนเหรียญญี่ปุ่นโบราณ"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_150.json",
+    "bank_index": 33,
+    "entry_key": "保冷剤",
+    "term": "保冷剤",
+    "reading": "ほれいざい",
+    "seq": 2580750,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "ice pack",
+        "context": {
+          "term": "保冷剤",
+          "reading": "ほれいざい"
+        }
+      }
+    ],
+    "g": [
+      "refrigerant",
+      "thermal gel",
+      "ice pack",
+      "cold pack"
+    ],
+    "g_th": [
+      "สารทำความเย็น",
+      "เจลระบายความร้อน",
+      "ถุงประคบเย็น",
+      "ถุงประคบเย็น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_150.json",
+    "bank_index": 35,
+    "entry_key": "一分判",
+    "term": "一分判",
+    "reading": "いちぶばん",
+    "seq": 2580760,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "④ ryō",
+        "context": {
+          "term": "一分判",
+          "reading": "いちぶばん"
+        }
+      }
+    ],
+    "g": [
+      "ichibuban"
+    ],
+    "g_th": [
+      "อิจิบุบัง"
+    ],
+    "ig": [
+      "Edo-period rectangular coin (usu. gold) worth a quarter ryō"
+    ],
+    "ig_th": [
+      "เหรียญทองสี่เหลี่ยมสมัยเอโดะ มูลค่าหนึ่งในสี่เรียว"
+    ],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "④ ryō",
+      "ichibubankin"
+    ],
+    "xr_th": [
+      "④ เรียว (หน่วยเงินญี่ปุ่นโบราณ)",
+      "อิจิบุบังคิน"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_150.json",
+    "bank_index": 36,
+    "entry_key": "べそを作る",
+    "term": "べそを作る",
+    "reading": "べそをつくる",
+    "seq": 2580770,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to be ready to cry",
+        "context": {
+          "term": "べそを作る",
+          "reading": "べそをつくる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to be on the point of tears",
+        "context": {
+          "term": "べそを作る",
+          "reading": "べそをつくる"
+        }
+      }
+    ],
+    "g": [
+      "to be ready to cry",
+      "to be on the point of tears"
+    ],
+    "g_th": [
+      "ใกล้จะร้องไห้",
+      "ทำท่าจะร้องไห้"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "to be ready to cry; to be on the point of tears"
+    ],
+    "xr_th": [
+      "ใกล้จะร้องไห้; ทำท่าจะร้อง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_150.json",
+    "bank_index": 40,
+    "entry_key": "強弱法",
+    "term": "強弱法",
+    "reading": "きょうじゃくほう",
+    "seq": 2580800,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "dynamics",
+        "context": {
+          "term": "強弱法",
+          "reading": "きょうじゃくほう"
+        }
+      }
+    ],
+    "g": [
+      "dynamics"
+    ],
+    "g_th": [
+      "พลวัต (ระดับความดังเบา)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_150.json",
+    "bank_index": 65,
+    "entry_key": "飛翔体",
+    "term": "飛翔体",
+    "reading": "ひしょうたい",
+    "seq": 2580890,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "projectile",
+        "context": {
+          "term": "飛翔体",
+          "reading": "ひしょうたい"
+        }
+      }
+    ],
+    "g": [
+      "flying object (e.g. rocket, missile)",
+      "projectile"
+    ],
+    "g_th": [
+      "วัตถุบินได้ เช่น จรวดหรือขีปนาวุธ",
+      "วัตถุที่ถูกยิง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_150.json",
+    "bank_index": 79,
+    "entry_key": "ＩＣＢＭ",
+    "term": "ＩＣＢＭ",
+    "reading": "アイ・シー・ビー・エム",
+    "seq": 2580940,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "ICBM",
+        "context": {
+          "term": "ＩＣＢＭ",
+          "reading": "アイ・シー・ビー・エム"
+        }
+      }
+    ],
+    "g": [
+      "intercontinental ballistic missile",
+      "ICBM"
+    ],
+    "g_th": [
+      "ขีปนาวุธทิ้งตัวข้ามทวีป",
+      "ICBM"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "Intercontinental Ballistic Missile; ICBM"
+    ],
+    "xr_th": [
+      "ขีปนาวุธทิ้งตัวข้ามทวีป"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_150.json",
+    "bank_index": 81,
+    "entry_key": "ＳＬＢＭ",
+    "term": "ＳＬＢＭ",
+    "reading": "エス・エル・ビー・エム",
+    "seq": 2580950,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "submarine-launched ballistic missile; SLBM",
+        "context": {
+          "term": "ＳＬＢＭ",
+          "reading": "エス・エル・ビー・エム"
+        }
+      }
+    ],
+    "g": [
+      "submarine-launched ballistic missile",
+      "SLBM"
+    ],
+    "g_th": [
+      "ขีปนาวุธทิ้งตัวจากเรือดำน้ำ",
+      "ขีปนาวุธทิ้งตัวจากเรือดำน้ำ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "submarine-launched ballistic missile; SLBM"
+    ],
+    "xr_th": [
+      "ขีปนาวุธทิ้งตัวจากเรือดำน้ำ; SLBM"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_150.json",
+    "bank_index": 84,
+    "entry_key": "情にもろい",
+    "term": "情にもろい",
+    "reading": "じょうにもろい",
+    "seq": 2580970,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "susceptible",
+        "context": {
+          "term": "情にもろい",
+          "reading": "じょうにもろい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "sentimental",
+        "context": {
+          "term": "情にもろい",
+          "reading": "じょうにもろい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "tender-hearted",
+        "context": {
+          "term": "情にもろい",
+          "reading": "じょうにもろい"
+        }
+      }
+    ],
+    "g": [
+      "soft-hearted",
+      "susceptible",
+      "sentimental",
+      "tender-hearted"
+    ],
+    "g_th": [
+      "ใจอ่อน",
+      "อ่อนไหว",
+      "อ่อนไหวทางอารมณ์",
+      "ใจอ่อนโยน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_150.json",
+    "bank_index": 85,
+    "entry_key": "情に脆い",
+    "term": "情に脆い",
+    "reading": "じょうにもろい",
+    "seq": 2580970,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "susceptible",
+        "context": {
+          "term": "情に脆い",
+          "reading": "じょうにもろい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "sentimental",
+        "context": {
+          "term": "情に脆い",
+          "reading": "じょうにもろい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "tender-hearted",
+        "context": {
+          "term": "情に脆い",
+          "reading": "じょうにもろい"
+        }
+      }
+    ],
+    "g": [
+      "soft-hearted",
+      "susceptible",
+      "sentimental",
+      "tender-hearted"
+    ],
+    "g_th": [
+      "ใจอ่อน",
+      "อ่อนไหว",
+      "อ่อนไหวทางอารมณ์",
+      "ใจอ่อนโยน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_150.json",
+    "bank_index": 94,
+    "entry_key": "霊台方寸",
+    "term": "霊台方寸",
+    "reading": "れいだいほうすん",
+    "seq": 2581020,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "heart",
+        "context": {
+          "term": "霊台方寸",
+          "reading": "れいだいほうすん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "soul",
+        "context": {
+          "term": "霊台方寸",
+          "reading": "れいだいほうすん"
+        }
+      }
+    ],
+    "g": [
+      "heart",
+      "soul"
+    ],
+    "g_th": [
+      "ใจ",
+      "จิตวิญญาณ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_151.json",
+    "bank_index": 3,
+    "entry_key": "猿猴",
+    "term": "猿猴",
+    "reading": "えんこう",
+    "seq": 2591200,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "kappa",
+        "context": {
+          "term": "猿猴",
+          "reading": "えんこう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "menstrual period",
+        "context": {
+          "term": "猿猴",
+          "reading": "えんこう"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "Japanese puppet theatre in which recited narrative and dialog is accompanied by a shamisen (forerunner of bunraku)",
+        "context": {
+          "term": "猿猴",
+          "reading": "えんこう"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "① kappa",
+        "context": {
+          "term": "猿猴",
+          "reading": "えんこう"
+        }
+      }
+    ],
+    "g": [
+      "monkey (esp. a gibbon)",
+      "hand of the puppeteer (puppet theatre)",
+      "kappa",
+      "menstrual period"
+    ],
+    "g_th": [
+      "ลิง โดยเฉพาะชะนี",
+      "มือของนักเชิดหุ่น",
+      "กัปปะ",
+      "ประจำเดือน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "Japanese puppet theatre in which recited narrative and dialog is accompanied by a shamisen (forerunner of bunraku)",
+      "① kappa"
+    ],
+    "xr_th": [
+      "ละครหุ่นญี่ปุ่นที่มีการขับเล่าเรื่องและบทสนทนาคลอด้วยชามิเซ็ง (ต้นแบบของบุนรากุ)",
+      "① กัปปะ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_151.json",
+    "bank_index": 14,
+    "entry_key": "ぽちゃり",
+    "term": "ぽちゃり",
+    "reading": "ぽちゃり",
+    "seq": 2591250,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "splash",
+        "context": {
+          "term": "ぽちゃり",
+          "reading": "ぽちゃり"
+        }
+      }
+    ],
+    "g": [
+      "splash",
+      "splosh"
+    ],
+    "g_th": [
+      "เสียงน้ำกระฉอก",
+      "เสียงน้ำกระฉอก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_151.json",
+    "bank_index": 16,
+    "entry_key": "湯女風呂",
+    "term": "湯女風呂",
+    "reading": "ゆなぶろ",
+    "seq": 2591270,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "② bathhouse prostitute",
+        "context": {
+          "term": "湯女風呂",
+          "reading": "ゆなぶろ"
+        }
+      }
+    ],
+    "g": [
+      "bathhouse used for prostitution (Edo period)"
+    ],
+    "g_th": [
+      "โรงอาบน้ำที่ใช้ค้าประเวณีในสมัยเอโดะ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "② bathhouse prostitute"
+    ],
+    "xr_th": [
+      "② หญิงขายบริการในโรงอาบน้ำ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_151.json",
+    "bank_index": 17,
+    "entry_key": "垢かき",
+    "term": "垢かき",
+    "reading": "あかかき",
+    "seq": 2591280,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "② bathhouse prostitute",
+        "context": {
+          "term": "垢かき",
+          "reading": "あかかき"
+        }
+      }
+    ],
+    "g": [
+      "female assistant who scrubbed customers at public baths and also offered sexual services (Edo period)"
+    ],
+    "g_th": [
+      "หญิงผู้ช่วยขัดตัวลูกค้าในโรงอาบน้ำสาธารณะและให้บริการทางเพศด้วยในสมัยเอโดะ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "② bathhouse prostitute"
+    ],
+    "xr_th": [
+      "② หญิงขายบริการในโรงอาบน้ำ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_151.json",
+    "bank_index": 18,
+    "entry_key": "垢掻き",
+    "term": "垢掻き",
+    "reading": "あかかき",
+    "seq": 2591280,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "② bathhouse prostitute",
+        "context": {
+          "term": "垢掻き",
+          "reading": "あかかき"
+        }
+      }
+    ],
+    "g": [
+      "female assistant who scrubbed customers at public baths and also offered sexual services (Edo period)"
+    ],
+    "g_th": [
+      "หญิงผู้ช่วยขัดตัวลูกค้าในโรงอาบน้ำสาธารณะและให้บริการทางเพศด้วยในสมัยเอโดะ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "② bathhouse prostitute"
+    ],
+    "xr_th": [
+      "② หญิงขายบริการในโรงอาบน้ำ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_151.json",
+    "bank_index": 19,
+    "entry_key": "垢掻",
+    "term": "垢掻",
+    "reading": "あかかき",
+    "seq": 2591280,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "② bathhouse prostitute",
+        "context": {
+          "term": "垢掻",
+          "reading": "あかかき"
+        }
+      }
+    ],
+    "g": [
+      "female assistant who scrubbed customers at public baths and also offered sexual services (Edo period)"
+    ],
+    "g_th": [
+      "หญิงผู้ช่วยขัดตัวลูกค้าในโรงอาบน้ำสาธารณะและให้บริการทางเพศด้วยในสมัยเอโดะ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "② bathhouse prostitute"
+    ],
+    "xr_th": [
+      "② หญิงขายบริการในโรงอาบน้ำ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_151.json",
+    "bank_index": 20,
+    "entry_key": "垢搔き",
+    "term": "垢搔き",
+    "reading": "あかかき",
+    "seq": 2591280,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "② bathhouse prostitute",
+        "context": {
+          "term": "垢搔き",
+          "reading": "あかかき"
+        }
+      }
+    ],
+    "g": [
+      "female assistant who scrubbed customers at public baths and also offered sexual services (Edo period)"
+    ],
+    "g_th": [
+      "หญิงผู้ช่วยขัดตัวลูกค้าในโรงอาบน้ำสาธารณะและให้บริการทางเพศด้วยในสมัยเอโดะ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "② bathhouse prostitute"
+    ],
+    "xr_th": [
+      "② หญิงขายบริการในโรงอาบน้ำ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_151.json",
+    "bank_index": 21,
+    "entry_key": "垢搔",
+    "term": "垢搔",
+    "reading": "あかかき",
+    "seq": 2591280,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "② bathhouse prostitute",
+        "context": {
+          "term": "垢搔",
+          "reading": "あかかき"
+        }
+      }
+    ],
+    "g": [
+      "female assistant who scrubbed customers at public baths and also offered sexual services (Edo period)"
+    ],
+    "g_th": [
+      "หญิงผู้ช่วยขัดตัวลูกค้าในโรงอาบน้ำสาธารณะและให้บริการทางเพศด้วยในสมัยเอโดะ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "② bathhouse prostitute"
+    ],
+    "xr_th": [
+      "② หญิงขายบริการในโรงอาบน้ำ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_151.json",
+    "bank_index": 47,
+    "entry_key": "兵庫髷",
+    "term": "兵庫髷",
+    "reading": "ひょうごわげ",
+    "seq": 2591390,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "Keichō era (1596.10.27-1615.7.13)",
+        "context": {
+          "term": "兵庫髷",
+          "reading": "ひょうごわげ"
+        }
+      }
+    ],
+    "g": [
+      "female hairstyle starting from the Keicho period"
+    ],
+    "g_th": [
+      "ทรงผมหญิงที่เริ่มนิยมตั้งแต่ยุคเคโจ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "Keichō era (1596.10.27-1615.7.13)"
+    ],
+    "xr_th": [
+      "ยุคเคโจ (27 ต.ค. 1596–13 ก.ค. 1615)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_151.json",
+    "bank_index": 48,
+    "entry_key": "兵庫曲",
+    "term": "兵庫曲",
+    "reading": "ひょうごわげ",
+    "seq": 2591390,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "Keichō era (1596.10.27-1615.7.13)",
+        "context": {
+          "term": "兵庫曲",
+          "reading": "ひょうごわげ"
+        }
+      }
+    ],
+    "g": [
+      "female hairstyle starting from the Keicho period"
+    ],
+    "g_th": [
+      "ทรงผมหญิงที่เริ่มนิยมตั้งแต่ยุคเคโจ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "Keichō era (1596.10.27-1615.7.13)"
+    ],
+    "xr_th": [
+      "ยุคเคโจ (27 ต.ค. 1596–13 ก.ค. 1615)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_151.json",
+    "bank_index": 60,
+    "entry_key": "訓言",
+    "term": "訓言",
+    "reading": "くんげん",
+    "seq": 2591460,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "words of admonition",
+        "context": {
+          "term": "訓言",
+          "reading": "くんげん"
+        }
+      }
+    ],
+    "g": [
+      "admonitory speech",
+      "words of admonition"
+    ],
+    "g_th": [
+      "คำกล่าวตักเตือน",
+      "ถ้อยคำตักเตือน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "admonitory speech (e.g. to students); words of admonition"
+    ],
+    "xr_th": [
+      "คำกล่าวตักเตือน เช่น นักเรียน; ถ้อยคำเตือน"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_151.json",
+    "bank_index": 61,
+    "entry_key": "島田髷",
+    "term": "島田髷",
+    "reading": "しまだまげ",
+    "seq": 2591470,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "pompadour-like hair style, popular for unmarried women in the Edo period; shimada coiffure",
+        "context": {
+          "term": "島田髷",
+          "reading": "しまだまげ"
+        }
+      }
+    ],
+    "g": [
+      "pompadour-like hair style, popular for unmarried women in the Edo period",
+      "shimada coiffure"
+    ],
+    "g_th": [
+      "ทรงผมพอมปาดัวร์ที่นิยมในหญิงโสดสมัยเอโดะ",
+      "ทรงผมชิมาดะ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "pompadour-like hair style, popular for unmarried women in the Edo period; shimada coiffure"
+    ],
+    "xr_th": [
+      "ทรงผมแบบพอมปาดัวร์ที่นิยมในหญิงโสดสมัยเอโดะ; ทรงผมชิมาดะ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_151.json",
+    "bank_index": 62,
+    "entry_key": "島田髷",
+    "term": "島田髷",
+    "reading": "しまだわげ",
+    "seq": 2591470,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "pompadour-like hair style, popular for unmarried women in the Edo period; shimada coiffure",
+        "context": {
+          "term": "島田髷",
+          "reading": "しまだわげ"
+        }
+      }
+    ],
+    "g": [
+      "pompadour-like hair style, popular for unmarried women in the Edo period",
+      "shimada coiffure"
+    ],
+    "g_th": [
+      "ทรงผมพอมปาดัวร์ที่นิยมในหญิงโสดสมัยเอโดะ",
+      "ทรงผมชิมาดะ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "pompadour-like hair style, popular for unmarried women in the Edo period; shimada coiffure"
+    ],
+    "xr_th": [
+      "ทรงผมแบบพอมปาดัวร์ที่นิยมในหญิงโสดสมัยเอโดะ; ทรงผมชิมาดะ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_151.json",
+    "bank_index": 72,
+    "entry_key": "潰し島田",
+    "term": "潰し島田",
+    "reading": "つぶししまだ",
+    "seq": 2591520,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "pompadour-like hair style, popular for unmarried women in the Edo period; shimada coiffure",
+        "context": {
+          "term": "潰し島田",
+          "reading": "つぶししまだ"
+        }
+      }
+    ],
+    "g": [
+      "type of woman's hairdo (Edo period)"
+    ],
+    "g_th": [
+      "ทรงผมหญิงชนิดหนึ่งในสมัยเอโดะ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "pompadour-like hair style, popular for unmarried women in the Edo period; shimada coiffure"
+    ],
+    "xr_th": [
+      "ทรงผมแบบพอมปาดัวร์ที่นิยมในหญิงโสดสมัยเอโดะ; ทรงผมชิมาดะ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_151.json",
+    "bank_index": 73,
+    "entry_key": "つぶし島田",
+    "term": "つぶし島田",
+    "reading": "つぶししまだ",
+    "seq": 2591520,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "pompadour-like hair style, popular for unmarried women in the Edo period; shimada coiffure",
+        "context": {
+          "term": "つぶし島田",
+          "reading": "つぶししまだ"
+        }
+      }
+    ],
+    "g": [
+      "type of woman's hairdo (Edo period)"
+    ],
+    "g_th": [
+      "ทรงผมหญิงชนิดหนึ่งในสมัยเอโดะ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "pompadour-like hair style, popular for unmarried women in the Edo period; shimada coiffure"
+    ],
+    "xr_th": [
+      "ทรงผมแบบพอมปาดัวร์ที่นิยมในหญิงโสดสมัยเอโดะ; ทรงผมชิมาดะ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_151.json",
+    "bank_index": 86,
+    "entry_key": "部屋子",
+    "term": "部屋子",
+    "reading": "へやご",
+    "seq": 2591590,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "dependent",
+        "context": {
+          "term": "部屋子",
+          "reading": "へやご"
+        }
+      }
+    ],
+    "g": [
+      "young adult still living at home",
+      "dependent",
+      "female servant working for a lady-in-waiting working in the inner part of a lord's house (Edo period)",
+      "freeloader living in a samurai's house",
+      "young kabuki actor in service of a master (Edo period)"
+    ],
+    "g_th": [
+      "คนหนุ่มสาวที่ยังอาศัยอยู่บ้านพ่อแม่",
+      "ผู้อยู่ในอุปการะ",
+      "สาวใช้ของนางกำนัลที่ทำงานในเขตด้านในของจวนเจ้านายในสมัยเอโดะ",
+      "ผู้อาศัยเกาะกินในบ้านซามูไร",
+      "นักแสดงคาบูกิวัยเยาว์ที่รับใช้ครูในสมัยเอโดะ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "an adult-age eldest son who has yet to come into his inheritance; (a young adult still) living at home; a dependent",
+      "female servant hired at a lady-in-waiting's own expense"
+    ],
+    "xr_th": [
+      "บุตรชายคนโตที่บรรลุนิติภาวะแต่ยังไม่ได้รับมรดก; ผู้ใหญ่ที่ยังอยู่บ้าน; ผู้อยู่ในอุปการะ",
+      "สาวใช้ที่นางกำนัลจ้างด้วยเงินส่วนตัว"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_151.json",
+    "bank_index": 657,
+    "entry_key": "Ｋ",
+    "term": "Ｋ",
+    "reading": "ケー",
+    "seq": 2594090,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "kilo-",
+        "context": {
+          "term": "Ｋ",
+          "reading": "ケー"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "karat (measure of purity of gold)",
+        "context": {
+          "term": "Ｋ",
+          "reading": "ケー"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "carat",
+        "context": {
+          "term": "Ｋ",
+          "reading": "ケー"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "potassium (K)",
+        "context": {
+          "term": "Ｋ",
+          "reading": "ケー"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "black",
+        "context": {
+          "term": "Ｋ",
+          "reading": "ケー"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 3,
+        "source": "potassium (K)",
+        "context": {
+          "term": "Ｋ",
+          "reading": "ケー"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 5,
+        "source": "kitchen",
+        "context": {
+          "term": "Ｋ",
+          "reading": "ケー"
+        }
+      }
+    ],
+    "g": [
+      "K",
+      "k",
+      "kilo-",
+      "kelvin",
+      "karat (measure of purity of gold)",
+      "carat",
+      "potassium (K)",
+      "king (playing card rank)",
+      "key (color)",
+      "black",
+      "Köchel (catalogue of Mozart's music)",
+      "kitchen"
+    ],
+    "g_th": [
+      "เค",
+      "เค",
+      "กิโล-",
+      "เคลวิน",
+      "กะรัต (หน่วยวัดความบริสุทธิ์ของทอง)",
+      "กะรัต",
+      "โพแทสเซียม (K)",
+      "คิง ไพ่หน้าพระราชา",
+      "สีหลัก",
+      "สีดำ",
+      "เคอเชล แค็ตตาล็อกผลงานโมซาร์ต",
+      "ห้องครัว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① kilo-; 1000",
+      "kelvin",
+      "② karat (measure of purity of gold); carat",
+      "potassium (K)",
+      "Köchel number (catalogue of Mozart's music)",
+      "kitchen"
+    ],
+    "xr_th": [
+      "① กิโล; หนึ่งพัน",
+      "เคลวิน",
+      "② กะรัต ใช้วัดความบริสุทธิ์ของทอง",
+      "โพแทสเซียม (K)",
+      "หมายเลขเคอเชลในแค็ตตาล็อกผลงานโมซาร์ต",
+      "ห้องครัว"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_151.json",
+    "bank_index": 658,
+    "entry_key": "ｋ",
+    "term": "ｋ",
+    "reading": "ケー",
+    "seq": 2594090,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "kilo-",
+        "context": {
+          "term": "ｋ",
+          "reading": "ケー"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "karat (measure of purity of gold)",
+        "context": {
+          "term": "ｋ",
+          "reading": "ケー"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "carat",
+        "context": {
+          "term": "ｋ",
+          "reading": "ケー"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "potassium (K)",
+        "context": {
+          "term": "ｋ",
+          "reading": "ケー"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "black",
+        "context": {
+          "term": "ｋ",
+          "reading": "ケー"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 3,
+        "source": "potassium (K)",
+        "context": {
+          "term": "ｋ",
+          "reading": "ケー"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 5,
+        "source": "kitchen",
+        "context": {
+          "term": "ｋ",
+          "reading": "ケー"
+        }
+      }
+    ],
+    "g": [
+      "K",
+      "k",
+      "kilo-",
+      "kelvin",
+      "karat (measure of purity of gold)",
+      "carat",
+      "potassium (K)",
+      "king (playing card rank)",
+      "key (color)",
+      "black",
+      "Köchel (catalogue of Mozart's music)",
+      "kitchen"
+    ],
+    "g_th": [
+      "เค",
+      "เค",
+      "กิโล-",
+      "เคลวิน",
+      "กะรัต (หน่วยวัดความบริสุทธิ์ของทอง)",
+      "กะรัต",
+      "โพแทสเซียม (K)",
+      "คิง ไพ่หน้าพระราชา",
+      "สีหลัก",
+      "สีดำ",
+      "เคอเชล แค็ตตาล็อกผลงานโมซาร์ต",
+      "ห้องครัว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① kilo-; 1000",
+      "kelvin",
+      "② karat (measure of purity of gold); carat",
+      "potassium (K)",
+      "Köchel number (catalogue of Mozart's music)",
+      "kitchen"
+    ],
+    "xr_th": [
+      "① กิโล; หนึ่งพัน",
+      "เคลวิน",
+      "② กะรัต ใช้วัดความบริสุทธิ์ของทอง",
+      "โพแทสเซียม (K)",
+      "หมายเลขเคอเชลในแค็ตตาล็อกผลงานโมซาร์ต",
+      "ห้องครัว"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_151.json",
+    "bank_index": 659,
+    "entry_key": "Ｋ",
+    "term": "Ｋ",
+    "reading": "ケイ",
+    "seq": 2594090,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "kilo-",
+        "context": {
+          "term": "Ｋ",
+          "reading": "ケイ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "karat (measure of purity of gold)",
+        "context": {
+          "term": "Ｋ",
+          "reading": "ケイ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "carat",
+        "context": {
+          "term": "Ｋ",
+          "reading": "ケイ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "potassium (K)",
+        "context": {
+          "term": "Ｋ",
+          "reading": "ケイ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "black",
+        "context": {
+          "term": "Ｋ",
+          "reading": "ケイ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 3,
+        "source": "potassium (K)",
+        "context": {
+          "term": "Ｋ",
+          "reading": "ケイ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 5,
+        "source": "kitchen",
+        "context": {
+          "term": "Ｋ",
+          "reading": "ケイ"
+        }
+      }
+    ],
+    "g": [
+      "K",
+      "k",
+      "kilo-",
+      "kelvin",
+      "karat (measure of purity of gold)",
+      "carat",
+      "potassium (K)",
+      "king (playing card rank)",
+      "key (color)",
+      "black",
+      "Köchel (catalogue of Mozart's music)",
+      "kitchen"
+    ],
+    "g_th": [
+      "เค",
+      "เค",
+      "กิโล-",
+      "เคลวิน",
+      "กะรัต (หน่วยวัดความบริสุทธิ์ของทอง)",
+      "กะรัต",
+      "โพแทสเซียม (K)",
+      "คิง ไพ่หน้าพระราชา",
+      "สีหลัก",
+      "สีดำ",
+      "เคอเชล แค็ตตาล็อกผลงานโมซาร์ต",
+      "ห้องครัว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① kilo-; 1000",
+      "kelvin",
+      "② karat (measure of purity of gold); carat",
+      "potassium (K)",
+      "Köchel number (catalogue of Mozart's music)",
+      "kitchen"
+    ],
+    "xr_th": [
+      "① กิโล; หนึ่งพัน",
+      "เคลวิน",
+      "② กะรัต ใช้วัดความบริสุทธิ์ของทอง",
+      "โพแทสเซียม (K)",
+      "หมายเลขเคอเชลในแค็ตตาล็อกผลงานโมซาร์ต",
+      "ห้องครัว"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_151.json",
+    "bank_index": 660,
+    "entry_key": "ｋ",
+    "term": "ｋ",
+    "reading": "ケイ",
+    "seq": 2594090,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "kilo-",
+        "context": {
+          "term": "ｋ",
+          "reading": "ケイ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "karat (measure of purity of gold)",
+        "context": {
+          "term": "ｋ",
+          "reading": "ケイ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "carat",
+        "context": {
+          "term": "ｋ",
+          "reading": "ケイ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "potassium (K)",
+        "context": {
+          "term": "ｋ",
+          "reading": "ケイ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "black",
+        "context": {
+          "term": "ｋ",
+          "reading": "ケイ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 3,
+        "source": "potassium (K)",
+        "context": {
+          "term": "ｋ",
+          "reading": "ケイ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 5,
+        "source": "kitchen",
+        "context": {
+          "term": "ｋ",
+          "reading": "ケイ"
+        }
+      }
+    ],
+    "g": [
+      "K",
+      "k",
+      "kilo-",
+      "kelvin",
+      "karat (measure of purity of gold)",
+      "carat",
+      "potassium (K)",
+      "king (playing card rank)",
+      "key (color)",
+      "black",
+      "Köchel (catalogue of Mozart's music)",
+      "kitchen"
+    ],
+    "g_th": [
+      "เค",
+      "เค",
+      "กิโล-",
+      "เคลวิน",
+      "กะรัต (หน่วยวัดความบริสุทธิ์ของทอง)",
+      "กะรัต",
+      "โพแทสเซียม (K)",
+      "คิง ไพ่หน้าพระราชา",
+      "สีหลัก",
+      "สีดำ",
+      "เคอเชล แค็ตตาล็อกผลงานโมซาร์ต",
+      "ห้องครัว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① kilo-; 1000",
+      "kelvin",
+      "② karat (measure of purity of gold); carat",
+      "potassium (K)",
+      "Köchel number (catalogue of Mozart's music)",
+      "kitchen"
+    ],
+    "xr_th": [
+      "① กิโล; หนึ่งพัน",
+      "เคลวิน",
+      "② กะรัต ใช้วัดความบริสุทธิ์ของทอง",
+      "โพแทสเซียม (K)",
+      "หมายเลขเคอเชลในแค็ตตาล็อกผลงานโมซาร์ต",
+      "ห้องครัว"
+    ],
+    "ex": [],
+    "ex_th": []
+  }
+]

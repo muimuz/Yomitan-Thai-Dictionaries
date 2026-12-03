@@ -1,0 +1,4358 @@
+[
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 514,
+    "entry_key": "ミトコンドリア・イブ",
+    "seq": 2233370,
+    "term": "ミトコンドリア・イブ",
+    "reading": "ミトコンドリア・イブ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "mitochondrial Eve"
+    ],
+    "g_th": [
+      "บรรพบุรุษหญิงร่วมของมนุษย์จากไมโทคอนเดรีย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 515,
+    "entry_key": "Ｙ染色体アダム",
+    "seq": 2233380,
+    "term": "Ｙ染色体アダム",
+    "reading": "ワイせんしょくたいアダム",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Y-chromosomal Adam"
+    ],
+    "g_th": [
+      "บรรพบุรุษชายร่วมของมนุษย์จากโครโมโซมวาย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 517,
+    "entry_key": "Ｙ染色体",
+    "seq": 2233390,
+    "term": "Ｙ染色体",
+    "reading": "ワイせんしょくたい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Y chromosome"
+    ],
+    "g_th": [
+      "โครโมโซมวาย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 519,
+    "entry_key": "Ｘ染色体",
+    "seq": 2233400,
+    "term": "Ｘ染色体",
+    "reading": "エックスせんしょくたい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "X chromosome"
+    ],
+    "g_th": [
+      "โครโมโซมเอ็กซ์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 521,
+    "entry_key": "ホモ接合体",
+    "seq": 2233410,
+    "term": "ホモ接合体",
+    "reading": "ホモせつごうたい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "homozygote"
+    ],
+    "g_th": [
+      "สิ่งมีชีวิตโฮโมไซกัส"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 523,
+    "entry_key": "ヘテロ接合体",
+    "seq": 2233420,
+    "term": "ヘテロ接合体",
+    "reading": "ヘテロせつごうたい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "heterozygote"
+    ],
+    "g_th": [
+      "สิ่งมีชีวิตเฮเทอโรไซกัส"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 525,
+    "entry_key": "異型接合体",
+    "seq": 2233430,
+    "term": "異型接合体",
+    "reading": "いけいせつごうたい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "heterozygote"
+    ],
+    "xr": [
+      "heterozygote"
+    ],
+    "g_th": [
+      "สิ่งมีชีวิตเฮเทอโรไซกัส"
+    ],
+    "xr_th": [
+      "สิ่งมีชีวิตเฮเทอโรไซกัส"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 527,
+    "entry_key": "思ってもいない",
+    "seq": 2233440,
+    "term": "思ってもいない",
+    "reading": "おもってもいない",
+    "pos": [
+      "exp",
+      "adj-i"
+    ],
+    "g": [
+      "unanticipated",
+      "unexpected"
+    ],
+    "g_th": [
+      "ไม่คาดคิด",
+      "ไม่คาดคิด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 528,
+    "entry_key": "ばつ",
+    "seq": 2233450,
+    "term": "ばつ",
+    "reading": "ばつ",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "g": [
+      "one's circumstances or condition, esp. compared to that of another",
+      "coherence (e.g. of a conversation)"
+    ],
+    "xr": [
+      "awkward; uncomfortable; embarrassing"
+    ],
+    "g_th": [
+      "สถานการณ์หรือสภาพของตน โดยเฉพาะเมื่อเปรียบเทียบกับผู้อื่น",
+      "ความต่อเนื่องสมเหตุสมผล เช่น บทสนทนา"
+    ],
+    "xr_th": [
+      "อึดอัด; ไม่สบายใจ; น่าอับอาย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 529,
+    "entry_key": "バツが悪い",
+    "seq": 2233460,
+    "term": "バツが悪い",
+    "reading": "バツがわるい",
+    "pos": [
+      "exp",
+      "adj-i"
+    ],
+    "g": [
+      "awkward",
+      "uncomfortable",
+      "embarrassing"
+    ],
+    "xr": [
+      "awkward; uncomfortable; embarrassing"
+    ],
+    "ex": [
+      {
+        "ja": "売春宿から出てきたところを友人に見られてばつが悪かった。",
+        "en": "As I left the brothel, I was embarrassed to be seen by my friends."
+      }
+    ],
+    "g_th": [
+      "อึดอัด",
+      "ไม่สบายใจ",
+      "น่าอับอาย"
+    ],
+    "xr_th": [
+      "อึดอัด; ไม่สบายใจ; น่าอับอาย"
+    ],
+    "ex_th": [
+      "ตอนออกจากซ่อง ฉันอายที่เพื่อนเห็น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 530,
+    "entry_key": "ばつが悪い",
+    "seq": 2233460,
+    "term": "ばつが悪い",
+    "reading": "ばつがわるい",
+    "pos": [
+      "exp",
+      "adj-i"
+    ],
+    "g": [
+      "awkward",
+      "uncomfortable",
+      "embarrassing"
+    ],
+    "xr": [
+      "awkward; uncomfortable; embarrassing"
+    ],
+    "ex": [
+      {
+        "ja": "売春宿から出てきたところを友人に見られてばつが悪かった。",
+        "en": "As I left the brothel, I was embarrassed to be seen by my friends."
+      }
+    ],
+    "g_th": [
+      "อึดอัด",
+      "ไม่สบายใจ",
+      "น่าอับอาย"
+    ],
+    "xr_th": [
+      "อึดอัด; ไม่สบายใจ; น่าอับอาย"
+    ],
+    "ex_th": [
+      "ตอนออกจากซ่อง ฉันอายที่เพื่อนเห็น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 535,
+    "entry_key": "第一巻",
+    "seq": 2233470,
+    "term": "第一巻",
+    "reading": "だいいっかん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "volume 1",
+      "first volume"
+    ],
+    "ex": [
+      {
+        "ja": "熱力学の背後には、第１巻で学んだ力学の法則にしたがう原子や分子の運動があります。",
+        "en": "Behind thermodynamics lie the movements of atoms and molecules following the laws of motion learned in the first volume."
+      }
+    ],
+    "g_th": [
+      "เล่มที่หนึ่ง",
+      "เล่มแรก"
+    ],
+    "ex_th": [
+      "เบื้องหลังอุณหพลศาสตร์คือการเคลื่อนที่ของอะตอมและโมเลกุลตามกฎการเคลื่อนที่ที่เรียนในเล่มแรก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 537,
+    "entry_key": "乞士",
+    "seq": 2233480,
+    "term": "乞士",
+    "reading": "こっし",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "bhikkhu (fully ordained Buddhist monk)"
+    ],
+    "xr": [
+      "bhikkhu (fully ordained Buddhist monk)"
+    ],
+    "g_th": [
+      "ภิกษุผู้ได้รับการอุปสมบทเต็มขั้น"
+    ],
+    "xr_th": [
+      "ภิกษุผู้ได้รับการอุปสมบทเต็มขั้น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 538,
+    "entry_key": "比丘尼ん",
+    "seq": 2233490,
+    "term": "比丘尼ん",
+    "reading": "びくにん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "bhikkhuni (fully ordained Buddhist nun)"
+    ],
+    "xr": [
+      "① bhikkhuni (fully ordained Buddhist nun)"
+    ],
+    "g_th": [
+      "ภิกษุณีผู้ได้รับการอุปสมบทเต็มขั้น"
+    ],
+    "xr_th": [
+      "① ภิกษุณีผู้ได้รับการอุปสมบทเต็มขั้น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 539,
+    "entry_key": "尼っ子",
+    "seq": 2233500,
+    "term": "尼っ子",
+    "reading": "あまっこ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "native of Amagasaki",
+      "wench",
+      "hussy",
+      "bitch"
+    ],
+    "g_th": [
+      "ชาวอามางาซากิ",
+      "หญิงสาว",
+      "หญิงแพศยา",
+      "หญิงแพศยา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 542,
+    "entry_key": "尼っちょ",
+    "seq": 2233510,
+    "term": "尼っちょ",
+    "reading": "あまっちょ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "bitch"
+    ],
+    "xr": [
+      "② wench; hussy; bitch"
+    ],
+    "g_th": [
+      "หญิงแพศยา"
+    ],
+    "xr_th": [
+      "② หญิงสาว; หญิงแพศยา; ผู้หญิงชั้นต่ำ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 543,
+    "entry_key": "尼",
+    "seq": 2233520,
+    "term": "尼",
+    "reading": "に",
+    "pos": [
+      "n",
+      "n-suf"
+    ],
+    "g": [
+      "bhikkhuni (fully ordained nun)",
+      "Indonesia"
+    ],
+    "xr": [
+      "① bhikkhuni (fully ordained Buddhist nun)",
+      "Indonesia"
+    ],
+    "g_th": [
+      "ภิกษุณีผู้ได้รับการอุปสมบทเต็มขั้น",
+      "อินโดนีเซีย"
+    ],
+    "xr_th": [
+      "① ภิกษุณีผู้ได้รับการอุปสมบทเต็มขั้น",
+      "อินโดนีเซีย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 544,
+    "entry_key": "優婆塞",
+    "seq": 2233530,
+    "term": "優婆塞",
+    "reading": "うばそく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "upasaka (devout male lay follower of Buddhism)"
+    ],
+    "xr": [
+      "upasika (devout female lay follower of Buddhism)"
+    ],
+    "g_th": [
+      "อุบาสกผู้เลื่อมใสในพระพุทธศาสนา"
+    ],
+    "xr_th": [
+      "อุบาสิกาผู้เลื่อมใสในพระพุทธศาสนา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 545,
+    "entry_key": "優婆夷",
+    "seq": 2233540,
+    "term": "優婆夷",
+    "reading": "うばい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "upasika (devout female lay follower of Buddhism)"
+    ],
+    "xr": [
+      "upasaka (devout male lay follower of Buddhism)"
+    ],
+    "g_th": [
+      "อุบาสิกาผู้เลื่อมใสในพระพุทธศาสนา"
+    ],
+    "xr_th": [
+      "อุบาสกผู้เลื่อมใสในพระพุทธศาสนา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 546,
+    "entry_key": "四衆",
+    "seq": 2233550,
+    "term": "四衆",
+    "reading": "ししゅ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "four orders of Buddhist followers (monks, nuns, male lay devotees and female lay devotees)",
+      "four monastic communities (ordained monks, ordained nuns, male novices and female novices)",
+      "the four assemblies"
+    ],
+    "n": [
+      "in Tendai"
+    ],
+    "g_th": [
+      "พุทธบริษัทสี่ ได้แก่ ภิกษุ ภิกษุณี อุบาสก และอุบาสิกา",
+      "คณะสงฆ์สี่กลุ่ม ได้แก่ ภิกษุ ภิกษุณี สามเณร และสามเณรี",
+      "พุทธบริษัทสี่"
+    ],
+    "n_th": [
+      "ในนิกายเท็นได"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 547,
+    "entry_key": "四衆",
+    "seq": 2233550,
+    "term": "四衆",
+    "reading": "ししゅう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "four orders of Buddhist followers (monks, nuns, male lay devotees and female lay devotees)",
+      "four monastic communities (ordained monks, ordained nuns, male novices and female novices)",
+      "the four assemblies"
+    ],
+    "n": [
+      "in Tendai"
+    ],
+    "g_th": [
+      "พุทธบริษัทสี่ ได้แก่ ภิกษุ ภิกษุณี อุบาสก และอุบาสิกา",
+      "คณะสงฆ์สี่กลุ่ม ได้แก่ ภิกษุ ภิกษุณี สามเณร และสามเณรี",
+      "พุทธบริษัทสี่"
+    ],
+    "n_th": [
+      "ในนิกายเท็นได"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 548,
+    "entry_key": "四部衆",
+    "seq": 2233560,
+    "term": "四部衆",
+    "reading": "しぶしゅ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "four orders of Buddhist followers (monks, nuns, male lay devotees and female lay devotees)"
+    ],
+    "xr": [
+      "① four orders of Buddhist followers (monks, nuns, male lay devotees and female lay devotees)"
+    ],
+    "g_th": [
+      "พุทธบริษัทสี่ ได้แก่ ภิกษุ ภิกษุณี อุบาสก และอุบาสิกา"
+    ],
+    "xr_th": [
+      "① พุทธบริษัทสี่ ได้แก่ ภิกษุ ภิกษุณี อุบาสก และอุบาสิกา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 549,
+    "entry_key": "七衆",
+    "seq": 2233570,
+    "term": "七衆",
+    "reading": "しちしゅ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "seven orders of Buddhist disciples (monks, nuns, probationary nuns, male novices, female novices, male lay devotees, female lay devotees)"
+    ],
+    "g_th": [
+      "พุทธศิษย์เจ็ดกลุ่ม ได้แก่ ภิกษุ ภิกษุณี ภิกษุณีฝึกหัด สามเณร สามเณรี อุบาสก และอุบาสิกา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 550,
+    "entry_key": "式叉摩那",
+    "seq": 2233580,
+    "term": "式叉摩那",
+    "reading": "しきしゃまな",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "probationary nun (undergoing a two-year probationary period before receiving ordainment)"
+    ],
+    "g_th": [
+      "ภิกษุณีฝึกหัดที่อยู่ในช่วงทดลองสองปีก่อนรับการอุปสมบท"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 551,
+    "entry_key": "沙弥尼",
+    "seq": 2233590,
+    "term": "沙弥尼",
+    "reading": "しゃみに",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "female Buddhist novice"
+    ],
+    "g_th": [
+      "สามเณรี"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 553,
+    "entry_key": "声聞僧",
+    "seq": 2233600,
+    "term": "声聞僧",
+    "reading": "しょうもんそう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Hinayana monk"
+    ],
+    "g_th": [
+      "พระสงฆ์นิกายหีนยาน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 557,
+    "entry_key": "検知器",
+    "seq": 2233610,
+    "term": "検知器",
+    "reading": "けんちき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "sensor",
+      "detector"
+    ],
+    "g_th": [
+      "เซนเซอร์",
+      "เครื่องตรวจจับ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 561,
+    "entry_key": "海氷",
+    "seq": 2233620,
+    "term": "海氷",
+    "reading": "かいひょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "sea ice"
+    ],
+    "g_th": [
+      "น้ำแข็งทะเล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 563,
+    "entry_key": "船舶安全法",
+    "seq": 2233630,
+    "term": "船舶安全法",
+    "reading": "せんぱくあんぜんほう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Ship Safety Act"
+    ],
+    "g_th": [
+      "กฎหมายความปลอดภัยทางเรือ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 564,
+    "entry_key": "櫓櫂",
+    "seq": 2233640,
+    "term": "櫓櫂",
+    "reading": "ろかい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "sculls and paddles"
+    ],
+    "g_th": [
+      "ไม้พายและพายเรือ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 565,
+    "entry_key": "艪櫂",
+    "seq": 2233640,
+    "term": "艪櫂",
+    "reading": "ろかい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "sculls and paddles"
+    ],
+    "g_th": [
+      "ไม้พายและพายเรือ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 566,
+    "entry_key": "男気",
+    "seq": 2233650,
+    "term": "男気",
+    "reading": "おとこげ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "male presence"
+    ],
+    "g_th": [
+      "การมีผู้ชายอยู่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 567,
+    "entry_key": "男気",
+    "seq": 2233650,
+    "term": "男気",
+    "reading": "おとこけ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "male presence"
+    ],
+    "g_th": [
+      "การมีผู้ชายอยู่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 570,
+    "entry_key": "女っ気",
+    "seq": 2233660,
+    "term": "女っ気",
+    "reading": "おんなっけ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "female presence"
+    ],
+    "g_th": [
+      "การมีผู้หญิงอยู่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 573,
+    "entry_key": "女気",
+    "seq": 2233670,
+    "term": "女気",
+    "reading": "おんなぎ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "feminine spirit",
+      "graceful and kind nature"
+    ],
+    "xr": [
+      "chivalrous spirit; chivalry"
+    ],
+    "g_th": [
+      "จิตวิญญาณความเป็นหญิง",
+      "อุปนิสัยสง่างามและใจดี"
+    ],
+    "xr_th": [
+      "จิตใจกล้าหาญและมีเกียรติ; ความเป็นอัศวิน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 575,
+    "entry_key": "気",
+    "seq": 2233680,
+    "term": "気",
+    "reading": "ぎ",
+    "pos": [
+      "suf"
+    ],
+    "g": [
+      "-like nature",
+      "-like disposition",
+      "-ish temperament"
+    ],
+    "g_th": [
+      "ลักษณะคล้าย...",
+      "อุปนิสัยคล้าย...",
+      "นิสัยออกแนว..."
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 577,
+    "entry_key": "気",
+    "seq": 2233690,
+    "term": "気",
+    "reading": "け",
+    "pos": [
+      "n",
+      "n-suf",
+      "n-pref"
+    ],
+    "g": [
+      "sign",
+      "indication",
+      "trace",
+      "touch",
+      "feeling",
+      "somehow",
+      "for some reason",
+      "seeming to be"
+    ],
+    "g_th": [
+      "สัญญาณมือ",
+      "ข้อบ่งชี้",
+      "ร่องรอย",
+      "สัมผัส",
+      "ความรู้สึก",
+      "อย่างใดอย่างหนึ่ง",
+      "ด้วยเหตุผลบางอย่าง",
+      "ดูเหมือนว่า"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 579,
+    "entry_key": "気もない",
+    "seq": 2233700,
+    "term": "気もない",
+    "reading": "けもない",
+    "pos": [
+      "exp"
+    ],
+    "g": [
+      "showing no signs of",
+      "there being no hint of",
+      "unthinkable"
+    ],
+    "g_th": [
+      "ไม่แสดงอาการของ",
+      "ไม่มีวี่แววของ",
+      "เหลือเชื่อ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 580,
+    "entry_key": "気も無い",
+    "seq": 2233700,
+    "term": "気も無い",
+    "reading": "けもない",
+    "pos": [
+      "exp"
+    ],
+    "g": [
+      "showing no signs of",
+      "there being no hint of",
+      "unthinkable"
+    ],
+    "g_th": [
+      "ไม่แสดงอาการของ",
+      "ไม่มีวี่แววของ",
+      "เหลือเชื่อ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 583,
+    "entry_key": "マドラサ",
+    "seq": 2233710,
+    "term": "マドラサ",
+    "reading": "マドラサ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "madrasa",
+      "madrasah",
+      "medrese"
+    ],
+    "g_th": [
+      "โรงเรียนสอนศาสนาอิสลาม",
+      "โรงเรียนสอนศาสนาอิสลาม",
+      "โรงเรียนสอนศาสนาอิสลาม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 584,
+    "entry_key": "自腹を切る",
+    "seq": 2233720,
+    "term": "自腹を切る",
+    "reading": "じばらをきる",
+    "pos": [
+      "exp",
+      "v5r"
+    ],
+    "g": [
+      "to pay with one's own money",
+      "to pay out of one's own pocket"
+    ],
+    "ex": [
+      {
+        "ja": "自分の責任を認めて自腹をきりなさい。",
+        "en": "You have to dig down and pay for it."
+      }
+    ],
+    "g_th": [
+      "จ่ายด้วยเงินของตนเอง",
+      "ควักเงินจ่ายเอง"
+    ],
+    "ex_th": [
+      "คุณต้องควักเงินจ่ายเอง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 585,
+    "entry_key": "自腹をきる",
+    "seq": 2233720,
+    "term": "自腹をきる",
+    "reading": "じばらをきる",
+    "pos": [
+      "exp",
+      "v5r"
+    ],
+    "g": [
+      "to pay with one's own money",
+      "to pay out of one's own pocket"
+    ],
+    "ex": [
+      {
+        "ja": "自分の責任を認めて自腹をきりなさい。",
+        "en": "You have to dig down and pay for it."
+      }
+    ],
+    "g_th": [
+      "จ่ายด้วยเงินของตนเอง",
+      "ควักเงินจ่ายเอง"
+    ],
+    "ex_th": [
+      "คุณต้องควักเงินจ่ายเอง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 586,
+    "entry_key": "定時上がり",
+    "seq": 2233730,
+    "term": "定時上がり",
+    "reading": "ていじあがり",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "leaving on time (e.g. as opposed to paid or unpaid overtime)"
+    ],
+    "ex": [
+      {
+        "ja": "「お先に失礼しま〜す」「お、なんだ、また定時上がりかよ」",
+        "en": "\"Bye, see you tomorrow.\" \"Oh, what's this? Leaving on the dot again?\""
+      }
+    ],
+    "g_th": [
+      "การเลิกงานตรงเวลา ไม่ทำล่วงเวลา"
+    ],
+    "ex_th": [
+      "“ลาก่อน เจอกันพรุ่งนี้” “อ้าว อะไรกัน เลิกงานตรงเวลาอีกแล้วเหรอ?”"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 587,
+    "entry_key": "定時あがり",
+    "seq": 2233730,
+    "term": "定時あがり",
+    "reading": "ていじあがり",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "leaving on time (e.g. as opposed to paid or unpaid overtime)"
+    ],
+    "ex": [
+      {
+        "ja": "「お先に失礼しま〜す」「お、なんだ、また定時上がりかよ」",
+        "en": "\"Bye, see you tomorrow.\" \"Oh, what's this? Leaving on the dot again?\""
+      }
+    ],
+    "g_th": [
+      "การเลิกงานตรงเวลา ไม่ทำล่วงเวลา"
+    ],
+    "ex_th": [
+      "“ลาก่อน เจอกันพรุ่งนี้” “อ้าว อะไรกัน เลิกงานตรงเวลาอีกแล้วเหรอ?”"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 588,
+    "entry_key": "陰謀論",
+    "seq": 2233740,
+    "term": "陰謀論",
+    "reading": "いんぼうろん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "conspiracy theory"
+    ],
+    "g_th": [
+      "ทฤษฎีสมคบคิด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 589,
+    "entry_key": "陰謀説",
+    "seq": 2233750,
+    "term": "陰謀説",
+    "reading": "いんぼうせつ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "conspiracy theory"
+    ],
+    "ex": [
+      {
+        "ja": "ハッキリ言って、この「陰謀説」はナンセンスだと思う。",
+        "en": "To be frank, I think this 'conspiracy theory' is nonsense."
+      }
+    ],
+    "g_th": [
+      "ทฤษฎีสมคบคิด"
+    ],
+    "ex_th": [
+      "พูดตรง ๆ ฉันคิดว่า “ทฤษฎีสมคบคิด” นี้ไร้สาระ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 591,
+    "entry_key": "粗熱",
+    "seq": 2233760,
+    "term": "粗熱",
+    "reading": "あらねつ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "the heat of food just after cooking"
+    ],
+    "xr": [
+      "to let (food) cool slightly after cooking"
+    ],
+    "g_th": [
+      "ความร้อนของอาหารที่เพิ่งปรุงเสร็จ"
+    ],
+    "xr_th": [
+      "พักอาหารให้คลายร้อนเล็กน้อยหลังปรุงเสร็จ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 592,
+    "entry_key": "あら熱",
+    "seq": 2233760,
+    "term": "あら熱",
+    "reading": "あらねつ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "the heat of food just after cooking"
+    ],
+    "xr": [
+      "to let (food) cool slightly after cooking"
+    ],
+    "g_th": [
+      "ความร้อนของอาหารที่เพิ่งปรุงเสร็จ"
+    ],
+    "xr_th": [
+      "พักอาหารให้คลายร้อนเล็กน้อยหลังปรุงเสร็จ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 593,
+    "entry_key": "投稿一覧",
+    "seq": 2233770,
+    "term": "投稿一覧",
+    "reading": "とうこういちらん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "posts list",
+      "(summary) list of all messages (threads)"
+    ],
+    "ex": [
+      {
+        "ja": "投稿一覧の下の凡例を見て原因が分かりました。",
+        "en": "When I looked at the explanatory notes under the posts list I realized what was causing it."
+      }
+    ],
+    "g_th": [
+      "รายการโพสต์",
+      "รายการสรุปข้อความทั้งหมด"
+    ],
+    "ex_th": [
+      "เมื่อฉันดูหมายเหตุใต้รายการโพสต์ ก็เข้าใจว่าอะไรเป็นสาเหตุ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 595,
+    "entry_key": "跋",
+    "seq": 2233780,
+    "term": "跋",
+    "reading": "ばつ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "epilogue",
+      "postscript",
+      "envoi"
+    ],
+    "g_th": [
+      "บทส่งท้าย",
+      "ปัจฉิมลิขิต",
+      "บทส่งท้าย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 596,
+    "entry_key": "アルコール検知器",
+    "seq": 2233790,
+    "term": "アルコール検知器",
+    "reading": "アルコールけんちき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "breathalyser",
+      "alcometer"
+    ],
+    "g_th": [
+      "เครื่องวัดแอลกอฮอล์จากลมหายใจ",
+      "เครื่องวัดปริมาณแอลกอฮอล์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 600,
+    "entry_key": "原子力研究所",
+    "seq": 2233800,
+    "term": "原子力研究所",
+    "reading": "げんしりょくけんきゅうじょ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Atomic Energy Research Institute"
+    ],
+    "g_th": [
+      "สถาบันวิจัยพลังงานปรมาณู"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 602,
+    "entry_key": "超銀河集団",
+    "seq": 2233810,
+    "term": "超銀河集団",
+    "reading": "ちょうぎんがしゅうだん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "supercluster of galaxies"
+    ],
+    "g_th": [
+      "ซูเปอร์กระจุกดาราจักร"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 604,
+    "entry_key": "超銀河団",
+    "seq": 2233820,
+    "term": "超銀河団",
+    "reading": "ちょうぎんがだん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "supercluster of galaxies"
+    ],
+    "ex": [
+      {
+        "ja": "天文学者が局部超銀河団の存在を推定しました。",
+        "en": "Astronomers inferred the existence of a local supercluster."
+      }
+    ],
+    "g_th": [
+      "ซูเปอร์กระจุกดาราจักร"
+    ],
+    "ex_th": [
+      "นักดาราศาสตร์อนุมานว่ามีซูเปอร์กระจุกดาราจักรอยู่ใกล้เคียง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 606,
+    "entry_key": "赤紫蘇",
+    "seq": 2233830,
+    "term": "赤紫蘇",
+    "reading": "あかじそ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "red shiso",
+      "red perilla"
+    ],
+    "xr": [
+      "shiso (Perilla frutescens var. crispa); perilla; beefsteak plant"
+    ],
+    "g_th": [
+      "ใบชิโสะสีแดง",
+      "ใบชิโสะสีแดง"
+    ],
+    "xr_th": [
+      "ชิโสะ; เพริลลา; พืชวงศ์กะเพรา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 607,
+    "entry_key": "赤じそ",
+    "seq": 2233830,
+    "term": "赤じそ",
+    "reading": "あかじそ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "red shiso",
+      "red perilla"
+    ],
+    "xr": [
+      "shiso (Perilla frutescens var. crispa); perilla; beefsteak plant"
+    ],
+    "g_th": [
+      "ใบชิโสะสีแดง",
+      "ใบชิโสะสีแดง"
+    ],
+    "xr_th": [
+      "ชิโสะ; เพริลลา; พืชวงศ์กะเพรา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 608,
+    "entry_key": "赤ジソ",
+    "seq": 2233830,
+    "term": "赤ジソ",
+    "reading": "あかジソ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "red shiso",
+      "red perilla"
+    ],
+    "xr": [
+      "shiso (Perilla frutescens var. crispa); perilla; beefsteak plant"
+    ],
+    "g_th": [
+      "ใบชิโสะสีแดง",
+      "ใบชิโสะสีแดง"
+    ],
+    "xr_th": [
+      "ชิโสะ; เพริลลา; พืชวงศ์กะเพรา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 609,
+    "entry_key": "１８禁",
+    "seq": 2233840,
+    "term": "１８禁",
+    "reading": "じゅうはちきん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "18 certificate",
+      "R-18",
+      "restricted to those 18 years or older"
+    ],
+    "ex": [
+      {
+        "ja": "十八禁なので要注意！",
+        "en": "WARNING - 18+ ONLY."
+      }
+    ],
+    "g_th": [
+      "ใบรับรองสำหรับผู้ใหญ่",
+      "จำกัดอายุ 18 ปีขึ้นไป",
+      "จำกัดเฉพาะผู้มีอายุ 18 ปีขึ้นไป"
+    ],
+    "ex_th": [
+      "คำเตือน: สำหรับผู้มีอายุ 18 ปีขึ้นไปเท่านั้น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 610,
+    "entry_key": "十八禁",
+    "seq": 2233840,
+    "term": "十八禁",
+    "reading": "じゅうはちきん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "18 certificate",
+      "R-18",
+      "restricted to those 18 years or older"
+    ],
+    "ex": [
+      {
+        "ja": "十八禁なので要注意！",
+        "en": "WARNING - 18+ ONLY."
+      }
+    ],
+    "g_th": [
+      "ใบรับรองสำหรับผู้ใหญ่",
+      "จำกัดอายุ 18 ปีขึ้นไป",
+      "จำกัดเฉพาะผู้มีอายุ 18 ปีขึ้นไป"
+    ],
+    "ex_th": [
+      "คำเตือน: สำหรับผู้มีอายุ 18 ปีขึ้นไปเท่านั้น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 611,
+    "entry_key": "レズっ気",
+    "seq": 2233850,
+    "term": "レズっ気",
+    "reading": "レズっけ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "lesbian feelings",
+      "lesbian tendencies"
+    ],
+    "g_th": [
+      "ความรู้สึกรักร่วมเพศหญิง",
+      "แนวโน้มรักร่วมเพศหญิง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 613,
+    "entry_key": "お子様セット",
+    "seq": 2233860,
+    "term": "お子様セット",
+    "reading": "おこさまセット",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "kid's meal",
+      "special meal prepared for children at a restaurant"
+    ],
+    "ex": [
+      {
+        "ja": "お待たせしました。お子様セットとクリームソーダです。",
+        "en": "Thank you for waiting. One kid's meal and an ice cream soda."
+      }
+    ],
+    "g_th": [
+      "อาหารชุดสำหรับเด็ก",
+      "อาหารพิเศษสำหรับเด็กในร้านอาหาร"
+    ],
+    "ex_th": [
+      "ขอบคุณที่รอค่ะ อาหารชุดเด็กหนึ่งชุดกับไอศกรีมโซดาหนึ่งแก้ว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 614,
+    "entry_key": "お子さまセット",
+    "seq": 2233860,
+    "term": "お子さまセット",
+    "reading": "おこさまセット",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "kid's meal",
+      "special meal prepared for children at a restaurant"
+    ],
+    "ex": [
+      {
+        "ja": "お待たせしました。お子様セットとクリームソーダです。",
+        "en": "Thank you for waiting. One kid's meal and an ice cream soda."
+      }
+    ],
+    "g_th": [
+      "อาหารชุดสำหรับเด็ก",
+      "อาหารพิเศษสำหรับเด็กในร้านอาหาร"
+    ],
+    "ex_th": [
+      "ขอบคุณที่รอค่ะ อาหารชุดเด็กหนึ่งชุดกับไอศกรีมโซดาหนึ่งแก้ว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 616,
+    "entry_key": "ブヒブヒ",
+    "seq": 2233880,
+    "term": "ブヒブヒ",
+    "reading": "ブヒブヒ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "squealing (e.g. of small pigs)",
+      "oinking"
+    ],
+    "xr": [
+      "① bugling (sound); honking; oinking; vibrating (e.g. phone)"
+    ],
+    "g_th": [
+      "เสียงร้องแหลม เช่น ลูกหมู",
+      "เสียงหมูร้อง"
+    ],
+    "xr_th": [
+      "① เสียงแตร; เสียงแตรรถ; เสียงหมูร้อง; การสั่น เช่น โทรศัพท์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 617,
+    "entry_key": "偽陽性",
+    "seq": 2233890,
+    "term": "偽陽性",
+    "reading": "ぎようせい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "false positive"
+    ],
+    "xr": [
+      "① positive (result)"
+    ],
+    "g_th": [
+      "ผลบวกลวง"
+    ],
+    "xr_th": [
+      "① ผลบวก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 619,
+    "entry_key": "偽陰性",
+    "seq": 2233900,
+    "term": "偽陰性",
+    "reading": "ぎいんせい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "false negative"
+    ],
+    "g_th": [
+      "ผลลบลวง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 621,
+    "entry_key": "ジェリ缶",
+    "seq": 2233910,
+    "term": "ジェリ缶",
+    "reading": "ジェリカン",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "jerrycan"
+    ],
+    "g_th": [
+      "แกลลอนน้ำมัน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 625,
+    "entry_key": "売り専",
+    "seq": 2233920,
+    "term": "売り専",
+    "reading": "うりせん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "male prostitute",
+      "rent boy",
+      "rentboy",
+      "gay brothel"
+    ],
+    "g_th": [
+      "ชายขายบริการ",
+      "ชายขายบริการ",
+      "ชายขายบริการ",
+      "ซ่องชายรักชาย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 626,
+    "entry_key": "ウリ専",
+    "seq": 2233920,
+    "term": "ウリ専",
+    "reading": "ウリせん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "male prostitute",
+      "rent boy",
+      "rentboy",
+      "gay brothel"
+    ],
+    "g_th": [
+      "ชายขายบริการ",
+      "ชายขายบริการ",
+      "ชายขายบริการ",
+      "ซ่องชายรักชาย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 627,
+    "entry_key": "ウリセン",
+    "seq": 2233920,
+    "term": "ウリセン",
+    "reading": "ウリセン",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "male prostitute",
+      "rent boy",
+      "rentboy",
+      "gay brothel"
+    ],
+    "g_th": [
+      "ชายขายบริการ",
+      "ชายขายบริการ",
+      "ชายขายบริการ",
+      "ซ่องชายรักชาย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 632,
+    "entry_key": "この通り",
+    "seq": 2233930,
+    "term": "この通り",
+    "reading": "このとおり",
+    "pos": [
+      "exp"
+    ],
+    "g": [
+      "like this",
+      "in this way",
+      "as you see"
+    ],
+    "g_th": [
+      "เช่นนี้",
+      "ด้วยวิธีนี้",
+      "อย่างที่เห็น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 635,
+    "entry_key": "気を確かに",
+    "seq": 2233950,
+    "term": "気を確かに",
+    "reading": "きをたしかに",
+    "pos": [
+      "exp"
+    ],
+    "g": [
+      "don't do anything rash!",
+      "keep composed!"
+    ],
+    "n": [
+      "often お〜"
+    ],
+    "xr": [
+      "to brace oneself; to keep one's spirits up; to keep one's composure; to pull oneself together; to stay strong"
+    ],
+    "g_th": [
+      "อย่าทำอะไรหุนหันพลันแล่น!",
+      "ตั้งสติไว้!"
+    ],
+    "n_th": [
+      "มักใช้ お〜"
+    ],
+    "xr_th": [
+      "ตั้งหลัก; ทำใจให้เข้มแข็ง; ควบคุมสติ; รวบรวมกำลังใจ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 637,
+    "entry_key": "消費期限",
+    "seq": 2233960,
+    "term": "消費期限",
+    "reading": "しょうひきげん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "expiry date (esp. on food)",
+      "expiration date",
+      "use-by date"
+    ],
+    "g_th": [
+      "วันหมดอายุ โดยเฉพาะบนอาหาร",
+      "วันหมดอายุ",
+      "วันควรบริโภคก่อน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 638,
+    "entry_key": "通学定期",
+    "seq": 2233970,
+    "term": "通学定期",
+    "reading": "つうがくていき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "school seasonal (train and bus) ticket"
+    ],
+    "g_th": [
+      "ตั๋วโดยสารรถไฟหรือรถบัสรายฤดูกาลสำหรับนักเรียน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 640,
+    "entry_key": "人型ロボット",
+    "seq": 2233980,
+    "term": "人型ロボット",
+    "reading": "ひとがたロボット",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "humanoid robot",
+      "android"
+    ],
+    "ex": [
+      {
+        "ja": "彼は今までに９体の人型ロボットを製造していたが、その全てはデモンストレーションモデルだった。",
+        "en": "Up to now he had made nine humanoid robots but they were all demonstration models."
+      }
+    ],
+    "g_th": [
+      "หุ่นยนต์คล้ายมนุษย์",
+      "หุ่นยนต์คล้ายมนุษย์"
+    ],
+    "ex_th": [
+      "จนถึงตอนนี้เขาสร้างหุ่นยนต์คล้ายมนุษย์มาแล้วเก้าตัว แต่ทั้งหมดเป็นเพียงรุ่นสาธิต"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 641,
+    "entry_key": "ヒト型ロボット",
+    "seq": 2233980,
+    "term": "ヒト型ロボット",
+    "reading": "ヒトがたロボット",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "humanoid robot",
+      "android"
+    ],
+    "ex": [
+      {
+        "ja": "彼は今までに９体の人型ロボットを製造していたが、その全てはデモンストレーションモデルだった。",
+        "en": "Up to now he had made nine humanoid robots but they were all demonstration models."
+      }
+    ],
+    "g_th": [
+      "หุ่นยนต์คล้ายมนุษย์",
+      "หุ่นยนต์คล้ายมนุษย์"
+    ],
+    "ex_th": [
+      "จนถึงตอนนี้เขาสร้างหุ่นยนต์คล้ายมนุษย์มาแล้วเก้าตัว แต่ทั้งหมดเป็นเพียงรุ่นสาธิต"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 643,
+    "entry_key": "大連立",
+    "seq": 2233990,
+    "term": "大連立",
+    "reading": "だいれんりつ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "grand coalition",
+      "grand alliance"
+    ],
+    "g_th": [
+      "รัฐบาลผสมขนาดใหญ่",
+      "พันธมิตรใหญ่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 645,
+    "entry_key": "便宜置籍船",
+    "seq": 2234000,
+    "term": "便宜置籍船",
+    "reading": "べんぎちせきせん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "flag-of-convenience ship",
+      "ship flying a flag of convenience"
+    ],
+    "g_th": [
+      "เรือที่จดทะเบียนภายใต้ธงประเทศอื่น",
+      "เรือที่ชักธงประเทศอื่นเพื่ออำนวยความสะดวก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 646,
+    "entry_key": "お子様ランチ",
+    "seq": 2234010,
+    "term": "お子様ランチ",
+    "reading": "おこさまランチ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "kid's lunch",
+      "kid's meal"
+    ],
+    "g_th": [
+      "อาหารกลางวันสำหรับเด็ก",
+      "อาหารชุดสำหรับเด็ก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 651,
+    "entry_key": "ガナッシュ",
+    "seq": 2234020,
+    "term": "ガナッシュ",
+    "reading": "ガナッシュ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "ganache"
+    ],
+    "g_th": [
+      "กานาช"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 652,
+    "entry_key": "ガングリオン",
+    "seq": 2234030,
+    "term": "ガングリオン",
+    "reading": "ガングリオン",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "ganglion",
+      "ganglion cyst",
+      "ganglion",
+      "nerve ganglion"
+    ],
+    "xr": [
+      "ganglion; nerve ganglion"
+    ],
+    "g_th": [
+      "ปมประสาท",
+      "ถุงน้ำที่ข้อมือ",
+      "ปมประสาท",
+      "ปมประสาท"
+    ],
+    "xr_th": [
+      "ปมประสาท"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 653,
+    "entry_key": "順不同",
+    "seq": 2234040,
+    "term": "順不同",
+    "reading": "じゅんふどう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "(listed in) no particular order",
+      "arbitrary order",
+      "random order"
+    ],
+    "g_th": [
+      "ไม่เรียงตามลำดับใดโดยเฉพาะ",
+      "ลำดับที่กำหนดขึ้นเอง",
+      "ลำดับแบบสุ่ม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 654,
+    "entry_key": "敬称略",
+    "seq": 2234050,
+    "term": "敬称略",
+    "reading": "けいしょうりゃく",
+    "pos": [
+      "exp"
+    ],
+    "g": [
+      "titles omitted",
+      "(names listed) without honorifics"
+    ],
+    "g_th": [
+      "ละเว้นคำนำหน้าชื่อ",
+      "รายชื่อที่ไม่ใช้คำยกย่อง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 656,
+    "entry_key": "お蔵",
+    "seq": 2234060,
+    "term": "お蔵",
+    "reading": "おくら",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "shelving (a play, movie, etc.)",
+      "closing down",
+      "cancelling",
+      "canceling",
+      "rice storehouse (of the Edo shogunate)"
+    ],
+    "g_th": [
+      "การระงับการฉายหรือแสดง",
+      "การปิดกิจการ",
+      "การยกเลิก",
+      "การยกเลิก",
+      "คลังข้าวของรัฐบาลโชกุนเอโดะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 657,
+    "entry_key": "お倉",
+    "seq": 2234060,
+    "term": "お倉",
+    "reading": "おくら",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "shelving (a play, movie, etc.)",
+      "closing down",
+      "cancelling",
+      "canceling",
+      "rice storehouse (of the Edo shogunate)"
+    ],
+    "g_th": [
+      "การระงับการฉายหรือแสดง",
+      "การปิดกิจการ",
+      "การยกเลิก",
+      "การยกเลิก",
+      "คลังข้าวของรัฐบาลโชกุนเอโดะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 663,
+    "entry_key": "蔵",
+    "seq": 2234070,
+    "term": "蔵",
+    "reading": "ぞう",
+    "pos": [
+      "n",
+      "n-suf"
+    ],
+    "g": [
+      "possession",
+      "ownership",
+      "Tibet",
+      "Tibetan people"
+    ],
+    "xr": [
+      "Tibet"
+    ],
+    "g_th": [
+      "การครอบครอง",
+      "กรรมสิทธิ์",
+      "ทิเบต",
+      "ชาวทิเบต"
+    ],
+    "xr_th": [
+      "ทิเบต"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 665,
+    "entry_key": "ケチ",
+    "seq": 2234080,
+    "term": "ケチ",
+    "reading": "ケチ",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "g": [
+      "stinginess",
+      "miserliness",
+      "penny-pinching",
+      "miser",
+      "pinchpenny",
+      "frugal",
+      "skinflint",
+      "cheapskate",
+      "tightwad",
+      "shabby",
+      "cheap",
+      "mangy",
+      "poor",
+      "paltry",
+      "petty",
+      "narrow-minded",
+      "mean-spirited",
+      "small-minded",
+      "bad luck",
+      "ill omen",
+      "misfortune",
+      "jinx"
+    ],
+    "n": [
+      "occ. written as 吝嗇"
+    ],
+    "ex": [
+      {
+        "ja": "彼は自分のお金に関しては非常にけちだ。",
+        "en": "He is very mean with his money."
+      }
+    ],
+    "g_th": [
+      "ความขี้เหนียว",
+      "ความขี้เหนียว",
+      "ขี้เหนียว",
+      "คนขี้เหนียว",
+      "คนขี้เหนียว",
+      "ประหยัดอดออม",
+      "คนขี้เหนียว",
+      "คนขี้เหนียว",
+      "คนขี้เหนียว",
+      "เก่าซอมซ่อ",
+      "ราคาถูก",
+      "เป็นขี้เรื้อน",
+      "ยากจน",
+      "เล็กน้อย",
+      "ใจแคบ",
+      "ใจแคบ",
+      "ใจแคบ",
+      "จิตใจคับแคบ",
+      "โชคร้าย",
+      "ลางร้าย",
+      "เคราะห์ร้าย",
+      "ลางร้าย"
+    ],
+    "n_th": [
+      "บางครั้งเขียนว่า 吝嗇"
+    ],
+    "ex_th": [
+      "เขาขี้เหนียวกับเงินมาก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 666,
+    "entry_key": "けち",
+    "seq": 2234080,
+    "term": "けち",
+    "reading": "けち",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "g": [
+      "stinginess",
+      "miserliness",
+      "penny-pinching",
+      "miser",
+      "pinchpenny",
+      "frugal",
+      "skinflint",
+      "cheapskate",
+      "tightwad",
+      "shabby",
+      "cheap",
+      "mangy",
+      "poor",
+      "paltry",
+      "petty",
+      "narrow-minded",
+      "mean-spirited",
+      "small-minded",
+      "bad luck",
+      "ill omen",
+      "misfortune",
+      "jinx"
+    ],
+    "n": [
+      "occ. written as 吝嗇"
+    ],
+    "ex": [
+      {
+        "ja": "彼は自分のお金に関しては非常にけちだ。",
+        "en": "He is very mean with his money."
+      }
+    ],
+    "g_th": [
+      "ความขี้เหนียว",
+      "ความขี้เหนียว",
+      "ขี้เหนียว",
+      "คนขี้เหนียว",
+      "คนขี้เหนียว",
+      "ประหยัดอดออม",
+      "คนขี้เหนียว",
+      "คนขี้เหนียว",
+      "คนขี้เหนียว",
+      "เก่าซอมซ่อ",
+      "ราคาถูก",
+      "เป็นขี้เรื้อน",
+      "ยากจน",
+      "เล็กน้อย",
+      "ใจแคบ",
+      "ใจแคบ",
+      "ใจแคบ",
+      "จิตใจคับแคบ",
+      "โชคร้าย",
+      "ลางร้าย",
+      "เคราะห์ร้าย",
+      "ลางร้าย"
+    ],
+    "n_th": [
+      "บางครั้งเขียนว่า 吝嗇"
+    ],
+    "ex_th": [
+      "เขาขี้เหนียวกับเงินมาก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 668,
+    "entry_key": "表現型",
+    "seq": 2234090,
+    "term": "表現型",
+    "reading": "ひょうげんがた",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "phenotype"
+    ],
+    "xr": [
+      "genotype"
+    ],
+    "g_th": [
+      "ฟีโนไทป์"
+    ],
+    "xr_th": [
+      "จีโนไทป์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 669,
+    "entry_key": "遺伝子発現",
+    "seq": 2234100,
+    "term": "遺伝子発現",
+    "reading": "いでんしはつげん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "gene expression"
+    ],
+    "g_th": [
+      "การแสดงออกของยีน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 673,
+    "entry_key": "遺伝子給源",
+    "seq": 2234110,
+    "term": "遺伝子給源",
+    "reading": "いでんしきゅうげん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "gene pool"
+    ],
+    "xr": [
+      "gene pool"
+    ],
+    "g_th": [
+      "กลุ่มยีน"
+    ],
+    "xr_th": [
+      "กลุ่มยีน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 675,
+    "entry_key": "遺伝子プール",
+    "seq": 2234120,
+    "term": "遺伝子プール",
+    "reading": "いでんしプール",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "gene pool"
+    ],
+    "g_th": [
+      "กลุ่มยีน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 677,
+    "entry_key": "常染色体",
+    "seq": 2234130,
+    "term": "常染色体",
+    "reading": "じょうせんしょくたい",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "g": [
+      "autosome (non-sex chromosome)"
+    ],
+    "xr": [
+      "sex chromosome"
+    ],
+    "g_th": [
+      "ออโตโซม (โครโมโซมที่ไม่ใช่โครโมโซมเพศ)"
+    ],
+    "xr_th": [
+      "โครโมโซมเพศ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 679,
+    "entry_key": "相同染色体",
+    "seq": 2234140,
+    "term": "相同染色体",
+    "reading": "そうどうせんしょくたい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "homologous chromosome"
+    ],
+    "g_th": [
+      "โครโมโซมคู่เหมือน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 681,
+    "entry_key": "相同",
+    "seq": 2234150,
+    "term": "相同",
+    "reading": "そうどう",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "g": [
+      "homology"
+    ],
+    "xr": [
+      "③ analogy"
+    ],
+    "g_th": [
+      "ความคล้ายคลึงจากต้นกำเนิดเดียวกัน"
+    ],
+    "xr_th": [
+      "③ การเปรียบเทียบ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 682,
+    "entry_key": "相同器官",
+    "seq": 2234160,
+    "term": "相同器官",
+    "reading": "そうどうきかん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "homologous organ"
+    ],
+    "g_th": [
+      "อวัยวะที่มีต้นกำเนิดเดียวกัน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 684,
+    "entry_key": "相似器官",
+    "seq": 2234170,
+    "term": "相似器官",
+    "reading": "そうじきかん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "analogous organ"
+    ],
+    "g_th": [
+      "อวัยวะที่ทำหน้าที่คล้ายกันแต่มีต้นกำเนิดต่างกัน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 686,
+    "entry_key": "生物化学",
+    "seq": 2234180,
+    "term": "生物化学",
+    "reading": "せいぶつかがく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "biochemistry"
+    ],
+    "xr": [
+      "biochemistry"
+    ],
+    "g_th": [
+      "ชีวเคมี"
+    ],
+    "xr_th": [
+      "ชีวเคมี"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 688,
+    "entry_key": "アデニン",
+    "seq": 2234190,
+    "term": "アデニン",
+    "reading": "アデニン",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "adenine"
+    ],
+    "g_th": [
+      "อะดีนีน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 689,
+    "entry_key": "チミン",
+    "seq": 2234200,
+    "term": "チミン",
+    "reading": "チミン",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "thymine"
+    ],
+    "g_th": [
+      "ไทมีน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 690,
+    "entry_key": "グアニン",
+    "seq": 2234210,
+    "term": "グアニン",
+    "reading": "グアニン",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "guanine"
+    ],
+    "g_th": [
+      "กวานีน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 691,
+    "entry_key": "シトシン",
+    "seq": 2234220,
+    "term": "シトシン",
+    "reading": "シトシン",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cytosine"
+    ],
+    "g_th": [
+      "ไซโทซีน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 692,
+    "entry_key": "ウラシル",
+    "seq": 2234230,
+    "term": "ウラシル",
+    "reading": "ウラシル",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "uracil"
+    ],
+    "g_th": [
+      "ยูราซิล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 693,
+    "entry_key": "アンチコドン",
+    "seq": 2234240,
+    "term": "アンチコドン",
+    "reading": "アンチコドン",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "anticodon"
+    ],
+    "g_th": [
+      "แอนติโคดอน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 694,
+    "entry_key": "ポリペプチド",
+    "seq": 2234250,
+    "term": "ポリペプチド",
+    "reading": "ポリペプチド",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "polypeptide"
+    ],
+    "g_th": [
+      "พอลิเพปไทด์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 695,
+    "entry_key": "唾腺染色体",
+    "seq": 2234260,
+    "term": "唾腺染色体",
+    "reading": "だせんせんしょくたい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "salivary-gland chromosome"
+    ],
+    "xr": [
+      "salivary-gland chromosome"
+    ],
+    "g_th": [
+      "โครโมโซมต่อมน้ำลาย"
+    ],
+    "xr_th": [
+      "โครโมโซมต่อมน้ำลาย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 697,
+    "entry_key": "唾液腺染色体",
+    "seq": 2234270,
+    "term": "唾液腺染色体",
+    "reading": "だえきせんせんしょくたい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "salivary-gland chromosome"
+    ],
+    "g_th": [
+      "โครโมโซมต่อมน้ำลาย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 699,
+    "entry_key": "遺伝子資源",
+    "seq": 2234280,
+    "term": "遺伝子資源",
+    "reading": "いでんししげん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "gene resource"
+    ],
+    "g_th": [
+      "ทรัพยากรพันธุกรรม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 701,
+    "entry_key": "遺伝子ターゲッティング",
+    "seq": 2234290,
+    "term": "遺伝子ターゲッティング",
+    "reading": "いでんしターゲッティング",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "gene targeting"
+    ],
+    "g_th": [
+      "การกำหนดเป้าหมายยีน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 703,
+    "entry_key": "遺伝子銀行",
+    "seq": 2234300,
+    "term": "遺伝子銀行",
+    "reading": "いでんしぎんこう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "gene bank"
+    ],
+    "xr": [
+      "gene bank"
+    ],
+    "g_th": [
+      "ธนาคารยีน"
+    ],
+    "xr_th": [
+      "ธนาคารยีน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 705,
+    "entry_key": "生物化学的酸素要求量",
+    "seq": 2234310,
+    "term": "生物化学的酸素要求量",
+    "reading": "せいぶつかがくてきさんそようきゅうりょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "biochemical oxygen demand",
+      "BOD"
+    ],
+    "g_th": [
+      "ความต้องการออกซิเจนทางชีวเคมี",
+      "ความต้องการออกซิเจนทางชีวเคมี"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 707,
+    "entry_key": "ＢＯＤ",
+    "seq": 2234320,
+    "term": "ＢＯＤ",
+    "reading": "ビー・オー・ディー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "biochemical oxygen demand",
+      "BOD",
+      "bandwidth-on-demand"
+    ],
+    "xr": [
+      "biochemical oxygen demand; BOD"
+    ],
+    "g_th": [
+      "ความต้องการออกซิเจนทางชีวเคมี",
+      "ความต้องการออกซิเจนทางชีวเคมี",
+      "แบนด์วิดท์ตามต้องการ"
+    ],
+    "xr_th": [
+      "ความต้องการออกซิเจนทางชีวเคมี"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 709,
+    "entry_key": "キャッシュオンデリバリー",
+    "seq": 2234340,
+    "term": "キャッシュオンデリバリー",
+    "reading": "キャッシュオンデリバリー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cash on delivery",
+      "COD"
+    ],
+    "g_th": [
+      "ชำระเงินปลายทาง",
+      "ชำระเงินปลายทาง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 710,
+    "entry_key": "キャッシュ・オン・デリバリー",
+    "seq": 2234340,
+    "term": "キャッシュ・オン・デリバリー",
+    "reading": "キャッシュ・オン・デリバリー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cash on delivery",
+      "COD"
+    ],
+    "g_th": [
+      "ชำระเงินปลายทาง",
+      "ชำระเงินปลายทาง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 711,
+    "entry_key": "ＣＯＤ",
+    "seq": 2234350,
+    "term": "ＣＯＤ",
+    "reading": "シー・オー・ディー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "chemical oxygen demand",
+      "COD",
+      "cash on delivery",
+      "COD"
+    ],
+    "xr": [
+      "chemical oxygen demand; COD",
+      "cash on delivery; COD"
+    ],
+    "g_th": [
+      "ความต้องการออกซิเจนทางเคมี",
+      "ซีโอดี",
+      "ชำระเงินปลายทาง",
+      "รหัสชำระเงินปลายทาง"
+    ],
+    "xr_th": [
+      "ความต้องการออกซิเจนทางเคมี; ซีโอดี",
+      "ชำระเงินปลายทาง; เงินสดเมื่อส่งสินค้า"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 713,
+    "entry_key": "シストロン",
+    "seq": 2234360,
+    "term": "シストロン",
+    "reading": "シストロン",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cistron"
+    ],
+    "g_th": [
+      "ซิสตรอน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 714,
+    "entry_key": "点突然変異",
+    "seq": 2234370,
+    "term": "点突然変異",
+    "reading": "てんとつぜんへんい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "point mutation"
+    ],
+    "g_th": [
+      "การกลายพันธุ์แบบจุด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 722,
+    "entry_key": "致死突然変異",
+    "seq": 2234380,
+    "term": "致死突然変異",
+    "reading": "ちしとつぜんへんい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "lethal mutation"
+    ],
+    "g_th": [
+      "การกลายพันธุ์ที่ทำให้เสียชีวิต"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 726,
+    "entry_key": "人為突然変異",
+    "seq": 2234390,
+    "term": "人為突然変異",
+    "reading": "じんいとつぜんへんい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "induced mutation"
+    ],
+    "xr": [
+      "induced mutation"
+    ],
+    "g_th": [
+      "การกลายพันธุ์ที่ถูกชักนำ"
+    ],
+    "xr_th": [
+      "การกลายพันธุ์ที่ถูกชักนำ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 734,
+    "entry_key": "遺伝子ライブラリー",
+    "seq": 2234400,
+    "term": "遺伝子ライブラリー",
+    "reading": "いでんしライブラリー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "gene library"
+    ],
+    "g_th": [
+      "คลังยีน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 736,
+    "entry_key": "尿素回路",
+    "seq": 2234410,
+    "term": "尿素回路",
+    "reading": "にょうそかいろ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "urea cycle"
+    ],
+    "xr": [
+      "ornithine cycle"
+    ],
+    "g_th": [
+      "วัฏจักรยูเรีย"
+    ],
+    "xr_th": [
+      "วัฏจักรออร์นิทีน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 737,
+    "entry_key": "気をそらす",
+    "seq": 2234420,
+    "term": "気をそらす",
+    "reading": "きをそらす",
+    "pos": [
+      "exp",
+      "v5s"
+    ],
+    "g": [
+      "to distract"
+    ],
+    "ex": [
+      {
+        "ja": "その物音で読書の気をそらされた。",
+        "en": "That sound distracted my attention from reading."
+      }
+    ],
+    "g_th": [
+      "ทำให้เสียสมาธิ"
+    ],
+    "ex_th": [
+      "เสียงนั้นดึงความสนใจของฉันออกจากการอ่าน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 738,
+    "entry_key": "気を逸らす",
+    "seq": 2234420,
+    "term": "気を逸らす",
+    "reading": "きをそらす",
+    "pos": [
+      "exp",
+      "v5s"
+    ],
+    "g": [
+      "to distract"
+    ],
+    "ex": [
+      {
+        "ja": "その物音で読書の気をそらされた。",
+        "en": "That sound distracted my attention from reading."
+      }
+    ],
+    "g_th": [
+      "ทำให้เสียสมาธิ"
+    ],
+    "ex_th": [
+      "เสียงนั้นดึงความสนใจของฉันออกจากการอ่าน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 743,
+    "entry_key": "話をそらす",
+    "seq": 2234430,
+    "term": "話をそらす",
+    "reading": "はなしをそらす",
+    "pos": [
+      "exp",
+      "v5s"
+    ],
+    "g": [
+      "to change the subject (e.g. away from something awkward or inconvenient)"
+    ],
+    "ex": [
+      {
+        "ja": "話をそらすなよ。",
+        "en": "Don't change the subject."
+      }
+    ],
+    "g_th": [
+      "เปลี่ยนหัวข้อ เช่น หนีเรื่องที่น่าอึดอัด"
+    ],
+    "ex_th": [
+      "อย่าเปลี่ยนเรื่อง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 744,
+    "entry_key": "話を逸らす",
+    "seq": 2234430,
+    "term": "話を逸らす",
+    "reading": "はなしをそらす",
+    "pos": [
+      "exp",
+      "v5s"
+    ],
+    "g": [
+      "to change the subject (e.g. away from something awkward or inconvenient)"
+    ],
+    "ex": [
+      {
+        "ja": "話をそらすなよ。",
+        "en": "Don't change the subject."
+      }
+    ],
+    "g_th": [
+      "เปลี่ยนหัวข้อ เช่น หนีเรื่องที่น่าอึดอัด"
+    ],
+    "ex_th": [
+      "อย่าเปลี่ยนเรื่อง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 746,
+    "entry_key": "ワカモレ",
+    "seq": 2234450,
+    "term": "ワカモレ",
+    "reading": "ワカモレ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "guacamole"
+    ],
+    "g_th": [
+      "กัวคาโมเล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 747,
+    "entry_key": "ワカモーレ",
+    "seq": 2234450,
+    "term": "ワカモーレ",
+    "reading": "ワカモーレ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "guacamole"
+    ],
+    "g_th": [
+      "กัวคาโมเล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 748,
+    "entry_key": "グワカモーレ",
+    "seq": 2234450,
+    "term": "グワカモーレ",
+    "reading": "グワカモーレ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "guacamole"
+    ],
+    "g_th": [
+      "กัวคาโมเล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 749,
+    "entry_key": "グワカモレ",
+    "seq": 2234450,
+    "term": "グワカモレ",
+    "reading": "グワカモレ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "guacamole"
+    ],
+    "g_th": [
+      "กัวคาโมเล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 750,
+    "entry_key": "代表権",
+    "seq": 2234460,
+    "term": "代表権",
+    "reading": "だいひょうけん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "(right of) representation",
+      "right to represent (e.g. a company)"
+    ],
+    "g_th": [
+      "สิทธิในการเป็นตัวแทน",
+      "สิทธิในการเป็นตัวแทน เช่น บริษัท"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 752,
+    "entry_key": "直示天秤",
+    "seq": 2234470,
+    "term": "直示天秤",
+    "reading": "ちょくじてんびん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "analytical balance",
+      "direct reading balance"
+    ],
+    "g_th": [
+      "เครื่องชั่งวิเคราะห์",
+      "เครื่องชั่งอ่านค่าโดยตรง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 753,
+    "entry_key": "直示天びん",
+    "seq": 2234470,
+    "term": "直示天びん",
+    "reading": "ちょくじてんびん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "analytical balance",
+      "direct reading balance"
+    ],
+    "g_th": [
+      "เครื่องชั่งวิเคราะห์",
+      "เครื่องชั่งอ่านค่าโดยตรง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 754,
+    "entry_key": "在留届",
+    "seq": 2234480,
+    "term": "在留届",
+    "reading": "ざいりゅうとどけ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "residence report"
+    ],
+    "ex": [
+      {
+        "ja": "在留届に変更があったり、未だに変更届を提出されていない方は、至急提出頂きますようお願いします。",
+        "en": "We ask that those who have had a change to their residence report and have not yet submitted a change report please do so as quickly as possible."
+      }
+    ],
+    "g_th": [
+      "การแจ้งข้อมูลที่พักอาศัย"
+    ],
+    "ex_th": [
+      "ผู้ที่เปลี่ยนที่อยู่และยังไม่ได้ยื่นรายงานเปลี่ยนที่อยู่ โปรดยื่นโดยเร็วที่สุด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 756,
+    "entry_key": "ケチ付ける",
+    "seq": 2234490,
+    "term": "ケチ付ける",
+    "reading": "ケチつける",
+    "pos": [
+      "exp",
+      "v1"
+    ],
+    "g": [
+      "to find fault (with)",
+      "to cavil (at)",
+      "to carp (about)",
+      "to complain",
+      "to pick holes (in)",
+      "to throw a wet blanket (on)",
+      "to throw cold water (on)",
+      "to jinx",
+      "to cast a bad omen (on)"
+    ],
+    "xr": [
+      "① to find fault (with); to cavil (at); to carp (about); to complain; to pick holes (in)",
+      "② to throw a wet blanket (on); to throw cold water (on); to jinx; to cast a bad omen (on)"
+    ],
+    "g_th": [
+      "จับผิด",
+      "จับผิดเรื่องเล็กน้อย",
+      "จับผิด",
+      "บ่น",
+      "คอยจับผิด",
+      "ทำให้หมดสนุก",
+      "ขัดขวางหรือทำให้หมดกำลังใจ",
+      "ทำให้เกิดลางร้าย",
+      "นำลางร้ายมาให้"
+    ],
+    "xr_th": [
+      "① จับผิด; ตำหนิเรื่องเล็กน้อย; บ่น; คอยหาข้อตำหนิ",
+      "② ทำให้หมดสนุก; ขัดขวาง; ทำให้เกิดลางร้าย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 767,
+    "entry_key": "バルバスバウ",
+    "seq": 2234510,
+    "term": "バルバスバウ",
+    "reading": "バルバスバウ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "bulbous bow (on a ship to reduce drag)"
+    ],
+    "xr": [
+      "bulbous bow (on a ship to reduce drag)"
+    ],
+    "g_th": [
+      "หัวเรือป่องช่วยลดแรงต้านน้ำ"
+    ],
+    "xr_th": [
+      "หัวเรือป่องช่วยลดแรงต้านน้ำ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 768,
+    "entry_key": "バルバス・バウ",
+    "seq": 2234510,
+    "term": "バルバス・バウ",
+    "reading": "バルバス・バウ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "bulbous bow (on a ship to reduce drag)"
+    ],
+    "xr": [
+      "bulbous bow (on a ship to reduce drag)"
+    ],
+    "g_th": [
+      "หัวเรือป่องช่วยลดแรงต้านน้ำ"
+    ],
+    "xr_th": [
+      "หัวเรือป่องช่วยลดแรงต้านน้ำ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 769,
+    "entry_key": "夜酒",
+    "seq": 2234520,
+    "term": "夜酒",
+    "reading": "よざけ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "nightcap",
+      "drink at night"
+    ],
+    "ex": [
+      {
+        "ja": "構いませんよ。いつもの夜酒です。たまにはパートナーがいるのもいいものでしょう。",
+        "en": "I'm not bothered. It's just my usual nightcap. Having someone to drink with on occasion might be nice."
+      }
+    ],
+    "g_th": [
+      "เครื่องดื่มก่อนเข้านอน",
+      "ดื่มยามค่ำคืน"
+    ],
+    "ex_th": [
+      "ฉันไม่เดือดร้อนหรอก ก็แค่เครื่องดื่มก่อนนอนตามปกติ บางครั้งมีคนดื่มด้วยก็คงดี"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 770,
+    "entry_key": "空燃比",
+    "seq": 2234530,
+    "term": "空燃比",
+    "reading": "くうねんひ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "air-fuel ratio",
+      "AFR"
+    ],
+    "g_th": [
+      "อัตราส่วนอากาศต่อเชื้อเพลิง",
+      "อัตราส่วนอากาศต่อเชื้อเพลิง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 771,
+    "entry_key": "空燃比",
+    "seq": 2234530,
+    "term": "空燃比",
+    "reading": "くうねんぴ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "air-fuel ratio",
+      "AFR"
+    ],
+    "g_th": [
+      "อัตราส่วนอากาศต่อเชื้อเพลิง",
+      "อัตราส่วนอากาศต่อเชื้อเพลิง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 772,
+    "entry_key": "汽水域",
+    "seq": 2234540,
+    "term": "汽水域",
+    "reading": "きすいいき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "brackish waters (of an estuary)"
+    ],
+    "g_th": [
+      "น้ำกร่อยบริเวณปากแม่น้ำ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 773,
+    "entry_key": "ローテ",
+    "seq": 2234550,
+    "term": "ローテ",
+    "reading": "ローテ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "rotation"
+    ],
+    "xr": [
+      "rotation"
+    ],
+    "g_th": [
+      "การหมุนรอบ"
+    ],
+    "xr_th": [
+      "การหมุนรอบ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 774,
+    "entry_key": "通常業務",
+    "seq": 2234560,
+    "term": "通常業務",
+    "reading": "つうじょうぎょうむ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "normal duties",
+      "(one's) regular work"
+    ],
+    "g_th": [
+      "หน้าที่ตามปกติ",
+      "งานประจำของตน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 775,
+    "entry_key": "密着取材",
+    "seq": 2234570,
+    "term": "密着取材",
+    "reading": "みっちゃくしゅざい",
+    "pos": [
+      "n",
+      "vs"
+    ],
+    "g": [
+      "close coverage (of an event, celebrity, etc.)",
+      "close reporting",
+      "total coverage"
+    ],
+    "g_th": [
+      "การรายงานข่าวอย่างใกล้ชิด",
+      "การรายงานอย่างใกล้ชิด",
+      "การรายงานข่าวอย่างครอบคลุม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 776,
+    "entry_key": "戎克",
+    "seq": 2234580,
+    "term": "戎克",
+    "reading": "ジャンク",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "junk (Chinese ship)"
+    ],
+    "g_th": [
+      "เรือสำเภาจีน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 777,
+    "entry_key": "ジャンクＤＮＡ",
+    "seq": 2234590,
+    "term": "ジャンクＤＮＡ",
+    "reading": "ジャンクディーエヌエー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "junk DNA"
+    ],
+    "g_th": [
+      "ดีเอ็นเอขยะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 778,
+    "entry_key": "鯨蝋",
+    "seq": 2234600,
+    "term": "鯨蝋",
+    "reading": "げいろう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "spermaceti (waxy substance found in the head cavities of sperm whales)"
+    ],
+    "g_th": [
+      "ไขวาฬ สารคล้ายขี้ผึ้งในโพรงศีรษะวาฬสเปิร์ม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 779,
+    "entry_key": "鯨ろう",
+    "seq": 2234600,
+    "term": "鯨ろう",
+    "reading": "げいろう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "spermaceti (waxy substance found in the head cavities of sperm whales)"
+    ],
+    "g_th": [
+      "ไขวาฬ สารคล้ายขี้ผึ้งในโพรงศีรษะวาฬสเปิร์ม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 780,
+    "entry_key": "鯨蠟",
+    "seq": 2234600,
+    "term": "鯨蠟",
+    "reading": "げいろう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "spermaceti (waxy substance found in the head cavities of sperm whales)"
+    ],
+    "g_th": [
+      "ไขวาฬ สารคล้ายขี้ผึ้งในโพรงศีรษะวาฬสเปิร์ม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 781,
+    "entry_key": "鯨蝋",
+    "seq": 2234600,
+    "term": "鯨蝋",
+    "reading": "くじらろう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "spermaceti (waxy substance found in the head cavities of sperm whales)"
+    ],
+    "g_th": [
+      "ไขวาฬ สารคล้ายขี้ผึ้งในโพรงศีรษะวาฬสเปิร์ม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 782,
+    "entry_key": "鯨ろう",
+    "seq": 2234600,
+    "term": "鯨ろう",
+    "reading": "くじらろう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "spermaceti (waxy substance found in the head cavities of sperm whales)"
+    ],
+    "g_th": [
+      "ไขวาฬ สารคล้ายขี้ผึ้งในโพรงศีรษะวาฬสเปิร์ม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 783,
+    "entry_key": "鯨蠟",
+    "seq": 2234600,
+    "term": "鯨蠟",
+    "reading": "くじらろう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "spermaceti (waxy substance found in the head cavities of sperm whales)"
+    ],
+    "g_th": [
+      "ไขวาฬ สารคล้ายขี้ผึ้งในโพรงศีรษะวาฬสเปิร์ม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 784,
+    "entry_key": "桐花大綬章",
+    "seq": 2234610,
+    "term": "桐花大綬章",
+    "reading": "とうかだいじゅしょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Grand Cordon of the Order of the Paulownia Flowers"
+    ],
+    "g_th": [
+      "เครื่องราชอิสริยาภรณ์พอลโลเนียชั้นสูงสุด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 785,
+    "entry_key": "ミフェプリストン",
+    "seq": 2234620,
+    "term": "ミフェプリストン",
+    "reading": "ミフェプリストン",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "mifepristone"
+    ],
+    "g_th": [
+      "มิเฟพริสโตน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 786,
+    "entry_key": "モーニングアフターピル",
+    "seq": 2234630,
+    "term": "モーニングアフターピル",
+    "reading": "モーニングアフターピル",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "morning-after pill"
+    ],
+    "xr": [
+      "emergency contraceptive"
+    ],
+    "g_th": [
+      "ยาเม็ดคุมกำเนิดฉุกเฉิน"
+    ],
+    "xr_th": [
+      "ยาคุมกำเนิดฉุกเฉิน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 787,
+    "entry_key": "モーニング・アフター・ピル",
+    "seq": 2234630,
+    "term": "モーニング・アフター・ピル",
+    "reading": "モーニング・アフター・ピル",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "morning-after pill"
+    ],
+    "xr": [
+      "emergency contraceptive"
+    ],
+    "g_th": [
+      "ยาเม็ดคุมกำเนิดฉุกเฉิน"
+    ],
+    "xr_th": [
+      "ยาคุมกำเนิดฉุกเฉิน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 788,
+    "entry_key": "重力レンズ",
+    "seq": 2234640,
+    "term": "重力レンズ",
+    "reading": "じゅうりょくレンズ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "gravitational lens"
+    ],
+    "g_th": [
+      "เลนส์ความโน้มถ่วง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 789,
+    "entry_key": "ＲＵ４８６",
+    "seq": 2234650,
+    "term": "ＲＵ４８６",
+    "reading": "アールユーよんはちろく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "RU-486",
+      "mifepristone"
+    ],
+    "xr": [
+      "mifepristone"
+    ],
+    "g_th": [
+      "ยามิเฟพริสโตน",
+      "มิเฟพริสโตน"
+    ],
+    "xr_th": [
+      "มิเฟพริสโตน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 790,
+    "entry_key": "茶挽草",
+    "seq": 2234670,
+    "term": "茶挽草",
+    "reading": "ちゃひきぐさ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "wild oat (Avena fatua)",
+      "wild oats"
+    ],
+    "xr": [
+      "① wild oat (Avena fatua); wild oats"
+    ],
+    "g_th": [
+      "ข้าวโอ๊ตป่า",
+      "ข้าวโอ๊ตป่า"
+    ],
+    "xr_th": [
+      "① ข้าวโอ๊ตป่า"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 791,
+    "entry_key": "茶挽き草",
+    "seq": 2234670,
+    "term": "茶挽き草",
+    "reading": "ちゃひきぐさ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "wild oat (Avena fatua)",
+      "wild oats"
+    ],
+    "xr": [
+      "① wild oat (Avena fatua); wild oats"
+    ],
+    "g_th": [
+      "ข้าวโอ๊ตป่า",
+      "ข้าวโอ๊ตป่า"
+    ],
+    "xr_th": [
+      "① ข้าวโอ๊ตป่า"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 792,
+    "entry_key": "茶引き草",
+    "seq": 2234670,
+    "term": "茶引き草",
+    "reading": "ちゃひきぐさ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "wild oat (Avena fatua)",
+      "wild oats"
+    ],
+    "xr": [
+      "① wild oat (Avena fatua); wild oats"
+    ],
+    "g_th": [
+      "ข้าวโอ๊ตป่า",
+      "ข้าวโอ๊ตป่า"
+    ],
+    "xr_th": [
+      "① ข้าวโอ๊ตป่า"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 793,
+    "entry_key": "チャヒキグサ",
+    "seq": 2234670,
+    "term": "チャヒキグサ",
+    "reading": "チャヒキグサ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "wild oat (Avena fatua)",
+      "wild oats"
+    ],
+    "xr": [
+      "① wild oat (Avena fatua); wild oats"
+    ],
+    "g_th": [
+      "ข้าวโอ๊ตป่า",
+      "ข้าวโอ๊ตป่า"
+    ],
+    "xr_th": [
+      "① ข้าวโอ๊ตป่า"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 794,
+    "entry_key": "エレクトリックギター",
+    "seq": 2234680,
+    "term": "エレクトリックギター",
+    "reading": "エレクトリックギター",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "electric guitar"
+    ],
+    "g_th": [
+      "กีตาร์ไฟฟ้า"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 795,
+    "entry_key": "エレクトリック・ギター",
+    "seq": 2234680,
+    "term": "エレクトリック・ギター",
+    "reading": "エレクトリック・ギター",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "electric guitar"
+    ],
+    "g_th": [
+      "กีตาร์ไฟฟ้า"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 796,
+    "entry_key": "直示はかり",
+    "seq": 2234690,
+    "term": "直示はかり",
+    "reading": "ちょくじはかり",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "direct-reading balance",
+      "direct-reading scales"
+    ],
+    "xr": [
+      "analytical balance; direct reading balance"
+    ],
+    "g_th": [
+      "เครื่องชั่งอ่านค่าโดยตรง",
+      "เครื่องชั่งอ่านค่าโดยตรง"
+    ],
+    "xr_th": [
+      "เครื่องชั่งวิเคราะห์; เครื่องชั่งอ่านค่าโดยตรง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 797,
+    "entry_key": "直示秤",
+    "seq": 2234690,
+    "term": "直示秤",
+    "reading": "ちょくじはかり",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "direct-reading balance",
+      "direct-reading scales"
+    ],
+    "xr": [
+      "analytical balance; direct reading balance"
+    ],
+    "g_th": [
+      "เครื่องชั่งอ่านค่าโดยตรง",
+      "เครื่องชั่งอ่านค่าโดยตรง"
+    ],
+    "xr_th": [
+      "เครื่องชั่งวิเคราะห์; เครื่องชั่งอ่านค่าโดยตรง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 798,
+    "entry_key": "直示",
+    "seq": 2234700,
+    "term": "直示",
+    "reading": "ちょくじ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "deixis"
+    ],
+    "g_th": [
+      "การอ้างชี้เฉพาะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 799,
+    "entry_key": "球状船首",
+    "seq": 2234710,
+    "term": "球状船首",
+    "reading": "きゅうじょうせんしゅ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "bulbous bow (on a ship to reduce drag)"
+    ],
+    "xr": [
+      "bulbous bow (on a ship to reduce drag)"
+    ],
+    "g_th": [
+      "หัวเรือป่องช่วยลดแรงต้านน้ำ"
+    ],
+    "xr_th": [
+      "หัวเรือป่องช่วยลดแรงต้านน้ำ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 801,
+    "entry_key": "エゴティズム",
+    "seq": 2234720,
+    "term": "エゴティズム",
+    "reading": "エゴティズム",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "egotism"
+    ],
+    "g_th": [
+      "ความหลงตนเอง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 802,
+    "entry_key": "パワーシェアリング",
+    "seq": 2234730,
+    "term": "パワーシェアリング",
+    "reading": "パワーシェアリング",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "power sharing"
+    ],
+    "g_th": [
+      "การแบ่งปันอำนาจ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 803,
+    "entry_key": "パワー・シェアリング",
+    "seq": 2234730,
+    "term": "パワー・シェアリング",
+    "reading": "パワー・シェアリング",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "power sharing"
+    ],
+    "g_th": [
+      "การแบ่งปันอำนาจ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 804,
+    "entry_key": "ピリミジン",
+    "seq": 2234740,
+    "term": "ピリミジン",
+    "reading": "ピリミジン",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "pyrimidine"
+    ],
+    "g_th": [
+      "ไพริมิดีน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 807,
+    "entry_key": "ジャックランタン",
+    "seq": 2234760,
+    "term": "ジャックランタン",
+    "reading": "ジャックランタン",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "jack-o'-lantern"
+    ],
+    "xr": [
+      "jack-o'-lantern; jack o'lantern"
+    ],
+    "g_th": [
+      "โคมฟักทอง"
+    ],
+    "xr_th": [
+      "โคมฟักทอง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 808,
+    "entry_key": "ジャック・ランタン",
+    "seq": 2234760,
+    "term": "ジャック・ランタン",
+    "reading": "ジャック・ランタン",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "jack-o'-lantern"
+    ],
+    "xr": [
+      "jack-o'-lantern; jack o'lantern"
+    ],
+    "g_th": [
+      "โคมฟักทอง"
+    ],
+    "xr_th": [
+      "โคมฟักทอง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 809,
+    "entry_key": "ジャックオーランタン",
+    "seq": 2234770,
+    "term": "ジャックオーランタン",
+    "reading": "ジャックオーランタン",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "jack-o'-lantern",
+      "jack o'lantern"
+    ],
+    "g_th": [
+      "โคมฟักทอง",
+      "โคมฟักทอง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 810,
+    "entry_key": "ジャックオランタン",
+    "seq": 2234770,
+    "term": "ジャックオランタン",
+    "reading": "ジャックオランタン",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "jack-o'-lantern",
+      "jack o'lantern"
+    ],
+    "g_th": [
+      "โคมฟักทอง",
+      "โคมฟักทอง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 811,
+    "entry_key": "ジャッコランタン",
+    "seq": 2234770,
+    "term": "ジャッコランタン",
+    "reading": "ジャッコランタン",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "jack-o'-lantern",
+      "jack o'lantern"
+    ],
+    "g_th": [
+      "โคมฟักทอง",
+      "โคมฟักทอง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 812,
+    "entry_key": "ジャック・オー・ランタン",
+    "seq": 2234770,
+    "term": "ジャック・オー・ランタン",
+    "reading": "ジャック・オー・ランタン",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "jack-o'-lantern",
+      "jack o'lantern"
+    ],
+    "g_th": [
+      "โคมฟักทอง",
+      "โคมฟักทอง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 813,
+    "entry_key": "ジャック・オ・ランタン",
+    "seq": 2234770,
+    "term": "ジャック・オ・ランタン",
+    "reading": "ジャック・オ・ランタン",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "jack-o'-lantern",
+      "jack o'lantern"
+    ],
+    "g_th": [
+      "โคมฟักทอง",
+      "โคมฟักทอง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 815,
+    "entry_key": "チャンプ",
+    "seq": 2234780,
+    "term": "チャンプ",
+    "reading": "チャンプ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "champ"
+    ],
+    "xr": [
+      "champion"
+    ],
+    "g_th": [
+      "แชมป์"
+    ],
+    "xr_th": [
+      "แชมป์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 816,
+    "entry_key": "トゥレット障害",
+    "seq": 2234790,
+    "term": "トゥレット障害",
+    "reading": "トゥレットしょうがい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Tourette syndrome",
+      "Tourette's syndrome"
+    ],
+    "xr": [
+      "Tourette syndrome; Tourette's syndrome"
+    ],
+    "g_th": [
+      "กลุ่มอาการทูเร็ตต์",
+      "กลุ่มอาการทูเร็ตต์"
+    ],
+    "xr_th": [
+      "กลุ่มอาการทูเร็ตต์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 817,
+    "entry_key": "蒟醤",
+    "seq": 2234800,
+    "term": "蒟醤",
+    "reading": "きんま",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "betel (Piper betle)"
+    ],
+    "g_th": [
+      "พลู"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 818,
+    "entry_key": "蒟醬",
+    "seq": 2234800,
+    "term": "蒟醬",
+    "reading": "きんま",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "betel (Piper betle)"
+    ],
+    "g_th": [
+      "พลู"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 819,
+    "entry_key": "キンマ",
+    "seq": 2234800,
+    "term": "キンマ",
+    "reading": "キンマ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "betel (Piper betle)"
+    ],
+    "g_th": [
+      "พลู"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 820,
+    "entry_key": "檳榔",
+    "seq": 2234810,
+    "term": "檳榔",
+    "reading": "びろう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Chinese fan palm (Livistona chinensis)"
+    ],
+    "g_th": [
+      "ปาล์มจีน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 821,
+    "entry_key": "蒲葵",
+    "seq": 2234810,
+    "term": "蒲葵",
+    "reading": "びろう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Chinese fan palm (Livistona chinensis)"
+    ],
+    "g_th": [
+      "ปาล์มจีน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 822,
+    "entry_key": "檳榔",
+    "seq": 2234810,
+    "term": "檳榔",
+    "reading": "びりょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Chinese fan palm (Livistona chinensis)"
+    ],
+    "g_th": [
+      "ปาล์มจีน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 823,
+    "entry_key": "蒲葵",
+    "seq": 2234810,
+    "term": "蒲葵",
+    "reading": "ほき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Chinese fan palm (Livistona chinensis)"
+    ],
+    "g_th": [
+      "ปาล์มจีน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 824,
+    "entry_key": "檳榔",
+    "seq": 2234810,
+    "term": "檳榔",
+    "reading": "あじまさ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Chinese fan palm (Livistona chinensis)"
+    ],
+    "g_th": [
+      "ปาล์มจีน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 825,
+    "entry_key": "檳榔",
+    "seq": 2234820,
+    "term": "檳榔",
+    "reading": "びんろう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "areca palm (Areca catechu)",
+      "betel palm"
+    ],
+    "xr": [
+      "① areca palm (Areca catechu)"
+    ],
+    "g_th": [
+      "ต้นหมาก (ปาล์มหมาก อาเรกา คาเทชู)",
+      "ปาล์มหมาก"
+    ],
+    "xr_th": [
+      "① ต้นหมาก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 826,
+    "entry_key": "檳榔",
+    "seq": 2234820,
+    "term": "檳榔",
+    "reading": "びにろう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "areca palm (Areca catechu)",
+      "betel palm"
+    ],
+    "xr": [
+      "① areca palm (Areca catechu)"
+    ],
+    "g_th": [
+      "ต้นหมาก (ปาล์มหมาก อาเรกา คาเทชู)",
+      "ปาล์มหมาก"
+    ],
+    "xr_th": [
+      "① ต้นหมาก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 827,
+    "entry_key": "檳榔子",
+    "seq": 2234830,
+    "term": "檳榔子",
+    "reading": "びんろうじ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "areca nut",
+      "betel nut"
+    ],
+    "xr": [
+      "① areca palm (Areca catechu)"
+    ],
+    "g_th": [
+      "หมาก",
+      "หมาก"
+    ],
+    "xr_th": [
+      "① ต้นหมาก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 828,
+    "entry_key": "ビンロウジ",
+    "seq": 2234830,
+    "term": "ビンロウジ",
+    "reading": "ビンロウジ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "areca nut",
+      "betel nut"
+    ],
+    "xr": [
+      "① areca palm (Areca catechu)"
+    ],
+    "g_th": [
+      "หมาก",
+      "หมาก"
+    ],
+    "xr_th": [
+      "① ต้นหมาก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 829,
+    "entry_key": "フルーレ",
+    "seq": 2234840,
+    "term": "フルーレ",
+    "reading": "フルーレ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "foil (fencing)"
+    ],
+    "g_th": [
+      "ดาบฟอยล์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 830,
+    "entry_key": "カテキュー",
+    "seq": 2234850,
+    "term": "カテキュー",
+    "reading": "カテキュー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "catechu (vegetable extract containing tannin)",
+      "cachou"
+    ],
+    "g_th": [
+      "สารสกัดจากพืชที่มีแทนนิน",
+      "สารสกัดจากพืชที่มีแทนนิน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 831,
+    "entry_key": "カテキン",
+    "seq": 2234860,
+    "term": "カテキン",
+    "reading": "カテキン",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "catechin"
+    ],
+    "g_th": [
+      "คาเทชิน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 832,
+    "entry_key": "ガンビール",
+    "seq": 2234870,
+    "term": "ガンビール",
+    "reading": "ガンビール",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "gambir (species of climbing plant, Uncaria gambir)",
+      "gambier"
+    ],
+    "g_th": [
+      "ต้นแกมเบียร์",
+      "สารสกัดจากต้นแกมเบียร์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 834,
+    "entry_key": "カッチ",
+    "seq": 2234890,
+    "term": "カッチ",
+    "reading": "カッチ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cutch",
+      "catechu"
+    ],
+    "xr": [
+      "catechu (vegetable extract containing tannin); cachou"
+    ],
+    "g_th": [
+      "สารสกัดจากพืชที่มีแทนนิน",
+      "คาชู"
+    ],
+    "xr_th": [
+      "สารสกัดจากพืชที่มีแทนนิน; คาชู"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 835,
+    "entry_key": "靴跡",
+    "seq": 2234900,
+    "term": "靴跡",
+    "reading": "くつあと",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "shoe mark",
+      "shoe print"
+    ],
+    "g_th": [
+      "รอยรองเท้า",
+      "รอยรองเท้า"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 836,
+    "entry_key": "カシュー",
+    "seq": 2234910,
+    "term": "カシュー",
+    "reading": "カシュー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cashew (Anacardium occidentale)",
+      "acajou"
+    ],
+    "g_th": [
+      "มะม่วงหิมพานต์",
+      "เม็ดมะม่วงหิมพานต์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 837,
+    "entry_key": "カシューアップル",
+    "seq": 2234920,
+    "term": "カシューアップル",
+    "reading": "カシューアップル",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cashew apple"
+    ],
+    "g_th": [
+      "ผลมะม่วงหิมพานต์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_119.json",
+    "bank_index": 838,
+    "entry_key": "カシュー・アップル",
+    "seq": 2234920,
+    "term": "カシュー・アップル",
+    "reading": "カシュー・アップル",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cashew apple"
+    ],
+    "g_th": [
+      "ผลมะม่วงหิมพานต์"
+    ]
+  }
+]

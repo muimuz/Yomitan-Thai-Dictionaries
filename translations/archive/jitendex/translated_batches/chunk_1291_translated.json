@@ -1,0 +1,2379 @@
+[
+  {
+    "bank_file": "term_bank_111.json",
+    "bank_index": 31,
+    "entry_key": "に限って",
+    "term": "に限って",
+    "reading": "にかぎって",
+    "seq": 2153930,
+    "g": [
+      "particularly",
+      "only",
+      "in the case of"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "particularly",
+        "context": {
+          "term": "に限って",
+          "reading": "にかぎって"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "only",
+        "context": {
+          "term": "に限って",
+          "reading": "にかぎって"
+        }
+      }
+    ],
+    "g_th": [
+      "โดยเฉพาะ",
+      "เท่านั้น",
+      "ในกรณีของ...โดยเฉพาะ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "Xに限って expresses an exclusive focus on X, with a negative result, impact, etc."
+    ],
+    "n_th": [
+      "ใช้เจาะจงเฉพาะกรณีนั้น ๆ ซึ่งมักจะส่งผลลัพธ์หรือผลกระทบในแง่ลบ"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "夜寝れない時に限って、時計のカチカチいう音が気になるものだ。",
+        "en": "It's only when I can't sleep at night that the ticking of the clock becomes loud enough to bother me."
+      }
+    ],
+    "ex_th": [
+      "เฉพาะในคืนที่นอนไม่หลับเท่านั้นแหละ ถึงมักจะรู้สึกรำคาญเสียงเดินของเข็มนาฬิกา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_111.json",
+    "bank_index": 32,
+    "entry_key": "ありがと",
+    "term": "ありがと",
+    "reading": "ありがと",
+    "seq": 2153940,
+    "g": [
+      "thank you",
+      "thanks"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "thank you",
+        "context": {
+          "term": "ありがと",
+          "reading": "ありがと"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "thanks",
+        "context": {
+          "term": "ありがと",
+          "reading": "ありがと"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "Thank you for reading to the end.",
+        "context": {
+          "term": "ありがと",
+          "reading": "ありがと",
+          "japanese_example": "ご読了ありがとございました〜。"
+        }
+      }
+    ],
+    "g_th": [
+      "ขอบคุณ",
+      "ขอบใจ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "thank you; thanks"
+    ],
+    "xr_th": [
+      "ขอบคุณ"
+    ],
+    "ex": [
+      {
+        "ja": "ご読了ありがとございました〜。",
+        "en": "Thank you for reading to the end."
+      }
+    ],
+    "ex_th": [
+      "ขอบคุณที่อ่านจนจบ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_111.json",
+    "bank_index": 39,
+    "entry_key": "安全措置",
+    "term": "安全措置",
+    "reading": "あんぜんそち",
+    "seq": 2153980,
+    "g": [
+      "safety measure",
+      "safety precaution"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "safety measure",
+        "context": {
+          "term": "安全措置",
+          "reading": "あんぜんそち"
+        }
+      }
+    ],
+    "g_th": [
+      "มาตรการความปลอดภัย",
+      "ข้อควรระวังเพื่อความปลอดภัย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_111.json",
+    "bank_index": 41,
+    "entry_key": "明太",
+    "term": "明太",
+    "reading": "メンタイ",
+    "seq": 2154000,
+    "g": [
+      "walleye pollack (Theragra chalcogramma)",
+      "Alaska pollack",
+      "walleye pollack roe (generally served salted and spiced with red pepper)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "Alaska pollack",
+        "context": {
+          "term": "明太",
+          "reading": "メンタイ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "walleye pollack roe (generally served salted and spiced with red pepper)",
+        "context": {
+          "term": "明太",
+          "reading": "メンタイ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "walleye pollack (Theragra chalcogramma); Alaska pollack",
+        "context": {
+          "term": "明太",
+          "reading": "メンタイ"
+        }
+      }
+    ],
+    "g_th": [
+      "ปลาพอลล็อกอลาสกา",
+      "ปลาพอลล็อกอะแลสกา",
+      "ไข่ปลาพอลล็อก (โดยทั่วไปเสิร์ฟแบบหมักเกลือและปรุงรสด้วยพริกแดง)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "walleye pollack (Theragra chalcogramma); Alaska pollack",
+      "walleye pollack roe (generally served salted and spiced with red pepper)"
+    ],
+    "xr_th": [
+      "ปลาพอลล็อก (Theragra chalcogramma); ปลาพอลล็อกอะแลสกา",
+      "ไข่ปลาพอลล็อก (มักเสิร์ฟแบบหมักเกลือและปรุงพริกแดง)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_111.json",
+    "bank_index": 42,
+    "entry_key": "明太",
+    "term": "明太",
+    "reading": "めんたい",
+    "seq": 2154000,
+    "g": [
+      "walleye pollack (Theragra chalcogramma)",
+      "Alaska pollack",
+      "walleye pollack roe (generally served salted and spiced with red pepper)"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "Alaska pollack",
+        "context": {
+          "term": "明太",
+          "reading": "めんたい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "walleye pollack roe (generally served salted and spiced with red pepper)",
+        "context": {
+          "term": "明太",
+          "reading": "めんたい"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "walleye pollack (Theragra chalcogramma); Alaska pollack",
+        "context": {
+          "term": "明太",
+          "reading": "めんたい"
+        }
+      }
+    ],
+    "g_th": [
+      "ปลาพอลล็อกอลาสกา",
+      "ปลาพอลล็อกอะแลสกา",
+      "ไข่ปลาพอลล็อก (โดยทั่วไปเสิร์ฟแบบหมักเกลือและปรุงรสด้วยพริกแดง)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "walleye pollack (Theragra chalcogramma); Alaska pollack",
+      "walleye pollack roe (generally served salted and spiced with red pepper)"
+    ],
+    "xr_th": [
+      "ปลาพอลล็อก (Theragra chalcogramma); ปลาพอลล็อกอะแลสกา",
+      "ไข่ปลาพอลล็อก (มักเสิร์ฟแบบหมักเกลือและปรุงพริกแดง)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_111.json",
+    "bank_index": 49,
+    "entry_key": "いたずら電話",
+    "term": "いたずら電話",
+    "reading": "いたずらでんわ",
+    "seq": 2154030,
+    "g": [
+      "crank call",
+      "prank call"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "crank call",
+        "context": {
+          "term": "いたずら電話",
+          "reading": "いたずらでんわ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "prank call",
+        "context": {
+          "term": "いたずら電話",
+          "reading": "いたずらでんわ"
+        }
+      }
+    ],
+    "g_th": [
+      "โทรศัพท์ก่อกวน",
+      "โทรศัพท์แกล้งคน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_111.json",
+    "bank_index": 50,
+    "entry_key": "イタズラ電話",
+    "term": "イタズラ電話",
+    "reading": "イタズラでんわ",
+    "seq": 2154030,
+    "g": [
+      "crank call",
+      "prank call"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "crank call",
+        "context": {
+          "term": "イタズラ電話",
+          "reading": "イタズラでんわ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "prank call",
+        "context": {
+          "term": "イタズラ電話",
+          "reading": "イタズラでんわ"
+        }
+      }
+    ],
+    "g_th": [
+      "โทรศัพท์ก่อกวน",
+      "โทรศัพท์แกล้งคน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_111.json",
+    "bank_index": 51,
+    "entry_key": "悪戯電話",
+    "term": "悪戯電話",
+    "reading": "いたずらでんわ",
+    "seq": 2154030,
+    "g": [
+      "crank call",
+      "prank call"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "crank call",
+        "context": {
+          "term": "悪戯電話",
+          "reading": "いたずらでんわ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "prank call",
+        "context": {
+          "term": "悪戯電話",
+          "reading": "いたずらでんわ"
+        }
+      }
+    ],
+    "g_th": [
+      "โทรศัพท์ก่อกวน",
+      "โทรศัพท์แกล้งคน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_111.json",
+    "bank_index": 56,
+    "entry_key": "助宗鱈",
+    "term": "助宗鱈",
+    "reading": "すけそうだら",
+    "seq": 2154050,
+    "g": [
+      "walleye pollack (Theragra chalcogramma)",
+      "Alaska pollack"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "Alaska pollack",
+        "context": {
+          "term": "助宗鱈",
+          "reading": "すけそうだら"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "walleye pollack (Theragra chalcogramma); Alaska pollack",
+        "context": {
+          "term": "助宗鱈",
+          "reading": "すけそうだら"
+        }
+      }
+    ],
+    "g_th": [
+      "ปลาพอลล็อกอลาสกา",
+      "ปลาพอลล็อกอะแลสกา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "walleye pollack (Theragra chalcogramma); Alaska pollack"
+    ],
+    "xr_th": [
+      "ปลาพอลล็อก (Theragra chalcogramma); ปลาพอลล็อกอะแลสกา"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_111.json",
+    "bank_index": 57,
+    "entry_key": "助惣鱈",
+    "term": "助惣鱈",
+    "reading": "すけそうだら",
+    "seq": 2154050,
+    "g": [
+      "walleye pollack (Theragra chalcogramma)",
+      "Alaska pollack"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "Alaska pollack",
+        "context": {
+          "term": "助惣鱈",
+          "reading": "すけそうだら"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "walleye pollack (Theragra chalcogramma); Alaska pollack",
+        "context": {
+          "term": "助惣鱈",
+          "reading": "すけそうだら"
+        }
+      }
+    ],
+    "g_th": [
+      "ปลาพอลล็อกอลาสกา",
+      "ปลาพอลล็อกอะแลสกา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "walleye pollack (Theragra chalcogramma); Alaska pollack"
+    ],
+    "xr_th": [
+      "ปลาพอลล็อก (Theragra chalcogramma); ปลาพอลล็อกอะแลสกา"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_111.json",
+    "bank_index": 58,
+    "entry_key": "スケソウダラ",
+    "term": "スケソウダラ",
+    "reading": "スケソウダラ",
+    "seq": 2154050,
+    "g": [
+      "walleye pollack (Theragra chalcogramma)",
+      "Alaska pollack"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "Alaska pollack",
+        "context": {
+          "term": "スケソウダラ",
+          "reading": "スケソウダラ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "walleye pollack (Theragra chalcogramma); Alaska pollack",
+        "context": {
+          "term": "スケソウダラ",
+          "reading": "スケソウダラ"
+        }
+      }
+    ],
+    "g_th": [
+      "ปลาพอลล็อกอลาสกา",
+      "ปลาพอลล็อกอะแลสกา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "walleye pollack (Theragra chalcogramma); Alaska pollack"
+    ],
+    "xr_th": [
+      "ปลาพอลล็อก (Theragra chalcogramma); ปลาพอลล็อกอะแลสกา"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_111.json",
+    "bank_index": 59,
+    "entry_key": "のたうつ",
+    "term": "のたうつ",
+    "reading": "のたうつ",
+    "seq": 2154060,
+    "g": [
+      "to writhe (in pain)",
+      "to squirm",
+      "to wriggle"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to writhe (in pain)",
+        "context": {
+          "term": "のたうつ",
+          "reading": "のたうつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to squirm",
+        "context": {
+          "term": "のたうつ",
+          "reading": "のたうつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to wriggle",
+        "context": {
+          "term": "のたうつ",
+          "reading": "のたうつ"
+        }
+      }
+    ],
+    "g_th": [
+      "ดิ้นทุรนทุราย (ด้วยความเจ็บปวด)",
+      "ดิ้นไปมา",
+      "บิดตัวไปมา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_111.json",
+    "bank_index": 60,
+    "entry_key": "のた打つ",
+    "term": "のた打つ",
+    "reading": "のたうつ",
+    "seq": 2154060,
+    "g": [
+      "to writhe (in pain)",
+      "to squirm",
+      "to wriggle"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to writhe (in pain)",
+        "context": {
+          "term": "のた打つ",
+          "reading": "のたうつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to squirm",
+        "context": {
+          "term": "のた打つ",
+          "reading": "のたうつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to wriggle",
+        "context": {
+          "term": "のた打つ",
+          "reading": "のたうつ"
+        }
+      }
+    ],
+    "g_th": [
+      "ดิ้นทุรนทุราย (ด้วยความเจ็บปวด)",
+      "ดิ้นไปมา",
+      "บิดตัวไปมา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_111.json",
+    "bank_index": 1289,
+    "entry_key": "方がいい",
+    "term": "方がいい",
+    "reading": "ほうがいい",
+    "seq": 2160680,
+    "g": [
+      "had better ...",
+      "had better not ...",
+      "is better (than the alternative)",
+      "is preferable",
+      "it is better to ..."
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "had better ...",
+        "context": {
+          "term": "方がいい",
+          "reading": "ほうがいい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "is better (than the alternative)",
+        "context": {
+          "term": "方がいい",
+          "reading": "ほうがいい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "is preferable",
+        "context": {
+          "term": "方がいい",
+          "reading": "ほうがいい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "it is better to ...",
+        "context": {
+          "term": "方がいい",
+          "reading": "ほうがいい"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "after past tense verb",
+        "context": {
+          "term": "方がいい",
+          "reading": "ほうがいい"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 2,
+        "source": "usu. after a noun+の, or a verb",
+        "context": {
+          "term": "方がいい",
+          "reading": "ほうがいい"
+        }
+      }
+    ],
+    "g_th": [
+      "ควรจะ...ดีกว่า",
+      "ไม่ควรจะ...ดีกว่า",
+      "ดีกว่า (อีกทางเลือกหนึ่ง)",
+      "เป็นที่พึงประสงค์มากกว่า",
+      "...จะดีกว่า"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "after past tense verb",
+      "after negative verb",
+      "usu. after a noun+の, or a verb"
+    ],
+    "n_th": [
+      "ตามหลังกริยารูปอดีต",
+      "ใช้ตามหลังกริยารูปปฏิเสธ",
+      "มักใช้ตามหลังคำนาม+の หรือคำกริยา"
+    ],
+    "xr": [
+      "had better do so"
+    ],
+    "xr_th": [
+      "ควรทำเช่นนั้น"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_111.json",
+    "bank_index": 1290,
+    "entry_key": "方が良い",
+    "term": "方が良い",
+    "reading": "ほうがいい",
+    "seq": 2160680,
+    "g": [
+      "had better ...",
+      "had better not ...",
+      "is better (than the alternative)",
+      "is preferable",
+      "it is better to ..."
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "had better ...",
+        "context": {
+          "term": "方が良い",
+          "reading": "ほうがいい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "is better (than the alternative)",
+        "context": {
+          "term": "方が良い",
+          "reading": "ほうがいい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "is preferable",
+        "context": {
+          "term": "方が良い",
+          "reading": "ほうがいい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "it is better to ...",
+        "context": {
+          "term": "方が良い",
+          "reading": "ほうがいい"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "after past tense verb",
+        "context": {
+          "term": "方が良い",
+          "reading": "ほうがいい"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 2,
+        "source": "usu. after a noun+の, or a verb",
+        "context": {
+          "term": "方が良い",
+          "reading": "ほうがいい"
+        }
+      }
+    ],
+    "g_th": [
+      "ควรจะ...ดีกว่า",
+      "ไม่ควรจะ...ดีกว่า",
+      "ดีกว่า (อีกทางเลือกหนึ่ง)",
+      "เป็นที่พึงประสงค์มากกว่า",
+      "...จะดีกว่า"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "after past tense verb",
+      "after negative verb",
+      "usu. after a noun+の, or a verb"
+    ],
+    "n_th": [
+      "ตามหลังกริยารูปอดีต",
+      "ใช้ตามหลังกริยารูปปฏิเสธ",
+      "มักใช้ตามหลังคำนาม+の หรือคำกริยา"
+    ],
+    "xr": [
+      "had better do so"
+    ],
+    "xr_th": [
+      "ควรทำเช่นนั้น"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_111.json",
+    "bank_index": 1291,
+    "entry_key": "方が良い",
+    "term": "方が良い",
+    "reading": "ほうがよい",
+    "seq": 2160680,
+    "g": [
+      "had better ...",
+      "had better not ...",
+      "is better (than the alternative)",
+      "is preferable",
+      "it is better to ..."
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "had better ...",
+        "context": {
+          "term": "方が良い",
+          "reading": "ほうがよい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "is better (than the alternative)",
+        "context": {
+          "term": "方が良い",
+          "reading": "ほうがよい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "is preferable",
+        "context": {
+          "term": "方が良い",
+          "reading": "ほうがよい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "it is better to ...",
+        "context": {
+          "term": "方が良い",
+          "reading": "ほうがよい"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "after past tense verb",
+        "context": {
+          "term": "方が良い",
+          "reading": "ほうがよい"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 2,
+        "source": "usu. after a noun+の, or a verb",
+        "context": {
+          "term": "方が良い",
+          "reading": "ほうがよい"
+        }
+      }
+    ],
+    "g_th": [
+      "ควรจะ...ดีกว่า",
+      "ไม่ควรจะ...ดีกว่า",
+      "ดีกว่า (อีกทางเลือกหนึ่ง)",
+      "เป็นที่พึงประสงค์มากกว่า",
+      "...จะดีกว่า"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "after past tense verb",
+      "after negative verb",
+      "usu. after a noun+の, or a verb"
+    ],
+    "n_th": [
+      "ตามหลังกริยารูปอดีต",
+      "ใช้ตามหลังกริยารูปปฏิเสธ",
+      "มักใช้ตามหลังคำนาม+の หรือคำกริยา"
+    ],
+    "xr": [
+      "had better do so"
+    ],
+    "xr_th": [
+      "ควรทำเช่นนั้น"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_111.json",
+    "bank_index": 1975,
+    "entry_key": "鴨る",
+    "term": "鴨る",
+    "reading": "かもる",
+    "seq": 2163700,
+    "g": [
+      "to easily defeat",
+      "to eat (one's opponent) alive",
+      "to bilk",
+      "to swindle",
+      "to dupe"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to bilk",
+        "context": {
+          "term": "鴨る",
+          "reading": "かもる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to swindle",
+        "context": {
+          "term": "鴨る",
+          "reading": "かもる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to dupe",
+        "context": {
+          "term": "鴨る",
+          "reading": "かもる"
+        }
+      }
+    ],
+    "g_th": [
+      "เอาชนะได้อย่างง่ายดาย",
+      "เอาชนะคู่ต่อสู้ได้อย่างราบคาบ",
+      "ฉ้อโกง",
+      "หลอกลวง",
+      "ต้มตุ๋น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "② easy mark; sucker; sitting duck"
+    ],
+    "xr_th": [
+      "② เหยื่อที่ถูกหลอกง่าย; คนซื่อ; เป้านิ่ง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_111.json",
+    "bank_index": 1976,
+    "entry_key": "カモる",
+    "term": "カモる",
+    "reading": "カモる",
+    "seq": 2163700,
+    "g": [
+      "to easily defeat",
+      "to eat (one's opponent) alive",
+      "to bilk",
+      "to swindle",
+      "to dupe"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to bilk",
+        "context": {
+          "term": "カモる",
+          "reading": "カモる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to swindle",
+        "context": {
+          "term": "カモる",
+          "reading": "カモる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to dupe",
+        "context": {
+          "term": "カモる",
+          "reading": "カモる"
+        }
+      }
+    ],
+    "g_th": [
+      "เอาชนะได้อย่างง่ายดาย",
+      "เอาชนะคู่ต่อสู้ได้อย่างราบคาบ",
+      "ฉ้อโกง",
+      "หลอกลวง",
+      "ต้มตุ๋น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "② easy mark; sucker; sitting duck"
+    ],
+    "xr_th": [
+      "② เหยื่อที่ถูกหลอกง่าย; คนซื่อ; เป้านิ่ง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_112.json",
+    "bank_index": 30,
+    "entry_key": "劣等財",
+    "term": "劣等財",
+    "reading": "れっとうざい",
+    "seq": 2163990,
+    "g": [
+      "inferior goods"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "inferior goods",
+        "context": {
+          "term": "劣等財",
+          "reading": "れっとうざい"
+        }
+      }
+    ],
+    "g_th": [
+      "สินค้าด้อยคุณภาพ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "inferior goods (i.e. goods for which demand decreases when consumer's income increases)"
+    ],
+    "xr_th": [
+      "สินค้าด้อย เช่น สินค้าที่ความต้องการลดลงเมื่อรายได้ผู้บริโภคเพิ่มขึ้น"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_112.json",
+    "bank_index": 40,
+    "entry_key": "惚け茄子",
+    "term": "惚け茄子",
+    "reading": "ぼけなす",
+    "seq": 2164040,
+    "g": [
+      "slow-witted person",
+      "dimwit",
+      "halfwit",
+      "faded, dull-colored eggplant"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "dimwit",
+        "context": {
+          "term": "惚け茄子",
+          "reading": "ぼけなす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "halfwit",
+        "context": {
+          "term": "惚け茄子",
+          "reading": "ぼけなす"
+        }
+      }
+    ],
+    "g_th": [
+      "คนหัวช้า",
+      "คนทึ่ม",
+      "คนโง่ครึ่งๆ กลางๆ",
+      "มะเขือม่วงสีซีดหม่น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "orig. meaning"
+    ],
+    "n_th": [
+      "ความหมายดั้งเดิม"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_112.json",
+    "bank_index": 41,
+    "entry_key": "ボケナス",
+    "term": "ボケナス",
+    "reading": "ボケナス",
+    "seq": 2164040,
+    "g": [
+      "slow-witted person",
+      "dimwit",
+      "halfwit",
+      "faded, dull-colored eggplant"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "dimwit",
+        "context": {
+          "term": "ボケナス",
+          "reading": "ボケナス"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "halfwit",
+        "context": {
+          "term": "ボケナス",
+          "reading": "ボケナス"
+        }
+      }
+    ],
+    "g_th": [
+      "คนหัวช้า",
+      "คนทึ่ม",
+      "คนโง่ครึ่งๆ กลางๆ",
+      "มะเขือม่วงสีซีดหม่น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "orig. meaning"
+    ],
+    "n_th": [
+      "ความหมายดั้งเดิม"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_112.json",
+    "bank_index": 45,
+    "entry_key": "スキンヘッド",
+    "term": "スキンヘッド",
+    "reading": "スキンヘッド",
+    "seq": 2164060,
+    "g": [
+      "shaved head",
+      "person with a shaved head",
+      "skinhead"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "shaved head",
+        "context": {
+          "term": "スキンヘッド",
+          "reading": "スキンヘッド"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "person with a shaved head",
+        "context": {
+          "term": "スキンヘッド",
+          "reading": "スキンヘッド"
+        }
+      }
+    ],
+    "g_th": [
+      "ศีรษะที่โกนเกลี้ยง",
+      "คนที่โกนศีรษะเกลี้ยง",
+      "คนหัวโล้น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_112.json",
+    "bank_index": 52,
+    "entry_key": "モダンボーイ",
+    "term": "モダンボーイ",
+    "reading": "モダンボーイ",
+    "seq": 2164090,
+    "g": [
+      "modern boy"
+    ],
+    "g_th": [
+      "หนุ่มสมัยใหม่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "1920s slang"
+    ],
+    "needs": [
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "1920s slang",
+        "context": {
+          "term": "モダンボーイ",
+          "reading": "モダンボーイ"
+        }
+      }
+    ],
+    "n_th": [
+      "คำสแลงในคริสต์ทศวรรษ 1920"
+    ],
+    "xr": [
+      "modern girl"
+    ],
+    "xr_th": [
+      "สาวสมัยใหม่"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_112.json",
+    "bank_index": 53,
+    "entry_key": "モダン・ボーイ",
+    "term": "モダン・ボーイ",
+    "reading": "モダン・ボーイ",
+    "seq": 2164090,
+    "g": [
+      "modern boy"
+    ],
+    "g_th": [
+      "หนุ่มสมัยใหม่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "1920s slang"
+    ],
+    "needs": [
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "1920s slang",
+        "context": {
+          "term": "モダン・ボーイ",
+          "reading": "モダン・ボーイ"
+        }
+      }
+    ],
+    "n_th": [
+      "คำสแลงในคริสต์ทศวรรษ 1920"
+    ],
+    "xr": [
+      "modern girl"
+    ],
+    "xr_th": [
+      "สาวสมัยใหม่"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_112.json",
+    "bank_index": 54,
+    "entry_key": "モボ",
+    "term": "モボ",
+    "reading": "モボ",
+    "seq": 2164100,
+    "g": [
+      "modern boy"
+    ],
+    "g_th": [
+      "หนุ่มสมัยใหม่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "1920s slang"
+    ],
+    "needs": [
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "1920s slang",
+        "context": {
+          "term": "モボ",
+          "reading": "モボ"
+        }
+      }
+    ],
+    "n_th": [
+      "คำสแลงในคริสต์ทศวรรษ 1920"
+    ],
+    "xr": [
+      "modern boy"
+    ],
+    "xr_th": [
+      "หนุ่มสมัยใหม่"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_112.json",
+    "bank_index": 55,
+    "entry_key": "後ろ指を指す",
+    "term": "後ろ指を指す",
+    "reading": "うしろゆびをさす",
+    "seq": 2164110,
+    "g": [
+      "to talk about someone behind their back",
+      "to backbite"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to backbite",
+        "context": {
+          "term": "後ろ指を指す",
+          "reading": "うしろゆびをさす"
+        }
+      }
+    ],
+    "g_th": [
+      "นินทาลับหลัง",
+      "นินทาลับหลัง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "後指を指すのはやめたまえ。",
+        "en": "Don't talk about people behind their backs."
+      }
+    ],
+    "ex_th": [
+      "หยุดนินทาคนลับหลังได้แล้ว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_112.json",
+    "bank_index": 56,
+    "entry_key": "後ろ指を差す",
+    "term": "後ろ指を差す",
+    "reading": "うしろゆびをさす",
+    "seq": 2164110,
+    "g": [
+      "to talk about someone behind their back",
+      "to backbite"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to backbite",
+        "context": {
+          "term": "後ろ指を差す",
+          "reading": "うしろゆびをさす"
+        }
+      }
+    ],
+    "g_th": [
+      "นินทาลับหลัง",
+      "นินทาลับหลัง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "後指を指すのはやめたまえ。",
+        "en": "Don't talk about people behind their backs."
+      }
+    ],
+    "ex_th": [
+      "หยุดนินทาคนลับหลังได้แล้ว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_112.json",
+    "bank_index": 59,
+    "entry_key": "お子ちゃま",
+    "term": "お子ちゃま",
+    "reading": "おこちゃま",
+    "seq": 2164120,
+    "g": [
+      "child",
+      "childish person",
+      "immature person"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "child",
+        "context": {
+          "term": "お子ちゃま",
+          "reading": "おこちゃま"
+        }
+      }
+    ],
+    "g_th": [
+      "เด็ก",
+      "คนทำตัวเป็นเด็ก",
+      "คนไม่เป็นผู้ใหญ่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_112.json",
+    "bank_index": 64,
+    "entry_key": "ＰＨＳ",
+    "term": "ＰＨＳ",
+    "reading": "ピー・エイチ・エス",
+    "seq": 2164150,
+    "g": [
+      "personal handy-phone system",
+      "PHS"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "personal handy-phone system",
+        "context": {
+          "term": "ＰＨＳ",
+          "reading": "ピー・エイチ・エス"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "PHS",
+        "context": {
+          "term": "ＰＨＳ",
+          "reading": "ピー・エイチ・エス"
+        }
+      }
+    ],
+    "g_th": [
+      "ระบบโทรศัพท์มือถือส่วนบุคคล PHS",
+      "PHS (ระบบโทรศัพท์มือถือส่วนบุคคล)"
+    ],
+    "ig": [
+      "low-powered mobile network system developed in Japan and once popular in parts of Asia"
+    ],
+    "ig_th": [
+      "ระบบเครือข่ายมือถือกำลังส่งต่ำที่พัฒนาขึ้นในญี่ปุ่นและเคยได้รับความนิยมในบางพื้นที่ของเอเชีย"
+    ],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_112.json",
+    "bank_index": 70,
+    "entry_key": "本当のところ",
+    "term": "本当のところ",
+    "reading": "ほんとうのところ",
+    "seq": 2164170,
+    "g": [
+      "in truth",
+      "in actuality",
+      "at heart",
+      "the truth",
+      "the real story"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "in truth",
+        "context": {
+          "term": "本当のところ",
+          "reading": "ほんとうのところ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "at heart",
+        "context": {
+          "term": "本当のところ",
+          "reading": "ほんとうのところ"
+        }
+      }
+    ],
+    "g_th": [
+      "ความจริงแล้ว",
+      "ตามความเป็นจริง",
+      "ลึกๆ ในใจ",
+      "ความจริง",
+      "เรื่องจริง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "本当の所を読みとらなきゃ。",
+        "en": "Read between the lines."
+      }
+    ],
+    "ex_th": [
+      "ต้องอ่านความหมายระหว่างบรรทัด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_112.json",
+    "bank_index": 71,
+    "entry_key": "本当の所",
+    "term": "本当の所",
+    "reading": "ほんとうのところ",
+    "seq": 2164170,
+    "g": [
+      "in truth",
+      "in actuality",
+      "at heart",
+      "the truth",
+      "the real story"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "in truth",
+        "context": {
+          "term": "本当の所",
+          "reading": "ほんとうのところ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "at heart",
+        "context": {
+          "term": "本当の所",
+          "reading": "ほんとうのところ"
+        }
+      }
+    ],
+    "g_th": [
+      "ความจริงแล้ว",
+      "ตามความเป็นจริง",
+      "ลึกๆ ในใจ",
+      "ความจริง",
+      "เรื่องจริง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "本当の所を読みとらなきゃ。",
+        "en": "Read between the lines."
+      }
+    ],
+    "ex_th": [
+      "ต้องอ่านความหมายระหว่างบรรทัด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_112.json",
+    "bank_index": 72,
+    "entry_key": "ホントの所",
+    "term": "ホントの所",
+    "reading": "ホントのところ",
+    "seq": 2164170,
+    "g": [
+      "in truth",
+      "in actuality",
+      "at heart",
+      "the truth",
+      "the real story"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "in truth",
+        "context": {
+          "term": "ホントの所",
+          "reading": "ホントのところ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "at heart",
+        "context": {
+          "term": "ホントの所",
+          "reading": "ホントのところ"
+        }
+      }
+    ],
+    "g_th": [
+      "ความจริงแล้ว",
+      "ตามความเป็นจริง",
+      "ลึกๆ ในใจ",
+      "ความจริง",
+      "เรื่องจริง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "本当の所を読みとらなきゃ。",
+        "en": "Read between the lines."
+      }
+    ],
+    "ex_th": [
+      "ต้องอ่านความหมายระหว่างบรรทัด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_112.json",
+    "bank_index": 75,
+    "entry_key": "トウモロコシ畑",
+    "term": "トウモロコシ畑",
+    "reading": "トウモロコシばたけ",
+    "seq": 2164180,
+    "g": [
+      "cornfield",
+      "corn field",
+      "maize field"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "cornfield",
+        "context": {
+          "term": "トウモロコシ畑",
+          "reading": "トウモロコシばたけ"
+        }
+      }
+    ],
+    "g_th": [
+      "ไร่ข้าวโพด",
+      "ไร่ข้าวโพด",
+      "ไร่ข้าวโพด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_112.json",
+    "bank_index": 76,
+    "entry_key": "とうもろこし畑",
+    "term": "とうもろこし畑",
+    "reading": "とうもろこしばたけ",
+    "seq": 2164180,
+    "g": [
+      "cornfield",
+      "corn field",
+      "maize field"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "cornfield",
+        "context": {
+          "term": "とうもろこし畑",
+          "reading": "とうもろこしばたけ"
+        }
+      }
+    ],
+    "g_th": [
+      "ไร่ข้าวโพด",
+      "ไร่ข้าวโพด",
+      "ไร่ข้าวโพด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_112.json",
+    "bank_index": 77,
+    "entry_key": "玉蜀黍畑",
+    "term": "玉蜀黍畑",
+    "reading": "とうもろこしばたけ",
+    "seq": 2164180,
+    "g": [
+      "cornfield",
+      "corn field",
+      "maize field"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "cornfield",
+        "context": {
+          "term": "玉蜀黍畑",
+          "reading": "とうもろこしばたけ"
+        }
+      }
+    ],
+    "g_th": [
+      "ไร่ข้าวโพด",
+      "ไร่ข้าวโพด",
+      "ไร่ข้าวโพด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_112.json",
+    "bank_index": 709,
+    "entry_key": "兄い",
+    "term": "兄い",
+    "reading": "あにい",
+    "seq": 2166690,
+    "g": [
+      "elder brother",
+      "one's senior",
+      "dashing young man",
+      "gallant young lad"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "elder brother",
+        "context": {
+          "term": "兄い",
+          "reading": "あにい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "one's senior",
+        "context": {
+          "term": "兄い",
+          "reading": "あにい"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① elder brother; big brother",
+        "context": {
+          "term": "兄い",
+          "reading": "あにい"
+        }
+      }
+    ],
+    "g_th": [
+      "พี่ชาย",
+      "ผู้ที่อาวุโสกว่า",
+      "ชายหนุ่มสง่างาม",
+      "ชายหนุ่มกล้าหาญ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① elder brother; big brother"
+    ],
+    "xr_th": [
+      "① พี่ชาย; พี่ใหญ่"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_112.json",
+    "bank_index": 1417,
+    "entry_key": "ニッケル銅",
+    "term": "ニッケル銅",
+    "reading": "ニッケルどう",
+    "seq": 2170690,
+    "g": [
+      "cupronickel (alloy of approximately 80% copper and 20% nickel)"
+    ],
+    "g_th": [
+      "คิวโปรนิกเกิล โลหะผสมทองแดงประมาณ 80% และนิกเกิล 20%"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① nickel and copper alloy; cupronickel"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① nickel and copper alloy; cupronickel",
+        "context": {
+          "term": "ニッケル銅",
+          "reading": "ニッケルどう"
+        }
+      }
+    ],
+    "xr_th": [
+      "① โลหะผสมนิกเกิลกับทองแดง; คิวโปรนิกเกิล"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_112.json",
+    "bank_index": 1418,
+    "entry_key": "キュプロニッケル",
+    "term": "キュプロニッケル",
+    "reading": "キュプロニッケル",
+    "seq": 2170700,
+    "g": [
+      "cupronickel"
+    ],
+    "g_th": [
+      "คิวโปรนิกเกิล"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① nickel and copper alloy; cupronickel"
+    ],
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① nickel and copper alloy; cupronickel",
+        "context": {
+          "term": "キュプロニッケル",
+          "reading": "キュプロニッケル"
+        }
+      }
+    ],
+    "xr_th": [
+      "① โลหะผสมนิกเกิลกับทองแดง; คิวโปรนิกเกิล"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_113.json",
+    "bank_index": 11,
+    "entry_key": "Ι",
+    "term": "Ι",
+    "reading": "イオタ",
+    "seq": 2173720,
+    "g": [
+      "iota"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "iota",
+        "context": {
+          "term": "Ι",
+          "reading": "イオタ"
+        }
+      }
+    ],
+    "g_th": [
+      "ไอโอตา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_113.json",
+    "bank_index": 12,
+    "entry_key": "ι",
+    "term": "ι",
+    "reading": "イオタ",
+    "seq": 2173720,
+    "g": [
+      "iota"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "iota",
+        "context": {
+          "term": "ι",
+          "reading": "イオタ"
+        }
+      }
+    ],
+    "g_th": [
+      "ไอโอตา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_113.json",
+    "bank_index": 13,
+    "entry_key": "Κ",
+    "term": "Κ",
+    "reading": "カッパ",
+    "seq": 2173730,
+    "g": [
+      "kappa"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "kappa",
+        "context": {
+          "term": "Κ",
+          "reading": "カッパ"
+        }
+      }
+    ],
+    "g_th": [
+      "แคปปา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_113.json",
+    "bank_index": 14,
+    "entry_key": "κ",
+    "term": "κ",
+    "reading": "カッパ",
+    "seq": 2173730,
+    "g": [
+      "kappa"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "kappa",
+        "context": {
+          "term": "κ",
+          "reading": "カッパ"
+        }
+      }
+    ],
+    "g_th": [
+      "แคปปา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_113.json",
+    "bank_index": 15,
+    "entry_key": "Κ",
+    "term": "Κ",
+    "reading": "カッパー",
+    "seq": 2173730,
+    "g": [
+      "kappa"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "kappa",
+        "context": {
+          "term": "Κ",
+          "reading": "カッパー"
+        }
+      }
+    ],
+    "g_th": [
+      "แคปปา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_113.json",
+    "bank_index": 16,
+    "entry_key": "κ",
+    "term": "κ",
+    "reading": "カッパー",
+    "seq": 2173730,
+    "g": [
+      "kappa"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "kappa",
+        "context": {
+          "term": "κ",
+          "reading": "カッパー"
+        }
+      }
+    ],
+    "g_th": [
+      "แคปปา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_113.json",
+    "bank_index": 23,
+    "entry_key": "Ξ",
+    "term": "Ξ",
+    "reading": "クサイ",
+    "seq": 2173770,
+    "g": [
+      "xi"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "xi",
+        "context": {
+          "term": "Ξ",
+          "reading": "クサイ"
+        }
+      }
+    ],
+    "g_th": [
+      "ไซ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_113.json",
+    "bank_index": 24,
+    "entry_key": "ξ",
+    "term": "ξ",
+    "reading": "クサイ",
+    "seq": 2173770,
+    "g": [
+      "xi"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "xi",
+        "context": {
+          "term": "ξ",
+          "reading": "クサイ"
+        }
+      }
+    ],
+    "g_th": [
+      "ไซ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_113.json",
+    "bank_index": 25,
+    "entry_key": "Ξ",
+    "term": "Ξ",
+    "reading": "クシー",
+    "seq": 2173770,
+    "g": [
+      "xi"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "xi",
+        "context": {
+          "term": "Ξ",
+          "reading": "クシー"
+        }
+      }
+    ],
+    "g_th": [
+      "ไซ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_113.json",
+    "bank_index": 26,
+    "entry_key": "ξ",
+    "term": "ξ",
+    "reading": "クシー",
+    "seq": 2173770,
+    "g": [
+      "xi"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "xi",
+        "context": {
+          "term": "ξ",
+          "reading": "クシー"
+        }
+      }
+    ],
+    "g_th": [
+      "ไซ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_113.json",
+    "bank_index": 27,
+    "entry_key": "Ξ",
+    "term": "Ξ",
+    "reading": "グザイ",
+    "seq": 2173770,
+    "g": [
+      "xi"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "xi",
+        "context": {
+          "term": "Ξ",
+          "reading": "グザイ"
+        }
+      }
+    ],
+    "g_th": [
+      "ไซ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_113.json",
+    "bank_index": 28,
+    "entry_key": "ξ",
+    "term": "ξ",
+    "reading": "グザイ",
+    "seq": 2173770,
+    "g": [
+      "xi"
+    ],
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "xi",
+        "context": {
+          "term": "ξ",
+          "reading": "グザイ"
+        }
+      }
+    ],
+    "g_th": [
+      "ไซ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  }
+]

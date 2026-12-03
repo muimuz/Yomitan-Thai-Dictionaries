@@ -1,0 +1,2531 @@
+[
+  {
+    "bank_file": "term_bank_181.json",
+    "bank_index": 1377,
+    "entry_key": "スカーチョ",
+    "term": "スカーチョ",
+    "reading": "スカーチョ",
+    "seq": 2833764,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① skirt",
+        "context": {
+          "term": "スカーチョ",
+          "reading": "スカーチョ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "gaucho pants",
+        "context": {
+          "term": "スカーチョ",
+          "reading": "スカーチョ"
+        }
+      }
+    ],
+    "g": [
+      "wide leg gaucho pants (that look like a skirt)"
+    ],
+    "g_th": [
+      "กางเกงกาวโชขากว้างที่ดูคล้ายกระโปรง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "from skircho"
+    ],
+    "n_th": [
+      "มาจากคำว่า “กระโปรง” และ “กางเกง”"
+    ],
+    "xr": [
+      "① skirt",
+      "gaucho pants"
+    ],
+    "xr_th": [
+      "① กระโปรง",
+      "กางเกงกระโปรง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_181.json",
+    "bank_index": 1382,
+    "entry_key": "マジ卍",
+    "term": "マジ卍",
+    "reading": "マジまんじ",
+    "seq": 2833768,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "really?",
+        "context": {
+          "term": "マジ卍",
+          "reading": "マジまんじ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "serious; not joking; straight",
+        "context": {
+          "term": "マジ卍",
+          "reading": "マジまんじ"
+        }
+      }
+    ],
+    "g": [
+      "wow",
+      "kewl",
+      "awes",
+      "really?",
+      "are you kidding me?"
+    ],
+    "g_th": [
+      "ว้าว",
+      "เจ๋ง",
+      "ยอดเยี่ยม",
+      "จริงเหรอ?",
+      "ล้อกันเล่นหรือเปล่า"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "serious; not joking; straight"
+    ],
+    "xr_th": [
+      "เอาจริง; ไม่ได้ล้อเล่น; ตรงไปตรงมา"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_181.json",
+    "bank_index": 1383,
+    "entry_key": "まじ卍",
+    "term": "まじ卍",
+    "reading": "まじまんじ",
+    "seq": 2833768,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "really?",
+        "context": {
+          "term": "まじ卍",
+          "reading": "まじまんじ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "serious; not joking; straight",
+        "context": {
+          "term": "まじ卍",
+          "reading": "まじまんじ"
+        }
+      }
+    ],
+    "g": [
+      "wow",
+      "kewl",
+      "awes",
+      "really?",
+      "are you kidding me?"
+    ],
+    "g_th": [
+      "ว้าว",
+      "เจ๋ง",
+      "ยอดเยี่ยม",
+      "จริงเหรอ?",
+      "ล้อกันเล่นหรือเปล่า"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "serious; not joking; straight"
+    ],
+    "xr_th": [
+      "เอาจริง; ไม่ได้ล้อเล่น; ตรงไปตรงมา"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_182.json",
+    "bank_index": 30,
+    "entry_key": "流行り",
+    "term": "流行り",
+    "reading": "はやり",
+    "seq": 2834093,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "fashion",
+        "context": {
+          "term": "流行り",
+          "reading": "はやり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "fad",
+        "context": {
+          "term": "流行り",
+          "reading": "はやり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "vogue",
+        "context": {
+          "term": "流行り",
+          "reading": "はやり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "craze",
+        "context": {
+          "term": "流行り",
+          "reading": "はやり"
+        }
+      }
+    ],
+    "g": [
+      "fashion",
+      "fad",
+      "vogue",
+      "craze",
+      "prevalence (e.g. of a disease)"
+    ],
+    "g_th": [
+      "แฟชั่น",
+      "กระแสนิยมชั่วคราว",
+      "ความนิยม",
+      "กระแสคลั่งไคล้",
+      "ความชุก (เช่น ของโรค)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "これが最近はやりの服ですか。",
+        "en": "Is this dress the latest fashion?"
+      }
+    ],
+    "ex_th": [
+      "ชุดนี้เป็นแฟชั่นล่าสุดหรือเปล่า"
+    ]
+  },
+  {
+    "bank_file": "term_bank_182.json",
+    "bank_index": 31,
+    "entry_key": "流行",
+    "term": "流行",
+    "reading": "はやり",
+    "seq": 2834093,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "fashion",
+        "context": {
+          "term": "流行",
+          "reading": "はやり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "fad",
+        "context": {
+          "term": "流行",
+          "reading": "はやり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "vogue",
+        "context": {
+          "term": "流行",
+          "reading": "はやり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "craze",
+        "context": {
+          "term": "流行",
+          "reading": "はやり"
+        }
+      }
+    ],
+    "g": [
+      "fashion",
+      "fad",
+      "vogue",
+      "craze",
+      "prevalence (e.g. of a disease)"
+    ],
+    "g_th": [
+      "แฟชั่น",
+      "กระแสนิยมชั่วคราว",
+      "ความนิยม",
+      "กระแสคลั่งไคล้",
+      "ความชุก (เช่น ของโรค)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "これが最近はやりの服ですか。",
+        "en": "Is this dress the latest fashion?"
+      }
+    ],
+    "ex_th": [
+      "ชุดนี้เป็นแฟชั่นล่าสุดหรือเปล่า"
+    ]
+  },
+  {
+    "bank_file": "term_bank_182.json",
+    "bank_index": 32,
+    "entry_key": "物質論",
+    "term": "物質論",
+    "reading": "ぶっしつろん",
+    "seq": 2834094,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "materialism",
+        "context": {
+          "term": "物質論",
+          "reading": "ぶっしつろん"
+        }
+      }
+    ],
+    "g": [
+      "materialism"
+    ],
+    "g_th": [
+      "วัตถุนิยม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "materialism"
+    ],
+    "xr_th": [
+      "วัตถุนิยม"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_182.json",
+    "bank_index": 41,
+    "entry_key": "安置所",
+    "term": "安置所",
+    "reading": "あんちじょ",
+    "seq": 2834100,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "morgue",
+        "context": {
+          "term": "安置所",
+          "reading": "あんちじょ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "mortuary",
+        "context": {
+          "term": "安置所",
+          "reading": "あんちじょ"
+        }
+      }
+    ],
+    "g": [
+      "place of enshrinement",
+      "morgue",
+      "mortuary"
+    ],
+    "g_th": [
+      "สถานที่ประดิษฐานสิ่งศักดิ์สิทธิ์",
+      "ห้องเก็บศพ",
+      "สถานเก็บศพ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_182.json",
+    "bank_index": 42,
+    "entry_key": "安置所",
+    "term": "安置所",
+    "reading": "あんちしょ",
+    "seq": 2834100,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "morgue",
+        "context": {
+          "term": "安置所",
+          "reading": "あんちしょ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "mortuary",
+        "context": {
+          "term": "安置所",
+          "reading": "あんちしょ"
+        }
+      }
+    ],
+    "g": [
+      "place of enshrinement",
+      "morgue",
+      "mortuary"
+    ],
+    "g_th": [
+      "สถานที่ประดิษฐานสิ่งศักดิ์สิทธิ์",
+      "ห้องเก็บศพ",
+      "สถานเก็บศพ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_182.json",
+    "bank_index": 43,
+    "entry_key": "安置室",
+    "term": "安置室",
+    "reading": "あんちしつ",
+    "seq": 2834101,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "morgue",
+        "context": {
+          "term": "安置室",
+          "reading": "あんちしつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "mortuary",
+        "context": {
+          "term": "安置室",
+          "reading": "あんちしつ"
+        }
+      }
+    ],
+    "g": [
+      "morgue",
+      "mortuary"
+    ],
+    "g_th": [
+      "ห้องเก็บศพ",
+      "สถานเก็บศพ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_182.json",
+    "bank_index": 49,
+    "entry_key": "なる早",
+    "term": "なる早",
+    "reading": "なるはや",
+    "seq": 2834105,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "as soon as possible",
+        "context": {
+          "term": "なる早",
+          "reading": "なるはや"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "ASAP",
+        "context": {
+          "term": "なる早",
+          "reading": "なるはや"
+        }
+      }
+    ],
+    "g": [
+      "as soon as possible",
+      "ASAP"
+    ],
+    "g_th": [
+      "เร็วที่สุดเท่าที่จะทำได้",
+      "โดยเร็วที่สุด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "as soon as possible; as quickly as possible; speedily; without delay; ASAP"
+    ],
+    "xr_th": [
+      "โดยเร็วที่สุด; อย่างรวดเร็ว; ไม่รีรอ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_182.json",
+    "bank_index": 56,
+    "entry_key": "なるべく早く",
+    "term": "なるべく早く",
+    "reading": "なるべくはやく",
+    "seq": 2834112,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "as soon as possible",
+        "context": {
+          "term": "なるべく早く",
+          "reading": "なるべくはやく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "as quickly as possible",
+        "context": {
+          "term": "なるべく早く",
+          "reading": "なるべくはやく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "without delay",
+        "context": {
+          "term": "なるべく早く",
+          "reading": "なるべくはやく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "ASAP",
+        "context": {
+          "term": "なるべく早く",
+          "reading": "なるべくはやく"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "as (much) as possible; as (much) as one can; wherever practicable; if possible",
+        "context": {
+          "term": "なるべく早く",
+          "reading": "なるべくはやく"
+        }
+      }
+    ],
+    "g": [
+      "as soon as possible",
+      "as quickly as possible",
+      "speedily",
+      "without delay",
+      "ASAP"
+    ],
+    "g_th": [
+      "เร็วที่สุดเท่าที่จะทำได้",
+      "ให้เร็วที่สุดเท่าที่จะทำได้",
+      "อย่างรวดเร็ว",
+      "โดยไม่ชักช้า",
+      "โดยเร็วที่สุด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "as (much) as possible; as (much) as one can; wherever practicable; if possible"
+    ],
+    "xr_th": [
+      "ให้มากที่สุดเท่าที่จะทำได้; เท่าที่ทำได้; ทุกที่ที่ทำได้; หากเป็นไปได้"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_182.json",
+    "bank_index": 57,
+    "entry_key": "成るべく早く",
+    "term": "成るべく早く",
+    "reading": "なるべくはやく",
+    "seq": 2834112,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "as soon as possible",
+        "context": {
+          "term": "成るべく早く",
+          "reading": "なるべくはやく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "as quickly as possible",
+        "context": {
+          "term": "成るべく早く",
+          "reading": "なるべくはやく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "without delay",
+        "context": {
+          "term": "成るべく早く",
+          "reading": "なるべくはやく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "ASAP",
+        "context": {
+          "term": "成るべく早く",
+          "reading": "なるべくはやく"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "as (much) as possible; as (much) as one can; wherever practicable; if possible",
+        "context": {
+          "term": "成るべく早く",
+          "reading": "なるべくはやく"
+        }
+      }
+    ],
+    "g": [
+      "as soon as possible",
+      "as quickly as possible",
+      "speedily",
+      "without delay",
+      "ASAP"
+    ],
+    "g_th": [
+      "เร็วที่สุดเท่าที่จะทำได้",
+      "ให้เร็วที่สุดเท่าที่จะทำได้",
+      "อย่างรวดเร็ว",
+      "โดยไม่ชักช้า",
+      "โดยเร็วที่สุด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "as (much) as possible; as (much) as one can; wherever practicable; if possible"
+    ],
+    "xr_th": [
+      "ให้มากที่สุดเท่าที่จะทำได้; เท่าที่ทำได้; ทุกที่ที่ทำได้; หากเป็นไปได้"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_182.json",
+    "bank_index": 62,
+    "entry_key": "テオリア",
+    "term": "テオリア",
+    "reading": "テオリア",
+    "seq": 2834114,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "contemplation",
+        "context": {
+          "term": "テオリア",
+          "reading": "テオリア"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "speculation",
+        "context": {
+          "term": "テオリア",
+          "reading": "テオリア"
+        }
+      }
+    ],
+    "g": [
+      "contemplation",
+      "speculation"
+    ],
+    "g_th": [
+      "การใคร่ครวญ",
+      "การคาดคะเน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_182.json",
+    "bank_index": 67,
+    "entry_key": "どきん",
+    "term": "どきん",
+    "reading": "どきん",
+    "seq": 2834117,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "being startled",
+        "context": {
+          "term": "どきん",
+          "reading": "どきん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "getting a shock",
+        "context": {
+          "term": "どきん",
+          "reading": "どきん"
+        }
+      }
+    ],
+    "g": [
+      "being startled",
+      "getting a shock"
+    ],
+    "g_th": [
+      "อาการสะดุ้งตกใจ",
+      "อาการตกใจ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_182.json",
+    "bank_index": 68,
+    "entry_key": "どきり",
+    "term": "どきり",
+    "reading": "どきり",
+    "seq": 2834117,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "being startled",
+        "context": {
+          "term": "どきり",
+          "reading": "どきり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "getting a shock",
+        "context": {
+          "term": "どきり",
+          "reading": "どきり"
+        }
+      }
+    ],
+    "g": [
+      "being startled",
+      "getting a shock"
+    ],
+    "g_th": [
+      "อาการสะดุ้งตกใจ",
+      "อาการตกใจ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_182.json",
+    "bank_index": 69,
+    "entry_key": "ドキン",
+    "term": "ドキン",
+    "reading": "ドキン",
+    "seq": 2834117,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "being startled",
+        "context": {
+          "term": "ドキン",
+          "reading": "ドキン"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "getting a shock",
+        "context": {
+          "term": "ドキン",
+          "reading": "ドキン"
+        }
+      }
+    ],
+    "g": [
+      "being startled",
+      "getting a shock"
+    ],
+    "g_th": [
+      "อาการสะดุ้งตกใจ",
+      "อาการตกใจ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_182.json",
+    "bank_index": 70,
+    "entry_key": "ドキリ",
+    "term": "ドキリ",
+    "reading": "ドキリ",
+    "seq": 2834117,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "being startled",
+        "context": {
+          "term": "ドキリ",
+          "reading": "ドキリ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "getting a shock",
+        "context": {
+          "term": "ドキリ",
+          "reading": "ドキリ"
+        }
+      }
+    ],
+    "g": [
+      "being startled",
+      "getting a shock"
+    ],
+    "g_th": [
+      "อาการสะดุ้งตกใจ",
+      "อาการตกใจ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_182.json",
+    "bank_index": 74,
+    "entry_key": "秋の日",
+    "term": "秋の日",
+    "reading": "あきのひ",
+    "seq": 2834120,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "autumn day",
+        "context": {
+          "term": "秋の日",
+          "reading": "あきのひ"
+        }
+      }
+    ],
+    "g": [
+      "autumn day",
+      "autumn sun"
+    ],
+    "g_th": [
+      "วันฤดูใบไม้ร่วง",
+      "ดวงอาทิตย์ในฤดูใบไม้ร่วง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_182.json",
+    "bank_index": 80,
+    "entry_key": "ちちんぷいぷい",
+    "term": "ちちんぷいぷい",
+    "reading": "ちちんぷいぷい",
+    "seq": 2834125,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "there, there",
+        "context": {
+          "term": "ちちんぷいぷい",
+          "reading": "ちちんぷいぷい"
+        }
+      }
+    ],
+    "g": [
+      "there, there"
+    ],
+    "g_th": [
+      "โอ๋ๆ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "said to comfort children in pain"
+    ],
+    "n_th": [
+      "ใช้ปลอบเด็กที่กำลังเจ็บ"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_182.json",
+    "bank_index": 81,
+    "entry_key": "チチンプイプイ",
+    "term": "チチンプイプイ",
+    "reading": "チチンプイプイ",
+    "seq": 2834125,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "there, there",
+        "context": {
+          "term": "チチンプイプイ",
+          "reading": "チチンプイプイ"
+        }
+      }
+    ],
+    "g": [
+      "there, there"
+    ],
+    "g_th": [
+      "โอ๋ๆ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "said to comfort children in pain"
+    ],
+    "n_th": [
+      "ใช้ปลอบเด็กที่กำลังเจ็บ"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_182.json",
+    "bank_index": 1390,
+    "entry_key": "ぜ",
+    "term": "ぜ",
+    "reading": "ぜ",
+    "seq": 2834812,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "adds light emphasis or insistence to a statement",
+        "context": {
+          "term": "ぜ",
+          "reading": "ぜ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "gives a statement a threatening or condescending tone",
+        "context": {
+          "term": "ぜ",
+          "reading": "ぜ"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "at sentence end",
+        "context": {
+          "term": "ぜ",
+          "reading": "ぜ"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 1,
+        "source": "at sentence end",
+        "context": {
+          "term": "ぜ",
+          "reading": "ぜ"
+        }
+      }
+    ],
+    "g": [
+      "adds light emphasis or insistence to a statement",
+      "gives a statement a threatening or condescending tone"
+    ],
+    "g_th": [
+      "เติมน้ำเสียงเน้นย้ำหรือยืนยันเล็กน้อยให้ข้อความ",
+      "ทำให้ข้อความมีน้ำเสียงข่มขู่หรือดูแคลน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "at sentence end",
+      "at sentence end"
+    ],
+    "n_th": [
+      "ใช้ท้ายประโยค",
+      "ใช้ท้ายประโยค"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_183.json",
+    "bank_index": 8,
+    "entry_key": "フォーカード",
+    "term": "フォーカード",
+    "reading": "フォーカード",
+    "seq": 2835123,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "four-of-a-kind",
+        "context": {
+          "term": "フォーカード",
+          "reading": "フォーカード"
+        }
+      }
+    ],
+    "g": [
+      "four-of-a-kind"
+    ],
+    "g_th": [
+      "ไพ่สี่ใบแต้มเดียวกัน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_183.json",
+    "bank_index": 9,
+    "entry_key": "フォー・カード",
+    "term": "フォー・カード",
+    "reading": "フォー・カード",
+    "seq": 2835123,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "four-of-a-kind",
+        "context": {
+          "term": "フォー・カード",
+          "reading": "フォー・カード"
+        }
+      }
+    ],
+    "g": [
+      "four-of-a-kind"
+    ],
+    "g_th": [
+      "ไพ่สี่ใบแต้มเดียวกัน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_183.json",
+    "bank_index": 14,
+    "entry_key": "ロケ交渉",
+    "term": "ロケ交渉",
+    "reading": "ロケこうしょう",
+    "seq": 2835127,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "location (e.g. of film shoot); remote (shoot at a remote location)",
+        "context": {
+          "term": "ロケ交渉",
+          "reading": "ロケこうしょう"
+        }
+      }
+    ],
+    "g": [
+      "negotiating for permission to film (in a specific location)"
+    ],
+    "g_th": [
+      "การเจรจาขออนุญาตถ่ายทำในสถานที่เฉพาะ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "location (e.g. of film shoot); remote (shoot at a remote location)"
+    ],
+    "xr_th": [
+      "สถานที่ถ่ายทำ (เช่น สถานที่ถ่ายภาพยนตร์); โลเคชันห่างไกล (ถ่ายทำในพื้นที่ห่างไกล)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_183.json",
+    "bank_index": 20,
+    "entry_key": "ジロール",
+    "term": "ジロール",
+    "reading": "ジロール",
+    "seq": 2835130,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "chanterelle mushroom (Cantharellus cibarius)",
+        "context": {
+          "term": "ジロール",
+          "reading": "ジロール"
+        }
+      }
+    ],
+    "g": [
+      "chanterelle mushroom (Cantharellus cibarius)"
+    ],
+    "g_th": [
+      "เห็ดแชนเทอเรล (Cantharellus cibarius)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "chanterelle mushroom (Cantharellus cibarius)"
+    ],
+    "xr_th": [
+      "เห็ดแชนเทอเรล (คานทาเรลลัส ซิบาเรียส)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_183.json",
+    "bank_index": 28,
+    "entry_key": "一兵卒",
+    "term": "一兵卒",
+    "reading": "いっぺいそつ",
+    "seq": 2835135,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "private",
+        "context": {
+          "term": "一兵卒",
+          "reading": "いっぺいそつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "foot soldier",
+        "context": {
+          "term": "一兵卒",
+          "reading": "いっぺいそつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "infantryman",
+        "context": {
+          "term": "一兵卒",
+          "reading": "いっぺいそつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "underling",
+        "context": {
+          "term": "一兵卒",
+          "reading": "いっぺいそつ"
+        }
+      }
+    ],
+    "g": [
+      "private",
+      "foot soldier",
+      "infantryman",
+      "underling",
+      "low level worker",
+      "minor player"
+    ],
+    "g_th": [
+      "พลทหาร",
+      "ทหารราบ",
+      "ทหารราบ",
+      "ลูกน้อง",
+      "พนักงานระดับล่าง",
+      "ผู้เล่นตัวรอง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_183.json",
+    "bank_index": 34,
+    "entry_key": "夜露死苦",
+    "term": "夜露死苦",
+    "reading": "よろしく",
+    "seq": 2835139,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "please remember me",
+        "context": {
+          "term": "夜露死苦",
+          "reading": "よろしく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "please take care of",
+        "context": {
+          "term": "夜露死苦",
+          "reading": "よろしく"
+        }
+      }
+    ],
+    "g": [
+      "best regards",
+      "please remember me",
+      "please treat me favorably (favourably)",
+      "please take care of"
+    ],
+    "g_th": [
+      "ด้วยความปรารถนาดี",
+      "ฝากเนื้อฝากตัวด้วย",
+      "ขอฝากเนื้อฝากตัวด้วย",
+      "ช่วยดูแลด้วย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "pun on 宜しく; orig. used by young bike-riding delinquents; now oft. joc."
+    ],
+    "n_th": [
+      "เล่นคำจาก “よろしく”; เดิมใช้โดยวัยรุ่นขี่มอเตอร์ไซค์เกเร ปัจจุบันมักใช้เป็นคำล้อเล่น"
+    ],
+    "xr": [
+      "② best regards; please remember me; please treat me favorably (favourably); please take care of; please do"
+    ],
+    "xr_th": [
+      "② ฝากความระลึกถึง; โปรดนึกถึงฉัน; โปรดดูแลฉัน; ฝากด้วย"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_183.json",
+    "bank_index": 35,
+    "entry_key": "夜露四苦",
+    "term": "夜露四苦",
+    "reading": "よろしく",
+    "seq": 2835139,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "please remember me",
+        "context": {
+          "term": "夜露四苦",
+          "reading": "よろしく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "please take care of",
+        "context": {
+          "term": "夜露四苦",
+          "reading": "よろしく"
+        }
+      }
+    ],
+    "g": [
+      "best regards",
+      "please remember me",
+      "please treat me favorably (favourably)",
+      "please take care of"
+    ],
+    "g_th": [
+      "ด้วยความปรารถนาดี",
+      "ฝากเนื้อฝากตัวด้วย",
+      "ขอฝากเนื้อฝากตัวด้วย",
+      "ช่วยดูแลด้วย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "pun on 宜しく; orig. used by young bike-riding delinquents; now oft. joc."
+    ],
+    "n_th": [
+      "เล่นคำจาก “よろしく”; เดิมใช้โดยวัยรุ่นขี่มอเตอร์ไซค์เกเร ปัจจุบันมักใช้เป็นคำล้อเล่น"
+    ],
+    "xr": [
+      "② best regards; please remember me; please treat me favorably (favourably); please take care of; please do"
+    ],
+    "xr_th": [
+      "② ฝากความระลึกถึง; โปรดนึกถึงฉัน; โปรดดูแลฉัน; ฝากด้วย"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_183.json",
+    "bank_index": 36,
+    "entry_key": "夜呂死苦",
+    "term": "夜呂死苦",
+    "reading": "よろしく",
+    "seq": 2835139,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "please remember me",
+        "context": {
+          "term": "夜呂死苦",
+          "reading": "よろしく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "please take care of",
+        "context": {
+          "term": "夜呂死苦",
+          "reading": "よろしく"
+        }
+      }
+    ],
+    "g": [
+      "best regards",
+      "please remember me",
+      "please treat me favorably (favourably)",
+      "please take care of"
+    ],
+    "g_th": [
+      "ด้วยความปรารถนาดี",
+      "ฝากเนื้อฝากตัวด้วย",
+      "ขอฝากเนื้อฝากตัวด้วย",
+      "ช่วยดูแลด้วย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "pun on 宜しく; orig. used by young bike-riding delinquents; now oft. joc."
+    ],
+    "n_th": [
+      "เล่นคำจาก “よろしく”; เดิมใช้โดยวัยรุ่นขี่มอเตอร์ไซค์เกเร ปัจจุบันมักใช้เป็นคำล้อเล่น"
+    ],
+    "xr": [
+      "② best regards; please remember me; please treat me favorably (favourably); please take care of; please do"
+    ],
+    "xr_th": [
+      "② ฝากความระลึกถึง; โปรดนึกถึงฉัน; โปรดดูแลฉัน; ฝากด้วย"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_183.json",
+    "bank_index": 65,
+    "entry_key": "自動走行車",
+    "term": "自動走行車",
+    "reading": "じどうそうこうしゃ",
+    "seq": 2835147,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "autonomous car",
+        "context": {
+          "term": "自動走行車",
+          "reading": "じどうそうこうしゃ"
+        }
+      }
+    ],
+    "g": [
+      "self-driving car",
+      "autonomous car"
+    ],
+    "g_th": [
+      "รถยนต์ขับเคลื่อนอัตโนมัติ",
+      "รถยนต์ขับเคลื่อนอัตโนมัติ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "self-driving car; autonomous car"
+    ],
+    "xr_th": [
+      "รถยนต์ขับเคลื่อนอัตโนมัติ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_183.json",
+    "bank_index": 66,
+    "entry_key": "ドライバーレスカー",
+    "term": "ドライバーレスカー",
+    "reading": "ドライバーレスカー",
+    "seq": 2835148,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "autonomous car",
+        "context": {
+          "term": "ドライバーレスカー",
+          "reading": "ドライバーレスカー"
+        }
+      }
+    ],
+    "g": [
+      "driverless car",
+      "autonomous car"
+    ],
+    "g_th": [
+      "รถยนต์ไร้คนขับ",
+      "รถยนต์ขับเคลื่อนอัตโนมัติ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "self-driving car; autonomous car"
+    ],
+    "xr_th": [
+      "รถยนต์ขับเคลื่อนอัตโนมัติ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_183.json",
+    "bank_index": 67,
+    "entry_key": "ドライバーレス・カー",
+    "term": "ドライバーレス・カー",
+    "reading": "ドライバーレス・カー",
+    "seq": 2835148,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "autonomous car",
+        "context": {
+          "term": "ドライバーレス・カー",
+          "reading": "ドライバーレス・カー"
+        }
+      }
+    ],
+    "g": [
+      "driverless car",
+      "autonomous car"
+    ],
+    "g_th": [
+      "รถยนต์ไร้คนขับ",
+      "รถยนต์ขับเคลื่อนอัตโนมัติ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "self-driving car; autonomous car"
+    ],
+    "xr_th": [
+      "รถยนต์ขับเคลื่อนอัตโนมัติ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_183.json",
+    "bank_index": 68,
+    "entry_key": "セルフドライビングカー",
+    "term": "セルフドライビングカー",
+    "reading": "セルフドライビングカー",
+    "seq": 2835149,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "autonomous car",
+        "context": {
+          "term": "セルフドライビングカー",
+          "reading": "セルフドライビングカー"
+        }
+      }
+    ],
+    "g": [
+      "self-driving car",
+      "autonomous car"
+    ],
+    "g_th": [
+      "รถยนต์ขับเคลื่อนอัตโนมัติ",
+      "รถยนต์ขับเคลื่อนอัตโนมัติ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "self-driving car; autonomous car"
+    ],
+    "xr_th": [
+      "รถยนต์ขับเคลื่อนอัตโนมัติ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_183.json",
+    "bank_index": 69,
+    "entry_key": "セルフドライビング・カー",
+    "term": "セルフドライビング・カー",
+    "reading": "セルフドライビング・カー",
+    "seq": 2835149,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "autonomous car",
+        "context": {
+          "term": "セルフドライビング・カー",
+          "reading": "セルフドライビング・カー"
+        }
+      }
+    ],
+    "g": [
+      "self-driving car",
+      "autonomous car"
+    ],
+    "g_th": [
+      "รถยนต์ขับเคลื่อนอัตโนมัติ",
+      "รถยนต์ขับเคลื่อนอัตโนมัติ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "self-driving car; autonomous car"
+    ],
+    "xr_th": [
+      "รถยนต์ขับเคลื่อนอัตโนมัติ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_183.json",
+    "bank_index": 77,
+    "entry_key": "氷箱",
+    "term": "氷箱",
+    "reading": "こおりばこ",
+    "seq": 2835158,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "icebox",
+        "context": {
+          "term": "氷箱",
+          "reading": "こおりばこ"
+        }
+      }
+    ],
+    "g": [
+      "icebox",
+      "ice box"
+    ],
+    "g_th": [
+      "ตู้แช่น้ำแข็ง",
+      "กล่องเก็บน้ำแข็ง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_183.json",
+    "bank_index": 83,
+    "entry_key": "チェケラ",
+    "term": "チェケラ",
+    "reading": "チェケラ",
+    "seq": 2835163,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "check it out",
+        "context": {
+          "term": "チェケラ",
+          "reading": "チェケラ"
+        }
+      }
+    ],
+    "g": [
+      "check it out"
+    ],
+    "g_th": [
+      "ลองดูสิ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① check it out; take a look"
+    ],
+    "xr_th": [
+      "① ลองดู; มองดู"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_183.json",
+    "bank_index": 84,
+    "entry_key": "ちぇけら",
+    "term": "ちぇけら",
+    "reading": "ちぇけら",
+    "seq": 2835163,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "check it out",
+        "context": {
+          "term": "ちぇけら",
+          "reading": "ちぇけら"
+        }
+      }
+    ],
+    "g": [
+      "check it out"
+    ],
+    "g_th": [
+      "ลองดูสิ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① check it out; take a look"
+    ],
+    "xr_th": [
+      "① ลองดู; มองดู"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_183.json",
+    "bank_index": 85,
+    "entry_key": "チェケラー",
+    "term": "チェケラー",
+    "reading": "チェケラー",
+    "seq": 2835163,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "check it out",
+        "context": {
+          "term": "チェケラー",
+          "reading": "チェケラー"
+        }
+      }
+    ],
+    "g": [
+      "check it out"
+    ],
+    "g_th": [
+      "ลองดูสิ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① check it out; take a look"
+    ],
+    "xr_th": [
+      "① ลองดู; มองดู"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_183.json",
+    "bank_index": 86,
+    "entry_key": "ちぇけらー",
+    "term": "ちぇけらー",
+    "reading": "ちぇけらー",
+    "seq": 2835163,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "check it out",
+        "context": {
+          "term": "ちぇけらー",
+          "reading": "ちぇけらー"
+        }
+      }
+    ],
+    "g": [
+      "check it out"
+    ],
+    "g_th": [
+      "ลองดูสิ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① check it out; take a look"
+    ],
+    "xr_th": [
+      "① ลองดู; มองดู"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_183.json",
+    "bank_index": 89,
+    "entry_key": "グリッドガール",
+    "term": "グリッドガール",
+    "reading": "グリッドガール",
+    "seq": 2835166,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "grid girl",
+        "context": {
+          "term": "グリッドガール",
+          "reading": "グリッドガール"
+        }
+      }
+    ],
+    "g": [
+      "grid girl"
+    ],
+    "g_th": [
+      "พริตตี้ประจำกริดรถแข่ง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "pit babe; paddock girl; grid girl"
+    ],
+    "xr_th": [
+      "พริตตี้ประจำสนามแข่งรถ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_183.json",
+    "bank_index": 90,
+    "entry_key": "グリッド・ガール",
+    "term": "グリッド・ガール",
+    "reading": "グリッド・ガール",
+    "seq": 2835166,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "grid girl",
+        "context": {
+          "term": "グリッド・ガール",
+          "reading": "グリッド・ガール"
+        }
+      }
+    ],
+    "g": [
+      "grid girl"
+    ],
+    "g_th": [
+      "พริตตี้ประจำกริดรถแข่ง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "pit babe; paddock girl; grid girl"
+    ],
+    "xr_th": [
+      "พริตตี้ประจำสนามแข่งรถ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_183.json",
+    "bank_index": 514,
+    "entry_key": "ロリ",
+    "term": "ロリ",
+    "reading": "ロリ",
+    "seq": 2835376,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "young girl",
+        "context": {
+          "term": "ロリ",
+          "reading": "ロリ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "lolicon",
+        "context": {
+          "term": "ロリ",
+          "reading": "ロリ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "sexual attraction to prepubescent girls",
+        "context": {
+          "term": "ロリ",
+          "reading": "ロリ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "male pedophile",
+        "context": {
+          "term": "ロリ",
+          "reading": "ロリ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "male pedophilia",
+        "context": {
+          "term": "ロリ",
+          "reading": "ロリ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "① lolicon; (sexual) attraction to prepubescent girls; someone attracted to very young girls",
+        "context": {
+          "term": "ロリ",
+          "reading": "ロリ"
+        }
+      }
+    ],
+    "g": [
+      "prepubescent girl",
+      "young girl",
+      "childlike young woman",
+      "lolicon",
+      "sexual attraction to prepubescent girls",
+      "male pedophile",
+      "male pedophilia"
+    ],
+    "g_th": [
+      "เด็กหญิงก่อนเข้าสู่วัยเจริญพันธุ์",
+      "เด็กผู้หญิง",
+      "หญิงสาวที่ดูไร้เดียงสาเหมือนเด็ก",
+      "โลลิคอน",
+      "ความรู้สึกดึงดูดทางเพศต่อเด็กหญิงก่อนวัยเจริญพันธุ์",
+      "ผู้ชายที่มีความใคร่ต่อเด็ก",
+      "ภาวะใคร่เด็กในผู้ชาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "② young girl; childlike young woman",
+      "① lolicon; (sexual) attraction to prepubescent girls; someone attracted to very young girls"
+    ],
+    "xr_th": [
+      "② เด็กสาว; หญิงสาวที่มีลักษณะเหมือนเด็ก",
+      "① โลลิคอน; ความรู้สึกดึงดูดทางเพศต่อเด็กหญิงก่อนวัยเจริญพันธุ์; ผู้ที่มีความรู้สึกดึงดูดต่อเด็กหญิงอายุน้อยมาก"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_183.json",
+    "bank_index": 515,
+    "entry_key": "炉利",
+    "term": "炉利",
+    "reading": "ロリ",
+    "seq": 2835376,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "young girl",
+        "context": {
+          "term": "炉利",
+          "reading": "ロリ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "lolicon",
+        "context": {
+          "term": "炉利",
+          "reading": "ロリ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "sexual attraction to prepubescent girls",
+        "context": {
+          "term": "炉利",
+          "reading": "ロリ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "male pedophile",
+        "context": {
+          "term": "炉利",
+          "reading": "ロリ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "male pedophilia",
+        "context": {
+          "term": "炉利",
+          "reading": "ロリ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "① lolicon; (sexual) attraction to prepubescent girls; someone attracted to very young girls",
+        "context": {
+          "term": "炉利",
+          "reading": "ロリ"
+        }
+      }
+    ],
+    "g": [
+      "prepubescent girl",
+      "young girl",
+      "childlike young woman",
+      "lolicon",
+      "sexual attraction to prepubescent girls",
+      "male pedophile",
+      "male pedophilia"
+    ],
+    "g_th": [
+      "เด็กหญิงก่อนเข้าสู่วัยเจริญพันธุ์",
+      "เด็กผู้หญิง",
+      "หญิงสาวที่ดูไร้เดียงสาเหมือนเด็ก",
+      "โลลิคอน",
+      "ความรู้สึกดึงดูดทางเพศต่อเด็กหญิงก่อนวัยเจริญพันธุ์",
+      "ผู้ชายที่มีความใคร่ต่อเด็ก",
+      "ภาวะใคร่เด็กในผู้ชาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "② young girl; childlike young woman",
+      "① lolicon; (sexual) attraction to prepubescent girls; someone attracted to very young girls"
+    ],
+    "xr_th": [
+      "② เด็กสาว; หญิงสาวที่มีลักษณะเหมือนเด็ก",
+      "① โลลิคอน; ความรู้สึกดึงดูดทางเพศต่อเด็กหญิงก่อนวัยเจริญพันธุ์; ผู้ที่มีความรู้สึกดึงดูดต่อเด็กหญิงอายุน้อยมาก"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_183.json",
+    "bank_index": 516,
+    "entry_key": "炉裏",
+    "term": "炉裏",
+    "reading": "ロリ",
+    "seq": 2835376,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "young girl",
+        "context": {
+          "term": "炉裏",
+          "reading": "ロリ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "lolicon",
+        "context": {
+          "term": "炉裏",
+          "reading": "ロリ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "sexual attraction to prepubescent girls",
+        "context": {
+          "term": "炉裏",
+          "reading": "ロリ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "male pedophile",
+        "context": {
+          "term": "炉裏",
+          "reading": "ロリ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "male pedophilia",
+        "context": {
+          "term": "炉裏",
+          "reading": "ロリ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "① lolicon; (sexual) attraction to prepubescent girls; someone attracted to very young girls",
+        "context": {
+          "term": "炉裏",
+          "reading": "ロリ"
+        }
+      }
+    ],
+    "g": [
+      "prepubescent girl",
+      "young girl",
+      "childlike young woman",
+      "lolicon",
+      "sexual attraction to prepubescent girls",
+      "male pedophile",
+      "male pedophilia"
+    ],
+    "g_th": [
+      "เด็กหญิงก่อนเข้าสู่วัยเจริญพันธุ์",
+      "เด็กผู้หญิง",
+      "หญิงสาวที่ดูไร้เดียงสาเหมือนเด็ก",
+      "โลลิคอน",
+      "ความรู้สึกดึงดูดทางเพศต่อเด็กหญิงก่อนวัยเจริญพันธุ์",
+      "ผู้ชายที่มีความใคร่ต่อเด็ก",
+      "ภาวะใคร่เด็กในผู้ชาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "② young girl; childlike young woman",
+      "① lolicon; (sexual) attraction to prepubescent girls; someone attracted to very young girls"
+    ],
+    "xr_th": [
+      "② เด็กสาว; หญิงสาวที่มีลักษณะเหมือนเด็ก",
+      "① โลลิคอน; ความรู้สึกดึงดูดทางเพศต่อเด็กหญิงก่อนวัยเจริญพันธุ์; ผู้ที่มีความรู้สึกดึงดูดต่อเด็กหญิงอายุน้อยมาก"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_183.json",
+    "bank_index": 1156,
+    "entry_key": "コテ",
+    "term": "コテ",
+    "reading": "コテ",
+    "seq": 2835727,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "user name (on an online forum like 2ch where the majority of users post anonymously)",
+        "context": {
+          "term": "コテ",
+          "reading": "コテ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "① online handle (esp. on an online forum like 2ch where the majority of users post anonymously); screen name; user name",
+        "context": {
+          "term": "コテ",
+          "reading": "コテ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "② user who uses an online handle (instead of posting anonymously)",
+        "context": {
+          "term": "コテ",
+          "reading": "コテ"
+        }
+      }
+    ],
+    "g": [
+      "user name (on an online forum like 2ch where the majority of users post anonymously)",
+      "user who uses an online handle (instead of posting anonymously)",
+      "namefag"
+    ],
+    "g_th": [
+      "ชื่อผู้ใช้ (ในเว็บบอร์ดอย่าง 2ch ซึ่งผู้ใช้ส่วนใหญ่โพสต์แบบไม่เปิดเผยตัวตน)",
+      "ผู้ใช้ที่ใช้ชื่อแฝงออนไลน์แทนการโพสต์แบบไม่เปิดเผยตัว",
+      "ผู้ใช้ชื่อประจำในเว็บบอร์ด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① online handle (esp. on an online forum like 2ch where the majority of users post anonymously); screen name; user name",
+      "② user who uses an online handle (instead of posting anonymously)"
+    ],
+    "xr_th": [
+      "① ชื่อแฝงออนไลน์ (โดยเฉพาะในเว็บบอร์ดอย่าง 2ch ที่ผู้ใช้ส่วนใหญ่โพสต์นิรนาม); ชื่อหน้าจอ; ชื่อผู้ใช้",
+      "② ผู้ใช้ที่ใช้ชื่อแฝงออนไลน์ (แทนการโพสต์แบบนิรนาม)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_183.json",
+    "bank_index": 1505,
+    "entry_key": "お三",
+    "term": "お三",
+    "reading": "おさん",
+    "seq": 2835913,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "kitchen maid",
+        "context": {
+          "term": "お三",
+          "reading": "おさん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "cooking",
+        "context": {
+          "term": "お三",
+          "reading": "おさん"
+        }
+      }
+    ],
+    "g": [
+      "kitchen maid",
+      "kitchen duties",
+      "cooking"
+    ],
+    "g_th": [
+      "สาวใช้ประจำครัว",
+      "งานครัว",
+      "การทำอาหาร"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① kitchen maid",
+      "② kitchen duties; cooking"
+    ],
+    "xr_th": [
+      "① สาวใช้ประจำครัว",
+      "② งานครัว; การทำอาหาร"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_183.json",
+    "bank_index": 1506,
+    "entry_key": "御三",
+    "term": "御三",
+    "reading": "おさん",
+    "seq": 2835913,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "kitchen maid",
+        "context": {
+          "term": "御三",
+          "reading": "おさん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "cooking",
+        "context": {
+          "term": "御三",
+          "reading": "おさん"
+        }
+      }
+    ],
+    "g": [
+      "kitchen maid",
+      "kitchen duties",
+      "cooking"
+    ],
+    "g_th": [
+      "สาวใช้ประจำครัว",
+      "งานครัว",
+      "การทำอาหาร"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① kitchen maid",
+      "② kitchen duties; cooking"
+    ],
+    "xr_th": [
+      "① สาวใช้ประจำครัว",
+      "② งานครัว; การทำอาหาร"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_183.json",
+    "bank_index": 1507,
+    "entry_key": "お爨",
+    "term": "お爨",
+    "reading": "おさん",
+    "seq": 2835913,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "kitchen maid",
+        "context": {
+          "term": "お爨",
+          "reading": "おさん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "cooking",
+        "context": {
+          "term": "お爨",
+          "reading": "おさん"
+        }
+      }
+    ],
+    "g": [
+      "kitchen maid",
+      "kitchen duties",
+      "cooking"
+    ],
+    "g_th": [
+      "สาวใช้ประจำครัว",
+      "งานครัว",
+      "การทำอาหาร"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① kitchen maid",
+      "② kitchen duties; cooking"
+    ],
+    "xr_th": [
+      "① สาวใช้ประจำครัว",
+      "② งานครัว; การทำอาหาร"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_183.json",
+    "bank_index": 1508,
+    "entry_key": "御爨",
+    "term": "御爨",
+    "reading": "おさん",
+    "seq": 2835913,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "kitchen maid",
+        "context": {
+          "term": "御爨",
+          "reading": "おさん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "cooking",
+        "context": {
+          "term": "御爨",
+          "reading": "おさん"
+        }
+      }
+    ],
+    "g": [
+      "kitchen maid",
+      "kitchen duties",
+      "cooking"
+    ],
+    "g_th": [
+      "สาวใช้ประจำครัว",
+      "งานครัว",
+      "การทำอาหาร"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① kitchen maid",
+      "② kitchen duties; cooking"
+    ],
+    "xr_th": [
+      "① สาวใช้ประจำครัว",
+      "② งานครัว; การทำอาหาร"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_183.json",
+    "bank_index": 1515,
+    "entry_key": "お三どん",
+    "term": "お三どん",
+    "reading": "おさんどん",
+    "seq": 2835918,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "kitchen maid",
+        "context": {
+          "term": "お三どん",
+          "reading": "おさんどん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "cooking",
+        "context": {
+          "term": "お三どん",
+          "reading": "おさんどん"
+        }
+      }
+    ],
+    "g": [
+      "kitchen maid",
+      "kitchen duties",
+      "cooking"
+    ],
+    "g_th": [
+      "สาวใช้ประจำครัว",
+      "งานครัว",
+      "การทำอาหาร"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① kitchen maid",
+      "② kitchen duties; cooking"
+    ],
+    "xr_th": [
+      "① สาวใช้ประจำครัว",
+      "② งานครัว; การทำอาหาร"
+    ],
+    "ex": [],
+    "ex_th": []
+  }
+]

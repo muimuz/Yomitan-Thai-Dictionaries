@@ -1,0 +1,4249 @@
+[
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1319,
+    "entry_key": "推薦図書",
+    "seq": 2246050,
+    "term": "推薦図書",
+    "reading": "すいせんとしょ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "recommended books",
+      "recommended reading"
+    ],
+    "ex": [
+      {
+        "ja": "あなたはもう推薦図書を読み終えましたか。",
+        "en": "Have you finished the suggested reading?"
+      }
+    ],
+    "g_th": [
+      "หนังสือแนะนำ",
+      "หนังสืออ่านแนะนำ"
+    ],
+    "ex_th": [
+      "คุณอ่านหนังสือที่แนะนำจบแล้วหรือยัง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1321,
+    "entry_key": "黄巾の乱",
+    "seq": 2246060,
+    "term": "黄巾の乱",
+    "reading": "こうきんのらん",
+    "pos": [
+      "exp",
+      "n"
+    ],
+    "g": [
+      "Yellow Turban Rebellion (China; 184 CE)"
+    ],
+    "g_th": [
+      "กบฏโพกผ้าเหลืองในจีน ค.ศ. 184"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1325,
+    "entry_key": "紅巾の乱",
+    "seq": 2246070,
+    "term": "紅巾の乱",
+    "reading": "こうきんのらん",
+    "pos": [
+      "exp",
+      "n"
+    ],
+    "g": [
+      "Red Turban Rebellion (China; 1351-1366)"
+    ],
+    "g_th": [
+      "กบฏผ้าโพกหัวแดงในจีน ค.ศ. 1351–1366"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1327,
+    "entry_key": "扶桑教",
+    "seq": 2246080,
+    "term": "扶桑教",
+    "reading": "ふそうきょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Fuso-kyo (sect of Shinto)"
+    ],
+    "g_th": [
+      "นิกายฟุโซเคียวแห่งชินโต"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1329,
+    "entry_key": "大社教",
+    "seq": 2246090,
+    "term": "大社教",
+    "reading": "たいしゃきょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Taisha-kyo (sect of Shinto; renamed Izumo Oyashiro-kyo in 1951)"
+    ],
+    "xr": [
+      "Izumo Oyashiro-kyo (sect of Shinto); Izumo Taisha-kyo"
+    ],
+    "g_th": [
+      "นิกายไทฉะเคียวแห่งชินโต เปลี่ยนชื่อเป็นอิซุโมะโอยาชิโระเคียวในปี 1951"
+    ],
+    "xr_th": [
+      "นิกายอิซุโมะโอยาชิโระเคียว; นิกายอิซุโมะไทฉะเคียว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1333,
+    "entry_key": "出雲大社教",
+    "seq": 2246100,
+    "term": "出雲大社教",
+    "reading": "いずもおおやしろきょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Izumo Oyashiro-kyo (sect of Shinto)",
+      "Izumo Taisha-kyo"
+    ],
+    "g_th": [
+      "นิกายอิซุโมะโอยาชิโระเคียว",
+      "นิกายอิซุโมะไทฉะเคียว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1334,
+    "entry_key": "出雲大社教",
+    "seq": 2246100,
+    "term": "出雲大社教",
+    "reading": "いずもたいしゃきょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Izumo Oyashiro-kyo (sect of Shinto)",
+      "Izumo Taisha-kyo"
+    ],
+    "g_th": [
+      "นิกายอิซุโมะโอยาชิโระเคียว",
+      "นิกายอิซุโมะไทฉะเคียว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1338,
+    "entry_key": "禊教",
+    "seq": 2246110,
+    "term": "禊教",
+    "reading": "みそぎきょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Misogi-kyo (sect of Shinto)"
+    ],
+    "g_th": [
+      "นิกายมิโซงิเคียวแห่งชินโต"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1340,
+    "entry_key": "御嶽教",
+    "seq": 2246120,
+    "term": "御嶽教",
+    "reading": "おんたけきょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Ontake-kyo (sect of Shinto)",
+      "Mitake-kyo"
+    ],
+    "g_th": [
+      "นิกายออนทาเกะเคียวแห่งชินโต",
+      "นิกายมิทาเกะเคียว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1341,
+    "entry_key": "御岳教",
+    "seq": 2246120,
+    "term": "御岳教",
+    "reading": "おんたけきょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Ontake-kyo (sect of Shinto)",
+      "Mitake-kyo"
+    ],
+    "g_th": [
+      "นิกายออนทาเกะเคียวแห่งชินโต",
+      "นิกายมิทาเกะเคียว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1342,
+    "entry_key": "御嶽教",
+    "seq": 2246120,
+    "term": "御嶽教",
+    "reading": "みたけきょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Ontake-kyo (sect of Shinto)",
+      "Mitake-kyo"
+    ],
+    "g_th": [
+      "นิกายออนทาเกะเคียวแห่งชินโต",
+      "นิกายมิทาเกะเคียว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1343,
+    "entry_key": "御岳教",
+    "seq": 2246120,
+    "term": "御岳教",
+    "reading": "みたけきょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Ontake-kyo (sect of Shinto)",
+      "Mitake-kyo"
+    ],
+    "g_th": [
+      "นิกายออนทาเกะเคียวแห่งชินโต",
+      "นิกายมิทาเกะเคียว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1346,
+    "entry_key": "神理教",
+    "seq": 2246130,
+    "term": "神理教",
+    "reading": "しんりきょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Shinri-kyo (sect of Shinto)"
+    ],
+    "g_th": [
+      "นิกายชินริเคียวแห่งชินโต"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1350,
+    "entry_key": "神習教",
+    "seq": 2246140,
+    "term": "神習教",
+    "reading": "しんしゅうきょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Shinshū-kyō (sect of Shinto)"
+    ],
+    "g_th": [
+      "นิกายชินชูเคียวแห่งชินโต"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1354,
+    "entry_key": "実行教",
+    "seq": 2246150,
+    "term": "実行教",
+    "reading": "じっこうきょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Jikko-kyo (sect of Shinto)"
+    ],
+    "g_th": [
+      "นิกายจิกโคเคียวแห่งชินโต"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1358,
+    "entry_key": "黒住教",
+    "seq": 2246160,
+    "term": "黒住教",
+    "reading": "くろずみきょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Kurozumi-kyo (sect of Shinto)"
+    ],
+    "g_th": [
+      "นิกายคุโรซุมิเคียวแห่งชินโต"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1362,
+    "entry_key": "神道修成派",
+    "seq": 2246170,
+    "term": "神道修成派",
+    "reading": "しんとうしゅうせいは",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Shinto Shūsei-ha (sect of Shinto)"
+    ],
+    "g_th": [
+      "นิกายชินโตชูเซฮะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1364,
+    "entry_key": "神道大教",
+    "seq": 2246180,
+    "term": "神道大教",
+    "reading": "しんとうたいきょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Shinto Taikyo (sect of Shinto)"
+    ],
+    "g_th": [
+      "นิกายชินโตไทเคียว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1368,
+    "entry_key": "神道大成教",
+    "seq": 2246190,
+    "term": "神道大成教",
+    "reading": "しんとうたいせいきょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Shinto Taiseikyō (sect of Shinto)"
+    ],
+    "g_th": [
+      "นิกายชินโตไทเซเคียว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1372,
+    "entry_key": "大成教",
+    "seq": 2246200,
+    "term": "大成教",
+    "reading": "たいせいきょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Taiseikyō (sect of Shinto)"
+    ],
+    "xr": [
+      "Shinto Taiseikyō (sect of Shinto)"
+    ],
+    "g_th": [
+      "นิกายไทเซเคียวแห่งชินโต"
+    ],
+    "xr_th": [
+      "นิกายชินโตไทเซเคียว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1374,
+    "entry_key": "神宮教",
+    "seq": 2246210,
+    "term": "神宮教",
+    "reading": "じんぐうきょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Jingu-kyo (sect of Shinto, dissolved in 1899)"
+    ],
+    "g_th": [
+      "นิกายจิงกูเคียวแห่งชินโต ยุบเลิกในปี 1899"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1378,
+    "entry_key": "神道十三派",
+    "seq": 2246230,
+    "term": "神道十三派",
+    "reading": "しんとうじゅうさんぱ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "the thirteen sects of Sect Shinto (Fuso-kyo, Taisha-kyo, Jikko-kyo, Konko-kyo, Kurozumi-kyo, Misogi-kyo, Ontake-kyo, Shinri-kyo, Shinshu-kyo, Shinto Shusei-ha, Shinto Taikyo, Taisei-kyo, Tenri-kyo)"
+    ],
+    "xr": [
+      "Sect Shintō"
+    ],
+    "g_th": [
+      "นิกายชินโตทั้งสิบสามสำนัก"
+    ],
+    "xr_th": [
+      "ชินโตนิกายต่าง ๆ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1380,
+    "entry_key": "伊勢神道",
+    "seq": 2246240,
+    "term": "伊勢神道",
+    "reading": "いせしんとう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Ise Shinto (school of Shinto established the Watarai family priests of Ise Jingu's Outer Shrine)"
+    ],
+    "g_th": [
+      "อิเสะชินโต สำนักชินโตที่ก่อตั้งโดยตระกูลนักบวชวาตาราอิแห่งศาลเจ้าชั้นนอกอิเสะจิงกู"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1382,
+    "entry_key": "吉田神道",
+    "seq": 2246250,
+    "term": "吉田神道",
+    "reading": "よしだしんとう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Yoshida Shinto"
+    ],
+    "ig": [
+      "fusion of Shinto, Buddhism, Confucianism and Taoism stressing traditional Japanese elements"
+    ],
+    "g_th": [
+      "โยชิดะชินโต"
+    ],
+    "ig_th": [
+      "การผสมชินโต พุทธ ขงจื๊อ และเต๋า โดยเน้นองค์ประกอบดั้งเดิมของญี่ปุ่น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1384,
+    "entry_key": "垂加神道",
+    "seq": 2246260,
+    "term": "垂加神道",
+    "reading": "すいかしんとう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Suika Shinto (fusion of Shinto with Chinese elements, esp. neo-Confucianism)",
+      "Shidemasu Shinto"
+    ],
+    "g_th": [
+      "ซุยกะชินโต การผสมชินโตกับแนวคิดจีน โดยเฉพาะขงจื๊อใหม่",
+      "ชิเดมาสุชินโต"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1385,
+    "entry_key": "垂加神道",
+    "seq": 2246260,
+    "term": "垂加神道",
+    "reading": "しでますしんとう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Suika Shinto (fusion of Shinto with Chinese elements, esp. neo-Confucianism)",
+      "Shidemasu Shinto"
+    ],
+    "g_th": [
+      "ซุยกะชินโต การผสมชินโตกับแนวคิดจีน โดยเฉพาะขงจื๊อใหม่",
+      "ชิเดมาสุชินโต"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1387,
+    "entry_key": "吉川神道",
+    "seq": 2246270,
+    "term": "吉川神道",
+    "reading": "よしかわしんとう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Yoshikawa Shinto (Confucianist form of Shinto, stripped of Buddhist influence)"
+    ],
+    "g_th": [
+      "โยชิคาวะชินโต ชินโตแนวขงจื๊อที่ตัดอิทธิพลพุทธออก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1389,
+    "entry_key": "日吉神道",
+    "seq": 2246280,
+    "term": "日吉神道",
+    "reading": "ひえしんとう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Hie Shinto (form of Shinto heavily influenced by Tendai)"
+    ],
+    "xr": [
+      "Sannou Ichijitsu Shinto (alt. name for Hie Shinto; form of Shinto heavily influenced by Tendai)"
+    ],
+    "g_th": [
+      "ฮิเอะชินโต ชินโตที่ได้รับอิทธิพลจากเท็นไดอย่างมาก"
+    ],
+    "xr_th": [
+      "ซันโนอิจิจิตสึชินโต อีกชื่อของฮิเอะชินโต"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1391,
+    "entry_key": "山王一実神道",
+    "seq": 2246290,
+    "term": "山王一実神道",
+    "reading": "さんのういちじつしんとう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Sannou Ichijitsu Shinto (alt. name for Hie Shinto; form of Shinto heavily influenced by Tendai)"
+    ],
+    "xr": [
+      "Hie Shinto (form of Shinto heavily influenced by Tendai)"
+    ],
+    "g_th": [
+      "ซันโนอิจิจิตสึชินโต อีกชื่อของฮิเอะชินโต"
+    ],
+    "xr_th": [
+      "ฮิเอะชินโต ชินโตที่ได้รับอิทธิพลจากเท็นไดอย่างมาก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1395,
+    "entry_key": "一実神道",
+    "seq": 2246300,
+    "term": "一実神道",
+    "reading": "いちじつしんとう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Ichijitsu Shinto (alt. name for Hie Shinto; form of Shinto heavily influenced by Tendai)"
+    ],
+    "xr": [
+      "Sannou Ichijitsu Shinto (alt. name for Hie Shinto; form of Shinto heavily influenced by Tendai)"
+    ],
+    "g_th": [
+      "อิจิจิตสึชินโต อีกชื่อของฮิเอะชินโต"
+    ],
+    "xr_th": [
+      "ซันโนอิจิจิตสึชินโต อีกชื่อของฮิเอะชินโต"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1399,
+    "entry_key": "天台神道",
+    "seq": 2246310,
+    "term": "天台神道",
+    "reading": "てんだいしんとう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Tendai Shinto (alt. name for Hie Shinto; form of Shinto heavily influenced by Tendai)"
+    ],
+    "xr": [
+      "Hie Shinto (form of Shinto heavily influenced by Tendai)"
+    ],
+    "g_th": [
+      "เท็นไดชินโต อีกชื่อของฮิเอะชินโต"
+    ],
+    "xr_th": [
+      "ฮิเอะชินโต ชินโตที่ได้รับอิทธิพลจากเท็นไดอย่างมาก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1403,
+    "entry_key": "吾兄",
+    "seq": 2246320,
+    "term": "吾兄",
+    "reading": "あせ",
+    "pos": [
+      "pn"
+    ],
+    "g": [
+      "you (referring to a male)"
+    ],
+    "g_th": [
+      "คุณ (ใช้เรียกผู้ชาย)"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1404,
+    "entry_key": "吾兄",
+    "seq": 2246320,
+    "term": "吾兄",
+    "reading": "あそ",
+    "pos": [
+      "pn"
+    ],
+    "g": [
+      "you (referring to a male)"
+    ],
+    "g_th": [
+      "คุณ (ใช้เรียกผู้ชาย)"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1405,
+    "entry_key": "吾兄",
+    "seq": 2246320,
+    "term": "吾兄",
+    "reading": "ごけい",
+    "pos": [
+      "pn"
+    ],
+    "g": [
+      "you (referring to a male)"
+    ],
+    "g_th": [
+      "คุณ (ใช้เรียกผู้ชาย)"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1406,
+    "entry_key": "四手の木",
+    "seq": 2246330,
+    "term": "四手の木",
+    "reading": "しでのき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "loose-flowered hornbeam (Carpinus laxiflora)"
+    ],
+    "xr": [
+      "loose-flowered hornbeam (Carpinus laxiflora); akashide"
+    ],
+    "g_th": [
+      "ต้นฮอร์นบีมดอกโปร่ง"
+    ],
+    "xr_th": [
+      "ต้นฮอร์นบีมดอกโปร่ง หรืออากาชิเดะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1407,
+    "entry_key": "犬四手",
+    "seq": 2246340,
+    "term": "犬四手",
+    "reading": "いぬしで",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Chonowski's hornbeam (Carpinus tschonoskii)"
+    ],
+    "g_th": [
+      "ต้นฮอร์นบีมชอโนสกี"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1408,
+    "entry_key": "イヌシデ",
+    "seq": 2246340,
+    "term": "イヌシデ",
+    "reading": "イヌシデ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Chonowski's hornbeam (Carpinus tschonoskii)"
+    ],
+    "g_th": [
+      "ต้นฮอร์นบีมชอโนสกี"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1409,
+    "entry_key": "熊四手",
+    "seq": 2246350,
+    "term": "熊四手",
+    "reading": "くましで",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Japanese hornbeam (Carpinus japonica)"
+    ],
+    "g_th": [
+      "ต้นฮอร์นบีมญี่ปุ่น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1410,
+    "entry_key": "クマシデ",
+    "seq": 2246350,
+    "term": "クマシデ",
+    "reading": "クマシデ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Japanese hornbeam (Carpinus japonica)"
+    ],
+    "g_th": [
+      "ต้นฮอร์นบีมญี่ปุ่น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1411,
+    "entry_key": "晋",
+    "seq": 2246360,
+    "term": "晋",
+    "reading": "しん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Jin dynasty (of China; 265-420 CE)",
+      "Chin dynasty"
+    ],
+    "xr": [
+      "Western Jin dynasty (of China; 265-317 CE); Western Chin dynasty",
+      "Eastern Jin dynasty (of China; 317-420 CE); Eastern Chin dynasty"
+    ],
+    "g_th": [
+      "ราชวงศ์จิ้นของจีน ค.ศ. 265–420",
+      "ราชวงศ์จิ้น"
+    ],
+    "xr_th": [
+      "ราชวงศ์จิ้นตะวันตกของจีน ค.ศ. 265–317",
+      "ราชวงศ์จิ้นตะวันออกของจีน ค.ศ. 317–420"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1412,
+    "entry_key": "晋",
+    "seq": 2246360,
+    "term": "晋",
+    "reading": "すすむしん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Jin dynasty (of China; 265-420 CE)",
+      "Chin dynasty"
+    ],
+    "xr": [
+      "Western Jin dynasty (of China; 265-317 CE); Western Chin dynasty",
+      "Eastern Jin dynasty (of China; 317-420 CE); Eastern Chin dynasty"
+    ],
+    "g_th": [
+      "ราชวงศ์จิ้นของจีน ค.ศ. 265–420",
+      "ราชวงศ์จิ้น"
+    ],
+    "xr_th": [
+      "ราชวงศ์จิ้นตะวันตกของจีน ค.ศ. 265–317",
+      "ราชวงศ์จิ้นตะวันออกของจีน ค.ศ. 317–420"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1414,
+    "entry_key": "西晋",
+    "seq": 2246370,
+    "term": "西晋",
+    "reading": "せいしん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Western Jin dynasty (of China; 265-317 CE)",
+      "Western Chin dynasty"
+    ],
+    "xr": [
+      "Jin dynasty (of China; 265-420 CE); Chin dynasty"
+    ],
+    "g_th": [
+      "ราชวงศ์จิ้นตะวันตกของจีน ค.ศ. 265–317",
+      "ราชวงศ์จิ้นตะวันตก"
+    ],
+    "xr_th": [
+      "ราชวงศ์จิ้นของจีน ค.ศ. 265–420"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1416,
+    "entry_key": "東晋",
+    "seq": 2246380,
+    "term": "東晋",
+    "reading": "とうしん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Eastern Jin dynasty (of China; 317-420 CE)",
+      "Eastern Chin dynasty"
+    ],
+    "xr": [
+      "Jin dynasty (of China; 265-420 CE); Chin dynasty"
+    ],
+    "g_th": [
+      "ราชวงศ์จิ้นตะวันออกของจีน ค.ศ. 317–420",
+      "ราชวงศ์จิ้นตะวันออก"
+    ],
+    "xr_th": [
+      "ราชวงศ์จิ้นของจีน ค.ศ. 265–420"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1418,
+    "entry_key": "要治療",
+    "seq": 2246390,
+    "term": "要治療",
+    "reading": "ようちりょう",
+    "pos": [
+      "exp"
+    ],
+    "g": [
+      "requiring medical treatment"
+    ],
+    "g_th": [
+      "ต้องได้รับการรักษาพยาบาล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1419,
+    "entry_key": "貧する",
+    "seq": 2246410,
+    "term": "貧する",
+    "reading": "ひんする",
+    "pos": [
+      "vs-s",
+      "vi"
+    ],
+    "g": [
+      "to become poor",
+      "to be poor"
+    ],
+    "g_th": [
+      "กลายเป็นคนยากจน",
+      "ยากจน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1420,
+    "entry_key": "楚",
+    "seq": 2246420,
+    "term": "楚",
+    "reading": "すわえ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "switch (long, slender shoot of a tree)",
+      "switch (cane used for flogging)"
+    ],
+    "g_th": [
+      "กิ่งไม้ยาวเรียว",
+      "หวายสำหรับเฆี่ยน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1421,
+    "entry_key": "楉",
+    "seq": 2246420,
+    "term": "楉",
+    "reading": "すわえ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "switch (long, slender shoot of a tree)",
+      "switch (cane used for flogging)"
+    ],
+    "g_th": [
+      "กิ่งไม้ยาวเรียว",
+      "หวายสำหรับเฆี่ยน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1422,
+    "entry_key": "杪",
+    "seq": 2246420,
+    "term": "杪",
+    "reading": "すわえ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "switch (long, slender shoot of a tree)",
+      "switch (cane used for flogging)"
+    ],
+    "g_th": [
+      "กิ่งไม้ยาวเรียว",
+      "หวายสำหรับเฆี่ยน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1423,
+    "entry_key": "楚",
+    "seq": 2246420,
+    "term": "楚",
+    "reading": "ずわえ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "switch (long, slender shoot of a tree)",
+      "switch (cane used for flogging)"
+    ],
+    "g_th": [
+      "กิ่งไม้ยาวเรียว",
+      "หวายสำหรับเฆี่ยน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1424,
+    "entry_key": "楉",
+    "seq": 2246420,
+    "term": "楉",
+    "reading": "ずわえ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "switch (long, slender shoot of a tree)",
+      "switch (cane used for flogging)"
+    ],
+    "g_th": [
+      "กิ่งไม้ยาวเรียว",
+      "หวายสำหรับเฆี่ยน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1425,
+    "entry_key": "杪",
+    "seq": 2246420,
+    "term": "杪",
+    "reading": "ずわえ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "switch (long, slender shoot of a tree)",
+      "switch (cane used for flogging)"
+    ],
+    "g_th": [
+      "กิ่งไม้ยาวเรียว",
+      "หวายสำหรับเฆี่ยน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1426,
+    "entry_key": "楚",
+    "seq": 2246420,
+    "term": "楚",
+    "reading": "すわい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "switch (long, slender shoot of a tree)",
+      "switch (cane used for flogging)"
+    ],
+    "g_th": [
+      "กิ่งไม้ยาวเรียว",
+      "หวายสำหรับเฆี่ยน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1427,
+    "entry_key": "楚",
+    "seq": 2246420,
+    "term": "楚",
+    "reading": "ずわい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "switch (long, slender shoot of a tree)",
+      "switch (cane used for flogging)"
+    ],
+    "g_th": [
+      "กิ่งไม้ยาวเรียว",
+      "หวายสำหรับเฆี่ยน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1428,
+    "entry_key": "現在分詞",
+    "seq": 2246430,
+    "term": "現在分詞",
+    "reading": "げんざいぶんし",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "present participle"
+    ],
+    "ex": [
+      {
+        "ja": "進行形の文では、動詞のing形、つまり現在分詞となります。",
+        "en": "In a progressive tense sentence it becomes the -ing form verb, that is the present participle."
+      }
+    ],
+    "g_th": [
+      "กริยารูปปัจจุบันที่เติมส่วนลงท้ายแสดงการกระทำต่อเนื่อง"
+    ],
+    "ex_th": [
+      "ในประโยคกาลกำลังกระทำ กริยาจะเปลี่ยนเป็นรูปที่เติมส่วนลงท้ายแสดงการกระทำต่อเนื่อง ซึ่งเรียกว่ากริยารูปปัจจุบัน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1429,
+    "entry_key": "関代",
+    "seq": 2246440,
+    "term": "関代",
+    "reading": "かんだい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "relative pronoun"
+    ],
+    "xr": [
+      "relative pronoun"
+    ],
+    "g_th": [
+      "สรรพนามเชื่อมความสัมพันธ์"
+    ],
+    "xr_th": [
+      "สรรพนามเชื่อมความสัมพันธ์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1431,
+    "entry_key": "関副",
+    "seq": 2246450,
+    "term": "関副",
+    "reading": "かんふく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "relative adverb"
+    ],
+    "xr": [
+      "relative adverb"
+    ],
+    "g_th": [
+      "กริยาวิเศษณ์เชื่อมความสัมพันธ์"
+    ],
+    "xr_th": [
+      "กริยาวิเศษณ์เชื่อมความสัมพันธ์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1433,
+    "entry_key": "強調構文",
+    "seq": 2246460,
+    "term": "強調構文",
+    "reading": "きょうちょうこうぶん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "emphatic (sentence) construction"
+    ],
+    "g_th": [
+      "โครงสร้างประโยคเน้นย้ำ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1434,
+    "entry_key": "形式主語",
+    "seq": 2246470,
+    "term": "形式主語",
+    "reading": "けいしきしゅご",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "formal subject"
+    ],
+    "g_th": [
+      "ประธานรูปแบบ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1435,
+    "entry_key": "春婦",
+    "seq": 2246480,
+    "term": "春婦",
+    "reading": "しゅんぷ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "prostitute"
+    ],
+    "xr": [
+      "prostitute"
+    ],
+    "g_th": [
+      "โสเภณี"
+    ],
+    "xr_th": [
+      "โสเภณี"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1436,
+    "entry_key": "祝い箸",
+    "seq": 2246490,
+    "term": "祝い箸",
+    "reading": "いわいばし",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "festive chopsticks",
+      "thick round chopsticks used on festive occasions"
+    ],
+    "g_th": [
+      "ตะเกียบสำหรับงานมงคล",
+      "ตะเกียบกลมหนาที่ใช้ในงานมงคล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1437,
+    "entry_key": "祝箸",
+    "seq": 2246490,
+    "term": "祝箸",
+    "reading": "いわいばし",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "festive chopsticks",
+      "thick round chopsticks used on festive occasions"
+    ],
+    "g_th": [
+      "ตะเกียบสำหรับงานมงคล",
+      "ตะเกียบกลมหนาที่ใช้ในงานมงคล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1441,
+    "entry_key": "抜け目のない",
+    "seq": 2246520,
+    "term": "抜け目のない",
+    "reading": "ぬけめのない",
+    "pos": [
+      "exp",
+      "adj-i"
+    ],
+    "g": [
+      "shrewd",
+      "astute",
+      "cunning",
+      "alert"
+    ],
+    "xr": [
+      "shrewd; astute; cunning; alert",
+      "shrewd; astute; cunning; alert"
+    ],
+    "ex": [
+      {
+        "ja": "それは抜け目のないやり方だった。",
+        "en": "That was a nifty way of doing it."
+      }
+    ],
+    "g_th": [
+      "เฉียบแหลม",
+      "เฉียบแหลม",
+      "เจ้าเล่ห์",
+      "ตื่นตัว"
+    ],
+    "xr_th": [
+      "เฉียบแหลม; หลักแหลม; เจ้าเล่ห์; ตื่นตัว",
+      "เฉียบแหลม; หลักแหลม; เจ้าเล่ห์; ตื่นตัว"
+    ],
+    "ex_th": [
+      "นั่นเป็นวิธีทำที่ฉลาดดี"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1445,
+    "entry_key": "抜け目がない",
+    "seq": 2246530,
+    "term": "抜け目がない",
+    "reading": "ぬけめがない",
+    "pos": [
+      "exp",
+      "adj-i"
+    ],
+    "g": [
+      "shrewd",
+      "astute",
+      "cunning",
+      "alert"
+    ],
+    "xr": [
+      "shrewd; astute; cunning; alert",
+      "shrewd; astute; cunning; alert"
+    ],
+    "ex": [
+      {
+        "ja": "トムは誠実というより抜け目がない。",
+        "en": "Tom is more clever than honest."
+      }
+    ],
+    "g_th": [
+      "เฉียบแหลม",
+      "เฉียบแหลม",
+      "เจ้าเล่ห์",
+      "ตื่นตัว"
+    ],
+    "xr_th": [
+      "เฉียบแหลม; หลักแหลม; เจ้าเล่ห์; ตื่นตัว",
+      "เฉียบแหลม; หลักแหลม; เจ้าเล่ห์; ตื่นตัว"
+    ],
+    "ex_th": [
+      "ทอมฉลาดมากกว่าจะซื่อสัตย์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1447,
+    "entry_key": "三重母音",
+    "seq": 2246540,
+    "term": "三重母音",
+    "reading": "さんじゅうぼいん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "triphthong"
+    ],
+    "g_th": [
+      "สระเลื่อนสามเสียง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1448,
+    "entry_key": "柱間",
+    "seq": 2246550,
+    "term": "柱間",
+    "reading": "はしらま",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "g": [
+      "bay (space or distance between two pillars)"
+    ],
+    "g_th": [
+      "ช่วงระยะระหว่างเสาสองต้น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1449,
+    "entry_key": "六朝",
+    "seq": 2246560,
+    "term": "六朝",
+    "reading": "りくちょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Six Dynasties (of China: Eastern Wu, Eastern Jin, Song, Qi, Liang, Chen)",
+      "calligraphic style of the Six Dynasties period"
+    ],
+    "g_th": [
+      "หกราชวงศ์ของจีน ได้แก่ อู๋ตะวันออก จิ้นตะวันออก ซ่ง ฉี เหลียง และเฉิน",
+      "รูปแบบอักษรวิจิตรสมัยหกราชวงศ์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1450,
+    "entry_key": "六朝",
+    "seq": 2246560,
+    "term": "六朝",
+    "reading": "ろくちょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Six Dynasties (of China: Eastern Wu, Eastern Jin, Song, Qi, Liang, Chen)",
+      "calligraphic style of the Six Dynasties period"
+    ],
+    "g_th": [
+      "หกราชวงศ์ของจีน ได้แก่ อู๋ตะวันออก จิ้นตะวันออก ซ่ง ฉี เหลียง และเฉิน",
+      "รูปแบบอักษรวิจิตรสมัยหกราชวงศ์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1451,
+    "entry_key": "陽明学",
+    "seq": 2246570,
+    "term": "陽明学",
+    "reading": "ようめいがく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Yangmingism (school of neo-Confucianism based on the teachings of Wang Yangming)",
+      "School of Mind"
+    ],
+    "g_th": [
+      "ลัทธิหยางหมิง สำนักขงจื๊อใหม่ตามคำสอนของหวังหยางหมิง",
+      "สำนักจิต"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1453,
+    "entry_key": "カオリン",
+    "seq": 2246580,
+    "term": "カオリン",
+    "reading": "カオリン",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "kaolin",
+      "china clay"
+    ],
+    "g_th": [
+      "ดินขาว",
+      "ดินขาว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1454,
+    "entry_key": "カオリナイト",
+    "seq": 2246590,
+    "term": "カオリナイト",
+    "reading": "カオリナイト",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "kaolinite"
+    ],
+    "g_th": [
+      "แร่เคโอลิไนต์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1455,
+    "entry_key": "マイセン磁器",
+    "seq": 2246610,
+    "term": "マイセン磁器",
+    "reading": "マイセンじき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Meissen porcelain"
+    ],
+    "g_th": [
+      "เครื่องลายครามไมเซิน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1457,
+    "entry_key": "セーブル磁器",
+    "seq": 2246620,
+    "term": "セーブル磁器",
+    "reading": "セーブルじき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Sevres porcelain"
+    ],
+    "g_th": [
+      "เครื่องลายครามเซฟร์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1459,
+    "entry_key": "セーブル",
+    "seq": 2246630,
+    "term": "セーブル",
+    "reading": "セーブル",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "sable"
+    ],
+    "xr": [
+      "sable (Martes zibellina)"
+    ],
+    "g_th": [
+      "เซเบิล"
+    ],
+    "xr_th": [
+      "เซเบิล สัตว์เลี้ยงลูกด้วยนมชนิดหนึ่ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1460,
+    "entry_key": "アルミナ磁器",
+    "seq": 2246640,
+    "term": "アルミナ磁器",
+    "reading": "アルミナじき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "alumina porcelain"
+    ],
+    "g_th": [
+      "เครื่องลายครามอะลูมินา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1462,
+    "entry_key": "骨灰磁器",
+    "seq": 2246650,
+    "term": "骨灰磁器",
+    "reading": "こっかいじき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "bone porcelain",
+      "bone china"
+    ],
+    "xr": [
+      "bone china"
+    ],
+    "g_th": [
+      "เครื่องกระเบื้องโบนไชน่า",
+      "เครื่องกระเบื้องโบนไชน่า"
+    ],
+    "xr_th": [
+      "เครื่องกระเบื้องโบนไชน่า"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1464,
+    "entry_key": "ボーンチャイナ",
+    "seq": 2246660,
+    "term": "ボーンチャイナ",
+    "reading": "ボーンチャイナ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "bone china"
+    ],
+    "g_th": [
+      "เครื่องกระเบื้องโบนไชน่า"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1465,
+    "entry_key": "ボーン・チャイナ",
+    "seq": 2246660,
+    "term": "ボーン・チャイナ",
+    "reading": "ボーン・チャイナ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "bone china"
+    ],
+    "g_th": [
+      "เครื่องกระเบื้องโบนไชน่า"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1466,
+    "entry_key": "がしんたれ",
+    "seq": 2246670,
+    "term": "がしんたれ",
+    "reading": "がしんたれ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "good-for-nothing",
+      "bum",
+      "loser",
+      "coward"
+    ],
+    "g_th": [
+      "ไร้ประโยชน์",
+      "ก้น",
+      "คนขี้แพ้",
+      "คนขี้ขลาด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1467,
+    "entry_key": "国立医薬品食品衛生研究所",
+    "seq": 2246680,
+    "term": "国立医薬品食品衛生研究所",
+    "reading": "こくりついやくひんしょくひんえいせいけんきゅうじょ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "National Institute of Health Sciences",
+      "NIHS"
+    ],
+    "g_th": [
+      "สถาบันวิทยาศาสตร์สุขภาพแห่งชาติ",
+      "สถาบันวิทยาศาสตร์สุขภาพแห่งชาติ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1499,
+    "entry_key": "眠りにつく",
+    "seq": 2246690,
+    "term": "眠りにつく",
+    "reading": "ねむりにつく",
+    "pos": [
+      "exp",
+      "v5k"
+    ],
+    "g": [
+      "to fall asleep"
+    ],
+    "ex": [
+      {
+        "ja": "トムはもう３時間もの間、眠りにつこうと悪戦苦闘しています。",
+        "en": "Poor Tom's been trying to get to sleep for three hours now."
+      }
+    ],
+    "g_th": [
+      "หลับไป"
+    ],
+    "ex_th": [
+      "ทอมน่าสงสาร พยายามข่มตานอนมาสามชั่วโมงแล้ว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1500,
+    "entry_key": "眠りに付く",
+    "seq": 2246690,
+    "term": "眠りに付く",
+    "reading": "ねむりにつく",
+    "pos": [
+      "exp",
+      "v5k"
+    ],
+    "g": [
+      "to fall asleep"
+    ],
+    "ex": [
+      {
+        "ja": "トムはもう３時間もの間、眠りにつこうと悪戦苦闘しています。",
+        "en": "Poor Tom's been trying to get to sleep for three hours now."
+      }
+    ],
+    "g_th": [
+      "หลับไป"
+    ],
+    "ex_th": [
+      "ทอมน่าสงสาร พยายามข่มตานอนมาสามชั่วโมงแล้ว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1501,
+    "entry_key": "眠りに就く",
+    "seq": 2246690,
+    "term": "眠りに就く",
+    "reading": "ねむりにつく",
+    "pos": [
+      "exp",
+      "v5k"
+    ],
+    "g": [
+      "to fall asleep"
+    ],
+    "ex": [
+      {
+        "ja": "トムはもう３時間もの間、眠りにつこうと悪戦苦闘しています。",
+        "en": "Poor Tom's been trying to get to sleep for three hours now."
+      }
+    ],
+    "g_th": [
+      "หลับไป"
+    ],
+    "ex_th": [
+      "ทอมน่าสงสาร พยายามข่มตานอนมาสามชั่วโมงแล้ว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1502,
+    "entry_key": "眠りに着く",
+    "seq": 2246690,
+    "term": "眠りに着く",
+    "reading": "ねむりにつく",
+    "pos": [
+      "exp",
+      "v5k"
+    ],
+    "g": [
+      "to fall asleep"
+    ],
+    "ex": [
+      {
+        "ja": "トムはもう３時間もの間、眠りにつこうと悪戦苦闘しています。",
+        "en": "Poor Tom's been trying to get to sleep for three hours now."
+      }
+    ],
+    "g_th": [
+      "หลับไป"
+    ],
+    "ex_th": [
+      "ทอมน่าสงสาร พยายามข่มตานอนมาสามชั่วโมงแล้ว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1503,
+    "entry_key": "眠りに落ちる",
+    "seq": 2246700,
+    "term": "眠りに落ちる",
+    "reading": "ねむりにおちる",
+    "pos": [
+      "exp",
+      "v1"
+    ],
+    "g": [
+      "to fall asleep"
+    ],
+    "ex": [
+      {
+        "ja": "床につくとすぐに彼は眠りにおちた。",
+        "en": "On going to bed, he fell asleep."
+      }
+    ],
+    "g_th": [
+      "หลับไป"
+    ],
+    "ex_th": [
+      "พอเข้านอน เขาก็หลับไป"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1504,
+    "entry_key": "皇祚",
+    "seq": 2246710,
+    "term": "皇祚",
+    "reading": "こうそ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "rank of emperor",
+      "the imperial throne"
+    ],
+    "g_th": [
+      "ตำแหน่งจักรพรรดิ",
+      "บัลลังก์จักรพรรดิ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1505,
+    "entry_key": "尾の身",
+    "seq": 2246720,
+    "term": "尾の身",
+    "reading": "おのみ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "whale tail"
+    ],
+    "g_th": [
+      "หางปลาวาฬ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1506,
+    "entry_key": "尾肉",
+    "seq": 2246730,
+    "term": "尾肉",
+    "reading": "おにく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "whale tail"
+    ],
+    "xr": [
+      "whale tail"
+    ],
+    "g_th": [
+      "หางปลาวาฬ"
+    ],
+    "xr_th": [
+      "หางปลาวาฬ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1507,
+    "entry_key": "カナディアンベーコン",
+    "seq": 2246740,
+    "term": "カナディアンベーコン",
+    "reading": "カナディアンベーコン",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Canadian bacon"
+    ],
+    "g_th": [
+      "เบคอนแคนาดา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1508,
+    "entry_key": "カナディアン・ベーコン",
+    "seq": 2246740,
+    "term": "カナディアン・ベーコン",
+    "reading": "カナディアン・ベーコン",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Canadian bacon"
+    ],
+    "g_th": [
+      "เบคอนแคนาดา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1509,
+    "entry_key": "ショルダーベーコン",
+    "seq": 2246750,
+    "term": "ショルダーベーコン",
+    "reading": "ショルダーベーコン",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "shoulder bacon"
+    ],
+    "g_th": [
+      "เบคอนส่วนไหล่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1510,
+    "entry_key": "ショルダー・ベーコン",
+    "seq": 2246750,
+    "term": "ショルダー・ベーコン",
+    "reading": "ショルダー・ベーコン",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "shoulder bacon"
+    ],
+    "g_th": [
+      "เบคอนส่วนไหล่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1511,
+    "entry_key": "足触り",
+    "seq": 2246760,
+    "term": "足触り",
+    "reading": "あしざわり",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "feel (to the foot)",
+      "feel (underfoot)"
+    ],
+    "ex": [
+      {
+        "ja": "このカーペットは足ざわりが良い。",
+        "en": "This carpet feels nice."
+      }
+    ],
+    "g_th": [
+      "สัมผัสเมื่อเหยียบ",
+      "สัมผัสใต้ฝ่าเท้า"
+    ],
+    "ex_th": [
+      "พรมผืนนี้สัมผัสนุ่มดี"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1512,
+    "entry_key": "足ざわり",
+    "seq": 2246760,
+    "term": "足ざわり",
+    "reading": "あしざわり",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "feel (to the foot)",
+      "feel (underfoot)"
+    ],
+    "ex": [
+      {
+        "ja": "このカーペットは足ざわりが良い。",
+        "en": "This carpet feels nice."
+      }
+    ],
+    "g_th": [
+      "สัมผัสเมื่อเหยียบ",
+      "สัมผัสใต้ฝ่าเท้า"
+    ],
+    "ex_th": [
+      "พรมผืนนี้สัมผัสนุ่มดี"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1514,
+    "entry_key": "せざる得ない",
+    "seq": 2246770,
+    "term": "せざる得ない",
+    "reading": "せざるえない",
+    "pos": [
+      "exp",
+      "adj-i"
+    ],
+    "g": [
+      "cannot avoid doing",
+      "cannot help but (do)",
+      "is compelled to do",
+      "(feel) obliged to (do)",
+      "has to do"
+    ],
+    "xr": [
+      "not; un-",
+      "cannot avoid doing; cannot help but (do); is compelled to do; (feel) obliged to (do); has to do"
+    ],
+    "ex": [
+      {
+        "ja": "彼は書類に署名せざるを得なかった。",
+        "en": "He was forced to sign the document."
+      }
+    ],
+    "g_th": [
+      "หลีกเลี่ยงการทำไม่ได้",
+      "อดไม่ได้ที่จะ (ทำ)",
+      "ถูกบังคับให้ทำ",
+      "รู้สึกจำเป็นต้อง (ทำ)",
+      "จำเป็นต้องทำ"
+    ],
+    "xr_th": [
+      "ไม่; คำเติมหน้าแสดงความหมายปฏิเสธ",
+      "หลีกเลี่ยงไม่ได้; อดไม่ได้ที่จะทำ; ถูกบังคับให้ทำ; รู้สึกจำเป็นต้องทำ; ต้องทำ"
+    ],
+    "ex_th": [
+      "เขาถูกบังคับให้ลงนามในเอกสาร"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1515,
+    "entry_key": "ペン皿",
+    "seq": 2246780,
+    "term": "ペン皿",
+    "reading": "ペンざら",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "pen tray"
+    ],
+    "ex": [
+      {
+        "ja": "彼は妹に素敵なペン皿を作ってあげた。",
+        "en": "He made his sister a nice pen tray."
+      }
+    ],
+    "g_th": [
+      "ถาดวางปากกา"
+    ],
+    "ex_th": [
+      "เขาทำถาดวางปากกาสวย ๆ ให้พี่สาว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1516,
+    "entry_key": "ころコンベア",
+    "seq": 2246790,
+    "term": "ころコンベア",
+    "reading": "ころコンベア",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "roller conveyor",
+      "roller way",
+      "roller path"
+    ],
+    "g_th": [
+      "สายพานลำเลียงลูกกลิ้ง",
+      "ทางวิ่งลูกกลิ้ง",
+      "ทางวิ่งลูกกลิ้ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1517,
+    "entry_key": "ころコンベヤ",
+    "seq": 2246790,
+    "term": "ころコンベヤ",
+    "reading": "ころコンベヤ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "roller conveyor",
+      "roller way",
+      "roller path"
+    ],
+    "g_th": [
+      "สายพานลำเลียงลูกกลิ้ง",
+      "ทางวิ่งลูกกลิ้ง",
+      "ทางวิ่งลูกกลิ้ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1518,
+    "entry_key": "ロラコンベヤ",
+    "seq": 2246800,
+    "term": "ロラコンベヤ",
+    "reading": "ロラコンベヤ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "roller conveyor",
+      "roller way",
+      "roller path"
+    ],
+    "xr": [
+      "roller conveyor; roller way; roller path"
+    ],
+    "g_th": [
+      "สายพานลำเลียงลูกกลิ้ง",
+      "ทางวิ่งลูกกลิ้ง",
+      "ทางวิ่งลูกกลิ้ง"
+    ],
+    "xr_th": [
+      "สายพานลำเลียงลูกกลิ้ง; ทางวิ่งลูกกลิ้ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1519,
+    "entry_key": "ロラ・コンベヤ",
+    "seq": 2246800,
+    "term": "ロラ・コンベヤ",
+    "reading": "ロラ・コンベヤ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "roller conveyor",
+      "roller way",
+      "roller path"
+    ],
+    "xr": [
+      "roller conveyor; roller way; roller path"
+    ],
+    "g_th": [
+      "สายพานลำเลียงลูกกลิ้ง",
+      "ทางวิ่งลูกกลิ้ง",
+      "ทางวิ่งลูกกลิ้ง"
+    ],
+    "xr_th": [
+      "สายพานลำเลียงลูกกลิ้ง; ทางวิ่งลูกกลิ้ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1520,
+    "entry_key": "ころ",
+    "seq": 2246810,
+    "term": "ころ",
+    "reading": "ころ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "roller",
+      "runner",
+      "dried whale blubber"
+    ],
+    "xr": [
+      "roller conveyor; roller way; roller path",
+      "roller bearing"
+    ],
+    "g_th": [
+      "ลูกกลิ้ง",
+      "นักวิ่ง",
+      "ชั้นไขมันปลาวาฬแห้ง"
+    ],
+    "xr_th": [
+      "สายพานลำเลียงลูกกลิ้ง; ทางวิ่งลูกกลิ้ง",
+      "ตลับลูกปืนลูกกลิ้ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1521,
+    "entry_key": "ころ軸受",
+    "seq": 2246820,
+    "term": "ころ軸受",
+    "reading": "ころじくうけ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "roller bearing"
+    ],
+    "g_th": [
+      "ตลับลูกปืนลูกกลิ้ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1522,
+    "entry_key": "コロ軸受",
+    "seq": 2246820,
+    "term": "コロ軸受",
+    "reading": "コロじくうけ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "roller bearing"
+    ],
+    "g_th": [
+      "ตลับลูกปืนลูกกลิ้ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1523,
+    "entry_key": "ころ軸受け",
+    "seq": 2246820,
+    "term": "ころ軸受け",
+    "reading": "ころじくうけ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "roller bearing"
+    ],
+    "g_th": [
+      "ตลับลูกปืนลูกกลิ้ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1524,
+    "entry_key": "転軸受け",
+    "seq": 2246820,
+    "term": "転軸受け",
+    "reading": "ころじくうけ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "roller bearing"
+    ],
+    "g_th": [
+      "ตลับลูกปืนลูกกลิ้ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1525,
+    "entry_key": "転軸受",
+    "seq": 2246820,
+    "term": "転軸受",
+    "reading": "ころじくうけ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "roller bearing"
+    ],
+    "g_th": [
+      "ตลับลูกปืนลูกกลิ้ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1528,
+    "entry_key": "ローンテニス",
+    "seq": 2246830,
+    "term": "ローンテニス",
+    "reading": "ローンテニス",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "lawn tennis"
+    ],
+    "g_th": [
+      "เทนนิสสนามหญ้า"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1529,
+    "entry_key": "ローン・テニス",
+    "seq": 2246830,
+    "term": "ローン・テニス",
+    "reading": "ローン・テニス",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "lawn tennis"
+    ],
+    "g_th": [
+      "เทนนิสสนามหญ้า"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1530,
+    "entry_key": "興味ない",
+    "seq": 2246840,
+    "term": "興味ない",
+    "reading": "きょうみない",
+    "pos": [
+      "exp",
+      "adj-i"
+    ],
+    "g": [
+      "uninterested (in)",
+      "having no interest (in)"
+    ],
+    "ex": [
+      {
+        "ja": "護教論には興味ないんだ。",
+        "en": "I'm not interested in apologetics."
+      }
+    ],
+    "g_th": [
+      "ไม่สนใจ",
+      "ไม่สนใจ"
+    ],
+    "ex_th": [
+      "ฉันไม่สนใจคำแก้ต่าง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1531,
+    "entry_key": "興味無い",
+    "seq": 2246840,
+    "term": "興味無い",
+    "reading": "きょうみない",
+    "pos": [
+      "exp",
+      "adj-i"
+    ],
+    "g": [
+      "uninterested (in)",
+      "having no interest (in)"
+    ],
+    "ex": [
+      {
+        "ja": "護教論には興味ないんだ。",
+        "en": "I'm not interested in apologetics."
+      }
+    ],
+    "g_th": [
+      "ไม่สนใจ",
+      "ไม่สนใจ"
+    ],
+    "ex_th": [
+      "ฉันไม่สนใจคำแก้ต่าง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1532,
+    "entry_key": "舶",
+    "seq": 2246850,
+    "term": "舶",
+    "reading": "つむ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "large ship"
+    ],
+    "g_th": [
+      "เรือขนาดใหญ่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1533,
+    "entry_key": "艇",
+    "seq": 2246860,
+    "term": "艇",
+    "reading": "てい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "(small) boat"
+    ],
+    "g_th": [
+      "เรือลำเล็ก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1534,
+    "entry_key": "秤量",
+    "seq": 2246870,
+    "term": "秤量",
+    "reading": "ひょうりょう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "g": [
+      "measuring weight",
+      "weighing",
+      "maximum weight (on a scale)"
+    ],
+    "g_th": [
+      "การชั่งน้ำหนัก",
+      "การชั่งน้ำหนัก",
+      "น้ำหนักสูงสุดบนเครื่องชั่ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1535,
+    "entry_key": "秤量",
+    "seq": 2246870,
+    "term": "秤量",
+    "reading": "しょうりょう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "g": [
+      "measuring weight",
+      "weighing",
+      "maximum weight (on a scale)"
+    ],
+    "g_th": [
+      "การชั่งน้ำหนัก",
+      "การชั่งน้ำหนัก",
+      "น้ำหนักสูงสุดบนเครื่องชั่ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1536,
+    "entry_key": "称量",
+    "seq": 2246870,
+    "term": "称量",
+    "reading": "しょうりょう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "g": [
+      "measuring weight",
+      "weighing",
+      "maximum weight (on a scale)"
+    ],
+    "g_th": [
+      "การชั่งน้ำหนัก",
+      "การชั่งน้ำหนัก",
+      "น้ำหนักสูงสุดบนเครื่องชั่ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1538,
+    "entry_key": "バイ",
+    "seq": 2246880,
+    "term": "バイ",
+    "reading": "バイ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Japanese Babylon (Babylonia japonica)",
+      "Japanese ivory shell",
+      "spinning top (traditionally made from a Japanese Babylon shell)"
+    ],
+    "xr": [
+      "spinning top (traditionally made of Japanese Babylon shell)"
+    ],
+    "g_th": [
+      "หอยบาบิโลเนียญี่ปุ่น",
+      "หอยงาช้างญี่ปุ่น",
+      "ลูกข่างที่แต่เดิมทำจากเปลือกหอยบาบิโลเนียญี่ปุ่น"
+    ],
+    "xr_th": [
+      "ลูกข่างที่แต่เดิมทำจากเปลือกหอยบาบิโลเนียญี่ปุ่น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1539,
+    "entry_key": "貝",
+    "seq": 2246880,
+    "term": "貝",
+    "reading": "ばい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Japanese Babylon (Babylonia japonica)",
+      "Japanese ivory shell",
+      "spinning top (traditionally made from a Japanese Babylon shell)"
+    ],
+    "xr": [
+      "spinning top (traditionally made of Japanese Babylon shell)"
+    ],
+    "g_th": [
+      "หอยบาบิโลเนียญี่ปุ่น",
+      "หอยงาช้างญี่ปุ่น",
+      "ลูกข่างที่แต่เดิมทำจากเปลือกหอยบาบิโลเนียญี่ปุ่น"
+    ],
+    "xr_th": [
+      "ลูกข่างที่แต่เดิมทำจากเปลือกหอยบาบิโลเนียญี่ปุ่น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1540,
+    "entry_key": "貽貝",
+    "seq": 2246890,
+    "term": "貽貝",
+    "reading": "いがい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Korean mussel (Mytilus coruscus)"
+    ],
+    "g_th": [
+      "หอยแมลงภู่เกาหลี"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1541,
+    "entry_key": "イガイ",
+    "seq": 2246890,
+    "term": "イガイ",
+    "reading": "イガイ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Korean mussel (Mytilus coruscus)"
+    ],
+    "g_th": [
+      "หอยแมลงภู่เกาหลี"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1542,
+    "entry_key": "紫貝",
+    "seq": 2246900,
+    "term": "紫貝",
+    "reading": "むらさきがい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Soletellina diphos (species of clam)"
+    ],
+    "g_th": [
+      "หอยกาบชนิดหนึ่ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1543,
+    "entry_key": "ムラサキガイ",
+    "seq": 2246900,
+    "term": "ムラサキガイ",
+    "reading": "ムラサキガイ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Soletellina diphos (species of clam)"
+    ],
+    "g_th": [
+      "หอยกาบชนิดหนึ่ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1544,
+    "entry_key": "ロンダリング",
+    "seq": 2246910,
+    "term": "ロンダリング",
+    "reading": "ロンダリング",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "(money) laundering"
+    ],
+    "xr": [
+      "money laundering"
+    ],
+    "ex": [
+      {
+        "ja": "その土地はローンダリングした政治資金で購入されました。",
+        "en": "The property was purchased with laundered political money."
+      }
+    ],
+    "g_th": [
+      "การฟอกเงิน"
+    ],
+    "xr_th": [
+      "การฟอกเงิน"
+    ],
+    "ex_th": [
+      "ทรัพย์สินนั้นซื้อด้วยเงินการเมืองที่ผ่านการฟอก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1545,
+    "entry_key": "ローンダリング",
+    "seq": 2246910,
+    "term": "ローンダリング",
+    "reading": "ローンダリング",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "(money) laundering"
+    ],
+    "xr": [
+      "money laundering"
+    ],
+    "ex": [
+      {
+        "ja": "その土地はローンダリングした政治資金で購入されました。",
+        "en": "The property was purchased with laundered political money."
+      }
+    ],
+    "g_th": [
+      "การฟอกเงิน"
+    ],
+    "xr_th": [
+      "การฟอกเงิน"
+    ],
+    "ex_th": [
+      "ทรัพย์สินนั้นซื้อด้วยเงินการเมืองที่ผ่านการฟอก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1546,
+    "entry_key": "神経に障る",
+    "seq": 2246920,
+    "term": "神経に障る",
+    "reading": "しんけいにさわる",
+    "pos": [
+      "exp",
+      "v5r"
+    ],
+    "g": [
+      "to hit a nerve",
+      "to get on one's nerves"
+    ],
+    "xr": [
+      "to hurt one's feelings; to rub someone the wrong way"
+    ],
+    "ex": [
+      {
+        "ja": "彼女の声は私の神経にさわった。",
+        "en": "Her voice set my nerves on edge."
+      }
+    ],
+    "g_th": [
+      "กระทบจุดอ่อนไหว",
+      "ทำให้หงุดหงิด"
+    ],
+    "xr_th": [
+      "ทำให้เสียความรู้สึก; ทำให้ขุ่นเคือง"
+    ],
+    "ex_th": [
+      "เสียงของเธอทำให้ฉันหงุดหงิด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1547,
+    "entry_key": "神経にさわる",
+    "seq": 2246920,
+    "term": "神経にさわる",
+    "reading": "しんけいにさわる",
+    "pos": [
+      "exp",
+      "v5r"
+    ],
+    "g": [
+      "to hit a nerve",
+      "to get on one's nerves"
+    ],
+    "xr": [
+      "to hurt one's feelings; to rub someone the wrong way"
+    ],
+    "ex": [
+      {
+        "ja": "彼女の声は私の神経にさわった。",
+        "en": "Her voice set my nerves on edge."
+      }
+    ],
+    "g_th": [
+      "กระทบจุดอ่อนไหว",
+      "ทำให้หงุดหงิด"
+    ],
+    "xr_th": [
+      "ทำให้เสียความรู้สึก; ทำให้ขุ่นเคือง"
+    ],
+    "ex_th": [
+      "เสียงของเธอทำให้ฉันหงุดหงิด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1554,
+    "entry_key": "癇に障る",
+    "seq": 2246930,
+    "term": "癇に障る",
+    "reading": "かんにさわる",
+    "pos": [
+      "exp",
+      "v5r"
+    ],
+    "g": [
+      "to irritate",
+      "to offend",
+      "to provoke",
+      "to get on one's nerves"
+    ],
+    "xr": [
+      "to hurt one's feelings; to rub someone the wrong way"
+    ],
+    "ex": [
+      {
+        "ja": "彼の当てこすりはかんにさわる。",
+        "en": "His sarcasm galls me."
+      }
+    ],
+    "g_th": [
+      "ทำให้ระคายเคือง",
+      "ทำให้ขุ่นเคือง",
+      "ยั่วยุ",
+      "ทำให้หงุดหงิด"
+    ],
+    "xr_th": [
+      "ทำให้เสียความรู้สึก; ทำให้ขุ่นเคือง"
+    ],
+    "ex_th": [
+      "คำพูดประชดประชันของเขาทำให้ฉันขุ่นเคือง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1555,
+    "entry_key": "癇にさわる",
+    "seq": 2246930,
+    "term": "癇にさわる",
+    "reading": "かんにさわる",
+    "pos": [
+      "exp",
+      "v5r"
+    ],
+    "g": [
+      "to irritate",
+      "to offend",
+      "to provoke",
+      "to get on one's nerves"
+    ],
+    "xr": [
+      "to hurt one's feelings; to rub someone the wrong way"
+    ],
+    "ex": [
+      {
+        "ja": "彼の当てこすりはかんにさわる。",
+        "en": "His sarcasm galls me."
+      }
+    ],
+    "g_th": [
+      "ทำให้ระคายเคือง",
+      "ทำให้ขุ่นเคือง",
+      "ยั่วยุ",
+      "ทำให้หงุดหงิด"
+    ],
+    "xr_th": [
+      "ทำให้เสียความรู้สึก; ทำให้ขุ่นเคือง"
+    ],
+    "ex_th": [
+      "คำพูดประชดประชันของเขาทำให้ฉันขุ่นเคือง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1558,
+    "entry_key": "忍耐心",
+    "seq": 2246940,
+    "term": "忍耐心",
+    "reading": "にんたいしん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "endurance",
+      "perseverance",
+      "patience"
+    ],
+    "ex": [
+      {
+        "ja": "フレッドには忍耐心というものがまるでないから、彼のカンシャク玉を破裂させるのはわけもない。",
+        "en": "Fred has very little patience, and it doesn't take much to make him fly off the handle."
+      }
+    ],
+    "g_th": [
+      "ความอดทน",
+      "ความเพียร",
+      "ความอดทน"
+    ],
+    "ex_th": [
+      "เฟร็ดมีความอดทนน้อยมาก แค่เรื่องเล็กน้อยก็ทำให้เขาโมโหได้"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1559,
+    "entry_key": "タオルを投げる",
+    "seq": 2246950,
+    "term": "タオルを投げる",
+    "reading": "タオルをなげる",
+    "pos": [
+      "exp",
+      "v1"
+    ],
+    "g": [
+      "to throw in the towel"
+    ],
+    "g_th": [
+      "ยอมแพ้"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1560,
+    "entry_key": "赤目現象",
+    "seq": 2246960,
+    "term": "赤目現象",
+    "reading": "あかめげんしょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "red-eye effect"
+    ],
+    "g_th": [
+      "ปรากฏการณ์ตาแดง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1561,
+    "entry_key": "脈絡膜炎",
+    "seq": 2246970,
+    "term": "脈絡膜炎",
+    "reading": "みゃくらくまくえん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "choroiditis"
+    ],
+    "g_th": [
+      "เยื่อหุ้มหลอดเลือดชั้นกลางของตาอักเสบ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1562,
+    "entry_key": "娩出",
+    "seq": 2246980,
+    "term": "娩出",
+    "reading": "べんしゅつ",
+    "pos": [
+      "n",
+      "vs",
+      "vt",
+      "vi"
+    ],
+    "g": [
+      "expulsion (of a baby)"
+    ],
+    "g_th": [
+      "การคลอดทารกออกมา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1563,
+    "entry_key": "開錠",
+    "seq": 2246990,
+    "term": "開錠",
+    "reading": "かいじょう",
+    "pos": [
+      "n",
+      "vs",
+      "vt",
+      "vi"
+    ],
+    "g": [
+      "unlocking"
+    ],
+    "g_th": [
+      "การปลดล็อก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1564,
+    "entry_key": "解錠",
+    "seq": 2246990,
+    "term": "解錠",
+    "reading": "かいじょう",
+    "pos": [
+      "n",
+      "vs",
+      "vt",
+      "vi"
+    ],
+    "g": [
+      "unlocking"
+    ],
+    "g_th": [
+      "การปลดล็อก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1566,
+    "entry_key": "腹身",
+    "seq": 2247010,
+    "term": "腹身",
+    "reading": "はらみ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "skirt steak",
+      "meat cut from the diaphragm",
+      "belly meat (e.g. salmon)",
+      "peritoneal meat (e.g. chicken)"
+    ],
+    "g_th": [
+      "เนื้อกระบังลม",
+      "เนื้อส่วนกะบังลม",
+      "เนื้อส่วนท้อง เช่น ปลาแซลมอน",
+      "เนื้อส่วนเยื่อบุช่องท้อง เช่น ไก่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1567,
+    "entry_key": "ハラミ",
+    "seq": 2247010,
+    "term": "ハラミ",
+    "reading": "ハラミ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "skirt steak",
+      "meat cut from the diaphragm",
+      "belly meat (e.g. salmon)",
+      "peritoneal meat (e.g. chicken)"
+    ],
+    "g_th": [
+      "เนื้อกระบังลม",
+      "เนื้อส่วนกะบังลม",
+      "เนื้อส่วนท้อง เช่น ปลาแซลมอน",
+      "เนื้อส่วนเยื่อบุช่องท้อง เช่น ไก่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1568,
+    "entry_key": "初出場",
+    "seq": 2247020,
+    "term": "初出場",
+    "reading": "はつしゅつじょう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "g": [
+      "debut",
+      "first appearance"
+    ],
+    "g_th": [
+      "การเปิดตัว",
+      "การปรากฏตัวครั้งแรก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1569,
+    "entry_key": "孕み",
+    "seq": 2247030,
+    "term": "孕み",
+    "reading": "はらみ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "conception",
+      "pregnancy"
+    ],
+    "g_th": [
+      "การก่อรูปความคิด",
+      "การตั้งครรภ์"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1570,
+    "entry_key": "スカす",
+    "seq": 2247040,
+    "term": "スカす",
+    "reading": "スカす",
+    "pos": [
+      "v5s",
+      "vi"
+    ],
+    "g": [
+      "to be affected",
+      "to put on airs",
+      "to pose"
+    ],
+    "g_th": [
+      "ได้รับผลกระทบ",
+      "วางมาด",
+      "วางท่า"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1571,
+    "entry_key": "すかす",
+    "seq": 2247040,
+    "term": "すかす",
+    "reading": "すかす",
+    "pos": [
+      "v5s",
+      "vi"
+    ],
+    "g": [
+      "to be affected",
+      "to put on airs",
+      "to pose"
+    ],
+    "g_th": [
+      "ได้รับผลกระทบ",
+      "วางมาด",
+      "วางท่า"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1572,
+    "entry_key": "賺す",
+    "seq": 2247050,
+    "term": "賺す",
+    "reading": "すかす",
+    "pos": [
+      "v5s"
+    ],
+    "g": [
+      "to coax",
+      "to cajole",
+      "to humour (humor)",
+      "to wheedle"
+    ],
+    "g_th": [
+      "พูดหว่านล้อม",
+      "เกลี้ยกล่อม",
+      "เอาใจ",
+      "พูดออดอ้อน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1573,
+    "entry_key": "空かせる",
+    "seq": 2247060,
+    "term": "空かせる",
+    "reading": "すかせる",
+    "pos": [
+      "v1"
+    ],
+    "g": [
+      "to feel hungry",
+      "to get hungry"
+    ],
+    "n": [
+      "usu. 腹を..."
+    ],
+    "xr": [
+      "to feel hungry; to get hungry"
+    ],
+    "g_th": [
+      "รู้สึกหิว",
+      "หิว"
+    ],
+    "n_th": [
+      "โดยทั่วไปใช้ว่า 腹を..."
+    ],
+    "xr_th": [
+      "รู้สึกหิว; หิว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1574,
+    "entry_key": "空かす",
+    "seq": 2247070,
+    "term": "空かす",
+    "reading": "すかす",
+    "pos": [
+      "v5s"
+    ],
+    "g": [
+      "to feel hungry",
+      "to get hungry"
+    ],
+    "n": [
+      "usu. 腹を..."
+    ],
+    "xr": [
+      "to feel hungry; to get hungry"
+    ],
+    "g_th": [
+      "รู้สึกหิว",
+      "หิว"
+    ],
+    "n_th": [
+      "โดยทั่วไปใช้ว่า 腹を..."
+    ],
+    "xr_th": [
+      "รู้สึกหิว; หิว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1575,
+    "entry_key": "歯列弓",
+    "seq": 2247080,
+    "term": "歯列弓",
+    "reading": "しれつきゅう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "dental arch"
+    ],
+    "g_th": [
+      "แนวโค้งของฟัน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1577,
+    "entry_key": "お腹を空かせる",
+    "seq": 2247090,
+    "term": "お腹を空かせる",
+    "reading": "おなかをすかせる",
+    "pos": [
+      "exp",
+      "v1"
+    ],
+    "g": [
+      "to feel hungry",
+      "to get hungry"
+    ],
+    "ex": [
+      {
+        "ja": "お腹を空かせたその男は、食物をむさぼり食った。",
+        "en": "The starving man devoured the food."
+      }
+    ],
+    "g_th": [
+      "รู้สึกหิว",
+      "หิว"
+    ],
+    "ex_th": [
+      "ชายที่อดอยากกินอาหารอย่างตะกละตะกลาม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1578,
+    "entry_key": "腹を割る",
+    "seq": 2247100,
+    "term": "腹を割る",
+    "reading": "はらをわる",
+    "pos": [
+      "exp",
+      "v5r"
+    ],
+    "g": [
+      "to be frank",
+      "to drop all pretense"
+    ],
+    "g_th": [
+      "พูดตรง ๆ",
+      "เลิกเสแสร้ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1581,
+    "entry_key": "挿錠",
+    "seq": 2247110,
+    "term": "挿錠",
+    "reading": "さしじょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "bolt"
+    ],
+    "ex": [
+      {
+        "ja": "彼女は戸口と窓をさし錠で締めた。",
+        "en": "She bolted the doors and windows."
+      }
+    ],
+    "g_th": [
+      "กลอนประตู"
+    ],
+    "ex_th": [
+      "เธอลงกลอนประตูและหน้าต่าง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1582,
+    "entry_key": "さし錠",
+    "seq": 2247110,
+    "term": "さし錠",
+    "reading": "さしじょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "bolt"
+    ],
+    "ex": [
+      {
+        "ja": "彼女は戸口と窓をさし錠で締めた。",
+        "en": "She bolted the doors and windows."
+      }
+    ],
+    "g_th": [
+      "กลอนประตู"
+    ],
+    "ex_th": [
+      "เธอลงกลอนประตูและหน้าต่าง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1584,
+    "entry_key": "油をさす",
+    "seq": 2247120,
+    "term": "油をさす",
+    "reading": "あぶらをさす",
+    "pos": [
+      "exp",
+      "v5s"
+    ],
+    "g": [
+      "to oil (e.g. chains, hinges, etc.)"
+    ],
+    "xr": [
+      "to oil (e.g. a frying pan); to grease"
+    ],
+    "ex": [
+      {
+        "ja": "この自転車に油をさしなさい。",
+        "en": "Oil this bicycle."
+      }
+    ],
+    "g_th": [
+      "หยอดน้ำมัน เช่น โซ่หรือบานพับ"
+    ],
+    "xr_th": [
+      "ทาน้ำมัน เช่น กระทะ; หล่อลื่น"
+    ],
+    "ex_th": [
+      "หยอดน้ำมันจักรยานคันนี้"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1585,
+    "entry_key": "油を差す",
+    "seq": 2247120,
+    "term": "油を差す",
+    "reading": "あぶらをさす",
+    "pos": [
+      "exp",
+      "v5s"
+    ],
+    "g": [
+      "to oil (e.g. chains, hinges, etc.)"
+    ],
+    "xr": [
+      "to oil (e.g. a frying pan); to grease"
+    ],
+    "ex": [
+      {
+        "ja": "この自転車に油をさしなさい。",
+        "en": "Oil this bicycle."
+      }
+    ],
+    "g_th": [
+      "หยอดน้ำมัน เช่น โซ่หรือบานพับ"
+    ],
+    "xr_th": [
+      "ทาน้ำมัน เช่น กระทะ; หล่อลื่น"
+    ],
+    "ex_th": [
+      "หยอดน้ำมันจักรยานคันนี้"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1586,
+    "entry_key": "緋鳥鴨",
+    "seq": 2247130,
+    "term": "緋鳥鴨",
+    "reading": "ひどりがも",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Eurasian wigeon (Anas penelope)"
+    ],
+    "g_th": [
+      "เป็ดวิจีนยูเรเชีย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1587,
+    "entry_key": "ヒドリガモ",
+    "seq": 2247130,
+    "term": "ヒドリガモ",
+    "reading": "ヒドリガモ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Eurasian wigeon (Anas penelope)"
+    ],
+    "g_th": [
+      "เป็ดวิจีนยูเรเชีย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1588,
+    "entry_key": "国民総所得",
+    "seq": 2247140,
+    "term": "国民総所得",
+    "reading": "こくみんそうしょとく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "gross national income",
+      "GNI"
+    ],
+    "g_th": [
+      "รายได้ประชาชาติรวม",
+      "รายได้ประชาชาติรวม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1592,
+    "entry_key": "大阪弁",
+    "seq": 2247150,
+    "term": "大阪弁",
+    "reading": "おおさかべん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Osaka dialect"
+    ],
+    "g_th": [
+      "สำเนียงโอซากะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1593,
+    "entry_key": "アメリカ緋鳥",
+    "seq": 2247160,
+    "term": "アメリカ緋鳥",
+    "reading": "アメリカひどり",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "American wigeon (Anas americana)"
+    ],
+    "g_th": [
+      "เป็ดวิจีนอเมริกัน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1594,
+    "entry_key": "アメリカヒドリ",
+    "seq": 2247160,
+    "term": "アメリカヒドリ",
+    "reading": "アメリカヒドリ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "American wigeon (Anas americana)"
+    ],
+    "g_th": [
+      "เป็ดวิจีนอเมริกัน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1595,
+    "entry_key": "臭木",
+    "seq": 2247170,
+    "term": "臭木",
+    "reading": "くさぎ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "harlequin glorybower (Clerodendrum trichotomum)"
+    ],
+    "g_th": [
+      "ต้นกลอรีโบเวอร์ฮาร์เลควิน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1596,
+    "entry_key": "クサギ",
+    "seq": 2247170,
+    "term": "クサギ",
+    "reading": "クサギ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "harlequin glorybower (Clerodendrum trichotomum)"
+    ],
+    "g_th": [
+      "ต้นกลอรีโบเวอร์ฮาร์เลควิน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1598,
+    "entry_key": "黄酒",
+    "seq": 2247180,
+    "term": "黄酒",
+    "reading": "おうしゅ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "huangjiu"
+    ],
+    "ig": [
+      "undistilled Chinese alcohol made of fermented grains"
+    ],
+    "g_th": [
+      "หวงจิ่ว สุราจีนหมัก"
+    ],
+    "ig_th": [
+      "สุราจีนที่ไม่กลั่น ทำจากธัญพืชหมัก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1599,
+    "entry_key": "黄酒",
+    "seq": 2247180,
+    "term": "黄酒",
+    "reading": "こうしゅ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "huangjiu"
+    ],
+    "ig": [
+      "undistilled Chinese alcohol made of fermented grains"
+    ],
+    "g_th": [
+      "หวงจิ่ว สุราจีนหมัก"
+    ],
+    "ig_th": [
+      "สุราจีนที่ไม่กลั่น ทำจากธัญพืชหมัก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1600,
+    "entry_key": "ホワンチュウ",
+    "seq": 2247180,
+    "term": "ホワンチュウ",
+    "reading": "ホワンチュウ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "huangjiu"
+    ],
+    "ig": [
+      "undistilled Chinese alcohol made of fermented grains"
+    ],
+    "g_th": [
+      "หวงจิ่ว สุราจีนหมัก"
+    ],
+    "ig_th": [
+      "สุราจีนที่ไม่กลั่น ทำจากธัญพืชหมัก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1601,
+    "entry_key": "ホワンチュー",
+    "seq": 2247180,
+    "term": "ホワンチュー",
+    "reading": "ホワンチュー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "huangjiu"
+    ],
+    "ig": [
+      "undistilled Chinese alcohol made of fermented grains"
+    ],
+    "g_th": [
+      "หวงจิ่ว สุราจีนหมัก"
+    ],
+    "ig_th": [
+      "สุราจีนที่ไม่กลั่น ทำจากธัญพืชหมัก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1603,
+    "entry_key": "白酒",
+    "seq": 2247190,
+    "term": "白酒",
+    "reading": "パイチュウ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "baijiu (distilled Chinese alcohol, made from fermented grains)"
+    ],
+    "g_th": [
+      "ไป๋จิ่ว สุรากลั่นจีนจากธัญพืชหมัก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1604,
+    "entry_key": "茅台酒",
+    "seq": 2247200,
+    "term": "茅台酒",
+    "reading": "マオタイしゅ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "maotai (variety of distilled Chinese alcohol)"
+    ],
+    "g_th": [
+      "เหล้าเหมาไถ สุรากลั่นจีนชนิดหนึ่ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1605,
+    "entry_key": "マオタイ酒",
+    "seq": 2247200,
+    "term": "マオタイ酒",
+    "reading": "マオタイしゅ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "maotai (variety of distilled Chinese alcohol)"
+    ],
+    "g_th": [
+      "เหล้าเหมาไถ สุรากลั่นจีนชนิดหนึ่ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1606,
+    "entry_key": "マオタイチュウ",
+    "seq": 2247200,
+    "term": "マオタイチュウ",
+    "reading": "マオタイチュウ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "maotai (variety of distilled Chinese alcohol)"
+    ],
+    "g_th": [
+      "เหล้าเหมาไถ สุรากลั่นจีนชนิดหนึ่ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1607,
+    "entry_key": "マオタイチュー",
+    "seq": 2247200,
+    "term": "マオタイチュー",
+    "reading": "マオタイチュー",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "maotai (variety of distilled Chinese alcohol)"
+    ],
+    "g_th": [
+      "เหล้าเหมาไถ สุรากลั่นจีนชนิดหนึ่ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1609,
+    "entry_key": "高粱酒",
+    "seq": 2247210,
+    "term": "高粱酒",
+    "reading": "こうりょうしゅ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "kaoliang (strong distilled Chinese alcohol made from sorghum)"
+    ],
+    "g_th": [
+      "เหล้าเกาเหลียง สุราจีนกลั่นแรงจากข้าวฟ่าง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1610,
+    "entry_key": "コーリャン酒",
+    "seq": 2247210,
+    "term": "コーリャン酒",
+    "reading": "コーリャンしゅ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "kaoliang (strong distilled Chinese alcohol made from sorghum)"
+    ],
+    "g_th": [
+      "เหล้าเกาเหลียง สุราจีนกลั่นแรงจากข้าวฟ่าง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1611,
+    "entry_key": "大嘗会",
+    "seq": 2247220,
+    "term": "大嘗会",
+    "reading": "だいじょうえ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "banquet on the occasion of the first ceremonial offering of rice by the newly enthroned emperor"
+    ],
+    "xr": [
+      "first ceremonial offering of rice by newly enthroned Emperor"
+    ],
+    "g_th": [
+      "งานเลี้ยงเนื่องในพิธีถวายข้าวครั้งแรกของจักรพรรดิพระองค์ใหม่"
+    ],
+    "xr_th": [
+      "พิธีถวายข้าวครั้งแรกของจักรพรรดิพระองค์ใหม่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1613,
+    "entry_key": "白酒",
+    "seq": 2247230,
+    "term": "白酒",
+    "reading": "しろき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "white sake (presented as an offering to the gods)"
+    ],
+    "xr": [
+      "black sake (presented as an offering to the gods)"
+    ],
+    "g_th": [
+      "สาเกขาวที่ถวายแด่เทพ"
+    ],
+    "xr_th": [
+      "สาเกดำที่ถวายแด่เทพ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1614,
+    "entry_key": "筑紫鴨",
+    "seq": 2247240,
+    "term": "筑紫鴨",
+    "reading": "つくしがも",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "common shelduck (Tadorna tadorna)"
+    ],
+    "g_th": [
+      "เป็ดเชลดักธรรมดา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1615,
+    "entry_key": "ツクシガモ",
+    "seq": 2247240,
+    "term": "ツクシガモ",
+    "reading": "ツクシガモ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "common shelduck (Tadorna tadorna)"
+    ],
+    "g_th": [
+      "เป็ดเชลดักธรรมดา"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1616,
+    "entry_key": "隋",
+    "seq": 2247250,
+    "term": "隋",
+    "reading": "ずい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Sui dynasty (of China; 581-618)"
+    ],
+    "g_th": [
+      "ราชวงศ์สุยของจีน ค.ศ. 581–618"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1617,
+    "entry_key": "宋学",
+    "seq": 2247260,
+    "term": "宋学",
+    "reading": "そうがく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Song-dynasty neo-Confucianism (esp. the teachings of Zhu Xi)"
+    ],
+    "g_th": [
+      "ลัทธิขงจื๊อใหม่สมัยราชวงศ์ซ่ง โดยเฉพาะคำสอนของจูซี"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1619,
+    "entry_key": "程朱学",
+    "seq": 2247270,
+    "term": "程朱学",
+    "reading": "ていしゅがく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Cheng-Zhu school (of neo-Confucianism)",
+      "neo-Confucianism of the Cheng brothers and Zhu Xi"
+    ],
+    "xr": [
+      "neo-Confucianism (based on the teachings of Zhu Xi); Cheng-Zhu school"
+    ],
+    "g_th": [
+      "สำนักเฉิงจูแห่งลัทธิขงจื๊อใหม่",
+      "ลัทธิขงจื๊อใหม่ของพี่น้องเฉิงและจูซี"
+    ],
+    "xr_th": [
+      "ลัทธิขงจื๊อใหม่ตามคำสอนของจูซี; สำนักเฉิงจู"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1621,
+    "entry_key": "性理学",
+    "seq": 2247280,
+    "term": "性理学",
+    "reading": "せいりがく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "neo-Confucianism (esp. of the Song dynasty)"
+    ],
+    "xr": [
+      "Song-dynasty neo-Confucianism (esp. the teachings of Zhu Xi)"
+    ],
+    "g_th": [
+      "ลัทธิขงจื๊อใหม่ โดยเฉพาะสมัยราชวงศ์ซ่ง"
+    ],
+    "xr_th": [
+      "ลัทธิขงจื๊อใหม่สมัยราชวงศ์ซ่ง โดยเฉพาะคำสอนของจูซี"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1623,
+    "entry_key": "豊葦原瑞穂国",
+    "seq": 2247290,
+    "term": "豊葦原瑞穂国",
+    "reading": "とよあしはらのみずほのくに",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Land of Abundant Reed Plains and Rice Fields",
+      "Japan"
+    ],
+    "g_th": [
+      "ดินแดนทุ่งหญ้ากกและนาข้าวอันอุดมสมบูรณ์",
+      "ประเทศญี่ปุ่น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1624,
+    "entry_key": "豊葦原の瑞穂の国",
+    "seq": 2247290,
+    "term": "豊葦原の瑞穂の国",
+    "reading": "とよあしはらのみずほのくに",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Land of Abundant Reed Plains and Rice Fields",
+      "Japan"
+    ],
+    "g_th": [
+      "ดินแดนทุ่งหญ้ากกและนาข้าวอันอุดมสมบูรณ์",
+      "ประเทศญี่ปุ่น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1655,
+    "entry_key": "クリシェ",
+    "seq": 2247300,
+    "term": "クリシェ",
+    "reading": "クリシェ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cliché"
+    ],
+    "g_th": [
+      "เรื่องซ้ำซาก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1656,
+    "entry_key": "クリーシェ",
+    "seq": 2247300,
+    "term": "クリーシェ",
+    "reading": "クリーシェ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cliché"
+    ],
+    "g_th": [
+      "เรื่องซ้ำซาก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1657,
+    "entry_key": "天王",
+    "seq": 2247310,
+    "term": "天王",
+    "reading": "てんのう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "heavenly king",
+      "Gozu Tenno (deity said to be the Indian god Gavagriva)"
+    ],
+    "xr": [
+      "Gozu Tenno (deity said to be the Indian god Gavagriva)"
+    ],
+    "g_th": [
+      "ราชาแห่งสวรรค์",
+      "โกซุเท็นโน เทพที่เชื่อว่าเป็นเทพอินเดียชื่อกาวากรีวะ"
+    ],
+    "xr_th": [
+      "โกซุเท็นโน เทพที่เชื่อว่าเป็นเทพอินเดียชื่อกาวากรีวะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1658,
+    "entry_key": "牛頭天王",
+    "seq": 2247320,
+    "term": "牛頭天王",
+    "reading": "ごずてんのう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Gozu Tenno (deity said to be the Indian god Gavagriva)"
+    ],
+    "g_th": [
+      "โกซุเท็นโน เทพที่เชื่อว่าเป็นเทพอินเดียชื่อกาวากรีวะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1659,
+    "entry_key": "紅羅雲",
+    "seq": 2247330,
+    "term": "紅羅雲",
+    "reading": "こうらうん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "red-whiskered bulbul (Pycnonotus jocosus)"
+    ],
+    "g_th": [
+      "นกปรอดหัวโขน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1660,
+    "entry_key": "コウラウン",
+    "seq": 2247330,
+    "term": "コウラウン",
+    "reading": "コウラウン",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "red-whiskered bulbul (Pycnonotus jocosus)"
+    ],
+    "g_th": [
+      "นกปรอดหัวโขน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1661,
+    "entry_key": "格",
+    "seq": 2247340,
+    "term": "格",
+    "reading": "きゃく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "amendment (to ritsuryō)"
+    ],
+    "xr": [
+      "ritsuryō"
+    ],
+    "g_th": [
+      "การแก้ไขประมวลกฎหมายริสึเรียว"
+    ],
+    "xr_th": [
+      "ประมวลกฎหมายริสึเรียว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1662,
+    "entry_key": "底の国",
+    "seq": 2247350,
+    "term": "底の国",
+    "reading": "そこのくに",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "underworld"
+    ],
+    "xr": [
+      "underworld"
+    ],
+    "g_th": [
+      "โลกใต้พิภพ"
+    ],
+    "xr_th": [
+      "โลกใต้พิภพ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1664,
+    "entry_key": "根の国",
+    "seq": 2247360,
+    "term": "根の国",
+    "reading": "ねのくに",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "underworld"
+    ],
+    "g_th": [
+      "โลกใต้พิภพ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1666,
+    "entry_key": "舞人",
+    "seq": 2247370,
+    "term": "舞人",
+    "reading": "まいびと",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "dancer (esp. a bugaku dancer)"
+    ],
+    "g_th": [
+      "นักเต้น โดยเฉพาะนักเต้นบูกากุ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1667,
+    "entry_key": "舞人",
+    "seq": 2247370,
+    "term": "舞人",
+    "reading": "まいうど",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "dancer (esp. a bugaku dancer)"
+    ],
+    "g_th": [
+      "นักเต้น โดยเฉพาะนักเต้นบูกากุ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1668,
+    "entry_key": "舞人",
+    "seq": 2247370,
+    "term": "舞人",
+    "reading": "まいにん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "dancer (esp. a bugaku dancer)"
+    ],
+    "g_th": [
+      "นักเต้น โดยเฉพาะนักเต้นบูกากุ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1669,
+    "entry_key": "人長",
+    "seq": 2247380,
+    "term": "人長",
+    "reading": "にんじょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "chief kagura dancer (of kagura performed at the imperial palace)"
+    ],
+    "g_th": [
+      "นักเต้นคางุระเอกในพระราชวัง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1670,
+    "entry_key": "人長",
+    "seq": 2247380,
+    "term": "人長",
+    "reading": "ひとおさ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "chief kagura dancer (of kagura performed at the imperial palace)"
+    ],
+    "g_th": [
+      "นักเต้นคางุระเอกในพระราชวัง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1671,
+    "entry_key": "大阪証券取引所",
+    "seq": 2247390,
+    "term": "大阪証券取引所",
+    "reading": "おおさかしょうけんとりひきじょ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Osaka Securities Exchange"
+    ],
+    "g_th": [
+      "ตลาดหลักทรัพย์โอซากะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1673,
+    "entry_key": "大証",
+    "seq": 2247400,
+    "term": "大証",
+    "reading": "だいしょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Osaka Securities Exchange"
+    ],
+    "xr": [
+      "Osaka Securities Exchange"
+    ],
+    "g_th": [
+      "ตลาดหลักทรัพย์โอซากะ"
+    ],
+    "xr_th": [
+      "ตลาดหลักทรัพย์โอซากะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1675,
+    "entry_key": "令",
+    "seq": 2247410,
+    "term": "令",
+    "reading": "りょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "administrative and civil code"
+    ],
+    "g_th": [
+      "ประมวลกฎหมายปกครองและกฎหมายแพ่ง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1676,
+    "entry_key": "陵戸",
+    "seq": 2247420,
+    "term": "陵戸",
+    "reading": "りょうこ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "imperial tomb guard"
+    ],
+    "xr": [
+      "five lowly castes of the ritsuryō system"
+    ],
+    "g_th": [
+      "ผู้พิทักษ์สุสานจักรพรรดิ"
+    ],
+    "xr_th": [
+      "ชนชั้นต่ำห้ากลุ่มในระบบริสึเรียว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1678,
+    "entry_key": "五色の賤",
+    "seq": 2247430,
+    "term": "五色の賤",
+    "reading": "ごしきのせん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "five lowly castes of the ritsuryō system"
+    ],
+    "xr": [
+      "ritsuryō system"
+    ],
+    "g_th": [
+      "ชนชั้นต่ำห้ากลุ่มในระบบริสึเรียว"
+    ],
+    "xr_th": [
+      "ระบบกฎหมายริสึเรียว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1679,
+    "entry_key": "五賤",
+    "seq": 2247440,
+    "term": "五賤",
+    "reading": "ごせん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "five lowly castes of the ritsuryō system"
+    ],
+    "xr": [
+      "five lowly castes of the ritsuryō system"
+    ],
+    "g_th": [
+      "ชนชั้นต่ำห้ากลุ่มในระบบริสึเรียว"
+    ],
+    "xr_th": [
+      "ชนชั้นต่ำห้ากลุ่มในระบบริสึเรียว"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1680,
+    "entry_key": "賤",
+    "seq": 2247450,
+    "term": "賤",
+    "reading": "しず",
+    "pos": [
+      "n",
+      "pn"
+    ],
+    "g": [
+      "lowly person",
+      "lowliness",
+      "I"
+    ],
+    "n": [
+      "used by male entertainers"
+    ],
+    "g_th": [
+      "คนต่ำต้อย",
+      "ความต่ำต้อย",
+      "ฉัน"
+    ],
+    "n_th": [
+      "ใช้โดยผู้ให้ความบันเทิงชาย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_120.json",
+    "bank_index": 1681,
+    "entry_key": "賤",
+    "seq": 2247450,
+    "term": "賤",
+    "reading": "せん",
+    "pos": [
+      "n",
+      "pn"
+    ],
+    "g": [
+      "lowly person",
+      "lowliness",
+      "I"
+    ],
+    "n": [
+      "used by male entertainers"
+    ],
+    "g_th": [
+      "คนต่ำต้อย",
+      "ความต่ำต้อย",
+      "ฉัน"
+    ],
+    "n_th": [
+      "ใช้โดยผู้ให้ความบันเทิงชาย"
+    ]
+  }
+]

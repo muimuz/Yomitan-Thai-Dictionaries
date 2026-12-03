@@ -1,0 +1,2123 @@
+[
+  {
+    "bank_file": "term_bank_7.json",
+    "bank_index": 1642,
+    "entry_key": "トーン",
+    "term": "トーン",
+    "reading": "トーン",
+    "seq": 1084780,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "tone",
+        "context": {
+          "term": "トーン",
+          "reading": "トーン"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "tone (color)",
+        "context": {
+          "term": "トーン",
+          "reading": "トーン"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "sound (e.g. dial tone)",
+        "context": {
+          "term": "トーン",
+          "reading": "トーン"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "beep",
+        "context": {
+          "term": "トーン",
+          "reading": "トーン"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "tune; tone; intonation; melody; rhythm; harmony",
+        "context": {
+          "term": "トーン",
+          "reading": "トーン"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "color tone; colour tone",
+        "context": {
+          "term": "トーン",
+          "reading": "トーン"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 2,
+        "source": "tone; beep",
+        "context": {
+          "term": "トーン",
+          "reading": "トーン"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 3,
+        "source": "screentone; adhesive mechanical tint",
+        "context": {
+          "term": "トーン",
+          "reading": "トーン"
+        }
+      }
+    ],
+    "g": [
+      "tone",
+      "tone (color)",
+      "sound (e.g. dial tone)",
+      "beep",
+      "screentone"
+    ],
+    "g_th": [
+      "โทนเสียง",
+      "โทนสี",
+      "เสียง (เช่น เสียงสัญญาณโทรศัพท์)",
+      "เสียงบี๊บ",
+      "แผ่นสกรีนโทน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "tune; tone; intonation; melody; rhythm; harmony",
+      "color tone; colour tone",
+      "tone; beep",
+      "screentone; adhesive mechanical tint"
+    ],
+    "xr_th": [
+      "ทำนอง; โทนเสียง; การขึ้นลงเสียง; เมโลดี้; จังหวะ; ความกลมกลืน",
+      "โทนสี",
+      "โทนเสียง; เสียงบี๊บ",
+      "สกรีนโทน; แผ่นลวดลายกาวสำหรับงานพิมพ์"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_70.json",
+    "bank_index": 2,
+    "entry_key": "軒別",
+    "term": "軒別",
+    "reading": "けんべつ",
+    "seq": 1714180,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "house to house",
+        "context": {
+          "term": "軒別",
+          "reading": "けんべつ"
+        }
+      }
+    ],
+    "g": [
+      "house to house"
+    ],
+    "g_th": [
+      "จากบ้านหนึ่งไปอีกบ้านหนึ่ง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_70.json",
+    "bank_index": 3,
+    "entry_key": "軒輊",
+    "term": "軒輊",
+    "reading": "けんち",
+    "seq": 1714200,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "high and low",
+        "context": {
+          "term": "軒輊",
+          "reading": "けんち"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "disparity",
+        "context": {
+          "term": "軒輊",
+          "reading": "けんち"
+        }
+      }
+    ],
+    "g": [
+      "high and low",
+      "disparity"
+    ],
+    "g_th": [
+      "สูงและต่ำ",
+      "ความแตกต่าง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_70.json",
+    "bank_index": 4,
+    "entry_key": "軒端",
+    "term": "軒端",
+    "reading": "のきば",
+    "seq": 1714210,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "edge of the eaves",
+        "context": {
+          "term": "軒端",
+          "reading": "のきば"
+        }
+      }
+    ],
+    "g": [
+      "eaves",
+      "edge of the eaves"
+    ],
+    "g_th": [
+      "ชายคา",
+      "ขอบชายคา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_70.json",
+    "bank_index": 5,
+    "entry_key": "建白書",
+    "term": "建白書",
+    "reading": "けんぱくしょ",
+    "seq": 1714220,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "petition",
+        "context": {
+          "term": "建白書",
+          "reading": "けんぱくしょ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "memorial",
+        "context": {
+          "term": "建白書",
+          "reading": "けんぱくしょ"
+        }
+      }
+    ],
+    "g": [
+      "petition",
+      "memorial"
+    ],
+    "g_th": [
+      "คำร้อง",
+      "ฎีกา/หนังสือกราบทูล"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_70.json",
+    "bank_index": 12,
+    "entry_key": "建売住宅",
+    "term": "建売住宅",
+    "reading": "たてうりじゅうたく",
+    "seq": 1714240,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "built-for-sale house",
+        "context": {
+          "term": "建売住宅",
+          "reading": "たてうりじゅうたく"
+        }
+      }
+    ],
+    "g": [
+      "ready-built house",
+      "built-for-sale house"
+    ],
+    "g_th": [
+      "บ้านสร้างเสร็จพร้อมขาย",
+      "บ้านที่สร้างเพื่อขาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_70.json",
+    "bank_index": 13,
+    "entry_key": "建て売り住宅",
+    "term": "建て売り住宅",
+    "reading": "たてうりじゅうたく",
+    "seq": 1714240,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "built-for-sale house",
+        "context": {
+          "term": "建て売り住宅",
+          "reading": "たてうりじゅうたく"
+        }
+      }
+    ],
+    "g": [
+      "ready-built house",
+      "built-for-sale house"
+    ],
+    "g_th": [
+      "บ้านสร้างเสร็จพร้อมขาย",
+      "บ้านที่สร้างเพื่อขาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_70.json",
+    "bank_index": 14,
+    "entry_key": "建売り住宅",
+    "term": "建売り住宅",
+    "reading": "たてうりじゅうたく",
+    "seq": 1714240,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "built-for-sale house",
+        "context": {
+          "term": "建売り住宅",
+          "reading": "たてうりじゅうたく"
+        }
+      }
+    ],
+    "g": [
+      "ready-built house",
+      "built-for-sale house"
+    ],
+    "g_th": [
+      "บ้านสร้างเสร็จพร้อมขาย",
+      "บ้านที่สร้างเพื่อขาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_70.json",
+    "bank_index": 20,
+    "entry_key": "建具屋",
+    "term": "建具屋",
+    "reading": "たてぐや",
+    "seq": 1714260,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "joiner",
+        "context": {
+          "term": "建具屋",
+          "reading": "たてぐや"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "carpenter",
+        "context": {
+          "term": "建具屋",
+          "reading": "たてぐや"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "cabinetmaker",
+        "context": {
+          "term": "建具屋",
+          "reading": "たてぐや"
+        }
+      }
+    ],
+    "g": [
+      "joiner",
+      "carpenter",
+      "cabinetmaker"
+    ],
+    "g_th": [
+      "ช่างทำงานไม้ประกอบ",
+      "ช่างไม้",
+      "ช่างทำตู้"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_70.json",
+    "bank_index": 23,
+    "entry_key": "建て掛け",
+    "term": "建て掛け",
+    "reading": "たてかけ",
+    "seq": 1714280,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "under construction",
+        "context": {
+          "term": "建て掛け",
+          "reading": "たてかけ"
+        }
+      }
+    ],
+    "g": [
+      "under construction"
+    ],
+    "g_th": [
+      "อยู่ระหว่างก่อสร้าง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_70.json",
+    "bank_index": 29,
+    "entry_key": "建網",
+    "term": "建網",
+    "reading": "たてあみ",
+    "seq": 1714310,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "fish trap",
+        "context": {
+          "term": "建網",
+          "reading": "たてあみ"
+        }
+      }
+    ],
+    "g": [
+      "fish trap",
+      "set net"
+    ],
+    "g_th": [
+      "กับดักปลา",
+      "อวนดักปลาแบบขึงอยู่กับที่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_70.json",
+    "bank_index": 30,
+    "entry_key": "建て網",
+    "term": "建て網",
+    "reading": "たてあみ",
+    "seq": 1714310,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "fish trap",
+        "context": {
+          "term": "建て網",
+          "reading": "たてあみ"
+        }
+      }
+    ],
+    "g": [
+      "fish trap",
+      "set net"
+    ],
+    "g_th": [
+      "กับดักปลา",
+      "อวนดักปลาแบบขึงอยู่กับที่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_70.json",
+    "bank_index": 31,
+    "entry_key": "立網",
+    "term": "立網",
+    "reading": "たてあみ",
+    "seq": 1714310,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "fish trap",
+        "context": {
+          "term": "立網",
+          "reading": "たてあみ"
+        }
+      }
+    ],
+    "g": [
+      "fish trap",
+      "set net"
+    ],
+    "g_th": [
+      "กับดักปลา",
+      "อวนดักปลาแบบขึงอยู่กับที่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_70.json",
+    "bank_index": 32,
+    "entry_key": "立て網",
+    "term": "立て網",
+    "reading": "たてあみ",
+    "seq": 1714310,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "fish trap",
+        "context": {
+          "term": "立て網",
+          "reading": "たてあみ"
+        }
+      }
+    ],
+    "g": [
+      "fish trap",
+      "set net"
+    ],
+    "g_th": [
+      "กับดักปลา",
+      "อวนดักปลาแบบขึงอยู่กับที่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_70.json",
+    "bank_index": 34,
+    "entry_key": "建築物",
+    "term": "建築物",
+    "reading": "けんちくぶつ",
+    "seq": 1714330,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "building",
+        "context": {
+          "term": "建築物",
+          "reading": "けんちくぶつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "structure",
+        "context": {
+          "term": "建築物",
+          "reading": "けんちくぶつ"
+        }
+      }
+    ],
+    "g": [
+      "building",
+      "structure"
+    ],
+    "g_th": [
+      "อาคาร",
+      "สิ่งปลูกสร้าง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "この建築物は一般に公開されていますか。",
+        "en": "Is this building open to the public?"
+      }
+    ],
+    "ex_th": [
+      "อาคารหลังนี้เปิดให้บุคคลทั่วไปเข้าชมได้ไหมครับ?"
+    ]
+  },
+  {
+    "bank_file": "term_bank_70.json",
+    "bank_index": 37,
+    "entry_key": "建築費",
+    "term": "建築費",
+    "reading": "けんちくひ",
+    "seq": 1714360,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "construction costs",
+        "context": {
+          "term": "建築費",
+          "reading": "けんちくひ"
+        }
+      }
+    ],
+    "g": [
+      "building expenses",
+      "construction costs"
+    ],
+    "g_th": [
+      "ค่าก่อสร้างอาคาร",
+      "ค่าก่อสร้าง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_70.json",
+    "bank_index": 38,
+    "entry_key": "建築業者",
+    "term": "建築業者",
+    "reading": "けんちくぎょうしゃ",
+    "seq": 1714370,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "builder",
+        "context": {
+          "term": "建築業者",
+          "reading": "けんちくぎょうしゃ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "constructor",
+        "context": {
+          "term": "建築業者",
+          "reading": "けんちくぎょうしゃ"
+        }
+      }
+    ],
+    "g": [
+      "builder",
+      "constructor"
+    ],
+    "g_th": [
+      "ผู้รับเหมาก่อสร้าง",
+      "ผู้ก่อสร้าง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "ブラウン氏は建築業者と新しい家を建てる契約をした。",
+        "en": "Mr Brown contracted with the builder for a new house."
+      }
+    ],
+    "ex_th": [
+      "คุณบราวน์ทำสัญญากับผู้รับเหมาก่อสร้างเพื่อสร้างบ้านหลังใหม่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_70.json",
+    "bank_index": 43,
+    "entry_key": "建議者",
+    "term": "建議者",
+    "reading": "けんぎしゃ",
+    "seq": 1714390,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "proposer",
+        "context": {
+          "term": "建議者",
+          "reading": "けんぎしゃ"
+        }
+      }
+    ],
+    "g": [
+      "proposer"
+    ],
+    "g_th": [
+      "ผู้เสนอ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_70.json",
+    "bank_index": 45,
+    "entry_key": "建議案",
+    "term": "建議案",
+    "reading": "けんぎあん",
+    "seq": 1714400,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "proposition",
+        "context": {
+          "term": "建議案",
+          "reading": "けんぎあん"
+        }
+      }
+    ],
+    "g": [
+      "proposition"
+    ],
+    "g_th": [
+      "ข้อเสนอ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_70.json",
+    "bank_index": 52,
+    "entry_key": "乾布摩擦",
+    "term": "乾布摩擦",
+    "reading": "かんぷまさつ",
+    "seq": 1714440,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "rubdown with a dry towel",
+        "context": {
+          "term": "乾布摩擦",
+          "reading": "かんぷまさつ"
+        }
+      }
+    ],
+    "g": [
+      "rubdown with a dry towel"
+    ],
+    "g_th": [
+      "การถูตัวด้วยผ้าแห้ง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_70.json",
+    "bank_index": 1825,
+    "entry_key": "迷宮入り",
+    "term": "迷宮入り",
+    "reading": "めいきゅういり",
+    "seq": 1723920,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "going cold (of a case)",
+        "context": {
+          "term": "迷宮入り",
+          "reading": "めいきゅういり"
+        }
+      }
+    ],
+    "g": [
+      "going unsolved",
+      "going cold (of a case)",
+      "remaining unanswered"
+    ],
+    "g_th": [
+      "การกลายเป็นคดีที่ยังคลี่คลายไม่ได้",
+      "(คดี) เงียบหาย/ไม่มีความคืบหน้า",
+      "การยังคงเป็นปริศนาไร้คำตอบ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_71.json",
+    "bank_index": 3,
+    "entry_key": "門衛",
+    "term": "門衛",
+    "reading": "もんえい",
+    "seq": 1724770,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "gatekeeper",
+        "context": {
+          "term": "門衛",
+          "reading": "もんえい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "doorman",
+        "context": {
+          "term": "門衛",
+          "reading": "もんえい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "porter",
+        "context": {
+          "term": "門衛",
+          "reading": "もんえい"
+        }
+      }
+    ],
+    "g": [
+      "gatekeeper",
+      "doorman",
+      "porter"
+    ],
+    "g_th": [
+      "ยามเฝ้าประตู",
+      "พนักงานเฝ้าประตู",
+      "พนักงานยกกระเป๋า"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_71.json",
+    "bank_index": 6,
+    "entry_key": "美丈夫",
+    "term": "美丈夫",
+    "reading": "びじょうふ",
+    "seq": 1724790,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "fine figure of a man",
+        "context": {
+          "term": "美丈夫",
+          "reading": "びじょうふ"
+        }
+      }
+    ],
+    "g": [
+      "good-looking man",
+      "fine figure of a man"
+    ],
+    "g_th": [
+      "ชายหนุ่มรูปงาม",
+      "ชายรูปร่างสง่างาม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_71.json",
+    "bank_index": 7,
+    "entry_key": "美女桜",
+    "term": "美女桜",
+    "reading": "びじょざくら",
+    "seq": 1724800,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "verbena",
+        "context": {
+          "term": "美女桜",
+          "reading": "びじょざくら"
+        }
+      }
+    ],
+    "g": [
+      "verbena"
+    ],
+    "g_th": [
+      "ดอกเวอร์บีนา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_71.json",
+    "bank_index": 15,
+    "entry_key": "美形",
+    "term": "美形",
+    "reading": "びけい",
+    "seq": 1724870,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "beautiful face",
+        "context": {
+          "term": "美形",
+          "reading": "びけい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "beauty",
+        "context": {
+          "term": "美形",
+          "reading": "びけい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "belle",
+        "context": {
+          "term": "美形",
+          "reading": "びけい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "handsome man",
+        "context": {
+          "term": "美形",
+          "reading": "びけい"
+        }
+      }
+    ],
+    "g": [
+      "beautiful face",
+      "beautiful looks",
+      "beauty",
+      "belle",
+      "handsome man"
+    ],
+    "g_th": [
+      "ใบหน้าสวยงาม",
+      "รูปลักษณ์งดงาม",
+      "ความงาม",
+      "หญิงงาม",
+      "ชายรูปงาม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_71.json",
+    "bank_index": 16,
+    "entry_key": "美形",
+    "term": "美形",
+    "reading": "びぎょう",
+    "seq": 1724870,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "beautiful face",
+        "context": {
+          "term": "美形",
+          "reading": "びぎょう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "beauty",
+        "context": {
+          "term": "美形",
+          "reading": "びぎょう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "belle",
+        "context": {
+          "term": "美形",
+          "reading": "びぎょう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "handsome man",
+        "context": {
+          "term": "美形",
+          "reading": "びぎょう"
+        }
+      }
+    ],
+    "g": [
+      "beautiful face",
+      "beautiful looks",
+      "beauty",
+      "belle",
+      "handsome man"
+    ],
+    "g_th": [
+      "ใบหน้าสวยงาม",
+      "รูปลักษณ์งดงาม",
+      "ความงาม",
+      "หญิงงาม",
+      "ชายรูปงาม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_71.json",
+    "bank_index": 17,
+    "entry_key": "美学的",
+    "term": "美学的",
+    "reading": "びがくてき",
+    "seq": 1724880,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "aesthetic",
+        "context": {
+          "term": "美学的",
+          "reading": "びがくてき"
+        }
+      }
+    ],
+    "g": [
+      "aesthetic"
+    ],
+    "g_th": [
+      "สุนทรียะ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_71.json",
+    "bank_index": 19,
+    "entry_key": "美声",
+    "term": "美声",
+    "reading": "びせい",
+    "seq": 1724890,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "beautiful voice",
+        "context": {
+          "term": "美声",
+          "reading": "びせい"
+        }
+      }
+    ],
+    "g": [
+      "beautiful voice"
+    ],
+    "g_th": [
+      "เสียงไพเราะ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "その歌手は美声の持ち主だ。",
+        "en": "The singer has a beautiful voice."
+      }
+    ],
+    "ex_th": [
+      "นักร้องคนนั้นเป็นเจ้าของน้ำเสียงอันไพเราะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_71.json",
+    "bank_index": 21,
+    "entry_key": "美技",
+    "term": "美技",
+    "reading": "びぎ",
+    "seq": 1724900,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "excellent performance",
+        "context": {
+          "term": "美技",
+          "reading": "びぎ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "fine play",
+        "context": {
+          "term": "美技",
+          "reading": "びぎ"
+        }
+      }
+    ],
+    "g": [
+      "excellent performance",
+      "fine play"
+    ],
+    "g_th": [
+      "การแสดงยอดเยี่ยม",
+      "การเล่นที่ยอดเยี่ยม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_71.json",
+    "bank_index": 26,
+    "entry_key": "美美しい",
+    "term": "美美しい",
+    "reading": "びびしい",
+    "seq": 1724950,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "beautiful",
+        "context": {
+          "term": "美美しい",
+          "reading": "びびしい"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "This time he dressed down, having realized that the smart suit would be out of place.",
+        "context": {
+          "term": "美美しい",
+          "reading": "びびしい",
+          "japanese_example": "今度は彼はくだけた服装をした。美々しいスーツは場違いである事に気がついたからだ。"
+        }
+      }
+    ],
+    "g": [
+      "beautiful"
+    ],
+    "g_th": [
+      "งดงาม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "今度は彼はくだけた服装をした。美々しいスーツは場違いである事に気がついたからだ。",
+        "en": "This time he dressed down, having realized that the smart suit would be out of place."
+      }
+    ],
+    "ex_th": [
+      "คราวนี้เขาแต่งตัวเรียบ ๆ เพราะรู้ว่าชุดสูทหรูจะดูไม่เข้ากับสถานที่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_71.json",
+    "bank_index": 27,
+    "entry_key": "美々しい",
+    "term": "美々しい",
+    "reading": "びびしい",
+    "seq": 1724950,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "beautiful",
+        "context": {
+          "term": "美々しい",
+          "reading": "びびしい"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "This time he dressed down, having realized that the smart suit would be out of place.",
+        "context": {
+          "term": "美々しい",
+          "reading": "びびしい",
+          "japanese_example": "今度は彼はくだけた服装をした。美々しいスーツは場違いである事に気がついたからだ。"
+        }
+      }
+    ],
+    "g": [
+      "beautiful"
+    ],
+    "g_th": [
+      "งดงาม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "今度は彼はくだけた服装をした。美々しいスーツは場違いである事に気がついたからだ。",
+        "en": "This time he dressed down, having realized that the smart suit would be out of place."
+      }
+    ],
+    "ex_th": [
+      "คราวนี้เขาแต่งตัวเรียบ ๆ เพราะรู้ว่าชุดสูทหรูจะดูไม่เข้ากับสถานที่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_71.json",
+    "bank_index": 30,
+    "entry_key": "美食家",
+    "term": "美食家",
+    "reading": "びしょくか",
+    "seq": 1724980,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "epicure",
+        "context": {
+          "term": "美食家",
+          "reading": "びしょくか"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "gourmet",
+        "context": {
+          "term": "美食家",
+          "reading": "びしょくか"
+        }
+      }
+    ],
+    "g": [
+      "epicure",
+      "gourmet"
+    ],
+    "g_th": [
+      "นักชิมผู้พิถีพิถัน",
+      "นักชิม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_71.json",
+    "bank_index": 31,
+    "entry_key": "美酒",
+    "term": "美酒",
+    "reading": "びしゅ",
+    "seq": 1724990,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "high-grade sake",
+        "context": {
+          "term": "美酒",
+          "reading": "びしゅ"
+        }
+      }
+    ],
+    "g": [
+      "high-grade sake",
+      "fine drink"
+    ],
+    "g_th": [
+      "สาเกชั้นดี",
+      "สุรารสเลิศ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_71.json",
+    "bank_index": 32,
+    "entry_key": "美容術",
+    "term": "美容術",
+    "reading": "びようじゅつ",
+    "seq": 1725000,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "cosmetology",
+        "context": {
+          "term": "美容術",
+          "reading": "びようじゅつ"
+        }
+      }
+    ],
+    "g": [
+      "cosmetology"
+    ],
+    "g_th": [
+      "วิทยาศาสตร์ความงาม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_71.json",
+    "bank_index": 35,
+    "entry_key": "美称",
+    "term": "美称",
+    "reading": "びしょう",
+    "seq": 1725020,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "euphemism",
+        "context": {
+          "term": "美称",
+          "reading": "びしょう"
+        }
+      }
+    ],
+    "g": [
+      "eulogistic name",
+      "poetic name",
+      "euphemism"
+    ],
+    "g_th": [
+      "ชื่อเรียกเพื่อยกย่อง",
+      "สมญานามอันไพเราะ",
+      "คำพูดอ้อมค้อม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_71.json",
+    "bank_index": 38,
+    "entry_key": "美術的",
+    "term": "美術的",
+    "reading": "びじゅつてき",
+    "seq": 1725040,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "artistic",
+        "context": {
+          "term": "美術的",
+          "reading": "びじゅつてき"
+        }
+      }
+    ],
+    "g": [
+      "artistic"
+    ],
+    "g_th": [
+      "มีศิลปะ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_71.json",
+    "bank_index": 40,
+    "entry_key": "美術家",
+    "term": "美術家",
+    "reading": "びじゅつか",
+    "seq": 1725060,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "artist",
+        "context": {
+          "term": "美術家",
+          "reading": "びじゅつか"
+        }
+      }
+    ],
+    "g": [
+      "artist"
+    ],
+    "g_th": [
+      "ศิลปิน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_71.json",
+    "bank_index": 41,
+    "entry_key": "美景",
+    "term": "美景",
+    "reading": "びけい",
+    "seq": 1725070,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "beautiful scenery",
+        "context": {
+          "term": "美景",
+          "reading": "びけい"
+        }
+      }
+    ],
+    "g": [
+      "beautiful scenery"
+    ],
+    "g_th": [
+      "ทิวทัศน์งดงาม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_71.json",
+    "bank_index": 42,
+    "entry_key": "美感",
+    "term": "美感",
+    "reading": "びかん",
+    "seq": 1725080,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "sense of beauty",
+        "context": {
+          "term": "美感",
+          "reading": "びかん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "aesthetic sense",
+        "context": {
+          "term": "美感",
+          "reading": "びかん"
+        }
+      }
+    ],
+    "g": [
+      "sense of beauty",
+      "aesthetic sense"
+    ],
+    "g_th": [
+      "สุนทรียภาพ",
+      "ความรู้สึกทางสุนทรียะ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_71.json",
+    "bank_index": 43,
+    "entry_key": "美意識",
+    "term": "美意識",
+    "reading": "びいしき",
+    "seq": 1725090,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "sense of beauty",
+        "context": {
+          "term": "美意識",
+          "reading": "びいしき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "aesthetic sense",
+        "context": {
+          "term": "美意識",
+          "reading": "びいしき"
+        }
+      }
+    ],
+    "g": [
+      "sense of beauty",
+      "aesthetic sense",
+      "attention to one's appearance",
+      "grooming-consciousness"
+    ],
+    "g_th": [
+      "สุนทรียภาพ",
+      "ความรู้สึกทางสุนทรียะ",
+      "การใส่ใจในรูปลักษณ์ของตนเอง",
+      "ความตระหนักในการดูแลภาพลักษณ์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "あなたの美意識を満足させるものは何ですか？",
+        "en": "What is it that satisfies your aesthetic sense?"
+      }
+    ],
+    "ex_th": [
+      "อะไรคือสิ่งที่ตอบสนองสุนทรียสำนึกของคุณหรือ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_71.json",
+    "bank_index": 44,
+    "entry_key": "美辞",
+    "term": "美辞",
+    "reading": "びじ",
+    "seq": 1725100,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "flowery language",
+        "context": {
+          "term": "美辞",
+          "reading": "びじ"
+        }
+      }
+    ],
+    "g": [
+      "flowery language",
+      "pretty words"
+    ],
+    "g_th": [
+      "ถ้อยคำสละสลวย",
+      "วาจาอันไพเราะ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_71.json",
+    "bank_index": 49,
+    "entry_key": "美質",
+    "term": "美質",
+    "reading": "びしつ",
+    "seq": 1725130,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "virtue",
+        "context": {
+          "term": "美質",
+          "reading": "びしつ"
+        }
+      }
+    ],
+    "g": [
+      "virtue",
+      "good qualities"
+    ],
+    "g_th": [
+      "คุณธรรม",
+      "คุณสมบัติอันดีงาม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_71.json",
+    "bank_index": 50,
+    "entry_key": "美顔",
+    "term": "美顔",
+    "reading": "びがん",
+    "seq": 1725140,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "beautiful face",
+        "context": {
+          "term": "美顔",
+          "reading": "びがん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "facial treatment",
+        "context": {
+          "term": "美顔",
+          "reading": "びがん"
+        }
+      }
+    ],
+    "g": [
+      "beautiful face",
+      "facial care",
+      "facial treatment"
+    ],
+    "g_th": [
+      "ใบหน้าสวยงาม",
+      "การบำรุงผิวหน้า",
+      "การบำรุงผิวหน้า"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_71.json",
+    "bank_index": 52,
+    "entry_key": "美顔水",
+    "term": "美顔水",
+    "reading": "びがんすい",
+    "seq": 1725150,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "face lotion",
+        "context": {
+          "term": "美顔水",
+          "reading": "びがんすい"
+        }
+      }
+    ],
+    "g": [
+      "face lotion"
+    ],
+    "g_th": [
+      "โลชั่นบำรุงผิวหน้า"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_71.json",
+    "bank_index": 1660,
+    "entry_key": "適正価格",
+    "term": "適正価格",
+    "reading": "てきせいかかく",
+    "seq": 1734910,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "fair price",
+        "context": {
+          "term": "適正価格",
+          "reading": "てきせいかかく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "reasonable price",
+        "context": {
+          "term": "適正価格",
+          "reading": "てきせいかかく"
+        }
+      }
+    ],
+    "g": [
+      "fair price",
+      "reasonable price"
+    ],
+    "g_th": [
+      "ราคายุติธรรม",
+      "ราคาสมเหตุสมผล"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_72.json",
+    "bank_index": 3,
+    "entry_key": "水利",
+    "term": "水利",
+    "reading": "すいり",
+    "seq": 1737000,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "water supply",
+        "context": {
+          "term": "水利",
+          "reading": "すいり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "irrigation",
+        "context": {
+          "term": "水利",
+          "reading": "すいり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "water transportation",
+        "context": {
+          "term": "水利",
+          "reading": "すいり"
+        }
+      }
+    ],
+    "g": [
+      "utilization of water",
+      "water supply",
+      "irrigation",
+      "water transportation",
+      "navigability (e.g. of a river)"
+    ],
+    "g_th": [
+      "การใช้ประโยชน์จากแหล่งน้ำ",
+      "การจัดหาน้ำ",
+      "การชลประทาน",
+      "การขนส่งทางน้ำ",
+      "ความสะดวกในการสัญจรทางน้ำ (เช่น แม่น้ำ)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_72.json",
+    "bank_index": 6,
+    "entry_key": "水系",
+    "term": "水系",
+    "reading": "すいけい",
+    "seq": 1737020,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "river system",
+        "context": {
+          "term": "水系",
+          "reading": "すいけい"
+        }
+      }
+    ],
+    "g": [
+      "water system",
+      "river system",
+      "drainage system"
+    ],
+    "g_th": [
+      "ระบบลุ่มน้ำ",
+      "ระบบแม่น้ำ",
+      "ระบบระบายน้ำ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_72.json",
+    "bank_index": 8,
+    "entry_key": "水油",
+    "term": "水油",
+    "reading": "みずあぶら",
+    "seq": 1737040,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "hair oil",
+        "context": {
+          "term": "水油",
+          "reading": "みずあぶら"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "camellia oil",
+        "context": {
+          "term": "水油",
+          "reading": "みずあぶら"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "paraffin",
+        "context": {
+          "term": "水油",
+          "reading": "みずあぶら"
+        }
+      }
+    ],
+    "g": [
+      "hair oil",
+      "camellia oil",
+      "rape oil",
+      "kerosene",
+      "paraffin",
+      "lamp oil"
+    ],
+    "g_th": [
+      "น้ำมันใส่ผม",
+      "น้ำมันดอกคามีเลีย",
+      "น้ำมันเมล็ดผักกาดก้านขาว",
+      "น้ำมันก๊าด",
+      "พาราฟิน",
+      "น้ำมันตะเกียง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_72.json",
+    "bank_index": 11,
+    "entry_key": "水泳着",
+    "term": "水泳着",
+    "reading": "すいえいぎ",
+    "seq": 1737060,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "swimsuit",
+        "context": {
+          "term": "水泳着",
+          "reading": "すいえいぎ"
+        }
+      }
+    ],
+    "g": [
+      "bathing suit",
+      "swimsuit"
+    ],
+    "g_th": [
+      "ชุดว่ายน้ำ",
+      "ชุดว่ายน้ำ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_72.json",
+    "bank_index": 13,
+    "entry_key": "水蘚",
+    "term": "水蘚",
+    "reading": "みずごけ",
+    "seq": 1737080,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "peat moss",
+        "context": {
+          "term": "水蘚",
+          "reading": "みずごけ"
+        }
+      }
+    ],
+    "g": [
+      "sphagnum",
+      "peat moss",
+      "bog moss"
+    ],
+    "g_th": [
+      "สแฟกนัมมอสส์",
+      "มอสพีต",
+      "มอสส์น้ำ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  }
+]

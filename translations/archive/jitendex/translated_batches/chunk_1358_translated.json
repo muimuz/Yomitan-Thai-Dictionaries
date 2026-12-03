@@ -1,0 +1,3680 @@
+[
+  {
+    "bank_file": "term_bank_40.json",
+    "bank_index": 24,
+    "entry_key": "直交",
+    "term": "直交",
+    "reading": "ちょっこう",
+    "seq": 1430940,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "orthogonal",
+        "context": {
+          "term": "直交",
+          "reading": "ちょっこう"
+        }
+      }
+    ],
+    "g": [
+      "orthogonal"
+    ],
+    "g_th": [
+      "ตั้งฉาก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_40.json",
+    "bank_index": 25,
+    "entry_key": "直航",
+    "term": "直航",
+    "reading": "ちょっこう",
+    "seq": 1430950,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "direct service",
+        "context": {
+          "term": "直航",
+          "reading": "ちょっこう"
+        }
+      }
+    ],
+    "g": [
+      "direct voyage",
+      "direct service"
+    ],
+    "g_th": [
+      "การเดินเรือตรง",
+      "บริการตรง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_40.json",
+    "bank_index": 307,
+    "entry_key": "追い立てる",
+    "term": "追い立てる",
+    "reading": "おいたてる",
+    "seq": 1432400,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "to evict",
+        "context": {
+          "term": "追い立てる",
+          "reading": "おいたてる"
+        }
+      }
+    ],
+    "g": [
+      "to drive on",
+      "to urge forward (e.g. cattle)",
+      "to rouse (game from its cover)",
+      "to shoo away",
+      "to press a tenant to leave",
+      "to evict"
+    ],
+    "g_th": [
+      "เร่งเร้าให้เดินหน้า",
+      "ต้อนไปข้างหน้า (เช่น ปศุสัตว์)",
+      "ไล่สัตว์ป่าให้ออกจากที่ซ่อน",
+      "ไล่ตะเพิด",
+      "กดดันให้ผู้เช่าย้ายออก",
+      "ขับไล่ออกจากที่พัก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_40.json",
+    "bank_index": 354,
+    "entry_key": "痛い",
+    "term": "痛い",
+    "reading": "いたい",
+    "seq": 1432680,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "painful",
+        "context": {
+          "term": "痛い",
+          "reading": "いたい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "sore",
+        "context": {
+          "term": "痛い",
+          "reading": "いたい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "embarrassing",
+        "context": {
+          "term": "痛い",
+          "reading": "いたい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "damaging",
+        "context": {
+          "term": "痛い",
+          "reading": "いたい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "costly (of a loss, mistake, etc.)",
+        "context": {
+          "term": "痛い",
+          "reading": "いたい"
+        }
+      }
+    ],
+    "g": [
+      "painful",
+      "sore",
+      "cringy",
+      "embarrassing",
+      "damaging",
+      "costly (of a loss, mistake, etc.)"
+    ],
+    "g_th": [
+      "เจ็บปวด",
+      "ระบม",
+      "น่ากระอักกระอ่วนใจ",
+      "น่าอับอาย",
+      "สร้างความเสียหาย",
+      "สร้างความเสียหายสูง (เช่น การสูญเสียหรือความผิดพลาด)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "噛むと痛いですか。",
+        "en": "Does it hurt when you chew?"
+      }
+    ],
+    "ex_th": [
+      "เวลาเคี้ยวรู้สึกเจ็บไหมครับ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_40.json",
+    "bank_index": 355,
+    "entry_key": "甚い",
+    "term": "甚い",
+    "reading": "いたい",
+    "seq": 1432680,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "painful",
+        "context": {
+          "term": "甚い",
+          "reading": "いたい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "sore",
+        "context": {
+          "term": "甚い",
+          "reading": "いたい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "embarrassing",
+        "context": {
+          "term": "甚い",
+          "reading": "いたい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "damaging",
+        "context": {
+          "term": "甚い",
+          "reading": "いたい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "costly (of a loss, mistake, etc.)",
+        "context": {
+          "term": "甚い",
+          "reading": "いたい"
+        }
+      }
+    ],
+    "g": [
+      "painful",
+      "sore",
+      "cringy",
+      "embarrassing",
+      "damaging",
+      "costly (of a loss, mistake, etc.)"
+    ],
+    "g_th": [
+      "เจ็บปวด",
+      "ระบม",
+      "น่ากระอักกระอ่วนใจ",
+      "น่าอับอาย",
+      "สร้างความเสียหาย",
+      "สร้างความเสียหายสูง (เช่น การสูญเสียหรือความผิดพลาด)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "噛むと痛いですか。",
+        "en": "Does it hurt when you chew?"
+      }
+    ],
+    "ex_th": [
+      "เวลาเคี้ยวรู้สึกเจ็บไหมครับ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_40.json",
+    "bank_index": 778,
+    "entry_key": "停滞",
+    "term": "停滞",
+    "reading": "ていたい",
+    "seq": 1435010,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "stagnation",
+        "context": {
+          "term": "停滞",
+          "reading": "ていたい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "standstill",
+        "context": {
+          "term": "停滞",
+          "reading": "ていたい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "remaining stationary",
+        "context": {
+          "term": "停滞",
+          "reading": "ていたい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "congestion",
+        "context": {
+          "term": "停滞",
+          "reading": "ていたい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "delay",
+        "context": {
+          "term": "停滞",
+          "reading": "ていたい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "accumulation",
+        "context": {
+          "term": "停滞",
+          "reading": "ていたい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "tie-up",
+        "context": {
+          "term": "停滞",
+          "reading": "ていたい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "retention (of food in the stomach)",
+        "context": {
+          "term": "停滞",
+          "reading": "ていたい"
+        }
+      }
+    ],
+    "g": [
+      "stagnation",
+      "standstill",
+      "remaining stationary",
+      "congestion",
+      "delay",
+      "accumulation",
+      "falling into arrears",
+      "tie-up",
+      "retention (of food in the stomach)"
+    ],
+    "g_th": [
+      "ภาวะชะงักงัน",
+      "การหยุดชะงัก",
+      "การอยู่นิ่ง",
+      "ความแออัด",
+      "ความล่าช้า",
+      "การสะสม",
+      "การค้างชำระ",
+      "การติดขัด",
+      "การคั่งอยู่ในกระเพาะอาหาร"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "その船は海岸を少し離れて停滞していた。",
+        "en": "The ship stopped a little way off the shore."
+      }
+    ],
+    "ex_th": [
+      "เรือลำนั้นจอดนิ่งอยู่ห่างจากชายฝั่งออกไปเล็กน้อย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_40.json",
+    "bank_index": 917,
+    "entry_key": "底",
+    "term": "底",
+    "reading": "そこ",
+    "seq": 1436050,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "bottom",
+        "context": {
+          "term": "底",
+          "reading": "そこ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "sole",
+        "context": {
+          "term": "底",
+          "reading": "そこ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "bed (of a river)",
+        "context": {
+          "term": "底",
+          "reading": "そこ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "depths (e.g. of despair, the sea)",
+        "context": {
+          "term": "底",
+          "reading": "そこ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "bottom (of one's heart)",
+        "context": {
+          "term": "底",
+          "reading": "そこ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "the heart (of something)",
+        "context": {
+          "term": "底",
+          "reading": "そこ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "limit",
+        "context": {
+          "term": "底",
+          "reading": "そこ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "end",
+        "context": {
+          "term": "底",
+          "reading": "そこ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "bounds",
+        "context": {
+          "term": "底",
+          "reading": "そこ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "bottom (e.g. of share price)",
+        "context": {
+          "term": "底",
+          "reading": "そこ"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "② ceiling (e.g. of share price); ceiling price",
+        "context": {
+          "term": "底",
+          "reading": "そこ"
+        }
+      }
+    ],
+    "g": [
+      "bottom",
+      "sole",
+      "bed (of a river)",
+      "depths (e.g. of despair, the sea)",
+      "bottom (of one's heart)",
+      "the heart (of something)",
+      "limit",
+      "end",
+      "extremities",
+      "bounds",
+      "bottom (e.g. of share price)",
+      "bottom price"
+    ],
+    "g_th": [
+      "ก้น/ส่วนล่าง",
+      "พื้นรองเท้า",
+      "ท้องแม่น้ำ",
+      "ห้วงลึก (เช่น ความสิ้นหวัง ทะเล)",
+      "ก้นบึ้งของหัวใจ",
+      "ใจกลางของสิ่งใดสิ่งหนึ่ง",
+      "ขีดจำกัด",
+      "ปลายสุด",
+      "ส่วนปลายสุด",
+      "ขอบเขต",
+      "จุดต่ำสุด (เช่น ราคาหุ้น)",
+      "ราคาต่ำสุด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "② ceiling (e.g. of share price); ceiling price"
+    ],
+    "xr_th": [
+      "② จุดสูงสุด (เช่น ราคาหุ้น); เพดานราคา"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_40.json",
+    "bank_index": 1336,
+    "entry_key": "天井",
+    "term": "天井",
+    "reading": "てんじょう",
+    "seq": 1438340,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "ceiling",
+        "context": {
+          "term": "天井",
+          "reading": "てんじょう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "ceiling (e.g. of share price)",
+        "context": {
+          "term": "天井",
+          "reading": "てんじょう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "ceiling price",
+        "context": {
+          "term": "天井",
+          "reading": "てんじょう"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "④ bottom (e.g. of share price); bottom price",
+        "context": {
+          "term": "天井",
+          "reading": "てんじょう"
+        }
+      }
+    ],
+    "g": [
+      "ceiling",
+      "ceiling (e.g. of share price)",
+      "ceiling price"
+    ],
+    "g_th": [
+      "เพดาน",
+      "จุดสูงสุด (เช่น ราคาหุ้น)",
+      "เพดานราคา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "④ bottom (e.g. of share price); bottom price"
+    ],
+    "xr_th": [
+      "④ จุดต่ำสุด (เช่น ราคาหุ้น); ราคาต่ำสุด"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_41.json",
+    "bank_index": 1,
+    "entry_key": "点描",
+    "term": "点描",
+    "reading": "てんびょう",
+    "seq": 1441780,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "sketching",
+        "context": {
+          "term": "点描",
+          "reading": "てんびょう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "pointillism",
+        "context": {
+          "term": "点描",
+          "reading": "てんびょう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "stippling",
+        "context": {
+          "term": "点描",
+          "reading": "てんびょう"
+        }
+      }
+    ],
+    "g": [
+      "sketching",
+      "pointillism",
+      "stippling"
+    ],
+    "g_th": [
+      "การร่างภาพ",
+      "ลัทธิประทับจุด",
+      "การแต้มจุด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_41.json",
+    "bank_index": 3,
+    "entry_key": "点滅",
+    "term": "点滅",
+    "reading": "てんめつ",
+    "seq": 1441790,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "flashing",
+        "context": {
+          "term": "点滅",
+          "reading": "てんめつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "blinking",
+        "context": {
+          "term": "点滅",
+          "reading": "てんめつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "flickering",
+        "context": {
+          "term": "点滅",
+          "reading": "てんめつ"
+        }
+      }
+    ],
+    "g": [
+      "switching on and off (of a light)",
+      "flashing",
+      "blinking",
+      "flickering"
+    ],
+    "g_th": [
+      "การติดๆ ดับๆ (ของแสงไฟ)",
+      "การกะพริบ",
+      "การกระพริบ",
+      "การสั่นไหว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "バックミラーに赤いランプが点滅しているのが見えた時は、ガックリきたね。",
+        "en": "I saw flashing red lights in my rear-view mirror and my heart sank."
+      }
+    ],
+    "ex_th": [
+      "ตอนที่เห็นไฟสีแดงกะพริบอยู่ในกระจกมองหลัง ใจหล่นวูบเลยล่ะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_41.json",
+    "bank_index": 11,
+    "entry_key": "伝",
+    "term": "伝",
+    "reading": "つて",
+    "seq": 1441820,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "intermediary",
+        "context": {
+          "term": "伝",
+          "reading": "つて"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "go-between",
+        "context": {
+          "term": "伝",
+          "reading": "つて"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "connections",
+        "context": {
+          "term": "伝",
+          "reading": "つて"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "influence",
+        "context": {
+          "term": "伝",
+          "reading": "つて"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "pull",
+        "context": {
+          "term": "伝",
+          "reading": "つて"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "good offices",
+        "context": {
+          "term": "伝",
+          "reading": "つて"
+        }
+      }
+    ],
+    "g": [
+      "means of making contact",
+      "intermediary",
+      "go-between",
+      "connections",
+      "influence",
+      "pull",
+      "good offices"
+    ],
+    "g_th": [
+      "ช่องทางการติดต่อ",
+      "คนกลาง",
+      "ผู้ประสานงาน",
+      "เส้นสาย",
+      "อิทธิพล",
+      "บารมี/เส้นสาย",
+      "การช่วยประสานงาน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_41.json",
+    "bank_index": 12,
+    "entry_key": "伝手",
+    "term": "伝手",
+    "reading": "つて",
+    "seq": 1441820,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "intermediary",
+        "context": {
+          "term": "伝手",
+          "reading": "つて"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "go-between",
+        "context": {
+          "term": "伝手",
+          "reading": "つて"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "connections",
+        "context": {
+          "term": "伝手",
+          "reading": "つて"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "influence",
+        "context": {
+          "term": "伝手",
+          "reading": "つて"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "pull",
+        "context": {
+          "term": "伝手",
+          "reading": "つて"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "good offices",
+        "context": {
+          "term": "伝手",
+          "reading": "つて"
+        }
+      }
+    ],
+    "g": [
+      "means of making contact",
+      "intermediary",
+      "go-between",
+      "connections",
+      "influence",
+      "pull",
+      "good offices"
+    ],
+    "g_th": [
+      "ช่องทางการติดต่อ",
+      "คนกลาง",
+      "ผู้ประสานงาน",
+      "เส้นสาย",
+      "อิทธิพล",
+      "บารมี/เส้นสาย",
+      "การช่วยประสานงาน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_41.json",
+    "bank_index": 13,
+    "entry_key": "ツテ",
+    "term": "ツテ",
+    "reading": "ツテ",
+    "seq": 1441820,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "intermediary",
+        "context": {
+          "term": "ツテ",
+          "reading": "ツテ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "go-between",
+        "context": {
+          "term": "ツテ",
+          "reading": "ツテ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "connections",
+        "context": {
+          "term": "ツテ",
+          "reading": "ツテ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "influence",
+        "context": {
+          "term": "ツテ",
+          "reading": "ツテ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "pull",
+        "context": {
+          "term": "ツテ",
+          "reading": "ツテ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "good offices",
+        "context": {
+          "term": "ツテ",
+          "reading": "ツテ"
+        }
+      }
+    ],
+    "g": [
+      "means of making contact",
+      "intermediary",
+      "go-between",
+      "connections",
+      "influence",
+      "pull",
+      "good offices"
+    ],
+    "g_th": [
+      "ช่องทางการติดต่อ",
+      "คนกลาง",
+      "ผู้ประสานงาน",
+      "เส้นสาย",
+      "อิทธิพล",
+      "บารมี/เส้นสาย",
+      "การช่วยประสานงาน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_41.json",
+    "bank_index": 16,
+    "entry_key": "伝",
+    "term": "伝",
+    "reading": "でん",
+    "seq": 1441830,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "legend",
+        "context": {
+          "term": "伝",
+          "reading": "でん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "tradition",
+        "context": {
+          "term": "伝",
+          "reading": "でん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "biography",
+        "context": {
+          "term": "伝",
+          "reading": "でん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "life",
+        "context": {
+          "term": "伝",
+          "reading": "でん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "method",
+        "context": {
+          "term": "伝",
+          "reading": "でん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "way",
+        "context": {
+          "term": "伝",
+          "reading": "でん"
+        }
+      }
+    ],
+    "g": [
+      "legend",
+      "tradition",
+      "biography",
+      "life",
+      "method",
+      "way",
+      "horseback transportation and communication relay system used in ancient Japan"
+    ],
+    "g_th": [
+      "ตำนาน",
+      "ธรรมเนียมสืบทอด",
+      "ชีวประวัติ",
+      "ชีวิต",
+      "วิธีการ",
+      "หนทาง",
+      "ระบบสถานีม้าเร็วสื่อสารและขนส่งในญี่ปุ่นโบราณ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_41.json",
+    "bank_index": 18,
+    "entry_key": "伝い",
+    "term": "伝い",
+    "reading": "づたい",
+    "seq": 1441840,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "alongside",
+        "context": {
+          "term": "伝い",
+          "reading": "づたい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "following",
+        "context": {
+          "term": "伝い",
+          "reading": "づたい"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "to move along; to go alongside; to walk along; to follow; to run down (one's cheek, leg, etc.); to trickle down",
+        "context": {
+          "term": "伝い",
+          "reading": "づたい"
+        }
+      }
+    ],
+    "g": [
+      "along (a wall, river, railroad tracks, etc.)",
+      "alongside",
+      "following"
+    ],
+    "g_th": [
+      "เลียบไปตาม (กำแพง แม่น้ำ ทางรถไฟ เป็นต้น)",
+      "เลียบไปตาม",
+      "ตามไป"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "after a noun; oft. 〜に"
+    ],
+    "n_th": [
+      "ใช้ต่อท้ายคำนาม มักใช้ในรูป 〜に"
+    ],
+    "xr": [
+      "to move along; to go alongside; to walk along; to follow; to run down (one's cheek, leg, etc.); to trickle down"
+    ],
+    "xr_th": [
+      "เคลื่อนไปตาม; เดินเลียบ; เดินตาม; ไหลลงมาตาม (แก้ม ขา เป็นต้น); หยดไหลลง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_41.json",
+    "bank_index": 20,
+    "entry_key": "伝う",
+    "term": "伝う",
+    "reading": "つたう",
+    "seq": 1441850,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to move along",
+        "context": {
+          "term": "伝う",
+          "reading": "つたう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to follow",
+        "context": {
+          "term": "伝う",
+          "reading": "つたう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "to trickle down",
+        "context": {
+          "term": "伝う",
+          "reading": "つたう"
+        }
+      }
+    ],
+    "g": [
+      "to move along",
+      "to go alongside",
+      "to walk along",
+      "to follow",
+      "to run down (one's cheek, leg, etc.)",
+      "to trickle down"
+    ],
+    "g_th": [
+      "เคลื่อนไปตาม",
+      "ไปเลียบตาม",
+      "เดินไต่ไปตาม",
+      "ติดตาม",
+      "ไหลอาบลงมา (แก้ม ขา เป็นต้น)",
+      "ไหลหยดลง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "涙が彼女の頬を伝って流れた。",
+        "en": "Tears trickled down her cheeks."
+      }
+    ],
+    "ex_th": [
+      "น้ำตาไหลรินลงมาอาบแก้มของเธอ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_41.json",
+    "bank_index": 22,
+    "entry_key": "伝え",
+    "term": "伝え",
+    "reading": "つたえ",
+    "seq": 1441860,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "telling",
+        "context": {
+          "term": "伝え",
+          "reading": "つたえ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "transmitting",
+        "context": {
+          "term": "伝え",
+          "reading": "つたえ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "(verbal) message",
+        "context": {
+          "term": "伝え",
+          "reading": "つたえ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "word (from someone)",
+        "context": {
+          "term": "伝え",
+          "reading": "つたえ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "tradition",
+        "context": {
+          "term": "伝え",
+          "reading": "つたえ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "folklore",
+        "context": {
+          "term": "伝え",
+          "reading": "つたえ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "legend",
+        "context": {
+          "term": "伝え",
+          "reading": "つたえ"
+        }
+      }
+    ],
+    "g": [
+      "conveying (an intention, meaning, etc.)",
+      "communicating",
+      "getting across",
+      "telling",
+      "transmitting",
+      "(verbal) message",
+      "word (from someone)",
+      "tradition",
+      "folklore",
+      "legend"
+    ],
+    "g_th": [
+      "การถ่ายทอด (เจตนา ความหมาย เป็นต้น)",
+      "การสื่อสาร",
+      "การสื่อให้เข้าใจ",
+      "การบอกเล่า",
+      "การถ่ายทอด",
+      "ข้อความ (ทางวาจา)",
+      "คำฝาก/คำพูดจากใครบางคน",
+      "ธรรมเนียมสืบทอด",
+      "นิทานพื้นบ้าน",
+      "ตำนาน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "① tradition; folklore; legend"
+    ],
+    "xr_th": [
+      "① ธรรมเนียมสืบทอด คติชน ตำนานเล่าขาน"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_41.json",
+    "bank_index": 24,
+    "entry_key": "伝える",
+    "term": "伝える",
+    "reading": "つたえる",
+    "seq": 1441870,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to convey",
+        "context": {
+          "term": "伝える",
+          "reading": "つたえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to report",
+        "context": {
+          "term": "伝える",
+          "reading": "つたえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to transmit",
+        "context": {
+          "term": "伝える",
+          "reading": "つたえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to tell",
+        "context": {
+          "term": "伝える",
+          "reading": "つたえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "to propagate",
+        "context": {
+          "term": "伝える",
+          "reading": "つたえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "to teach",
+        "context": {
+          "term": "伝える",
+          "reading": "つたえる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "to bequeath",
+        "context": {
+          "term": "伝える",
+          "reading": "つたえる"
+        }
+      }
+    ],
+    "g": [
+      "to convey",
+      "to report",
+      "to transmit",
+      "to communicate",
+      "to tell",
+      "to impart",
+      "to propagate",
+      "to teach",
+      "to bequeath"
+    ],
+    "g_th": [
+      "ถ่ายทอด",
+      "รายงาน",
+      "ส่งผ่าน",
+      "สื่อสาร",
+      "บอกเล่า",
+      "มอบความรู้หรือข่าวสาร",
+      "เผยแพร่",
+      "สั่งสอน",
+      "ตกทอด"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "奥様によろしくお伝えください。",
+        "en": "Please say hello to your wife."
+      }
+    ],
+    "ex_th": [
+      "กรุณาฝากความระลึกถึงไปยังภรรยาของคุณด้วย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_41.json",
+    "bank_index": 30,
+    "entry_key": "伝わる",
+    "term": "伝わる",
+    "reading": "つたわる",
+    "seq": 1441900,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to travel",
+        "context": {
+          "term": "伝わる",
+          "reading": "つたわる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to circulate",
+        "context": {
+          "term": "伝わる",
+          "reading": "つたわる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to go around",
+        "context": {
+          "term": "伝わる",
+          "reading": "つたわる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "to become known",
+        "context": {
+          "term": "伝わる",
+          "reading": "つたわる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "to come",
+        "context": {
+          "term": "伝わる",
+          "reading": "つたわる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 13,
+        "source": "to come across",
+        "context": {
+          "term": "伝わる",
+          "reading": "つたわる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 15,
+        "source": "to propagate",
+        "context": {
+          "term": "伝わる",
+          "reading": "つたわる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 17,
+        "source": "to be transmitted",
+        "context": {
+          "term": "伝わる",
+          "reading": "つたわる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 18,
+        "source": "to go along",
+        "context": {
+          "term": "伝わる",
+          "reading": "つたわる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 19,
+        "source": "to move along",
+        "context": {
+          "term": "伝わる",
+          "reading": "つたわる"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "to move along; to go alongside; to walk along; to follow; to run down (one's cheek, leg, etc.); to trickle down",
+        "context": {
+          "term": "伝わる",
+          "reading": "つたわる"
+        }
+      }
+    ],
+    "g": [
+      "to spread (of a rumour, news, etc.)",
+      "to travel",
+      "to circulate",
+      "to go around",
+      "to be passed around",
+      "to become known",
+      "to be handed down (from generation to generation)",
+      "to be passed down",
+      "to be introduced (to a country, region, etc.)",
+      "to be brought",
+      "to come",
+      "to be conveyed (of a feeling, impression, etc.)",
+      "to be felt",
+      "to come across",
+      "to travel (of sound, electricity, etc.)",
+      "to propagate",
+      "to be conducted",
+      "to be transmitted",
+      "to go along",
+      "to move along"
+    ],
+    "g_th": [
+      "แพร่กระจาย (ข่าวลือ ข่าวสาร เป็นต้น)",
+      "แพร่ไป",
+      "แพร่กระจาย",
+      "แพร่ไปทั่ว",
+      "ถูกส่งต่อกันไป",
+      "เป็นที่รู้จัก",
+      "ถูกสืบทอดกันมา (จากรุ่นสู่รุ่น)",
+      "ตกทอดต่อกันมา",
+      "ถูกนำเข้ามาเผยแพร่ (ในประเทศ ภูมิภาค เป็นต้น)",
+      "ถูกนำพามา",
+      "มาถึง",
+      "ถูกส่งผ่านไปถึง (ความรู้สึก ความประทับใจ เป็นต้น)",
+      "สัมผัสรับรู้ได้",
+      "สื่อถึง/รับรู้ได้",
+      "เดินทางผ่าน (เสียง ไฟฟ้า เป็นต้น)",
+      "เผยแพร่",
+      "ถูกนำพาไป (เช่น ความร้อน ไฟฟ้า)",
+      "ถูกถ่ายทอด",
+      "เคลื่อนไปตาม",
+      "เคลื่อนไปตาม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "to move along; to go alongside; to walk along; to follow; to run down (one's cheek, leg, etc.); to trickle down"
+    ],
+    "xr_th": [
+      "เคลื่อนไปตาม; เดินเลียบ; เดินตาม; ไหลลงมาตาม (แก้ม ขา เป็นต้น); หยดไหลลง"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_41.json",
+    "bank_index": 558,
+    "entry_key": "斗",
+    "term": "斗",
+    "reading": "と",
+    "seq": 1444530,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to",
+        "context": {
+          "term": "斗",
+          "reading": "と"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "square bearing block (at the top of a pillar)",
+        "context": {
+          "term": "斗",
+          "reading": "と"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "Chinese \"Dipper\" constellation (one of the 28 mansions)",
+        "context": {
+          "term": "斗",
+          "reading": "と"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "28 mansions of Chinese astronomy (constellations dividing the ecliptic into 28 positions)",
+        "context": {
+          "term": "斗",
+          "reading": "と"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 2,
+        "source": "② seven mansions (Chinese constellations) of the northern heavens",
+        "context": {
+          "term": "斗",
+          "reading": "と"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 3,
+        "source": "① koto (13-stringed Japanese zither)",
+        "context": {
+          "term": "斗",
+          "reading": "と"
+        }
+      }
+    ],
+    "g": [
+      "to",
+      "square bearing block (at the top of a pillar)",
+      "Chinese \"Dipper\" constellation (one of the 28 mansions)",
+      "third string of a koto (counting from the player's near side)"
+    ],
+    "g_th": [
+      "โต (หน่วยปริมาตร)",
+      "หัวเสารูปสี่เหลี่ยมที่รองรับคาน",
+      "กลุ่มดาวกระบวยของจีน (หนึ่งใน 28 นักษัตร)",
+      "สายที่สามของพิณโคโตะ (นับจากด้านที่ใกล้ตัวผู้เล่น)"
+    ],
+    "ig": [
+      "traditional unit of volume, approx. 18 litres"
+    ],
+    "ig_th": [
+      "หน่วยตวงปริมาตรแบบดั้งเดิม ประมาณ 18 ลิตร"
+    ],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "② square bearing block (at the top of a pillar)",
+      "28 mansions of Chinese astronomy (constellations dividing the ecliptic into 28 positions)",
+      "② seven mansions (Chinese constellations) of the northern heavens",
+      "① koto (13-stringed Japanese zither)"
+    ],
+    "xr_th": [
+      "② ไม้รองรับหัวเสาทรงสี่เหลี่ยม",
+      "28 นักษัตรจีน (กลุ่มดาวที่แบ่งแนวสุริยวิถีเป็น 28 ตำแหน่ง)",
+      "② เจ็ดนักษัตรบนท้องฟ้าทิศเหนือของจีน",
+      "① โคโตะ (เครื่องสายญี่ปุ่น 13 สาย)"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_41.json",
+    "bank_index": 593,
+    "entry_key": "渡る",
+    "term": "渡る",
+    "reading": "わたる",
+    "seq": 1444680,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to cross over",
+        "context": {
+          "term": "渡る",
+          "reading": "わたる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to go across",
+        "context": {
+          "term": "渡る",
+          "reading": "わたる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to extend",
+        "context": {
+          "term": "渡る",
+          "reading": "わたる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to cover",
+        "context": {
+          "term": "渡る",
+          "reading": "わたる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "to span",
+        "context": {
+          "term": "渡る",
+          "reading": "わたる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "to pass (into; someone's possession)",
+        "context": {
+          "term": "渡る",
+          "reading": "わたる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "to be transferred",
+        "context": {
+          "term": "渡る",
+          "reading": "わたる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "to be distributed (among)",
+        "context": {
+          "term": "渡る",
+          "reading": "わたる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "to reach (each recipient)",
+        "context": {
+          "term": "渡る",
+          "reading": "わたる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 11,
+        "source": "to go around",
+        "context": {
+          "term": "渡る",
+          "reading": "わたる"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "throughout; over a period of ...; over a span of ...",
+        "context": {
+          "term": "渡る",
+          "reading": "わたる"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 1,
+        "source": "to fall into someone's hands; to pass into another's possession",
+        "context": {
+          "term": "渡る",
+          "reading": "わたる"
+        }
+      }
+    ],
+    "g": [
+      "to cross over",
+      "to go across",
+      "to extend",
+      "to cover",
+      "to range",
+      "to span",
+      "to pass (into; someone's possession)",
+      "to change hands",
+      "to be transferred",
+      "to be distributed (among)",
+      "to reach (each recipient)",
+      "to go around"
+    ],
+    "g_th": [
+      "ข้ามไป",
+      "ข้าม",
+      "ทอดยาว",
+      "ครอบคลุม",
+      "กินขอบเขต",
+      "พาดผ่าน",
+      "ตกไปอยู่ใน (ครอบครองของใครบางคน)",
+      "เปลี่ยนมือและมีผู้สืบทอด",
+      "ถูกโอน",
+      "ถูกแจกจ่าย (ให้แก่)",
+      "ไปถึง (ผู้รับแต่ละคน)",
+      "แพร่ไปทั่ว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "occ. written as 渉る",
+      "occ. written as 亘る or 亙る"
+    ],
+    "n_th": [
+      "บางครั้งเขียนเป็น 渉る",
+      "บางครั้งเขียนเป็น 亘る หรือ 亙る"
+    ],
+    "xr": [
+      "throughout; over a period of ...; over a span of ...",
+      "to fall into someone's hands; to pass into another's possession"
+    ],
+    "xr_th": [
+      "ทั่วทั้ง; ตลอดช่วงเวลา ...; ครอบคลุมระยะ ...",
+      "ตกไปอยู่ในมือของใครบางคน; เปลี่ยนไปเป็นกรรมสิทธิ์ของผู้อื่น"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_41.json",
+    "bank_index": 1896,
+    "entry_key": "動物",
+    "term": "動物",
+    "reading": "どうぶつ",
+    "seq": 1451470,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "animal",
+        "context": {
+          "term": "動物",
+          "reading": "どうぶつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "beast",
+        "context": {
+          "term": "動物",
+          "reading": "どうぶつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "fauna",
+        "context": {
+          "term": "動物",
+          "reading": "どうぶつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "animal other than humans (esp. mammals)",
+        "context": {
+          "term": "動物",
+          "reading": "どうぶつ"
+        }
+      }
+    ],
+    "g": [
+      "animal",
+      "living creature",
+      "beast",
+      "fauna",
+      "animal other than humans (esp. mammals)"
+    ],
+    "g_th": [
+      "สัตว์",
+      "สัตว์โลก",
+      "สัตว์เดรัจฉาน",
+      "สัตว์ป่าในถิ่นหนึ่ง",
+      "สัตว์ที่ไม่ใช่มนุษย์ (โดยเฉพาะสัตว์เลี้ยงลูกด้วยนม)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "私はその動物の名前を知っている。",
+        "en": "I know the name of this animal."
+      }
+    ],
+    "ex_th": [
+      "ฉันรู้จักชื่อของสัตว์ตัวนั้น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_42.json",
+    "bank_index": 3,
+    "entry_key": "同語反復",
+    "term": "同語反復",
+    "reading": "どうごはんぷく",
+    "seq": 1452270,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "tautology",
+        "context": {
+          "term": "同語反復",
+          "reading": "どうごはんぷく"
+        }
+      }
+    ],
+    "g": [
+      "tautology (language)",
+      "tautology"
+    ],
+    "g_th": [
+      "การใช้คำซ้ำซ้อนโดยไม่จำเป็น",
+      "การกล่าวซ้ำความหมายเดิม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "tautology"
+    ],
+    "xr_th": [
+      "การใช้คำซ้ำซ้อนโดยไม่จำเป็น"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_42.json",
+    "bank_index": 4,
+    "entry_key": "同語反覆",
+    "term": "同語反覆",
+    "reading": "どうごはんぷく",
+    "seq": 1452270,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "tautology",
+        "context": {
+          "term": "同語反覆",
+          "reading": "どうごはんぷく"
+        }
+      }
+    ],
+    "g": [
+      "tautology (language)",
+      "tautology"
+    ],
+    "g_th": [
+      "การใช้คำซ้ำซ้อนโดยไม่จำเป็น",
+      "การกล่าวซ้ำความหมายเดิม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "tautology"
+    ],
+    "xr_th": [
+      "การใช้คำซ้ำซ้อนโดยไม่จำเป็น"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_42.json",
+    "bank_index": 8,
+    "entry_key": "同好者",
+    "term": "同好者",
+    "reading": "どうこうしゃ",
+    "seq": 1452300,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "people of similar tastes",
+        "context": {
+          "term": "同好者",
+          "reading": "どうこうしゃ"
+        }
+      }
+    ],
+    "g": [
+      "people of similar tastes"
+    ],
+    "g_th": [
+      "ผู้มีรสนิยมคล้ายกัน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_42.json",
+    "bank_index": 13,
+    "entry_key": "同行",
+    "term": "同行",
+    "reading": "どうこう",
+    "seq": 1452340,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "going with",
+        "context": {
+          "term": "同行",
+          "reading": "どうこう"
+        }
+      }
+    ],
+    "g": [
+      "accompanying (someone)",
+      "going with",
+      "travelling together",
+      "the same bank",
+      "the said bank"
+    ],
+    "g_th": [
+      "การร่วมเดินทางไปด้วย (กับใครสักคน)",
+      "การไปด้วย",
+      "การเดินทางไปด้วยกัน",
+      "ธนาคารเดียวกัน",
+      "ธนาคารดังกล่าว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "娘は母親に同行して欲しいと頼んだ。",
+        "en": "The girl begged her mother to accompany her."
+      }
+    ],
+    "ex_th": [
+      "ลูกสาวขอร้องให้แม่เดินทางไปด้วยกัน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_42.json",
+    "bank_index": 14,
+    "entry_key": "同行者",
+    "term": "同行者",
+    "reading": "どうこうしゃ",
+    "seq": 1452350,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "companion",
+        "context": {
+          "term": "同行者",
+          "reading": "どうこうしゃ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "comrade",
+        "context": {
+          "term": "同行者",
+          "reading": "どうこうしゃ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "escort",
+        "context": {
+          "term": "同行者",
+          "reading": "どうこうしゃ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "fellow traveller",
+        "context": {
+          "term": "同行者",
+          "reading": "どうこうしゃ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "fellow traveler",
+        "context": {
+          "term": "同行者",
+          "reading": "どうこうしゃ"
+        }
+      }
+    ],
+    "g": [
+      "companion",
+      "comrade",
+      "escort",
+      "member of a party",
+      "fellow traveller",
+      "fellow traveler"
+    ],
+    "g_th": [
+      "เพื่อนร่วมทาง",
+      "สหาย",
+      "ผู้ติดตาม",
+      "สมาชิกในคณะเดินทาง",
+      "เพื่อนร่วมเดินทาง",
+      "เพื่อนร่วมเดินทาง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_42.json",
+    "bank_index": 16,
+    "entry_key": "同国",
+    "term": "同国",
+    "reading": "どうこく",
+    "seq": 1452360,
+    "needs": [
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "Several more companies are moving to enter the lucrative pet food market of the country.",
+        "context": {
+          "term": "同国",
+          "reading": "どうこく",
+          "japanese_example": "あと数社の企業が同国の利益の高いペットフード市場に参入をねらっている。"
+        }
+      }
+    ],
+    "g": [
+      "same country",
+      "same province",
+      "the (said) country"
+    ],
+    "g_th": [
+      "ประเทศเดียวกัน",
+      "แคว้นเดียวกัน",
+      "ประเทศดังกล่าว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "あと数社の企業が同国の利益の高いペットフード市場に参入をねらっている。",
+        "en": "Several more companies are moving to enter the lucrative pet food market of the country."
+      }
+    ],
+    "ex_th": [
+      "มีบริษัทอีกหลายแห่งกำลังมุ่งเข้าสู่ตลาดอาหารสัตว์เลี้ยงที่ทำกำไรสูงของประเทศนั้น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_42.json",
+    "bank_index": 20,
+    "entry_key": "同根",
+    "term": "同根",
+    "reading": "どうこん",
+    "seq": 1452380,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "same origin",
+        "context": {
+          "term": "同根",
+          "reading": "どうこん"
+        }
+      }
+    ],
+    "g": [
+      "same root",
+      "same origin"
+    ],
+    "g_th": [
+      "รากเหง้าเดียวกัน",
+      "มีต้นกำเนิดเดียวกัน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_42.json",
+    "bank_index": 22,
+    "entry_key": "同士",
+    "term": "同士",
+    "reading": "どうし",
+    "seq": 1452400,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "fellow",
+        "context": {
+          "term": "同士",
+          "reading": "どうし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "mutual",
+        "context": {
+          "term": "同士",
+          "reading": "どうし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "companion",
+        "context": {
+          "term": "同士",
+          "reading": "どうし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "comrade",
+        "context": {
+          "term": "同士",
+          "reading": "どうし"
+        }
+      }
+    ],
+    "g": [
+      "fellow",
+      "mutual",
+      "companion",
+      "comrade"
+    ],
+    "g_th": [
+      "เพื่อนร่วมกลุ่ม",
+      "ซึ่งกันและกัน",
+      "เพื่อนร่วมทาง",
+      "สหาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "１０代の友だち同士が徹夜でおしゃべりした。",
+        "en": "The teenage friends stayed up talking all night."
+      }
+    ],
+    "ex_th": [
+      "กลุ่มเพื่อนวัยรุ่นคุยกันโต้รุ่งตลอดทั้งคืน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_42.json",
+    "bank_index": 23,
+    "entry_key": "同士",
+    "term": "同士",
+    "reading": "どし",
+    "seq": 1452400,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "fellow",
+        "context": {
+          "term": "同士",
+          "reading": "どし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "mutual",
+        "context": {
+          "term": "同士",
+          "reading": "どし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "companion",
+        "context": {
+          "term": "同士",
+          "reading": "どし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "comrade",
+        "context": {
+          "term": "同士",
+          "reading": "どし"
+        }
+      }
+    ],
+    "g": [
+      "fellow",
+      "mutual",
+      "companion",
+      "comrade"
+    ],
+    "g_th": [
+      "เพื่อนร่วมกลุ่ม",
+      "ซึ่งกันและกัน",
+      "เพื่อนร่วมทาง",
+      "สหาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "１０代の友だち同士が徹夜でおしゃべりした。",
+        "en": "The teenage friends stayed up talking all night."
+      }
+    ],
+    "ex_th": [
+      "กลุ่มเพื่อนวัยรุ่นคุยกันโต้รุ่งตลอดทั้งคืน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_42.json",
+    "bank_index": 24,
+    "entry_key": "同志",
+    "term": "同志",
+    "reading": "どうし",
+    "seq": 1452410,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "comrade",
+        "context": {
+          "term": "同志",
+          "reading": "どうし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "fellow",
+        "context": {
+          "term": "同志",
+          "reading": "どうし"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "kindred soul",
+        "context": {
+          "term": "同志",
+          "reading": "どうし"
+        }
+      }
+    ],
+    "g": [
+      "like-mindedness",
+      "(being of the) same mind",
+      "shared sentiment",
+      "comrade",
+      "fellow",
+      "kindred soul"
+    ],
+    "g_th": [
+      "ความคิดเห็นตรงกัน",
+      "ความมีอุดมการณ์เดียวกัน",
+      "ความรู้สึกนึกคิดร่วมกัน",
+      "สหาย",
+      "เพื่อนร่วมกลุ่ม",
+      "ผู้มีจิตใจคล้ายคลึงกัน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "fellow; mutual; companion; comrade"
+    ],
+    "xr_th": [
+      "พวกเดียวกัน; ระหว่างกันเอง; เพื่อนพ้อง; สหาย"
+    ],
+    "ex": [
+      {
+        "ja": "彼らは同志である。",
+        "en": "They are in the same camp."
+      }
+    ],
+    "ex_th": [
+      "พวกเขาเป็นสหายร่วมอุดมการณ์เดียวกัน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_42.json",
+    "bank_index": 919,
+    "entry_key": "突き破る",
+    "term": "突き破る",
+    "reading": "つきやぶる",
+    "seq": 1456800,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to break through",
+        "context": {
+          "term": "突き破る",
+          "reading": "つきやぶる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to penetrate",
+        "context": {
+          "term": "突き破る",
+          "reading": "つきやぶる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to pierce",
+        "context": {
+          "term": "突き破る",
+          "reading": "つきやぶる"
+        }
+      }
+    ],
+    "g": [
+      "to break through",
+      "to penetrate",
+      "to pierce"
+    ],
+    "g_th": [
+      "ฝ่าออกไป",
+      "ทะลุผ่าน",
+      "เจาะทะลุ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "群衆は統制が効かなくなってフェンスを突き破った。",
+        "en": "The crowd got out of control and broke through the fence."
+      }
+    ],
+    "ex_th": [
+      "ฝูงชนควบคุมไม่อยู่จนพังรั้วทะลุเข้าไป"
+    ]
+  },
+  {
+    "bank_file": "term_bank_43.json",
+    "bank_index": 1,
+    "entry_key": "難船",
+    "term": "難船",
+    "reading": "なんせん",
+    "seq": 1461010,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "shipwreck",
+        "context": {
+          "term": "難船",
+          "reading": "なんせん"
+        }
+      }
+    ],
+    "g": [
+      "shipwreck"
+    ],
+    "g_th": [
+      "เรืออับปาง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_43.json",
+    "bank_index": 3,
+    "entry_key": "難題",
+    "term": "難題",
+    "reading": "なんだい",
+    "seq": 1461020,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "difficult problem",
+        "context": {
+          "term": "難題",
+          "reading": "なんだい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "challenge",
+        "context": {
+          "term": "難題",
+          "reading": "なんだい"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "You have to cope with those difficult problems.",
+        "context": {
+          "term": "難題",
+          "reading": "なんだい",
+          "japanese_example": "君はそれらの難題に対処しなくてはならない。"
+        }
+      }
+    ],
+    "g": [
+      "difficult problem",
+      "challenge"
+    ],
+    "g_th": [
+      "ปัญหายาก",
+      "ความท้าทาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "君はそれらの難題に対処しなくてはならない。",
+        "en": "You have to cope with those difficult problems."
+      }
+    ],
+    "ex_th": [
+      "คุณต้องรับมือกับปัญหายากเหล่านั้น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_43.json",
+    "bank_index": 5,
+    "entry_key": "難聴",
+    "term": "難聴",
+    "reading": "なんちょう",
+    "seq": 1461030,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "deafness",
+        "context": {
+          "term": "難聴",
+          "reading": "なんちょう"
+        }
+      }
+    ],
+    "g": [
+      "hardness of hearing",
+      "bradyacusia",
+      "deafness",
+      "hearing loss",
+      "having poor reception (radio, etc.)"
+    ],
+    "g_th": [
+      "ภาวะหูตึง",
+      "การได้ยินบกพร่อง",
+      "อาการหูหนวก",
+      "การสูญเสียการได้ยิน",
+      "การรับสัญญาณไม่ชัด (วิทยุ ฯลฯ)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_43.json",
+    "bank_index": 9,
+    "entry_key": "難点",
+    "term": "難点",
+    "reading": "なんてん",
+    "seq": 1461040,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "fault",
+        "context": {
+          "term": "難点",
+          "reading": "なんてん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "weakness",
+        "context": {
+          "term": "難点",
+          "reading": "なんてん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "flaw",
+        "context": {
+          "term": "難点",
+          "reading": "なんてん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "defect",
+        "context": {
+          "term": "難点",
+          "reading": "なんてん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "drawback",
+        "context": {
+          "term": "難点",
+          "reading": "なんてん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "disadvantage",
+        "context": {
+          "term": "難点",
+          "reading": "なんてん"
+        }
+      }
+    ],
+    "g": [
+      "fault",
+      "weakness",
+      "flaw",
+      "defect",
+      "drawback",
+      "disadvantage",
+      "crux (of a matter)",
+      "difficult point",
+      "point of contention"
+    ],
+    "g_th": [
+      "ข้อบกพร่อง",
+      "จุดอ่อน",
+      "ตำหนิ",
+      "ข้อเสีย",
+      "ข้อด้อย",
+      "ข้อเสียเปรียบ",
+      "ปมสำคัญ (ของเรื่อง)",
+      "จุดที่ยากลำบาก",
+      "ประเด็นที่เป็นปัญหาถกเถียง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_43.json",
+    "bank_index": 17,
+    "entry_key": "難破",
+    "term": "難破",
+    "reading": "なんぱ",
+    "seq": 1461060,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "shipwreck",
+        "context": {
+          "term": "難破",
+          "reading": "なんぱ"
+        }
+      }
+    ],
+    "g": [
+      "shipwreck"
+    ],
+    "g_th": [
+      "เรืออับปาง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "船は岩にぶつかって難破した。",
+        "en": "The ship was wrecked on the rocks."
+      }
+    ],
+    "ex_th": [
+      "เรือชนหินจนอับปาง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_43.json",
+    "bank_index": 19,
+    "entry_key": "難破船",
+    "term": "難破船",
+    "reading": "なんぱせん",
+    "seq": 1461070,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "wrecked ship",
+        "context": {
+          "term": "難破船",
+          "reading": "なんぱせん"
+        }
+      }
+    ],
+    "g": [
+      "wrecked ship"
+    ],
+    "g_th": [
+      "เรืออับปาง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "ダイバー達は海底に難破船を見つけた。",
+        "en": "The divers found a wreck on the sea-bed."
+      }
+    ],
+    "ex_th": [
+      "นักดำน้ำพบซากเรืออับปางที่ก้นทะเล"
+    ]
+  },
+  {
+    "bank_file": "term_bank_43.json",
+    "bank_index": 565,
+    "entry_key": "日頃",
+    "term": "日頃",
+    "reading": "ひごろ",
+    "seq": 1464070,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "usual",
+        "context": {
+          "term": "日頃",
+          "reading": "ひごろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "normal",
+        "context": {
+          "term": "日頃",
+          "reading": "ひごろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "everyday",
+        "context": {
+          "term": "日頃",
+          "reading": "ひごろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "habitual",
+        "context": {
+          "term": "日頃",
+          "reading": "ひごろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "ordinary",
+        "context": {
+          "term": "日頃",
+          "reading": "ひごろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "daily",
+        "context": {
+          "term": "日頃",
+          "reading": "ひごろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "long (of time)",
+        "context": {
+          "term": "日頃",
+          "reading": "ひごろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "old",
+        "context": {
+          "term": "日頃",
+          "reading": "ひごろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "long-standing",
+        "context": {
+          "term": "日頃",
+          "reading": "ひごろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "for a long time",
+        "context": {
+          "term": "日頃",
+          "reading": "ひごろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "for a while",
+        "context": {
+          "term": "日頃",
+          "reading": "ひごろ"
+        }
+      }
+    ],
+    "g": [
+      "usual",
+      "normal",
+      "everyday",
+      "habitual",
+      "ordinary",
+      "daily",
+      "long (of time)",
+      "old",
+      "long-standing",
+      "for a long time",
+      "for a while"
+    ],
+    "g_th": [
+      "ตามปกติ",
+      "ธรรมดา",
+      "ในชีวิตประจำวัน",
+      "เป็นประจำ",
+      "ทั่วไป",
+      "ทุกวัน",
+      "ยาวนาน",
+      "เก่าแก่",
+      "ที่มีมานาน",
+      "เป็นเวลานาน",
+      "สักพักหนึ่ง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_43.json",
+    "bank_index": 566,
+    "entry_key": "日ごろ",
+    "term": "日ごろ",
+    "reading": "ひごろ",
+    "seq": 1464070,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "usual",
+        "context": {
+          "term": "日ごろ",
+          "reading": "ひごろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "normal",
+        "context": {
+          "term": "日ごろ",
+          "reading": "ひごろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "everyday",
+        "context": {
+          "term": "日ごろ",
+          "reading": "ひごろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "habitual",
+        "context": {
+          "term": "日ごろ",
+          "reading": "ひごろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "ordinary",
+        "context": {
+          "term": "日ごろ",
+          "reading": "ひごろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "daily",
+        "context": {
+          "term": "日ごろ",
+          "reading": "ひごろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "long (of time)",
+        "context": {
+          "term": "日ごろ",
+          "reading": "ひごろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "old",
+        "context": {
+          "term": "日ごろ",
+          "reading": "ひごろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "long-standing",
+        "context": {
+          "term": "日ごろ",
+          "reading": "ひごろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "for a long time",
+        "context": {
+          "term": "日ごろ",
+          "reading": "ひごろ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "for a while",
+        "context": {
+          "term": "日ごろ",
+          "reading": "ひごろ"
+        }
+      }
+    ],
+    "g": [
+      "usual",
+      "normal",
+      "everyday",
+      "habitual",
+      "ordinary",
+      "daily",
+      "long (of time)",
+      "old",
+      "long-standing",
+      "for a long time",
+      "for a while"
+    ],
+    "g_th": [
+      "ตามปกติ",
+      "ธรรมดา",
+      "ในชีวิตประจำวัน",
+      "เป็นประจำ",
+      "ทั่วไป",
+      "ทุกวัน",
+      "ยาวนาน",
+      "เก่าแก่",
+      "ที่มีมานาน",
+      "เป็นเวลานาน",
+      "สักพักหนึ่ง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_43.json",
+    "bank_index": 623,
+    "entry_key": "日暮れ",
+    "term": "日暮れ",
+    "reading": "ひぐれ",
+    "seq": 1464420,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "twilight",
+        "context": {
+          "term": "日暮れ",
+          "reading": "ひぐれ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "sunset",
+        "context": {
+          "term": "日暮れ",
+          "reading": "ひぐれ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "dusk",
+        "context": {
+          "term": "日暮れ",
+          "reading": "ひぐれ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "evening",
+        "context": {
+          "term": "日暮れ",
+          "reading": "ひぐれ"
+        }
+      }
+    ],
+    "g": [
+      "twilight",
+      "sunset",
+      "dusk",
+      "evening"
+    ],
+    "g_th": [
+      "แสงสนธยา",
+      "พระอาทิตย์ตก",
+      "พลบค่ำ",
+      "ยามเย็น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "日暮れ前にキャンプに戻った。",
+        "en": "We came back to camp before dark."
+      }
+    ],
+    "ex_th": [
+      "พวกเรากลับถึงค่ายพักก่อนพลบค่ำ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_43.json",
+    "bank_index": 834,
+    "entry_key": "入院",
+    "term": "入院",
+    "reading": "にゅういん",
+    "seq": 1465720,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "hospitalization",
+        "context": {
+          "term": "入院",
+          "reading": "にゅういん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "admission to an institution (esp. reformatory)",
+        "context": {
+          "term": "入院",
+          "reading": "にゅういん"
+        }
+      }
+    ],
+    "g": [
+      "hospitalization",
+      "hospitalisation",
+      "admission to an institution (esp. reformatory)"
+    ],
+    "g_th": [
+      "การเข้ารักษาในโรงพยาบาล",
+      "การนอนโรงพยาบาล",
+      "การรับเข้าอยู่ในสถานสงเคราะห์/สถานดัดสันดาน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "入院の受付窓口はどこですか。",
+        "en": "Where is the admission's office?"
+      }
+    ],
+    "ex_th": [
+      "ช่องติดต่อรับผู้ป่วยในอยู่ที่ไหนครับ/คะ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_43.json",
+    "bank_index": 1018,
+    "entry_key": "入力",
+    "term": "入力",
+    "reading": "にゅうりょく",
+    "seq": 1466850,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "power input",
+        "context": {
+          "term": "入力",
+          "reading": "にゅうりょく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "signal input",
+        "context": {
+          "term": "入力",
+          "reading": "にゅうりょく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "input",
+        "context": {
+          "term": "入力",
+          "reading": "にゅうりょく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "typing",
+        "context": {
+          "term": "入力",
+          "reading": "にゅうりょく"
+        }
+      },
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "output (electrical, signal, etc.)",
+        "context": {
+          "term": "入力",
+          "reading": "にゅうりょく"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "I have to type in a really big document.",
+        "context": {
+          "term": "入力",
+          "reading": "にゅうりょく",
+          "japanese_example": "大量の文書を入力しなきゃならない。"
+        }
+      }
+    ],
+    "g": [
+      "power input",
+      "signal input",
+      "input",
+      "(data) entry",
+      "typing"
+    ],
+    "g_th": [
+      "กำลังไฟฟ้าขาเข้า",
+      "สัญญาณขาเข้า",
+      "ข้อมูลขาเข้า",
+      "การกรอกข้อมูล",
+      "การพิมพ์"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "output (electrical, signal, etc.)"
+    ],
+    "xr_th": [
+      "สัญญาณขาออก (ไฟฟ้า สัญญาณ เป็นต้น)"
+    ],
+    "ex": [
+      {
+        "ja": "大量の文書を入力しなきゃならない。",
+        "en": "I have to type in a really big document."
+      }
+    ],
+    "ex_th": [
+      "ฉันต้องพิมพ์เอกสารที่ยาวมาก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_43.json",
+    "bank_index": 1105,
+    "entry_key": "忍ばせる",
+    "term": "忍ばせる",
+    "reading": "しのばせる",
+    "seq": 1467390,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to conceal",
+        "context": {
+          "term": "忍ばせる",
+          "reading": "しのばせる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to hide",
+        "context": {
+          "term": "忍ばせる",
+          "reading": "しのばせる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to muffle (footsteps, one's voice, etc.)",
+        "context": {
+          "term": "忍ばせる",
+          "reading": "しのばせる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to make less audible",
+        "context": {
+          "term": "忍ばせる",
+          "reading": "しのばせる"
+        }
+      }
+    ],
+    "g": [
+      "to conceal",
+      "to hide",
+      "to muffle (footsteps, one's voice, etc.)",
+      "to make less audible"
+    ],
+    "g_th": [
+      "ซ่อนเร้น",
+      "ซ่อน",
+      "ทำให้ (เสียงฝีเท้า เสียงพูด เป็นต้น) เบาลง",
+      "ทำให้ได้ยินเบาลง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_43.json",
+    "bank_index": 1499,
+    "entry_key": "悩む",
+    "term": "悩む",
+    "reading": "なやむ",
+    "seq": 1469870,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to be worried",
+        "context": {
+          "term": "悩む",
+          "reading": "なやむ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to be troubled",
+        "context": {
+          "term": "悩む",
+          "reading": "なやむ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to suffer from (physical pain, an illness, etc.)",
+        "context": {
+          "term": "悩む",
+          "reading": "なやむ"
+        }
+      }
+    ],
+    "g": [
+      "to be worried",
+      "to be troubled",
+      "to suffer from (physical pain, an illness, etc.)",
+      "to be afflicted with"
+    ],
+    "g_th": [
+      "เป็นกังวล",
+      "กลุ้มใจ",
+      "ทุกข์ทรมานจาก (ความเจ็บปวดทางกาย โรคภัย เป็นต้น)",
+      "ทนทุกข์ทรมานจากโรค"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_43.json",
+    "bank_index": 1742,
+    "entry_key": "派生",
+    "term": "派生",
+    "reading": "はせい",
+    "seq": 1471150,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "derivation",
+        "context": {
+          "term": "派生",
+          "reading": "はせい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "development",
+        "context": {
+          "term": "派生",
+          "reading": "はせい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "offshoot",
+        "context": {
+          "term": "派生",
+          "reading": "はせい"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "Improved medical technology has been one of the spin-offs of the space program.",
+        "context": {
+          "term": "派生",
+          "reading": "はせい",
+          "japanese_example": "改良された医療技術は、宇宙開発計画の副産物として派生したものの一つである。"
+        }
+      }
+    ],
+    "g": [
+      "derivation",
+      "development",
+      "offshoot"
+    ],
+    "g_th": [
+      "การสืบเนื่อง",
+      "พัฒนาการ",
+      "สิ่งที่แตกแขนงออกมา"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "改良された医療技術は、宇宙開発計画の副産物として派生したものの一つである。",
+        "en": "Improved medical technology has been one of the spin-offs of the space program."
+      }
+    ],
+    "ex_th": [
+      "เทคโนโลยีทางการแพทย์ที่พัฒนาขึ้นเป็นผลพลอยได้อย่างหนึ่งจากโครงการอวกาศ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_44.json",
+    "bank_index": 0,
+    "entry_key": "排他",
+    "term": "排他",
+    "reading": "はいた",
+    "seq": 1472420,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "exclusion",
+        "context": {
+          "term": "排他",
+          "reading": "はいた"
+        }
+      }
+    ],
+    "g": [
+      "exclusion"
+    ],
+    "g_th": [
+      "การกีดกัน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_44.json",
+    "bank_index": 1,
+    "entry_key": "排他的",
+    "term": "排他的",
+    "reading": "はいたてき",
+    "seq": 1472430,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "exclusive",
+        "context": {
+          "term": "排他的",
+          "reading": "はいたてき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "restrictive",
+        "context": {
+          "term": "排他的",
+          "reading": "はいたてき"
+        }
+      }
+    ],
+    "g": [
+      "exclusive",
+      "exclusionary",
+      "restrictive",
+      "clannish"
+    ],
+    "g_th": [
+      "เฉพาะกลุ่ม",
+      "เชิงกีดกัน",
+      "จำกัด",
+      "ที่ยึดติดพวกพ้อง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_44.json",
+    "bank_index": 3,
+    "entry_key": "排日",
+    "term": "排日",
+    "reading": "はいにち",
+    "seq": 1472450,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "anti-Japanese",
+        "context": {
+          "term": "排日",
+          "reading": "はいにち"
+        }
+      }
+    ],
+    "g": [
+      "anti-Japanese"
+    ],
+    "g_th": [
+      "ต่อต้านญี่ปุ่น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  }
+]

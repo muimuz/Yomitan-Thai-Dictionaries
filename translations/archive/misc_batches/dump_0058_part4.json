@@ -1,0 +1,938 @@
+[
+  {
+    "seq": 1370870,
+    "term": "垂れる",
+    "reading": "たれる",
+    "pos": [
+      "v1",
+      "vi",
+      "vt"
+    ],
+    "g": [
+      "to hang",
+      "to droop",
+      "to dangle",
+      "to sag",
+      "to lower",
+      "to pull down",
+      "to give (e.g. lesson, instruction, scolding) (to someone of lower status)",
+      "to confer",
+      "to grant",
+      "to bestow",
+      "to drip",
+      "to ooze",
+      "to trickle",
+      "to drop",
+      "to leave behind (at death)",
+      "to say",
+      "to utter",
+      "to excrete (urine, feces, etc.)",
+      "to let out (a fart)"
+    ]
+  },
+  {
+    "seq": 1370980,
+    "term": "垂直",
+    "reading": "すいちょく",
+    "pos": [
+      "adj-na",
+      "adj-no",
+      "n"
+    ],
+    "g": [
+      "vertical",
+      "perpendicular"
+    ],
+    "ex": [
+      {
+        "ja": "ヘリコプターは垂直に離陸し、着陸することができる。",
+        "en": "A helicopter is able to take off and land straight up and down."
+      }
+    ]
+  },
+  {
+    "seq": 1371070,
+    "term": "推す",
+    "reading": "おす",
+    "pos": [
+      "v5s",
+      "vt"
+    ],
+    "g": [
+      "to recommend",
+      "to endorse (e.g. a candidate)",
+      "to nominate",
+      "to support",
+      "to back",
+      "to infer (from)",
+      "to deduce",
+      "to gather",
+      "to conjecture",
+      "to surmise",
+      "to think (something) through",
+      "to ponder deeply",
+      "to be a fan of (a singer, character in media, etc.)",
+      "to stan"
+    ],
+    "ex": [
+      {
+        "ja": "彼女のイントネーションから推すに少女時代はスペイン語圏に住んでいたと思われる。",
+        "en": "You can tell by her intonation that she lived in a Spanish speaking country when she was young."
+      }
+    ]
+  },
+  {
+    "seq": 1371080,
+    "term": "推移",
+    "reading": "すいい",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "g": [
+      "transition",
+      "change",
+      "progress",
+      "development",
+      "shift",
+      "passing (of time)"
+    ],
+    "ex": [
+      {
+        "ja": "企業倒産は先月も高水準に推移した。",
+        "en": "Corporate bankruptcies continued at a high level last month."
+      }
+    ]
+  },
+  {
+    "seq": 1371100,
+    "term": "推計",
+    "reading": "すいけい",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "g": [
+      "estimate",
+      "estimation"
+    ]
+  },
+  {
+    "seq": 1371120,
+    "term": "推奨",
+    "reading": "すいしょう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "g": [
+      "recommendation",
+      "endorsement"
+    ]
+  },
+  {
+    "seq": 1371140,
+    "term": "推進",
+    "reading": "すいしん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "g": [
+      "propulsion",
+      "drive",
+      "promotion (of a policy, project, movement, etc.)",
+      "furtherance",
+      "advancement",
+      "pushing forward"
+    ],
+    "ex": [
+      {
+        "ja": "法案通過を推進しているロビイストは、運動資金に賄賂の金をまぎれこませました。",
+        "en": "Lobbyists for the bill funneled bribes into a campaign fund."
+      }
+    ]
+  },
+  {
+    "seq": 1371170,
+    "term": "推薦",
+    "reading": "すいせん",
+    "pos": [
+      "n",
+      "vs",
+      "vt",
+      "adj-no"
+    ],
+    "g": [
+      "recommendation",
+      "referral",
+      "endorsement"
+    ],
+    "xr": [
+      "recommendation; endorsement"
+    ],
+    "ex": [
+      {
+        "ja": "私達は彼を議長に推薦した。",
+        "en": "We recommended him as chairman."
+      }
+    ]
+  },
+  {
+    "seq": 1371200,
+    "term": "推測",
+    "reading": "すいそく",
+    "pos": [
+      "n",
+      "vs",
+      "vt",
+      "adj-no"
+    ],
+    "g": [
+      "guess",
+      "conjecture"
+    ],
+    "ex": [
+      {
+        "ja": "あなたも同意見だと推測します。",
+        "en": "I gather you'll agree with me."
+      }
+    ]
+  },
+  {
+    "seq": 1371210,
+    "term": "推定",
+    "reading": "すいてい",
+    "pos": [
+      "n",
+      "vs",
+      "vt",
+      "adj-no"
+    ],
+    "g": [
+      "presumption",
+      "assumption",
+      "estimation"
+    ]
+  },
+  {
+    "seq": 1371220,
+    "term": "推理",
+    "reading": "すいり",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "g": [
+      "reasoning",
+      "inference",
+      "deduction",
+      "mystery genre",
+      "detective genre"
+    ],
+    "xr": [
+      "mystery novel; detective novel; whodunit"
+    ],
+    "ex": [
+      {
+        "ja": "彼女は推理作家として有名になった。",
+        "en": "She became famous as a mystery writer."
+      }
+    ]
+  },
+  {
+    "seq": 1371230,
+    "term": "推量",
+    "reading": "すいりょう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "g": [
+      "guess",
+      "conjecture",
+      "supposition",
+      "inference"
+    ],
+    "ex": [
+      {
+        "ja": "あなたの推量は的はずれだ。",
+        "en": "Your guess is quite wrong."
+      }
+    ]
+  },
+  {
+    "seq": 1371240,
+    "term": "推論",
+    "reading": "すいろん",
+    "pos": [
+      "n",
+      "vs",
+      "vt",
+      "adj-no"
+    ],
+    "g": [
+      "inference",
+      "deduction",
+      "induction",
+      "reasoning"
+    ],
+    "ex": [
+      {
+        "ja": "言語がどのように始まったのかについてはいくつも推論はあるが、実はだれもあまり知らない。",
+        "en": "There are many guesses about how language began, but the fact is that no one really knows."
+      }
+    ]
+  },
+  {
+    "seq": 1371250,
+    "term": "推敲",
+    "reading": "すいこう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "g": [
+      "polishing (a piece of writing)",
+      "improvement",
+      "revision",
+      "refinement"
+    ]
+  },
+  {
+    "seq": 1371260,
+    "term": "水",
+    "reading": "みず",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "water (esp. cool or cold)",
+      "fluid (esp. in an animal tissue)",
+      "liquid",
+      "flood",
+      "floodwaters",
+      "water offered to wrestlers just prior to a bout",
+      "break granted to wrestlers engaged in a prolonged bout"
+    ],
+    "xr": [
+      "① hot water",
+      "water offered to wrestlers just prior to a bout",
+      "break granted to wrestlers engaged in a prolonged bout"
+    ],
+    "ex": [
+      {
+        "ja": "水を加えてペースト状になるまでかき回しなさい。",
+        "en": "Add water and stir to a paste."
+      }
+    ]
+  },
+  {
+    "seq": 1371300,
+    "term": "水域",
+    "reading": "すいいき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "waters",
+      "water area"
+    ],
+    "ex": [
+      {
+        "ja": "海の氷はきわめて変わりやすい――寒く風のない天候のときは固く凍っているが、嵐のときは外洋の広い水域で割れてしまう。",
+        "en": "The sea ice is highly variable - frozen solid during cold, calm weather and broken up in large areas of open water during storms."
+      }
+    ]
+  },
+  {
+    "seq": 1371310,
+    "term": "水稲",
+    "reading": "すいとう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "wet-land rice"
+    ]
+  },
+  {
+    "seq": 1371320,
+    "term": "水泳",
+    "reading": "すいえい",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "g": [
+      "swimming"
+    ],
+    "ex": [
+      {
+        "ja": "水泳が私の楽しみの１つです。",
+        "en": "Swimming is one thing I enjoy."
+      }
+    ]
+  },
+  {
+    "seq": 1371330,
+    "term": "水温",
+    "reading": "すいおん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "water temperature"
+    ],
+    "ex": [
+      {
+        "ja": "まだ水温低いから泳ぐつもりはないんよ？",
+        "en": "The water temperature's still low so you're not going to swim, are you?"
+      }
+    ]
+  },
+  {
+    "seq": 1371370,
+    "term": "水害",
+    "reading": "すいがい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "water damage",
+      "flood disaster"
+    ],
+    "ex": [
+      {
+        "ja": "我々は水害の被害者に食物と衣類を支給した。",
+        "en": "We provided the flood victims with food and clothing."
+      }
+    ]
+  },
+  {
+    "seq": 1371380,
+    "term": "水割り",
+    "reading": "みずわり",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "g": [
+      "cutting an alcoholic beverage (usu. whisky or shōchū)",
+      "diluting an alcoholic beverage",
+      "cut drink",
+      "diluted drink",
+      "watered-down drink"
+    ],
+    "ex": [
+      {
+        "ja": "水割りをもう一杯ください。",
+        "en": "Another Scotch and water, please."
+      }
+    ]
+  },
+  {
+    "seq": 1371390,
+    "term": "水気",
+    "reading": "みずけ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "water content",
+      "moisture",
+      "juiciness",
+      "dampness",
+      "water vapor (vapour)",
+      "steam",
+      "dropsy",
+      "edema",
+      "oedema"
+    ]
+  },
+  {
+    "seq": 1371400,
+    "term": "水牛",
+    "reading": "すいぎゅう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "water buffalo (Bubalus bubalis)",
+      "domestic Asian water buffalo",
+      "wild water buffalo (Bubalus arnee)",
+      "Asian water buffalo"
+    ],
+    "ex": [
+      {
+        "ja": "水牛は牛に似ている。",
+        "en": "A buffalo is akin to an ox."
+      }
+    ]
+  },
+  {
+    "seq": 1371410,
+    "term": "水玉",
+    "reading": "みずたま",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "g": [
+      "drop of water",
+      "polka dots"
+    ],
+    "xr": [
+      "polka dots"
+    ]
+  },
+  {
+    "seq": 1371430,
+    "term": "水銀",
+    "reading": "すいぎん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "mercury (Hg)"
+    ]
+  },
+  {
+    "seq": 1371460,
+    "term": "水源",
+    "reading": "すいげん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "source of river",
+      "fountainhead"
+    ],
+    "ex": [
+      {
+        "ja": "川の始まるところが、水源である。",
+        "en": "The place where a river starts is its source."
+      }
+    ]
+  },
+  {
+    "seq": 1371480,
+    "term": "水彩画",
+    "reading": "すいさいが",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "watercolor painting",
+      "watercolour painting"
+    ],
+    "ex": [
+      {
+        "ja": "私は水彩画が好きです。",
+        "en": "I like the picture painted in water colors."
+      }
+    ]
+  },
+  {
+    "seq": 1371490,
+    "term": "水際",
+    "reading": "みずぎわ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "water's edge",
+      "waterside",
+      "shore",
+      "before coming ashore",
+      "before entering the country",
+      "(at the) border"
+    ],
+    "ex": [
+      {
+        "ja": "彼らは水際でキャンプをした。",
+        "en": "They camped at the water's edge."
+      }
+    ]
+  },
+  {
+    "seq": 1371510,
+    "term": "水産業",
+    "reading": "すいさんぎょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "fisheries industry"
+    ]
+  },
+  {
+    "seq": 1371520,
+    "term": "水産物",
+    "reading": "すいさんぶつ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "marine products"
+    ]
+  },
+  {
+    "seq": 1371580,
+    "term": "水死",
+    "reading": "すいし",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "g": [
+      "death by drowning"
+    ],
+    "xr": [
+      "death by drowning"
+    ],
+    "ex": [
+      {
+        "ja": "彼女は子供を水死させてしまった。",
+        "en": "She allowed her child to be drowned."
+      }
+    ]
+  },
+  {
+    "seq": 1371600,
+    "term": "水車",
+    "reading": "すいしゃ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "water wheel",
+      "water turbine",
+      "hydraulic turbine",
+      "violent wielding of weapons"
+    ],
+    "n": [
+      "esp. すいしゃ"
+    ],
+    "ex": [
+      {
+        "ja": "水車小屋は皆自分の水車に水を引く。",
+        "en": "Every miller draws water to his own mill."
+      }
+    ]
+  },
+  {
+    "seq": 1371610,
+    "term": "水準",
+    "reading": "すいじゅん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "level",
+      "standard",
+      "water level"
+    ],
+    "ex": [
+      {
+        "ja": "君の仕事は期待している水準に達していない。",
+        "en": "Your work comes short of the expected standard."
+      }
+    ]
+  },
+  {
+    "seq": 1371630,
+    "term": "水晶",
+    "reading": "すいしょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "(rock) crystal",
+      "high purity quartz"
+    ]
+  },
+  {
+    "seq": 1371640,
+    "term": "水上",
+    "reading": "すいじょう",
+    "pos": [
+      "adj-no",
+      "n"
+    ],
+    "g": [
+      "on the water",
+      "aquatic",
+      "waterside",
+      "water's edge"
+    ]
+  },
+  {
+    "seq": 1371660,
+    "term": "水蒸気",
+    "reading": "すいじょうき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "water vapour",
+      "water vapor",
+      "steam"
+    ],
+    "ex": [
+      {
+        "ja": "熱は水を水蒸気に変える。",
+        "en": "Heat turns water into steam."
+      }
+    ]
+  },
+  {
+    "seq": 1371670,
+    "term": "水色",
+    "reading": "みずいろ",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "g": [
+      "light blue",
+      "pale blue",
+      "aqua"
+    ],
+    "ex": [
+      {
+        "ja": "頭上の空は濃い水色だった。",
+        "en": "The sky above was a deep blue."
+      }
+    ]
+  },
+  {
+    "seq": 1371680,
+    "term": "水浸し",
+    "reading": "みずびたし",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "submersion",
+      "inundation",
+      "being flooded"
+    ],
+    "ex": [
+      {
+        "ja": "川が氾濫して広い地域が水浸しになった。",
+        "en": "The river flooded a large area."
+      }
+    ]
+  },
+  {
+    "seq": 1371730,
+    "term": "水星",
+    "reading": "すいせい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Mercury (planet)"
+    ]
+  },
+  {
+    "seq": 1371750,
+    "term": "水仙",
+    "reading": "すいせん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "daffodil (esp. Narcissus tazetta var. chinensis)",
+      "narcissus"
+    ]
+  },
+  {
+    "seq": 1371760,
+    "term": "水洗",
+    "reading": "すいせん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "g": [
+      "washing with water",
+      "rinsing",
+      "flushing"
+    ]
+  },
+  {
+    "seq": 1371780,
+    "term": "水素",
+    "reading": "すいそ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "hydrogen (H)"
+    ],
+    "ex": [
+      {
+        "ja": "酸素と水素から水ができる。",
+        "en": "Oxygen and hydrogen make water."
+      }
+    ]
+  },
+  {
+    "seq": 1371800,
+    "term": "水槽",
+    "reading": "すいそう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "water tank",
+      "cistern",
+      "fish tank",
+      "aquarium"
+    ],
+    "ex": [
+      {
+        "ja": "水槽にボウフラがうようよしている。",
+        "en": "The water tank teems with mosquito larvae."
+      }
+    ]
+  },
+  {
+    "seq": 1371810,
+    "term": "水増し",
+    "reading": "みずまし",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "g": [
+      "dilution",
+      "watering down",
+      "inflation (of budget, claim, etc.)",
+      "padding"
+    ],
+    "ex": [
+      {
+        "ja": "あのパブではビールを水増ししているのではないか。",
+        "en": "I suspect they water down the beer in that pub."
+      }
+    ]
+  },
+  {
+    "seq": 1371820,
+    "term": "水族館",
+    "reading": "すいぞくかん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "aquarium (building)",
+      "oceanarium"
+    ],
+    "ex": [
+      {
+        "ja": "水族館へ行く道を教えて頂けますか？",
+        "en": "Can you show me the way to the aquarium?"
+      }
+    ]
+  },
+  {
+    "seq": 1371830,
+    "term": "水着",
+    "reading": "みずぎ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "bathing suit",
+      "swimsuit",
+      "swimmers"
+    ],
+    "ex": [
+      {
+        "ja": "彼女は赤い水着を着ていた。",
+        "en": "She was dressed in a red bathing suit."
+      }
+    ]
+  },
+  {
+    "seq": 1371840,
+    "term": "水中",
+    "reading": "すいちゅう",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "g": [
+      "underwater"
+    ],
+    "ex": [
+      {
+        "ja": "魚は水中でなければ生きられない。",
+        "en": "Fish cannot live out of water."
+      }
+    ]
+  },
+  {
+    "seq": 1371880,
+    "term": "水滴",
+    "reading": "すいてき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "drop of water",
+      "vessel for replenishing inkstone water"
+    ],
+    "ex": [
+      {
+        "ja": "気密性でない窓ならば、水滴ができるだろう。",
+        "en": "If your windows are not airtight, moisture will seep in."
+      }
+    ]
+  },
+  {
+    "seq": 1371890,
+    "term": "水田",
+    "reading": "すいでん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "(water-filled) paddy field"
+    ]
+  },
+  {
+    "seq": 1371910,
+    "term": "水筒",
+    "reading": "すいとう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "canteen",
+      "flask",
+      "water bottle",
+      "thermos"
+    ],
+    "ex": [
+      {
+        "ja": "水筒にはほとんど水が残っていない。",
+        "en": "There is little water left in the canteen."
+      }
+    ]
+  }
+]

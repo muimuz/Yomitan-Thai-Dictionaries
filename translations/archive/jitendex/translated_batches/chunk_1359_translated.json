@@ -1,0 +1,3360 @@
+[
+  {
+    "bank_file": "term_bank_44.json",
+    "bank_index": 4,
+    "entry_key": "排尿",
+    "term": "排尿",
+    "reading": "はいにょう",
+    "seq": 1472460,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "urination",
+        "context": {
+          "term": "排尿",
+          "reading": "はいにょう"
+        }
+      }
+    ],
+    "g": [
+      "urination",
+      "micturition"
+    ],
+    "g_th": [
+      "การปัสสาวะ",
+      "การถ่ายปัสสาวะ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "排尿の終わり頃に痛みがあります。",
+        "en": "I have pain toward the end of urination."
+      }
+    ],
+    "ex_th": [
+      "มีอาการปวดในช่วงใกล้จะปัสสาวะเสร็จ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_44.json",
+    "bank_index": 5,
+    "entry_key": "排便",
+    "term": "排便",
+    "reading": "はいべん",
+    "seq": 1472470,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "defecation",
+        "context": {
+          "term": "排便",
+          "reading": "はいべん"
+        }
+      }
+    ],
+    "g": [
+      "defecation"
+    ],
+    "g_th": [
+      "การถ่ายอุจจาระ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "排便の際出血します。",
+        "en": "I bleed when I have bowel movements."
+      }
+    ],
+    "ex_th": [
+      "มีเลือดออกเวลาขับถ่ายอุจจาระ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_44.json",
+    "bank_index": 6,
+    "entry_key": "排卵",
+    "term": "排卵",
+    "reading": "はいらん",
+    "seq": 1472480,
+    "needs": [
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "Is there some way to check for ovulation?",
+        "context": {
+          "term": "排卵",
+          "reading": "はいらん",
+          "japanese_example": "排卵の有無を調べる方法はありますか？"
+        }
+      }
+    ],
+    "g": [
+      "ovulation"
+    ],
+    "g_th": [
+      "การตกไข่"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "排卵の有無を調べる方法はありますか？",
+        "en": "Is there some way to check for ovulation?"
+      }
+    ],
+    "ex_th": [
+      "มีวิธีตรวจการตกไข่ไหม?"
+    ]
+  },
+  {
+    "bank_file": "term_bank_44.json",
+    "bank_index": 7,
+    "entry_key": "排泄",
+    "term": "排泄",
+    "reading": "はいせつ",
+    "seq": 1472490,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "excretion",
+        "context": {
+          "term": "排泄",
+          "reading": "はいせつ"
+        }
+      }
+    ],
+    "g": [
+      "excretion"
+    ],
+    "g_th": [
+      "การขับถ่าย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_44.json",
+    "bank_index": 9,
+    "entry_key": "敗れる",
+    "term": "敗れる",
+    "reading": "やぶれる",
+    "seq": 1472510,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to be defeated",
+        "context": {
+          "term": "敗れる",
+          "reading": "やぶれる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to be beaten",
+        "context": {
+          "term": "敗れる",
+          "reading": "やぶれる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to lose",
+        "context": {
+          "term": "敗れる",
+          "reading": "やぶれる"
+        }
+      }
+    ],
+    "g": [
+      "to be defeated",
+      "to be beaten",
+      "to be unsuccessful",
+      "to lose"
+    ],
+    "g_th": [
+      "พ่ายแพ้",
+      "ถูกเอาชนะ",
+      "ไม่ประสบความสำเร็จ",
+      "แพ้"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "ナポレオンの軍隊は１８１５年にワーテルローの戦いに敗れた。",
+        "en": "Napoleon's army lost the battle of Waterloo in 1815."
+      }
+    ],
+    "ex_th": [
+      "กองทัพของนโปเลียนพ่ายแพ้ในยุทธการวอเตอร์ลูเมื่อปี ค.ศ. 1815"
+    ]
+  },
+  {
+    "bank_file": "term_bank_44.json",
+    "bank_index": 11,
+    "entry_key": "敗残",
+    "term": "敗残",
+    "reading": "はいざん",
+    "seq": 1472530,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "ruin",
+        "context": {
+          "term": "敗残",
+          "reading": "はいざん"
+        }
+      }
+    ],
+    "g": [
+      "survival after defeat",
+      "decline (of a person, business, etc.)",
+      "ruin"
+    ],
+    "g_th": [
+      "การรอดชีวิตหลังพ่ายแพ้",
+      "ความเสื่อมถอยตกต่ำ (ของบุคคลหรือธุรกิจ)",
+      "ความพินาศ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_44.json",
+    "bank_index": 13,
+    "entry_key": "敗者",
+    "term": "敗者",
+    "reading": "はいしゃ",
+    "seq": 1472540,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "loser",
+        "context": {
+          "term": "敗者",
+          "reading": "はいしゃ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "the defeated",
+        "context": {
+          "term": "敗者",
+          "reading": "はいしゃ"
+        }
+      }
+    ],
+    "g": [
+      "loser",
+      "defeated person",
+      "the defeated"
+    ],
+    "g_th": [
+      "ผู้แพ้",
+      "ผู้พ่ายแพ้",
+      "ผู้พ่ายแพ้"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "winner; victor"
+    ],
+    "xr_th": [
+      "ผู้ชนะ, ผู้มีชัย"
+    ],
+    "ex": [
+      {
+        "ja": "敗者たちも「賞」を受けたのです。つまり、勝ったチームにたたきのめされたのでした。",
+        "en": "The losers received a \"prize\" too: They were beaten up by the winning team!"
+      }
+    ],
+    "ex_th": [
+      "ฝ่ายผู้แพ้ก็ได้รับ \"รางวัล\" ด้วยเช่นกัน นั่นคือถูกทีมผู้ชนะซัดจนน่วมไปเลย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_44.json",
+    "bank_index": 16,
+    "entry_key": "敗戦",
+    "term": "敗戦",
+    "reading": "はいせん",
+    "seq": 1472560,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "defeat",
+        "context": {
+          "term": "敗戦",
+          "reading": "はいせん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "lost battle",
+        "context": {
+          "term": "敗戦",
+          "reading": "はいせん"
+        }
+      }
+    ],
+    "g": [
+      "defeat",
+      "lost battle",
+      "losing a war"
+    ],
+    "g_th": [
+      "ความพ่ายแพ้",
+      "การรบที่พ่ายแพ้",
+      "การแพ้สงคราม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "敗戦のうわさが広まった。",
+        "en": "Rumors of defeat were abroad."
+      }
+    ],
+    "ex_th": [
+      "ข่าวลือเรื่องความพ่ายแพ้ในสงครามแพร่สะพัดออกไป"
+    ]
+  },
+  {
+    "bank_file": "term_bank_44.json",
+    "bank_index": 18,
+    "entry_key": "敗戦国",
+    "term": "敗戦国",
+    "reading": "はいせんこく",
+    "seq": 1472570,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "defeated country",
+        "context": {
+          "term": "敗戦国",
+          "reading": "はいせんこく"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "The victorious country dictated the terms of peace to the defeated country.",
+        "context": {
+          "term": "敗戦国",
+          "reading": "はいせんこく",
+          "japanese_example": "戦勝国は敗戦国に講和条件を指令した。"
+        }
+      }
+    ],
+    "g": [
+      "defeated country"
+    ],
+    "g_th": [
+      "ประเทศผู้แพ้สงคราม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "戦勝国は敗戦国に講和条件を指令した。",
+        "en": "The victorious country dictated the terms of peace to the defeated country."
+      }
+    ],
+    "ex_th": [
+      "ประเทศผู้ชนะกำหนดเงื่อนไขสันติภาพให้แก่ประเทศผู้แพ้สงคราม"
+    ]
+  },
+  {
+    "bank_file": "term_bank_44.json",
+    "bank_index": 23,
+    "entry_key": "敗走",
+    "term": "敗走",
+    "reading": "はいそう",
+    "seq": 1472590,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "flight",
+        "context": {
+          "term": "敗走",
+          "reading": "はいそう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "rout",
+        "context": {
+          "term": "敗走",
+          "reading": "はいそう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "debacle",
+        "context": {
+          "term": "敗走",
+          "reading": "はいそう"
+        }
+      }
+    ],
+    "g": [
+      "flight",
+      "rout",
+      "debacle"
+    ],
+    "g_th": [
+      "การหลบหนี",
+      "ความพ่ายแพ้ยับเยิน",
+      "ความล้มเหลวอย่างย่อยยับ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "ドイツ軍は敗走した。",
+        "en": "The Germans took to flight."
+      }
+    ],
+    "ex_th": [
+      "กองทัพเยอรมันแตกพ่ายหนีเตลิดไป"
+    ]
+  },
+  {
+    "bank_file": "term_bank_44.json",
+    "bank_index": 24,
+    "entry_key": "敗退",
+    "term": "敗退",
+    "reading": "はいたい",
+    "seq": 1472600,
+    "needs": [
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "It was a big upset when Hingis was eliminated in the first round.",
+        "context": {
+          "term": "敗退",
+          "reading": "はいたい",
+          "japanese_example": "ヒンギスが一回戦敗退の大番狂わせ。"
+        }
+      }
+    ],
+    "g": [
+      "being defeated",
+      "being eliminated (from competition)"
+    ],
+    "g_th": [
+      "การพ่ายแพ้",
+      "การตกรอบ, การแพ้ตกรอบ (จากการแข่งขัน)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "ヒンギスが一回戦敗退の大番狂わせ。",
+        "en": "It was a big upset when Hingis was eliminated in the first round."
+      }
+    ],
+    "ex_th": [
+      "การที่ฮิงกิสตกรอบแรกถือเป็นผลพลิกล็อกครั้งใหญ่"
+    ]
+  },
+  {
+    "bank_file": "term_bank_44.json",
+    "bank_index": 25,
+    "entry_key": "敗北",
+    "term": "敗北",
+    "reading": "はいぼく",
+    "seq": 1472610,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "defeat",
+        "context": {
+          "term": "敗北",
+          "reading": "はいぼく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "loss",
+        "context": {
+          "term": "敗北",
+          "reading": "はいぼく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "reverse",
+        "context": {
+          "term": "敗北",
+          "reading": "はいぼく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "setback",
+        "context": {
+          "term": "敗北",
+          "reading": "はいぼく"
+        }
+      },
+      {
+        "field": "ex_th",
+        "index": 0,
+        "source": "He threw in the towel in defeat when his favorite chorus girl married another man.",
+        "context": {
+          "term": "敗北",
+          "reading": "はいぼく",
+          "japanese_example": "彼は、自分のお気に入りのコーラス・ガールが、ほかの男と結婚した時、敗北を認めた。"
+        }
+      }
+    ],
+    "g": [
+      "defeat",
+      "loss",
+      "reverse",
+      "setback"
+    ],
+    "g_th": [
+      "ความพ่ายแพ้",
+      "การสูญเสีย",
+      "ความพ่ายแพ้; การพลิกผัน",
+      "ความล้มเหลวชั่วคราว"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "victory; triumph; win; conquest; success"
+    ],
+    "xr_th": [
+      "ชัยชนะ, ความมีชัย, ความสำเร็จ"
+    ],
+    "ex": [
+      {
+        "ja": "彼は、自分のお気に入りのコーラス・ガールが、ほかの男と結婚した時、敗北を認めた。",
+        "en": "He threw in the towel in defeat when his favorite chorus girl married another man."
+      }
+    ],
+    "ex_th": [
+      "เขายอมแพ้ด้วยความพ่ายแพ้เมื่อนักร้องสาวคนโปรดของเขาแต่งงานกับชายอื่น"
+    ]
+  },
+  {
+    "bank_file": "term_bank_44.json",
+    "bank_index": 27,
+    "entry_key": "杯",
+    "term": "杯",
+    "reading": "さかずき",
+    "seq": 1472630,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "sake cup",
+        "context": {
+          "term": "杯",
+          "reading": "さかずき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "cup for alcoholic beverages",
+        "context": {
+          "term": "杯",
+          "reading": "さかずき"
+        }
+      }
+    ],
+    "g": [
+      "sake cup",
+      "cup for alcoholic beverages",
+      "ritual exchange of cups (to seal a bond or pledge)"
+    ],
+    "g_th": [
+      "ถ้วยสาเก",
+      "ถ้วยสำหรับเครื่องดื่มแอลกอฮอล์",
+      "การแลกเปลี่ยนจอกเหล้าตามพิธี (เพื่อผูกสัมพันธ์หรือให้คำมั่นสัญญา)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "pledge made over sake cups; exchange of nuptial cups"
+    ],
+    "xr_th": [
+      "คำสาบานร่วมจอกสุรา, พิธีแลกจอกสุราแต่งงาน"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_44.json",
+    "bank_index": 28,
+    "entry_key": "盃",
+    "term": "盃",
+    "reading": "さかずき",
+    "seq": 1472630,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "sake cup",
+        "context": {
+          "term": "盃",
+          "reading": "さかずき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "cup for alcoholic beverages",
+        "context": {
+          "term": "盃",
+          "reading": "さかずき"
+        }
+      }
+    ],
+    "g": [
+      "sake cup",
+      "cup for alcoholic beverages",
+      "ritual exchange of cups (to seal a bond or pledge)"
+    ],
+    "g_th": [
+      "ถ้วยสาเก",
+      "ถ้วยสำหรับเครื่องดื่มแอลกอฮอล์",
+      "การแลกเปลี่ยนจอกเหล้าตามพิธี (เพื่อผูกสัมพันธ์หรือให้คำมั่นสัญญา)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "pledge made over sake cups; exchange of nuptial cups"
+    ],
+    "xr_th": [
+      "คำสาบานร่วมจอกสุรา, พิธีแลกจอกสุราแต่งงาน"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_44.json",
+    "bank_index": 104,
+    "entry_key": "輩",
+    "term": "輩",
+    "reading": "やから",
+    "seq": 1472970,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "group",
+        "context": {
+          "term": "輩",
+          "reading": "やから"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "bunch",
+        "context": {
+          "term": "輩",
+          "reading": "やから"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "lot",
+        "context": {
+          "term": "輩",
+          "reading": "やから"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "pack",
+        "context": {
+          "term": "輩",
+          "reading": "やから"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "set (of people)",
+        "context": {
+          "term": "輩",
+          "reading": "やから"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "gang",
+        "context": {
+          "term": "輩",
+          "reading": "やから"
+        }
+      }
+    ],
+    "g": [
+      "group",
+      "bunch",
+      "lot",
+      "pack",
+      "set (of people)",
+      "gang"
+    ],
+    "g_th": [
+      "กลุ่ม",
+      "พวก",
+      "กลุ่มคน",
+      "ฝูง",
+      "กลุ่มคน",
+      "แก๊ง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_44.json",
+    "bank_index": 105,
+    "entry_key": "ヤカラ",
+    "term": "ヤカラ",
+    "reading": "ヤカラ",
+    "seq": 1472970,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "group",
+        "context": {
+          "term": "ヤカラ",
+          "reading": "ヤカラ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "bunch",
+        "context": {
+          "term": "ヤカラ",
+          "reading": "ヤカラ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "lot",
+        "context": {
+          "term": "ヤカラ",
+          "reading": "ヤカラ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "pack",
+        "context": {
+          "term": "ヤカラ",
+          "reading": "ヤカラ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "set (of people)",
+        "context": {
+          "term": "ヤカラ",
+          "reading": "ヤカラ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "gang",
+        "context": {
+          "term": "ヤカラ",
+          "reading": "ヤカラ"
+        }
+      }
+    ],
+    "g": [
+      "group",
+      "bunch",
+      "lot",
+      "pack",
+      "set (of people)",
+      "gang"
+    ],
+    "g_th": [
+      "กลุ่ม",
+      "พวก",
+      "กลุ่มคน",
+      "ฝูง",
+      "กลุ่มคน",
+      "แก๊ง"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_44.json",
+    "bank_index": 107,
+    "entry_key": "配る",
+    "term": "配る",
+    "reading": "くばる",
+    "seq": 1472990,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to hand out",
+        "context": {
+          "term": "配る",
+          "reading": "くばる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to deliver",
+        "context": {
+          "term": "配る",
+          "reading": "くばる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to deal out",
+        "context": {
+          "term": "配る",
+          "reading": "くばる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "to allot",
+        "context": {
+          "term": "配る",
+          "reading": "くばる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "to allocate",
+        "context": {
+          "term": "配る",
+          "reading": "くばる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "to station",
+        "context": {
+          "term": "配る",
+          "reading": "くばる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "to direct (attention, care, etc.)",
+        "context": {
+          "term": "配る",
+          "reading": "くばる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "to pay (attention)",
+        "context": {
+          "term": "配る",
+          "reading": "くばる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 11,
+        "source": "to disseminate (warnings)",
+        "context": {
+          "term": "配る",
+          "reading": "くばる"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "as 気を〜, 目を〜, etc.",
+        "context": {
+          "term": "配る",
+          "reading": "くばる"
+        }
+      }
+    ],
+    "g": [
+      "to distribute",
+      "to hand out",
+      "to deliver",
+      "to deal out",
+      "to serve out",
+      "to allot",
+      "to allocate",
+      "to place (staff, soldiers, etc.)",
+      "to station",
+      "to direct (attention, care, etc.)",
+      "to pay (attention)",
+      "to disseminate (warnings)"
+    ],
+    "g_th": [
+      "แจกจ่าย",
+      "แจกจ่าย",
+      "ส่งมอบ",
+      "แจกจ่าย",
+      "ตักเสิร์ฟ, แบ่งแจก",
+      "จัดสรร",
+      "แบ่งสรร",
+      "จัดวาง (พนักงาน ทหาร ฯลฯ)",
+      "ประจำการ",
+      "มุ่ง (ความสนใจ การดูแล เป็นต้น)",
+      "ใส่ใจ",
+      "เผยแพร่ (คำเตือน)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "as 気を〜, 目を〜, etc."
+    ],
+    "n_th": [
+      "ใช้ในสำนวน 気を〜, 目を〜 เป็นต้น"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_44.json",
+    "bank_index": 108,
+    "entry_key": "賦る",
+    "term": "賦る",
+    "reading": "くばる",
+    "seq": 1472990,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to hand out",
+        "context": {
+          "term": "賦る",
+          "reading": "くばる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to deliver",
+        "context": {
+          "term": "賦る",
+          "reading": "くばる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to deal out",
+        "context": {
+          "term": "賦る",
+          "reading": "くばる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "to allot",
+        "context": {
+          "term": "賦る",
+          "reading": "くばる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "to allocate",
+        "context": {
+          "term": "賦る",
+          "reading": "くばる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 8,
+        "source": "to station",
+        "context": {
+          "term": "賦る",
+          "reading": "くばる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "to direct (attention, care, etc.)",
+        "context": {
+          "term": "賦る",
+          "reading": "くばる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "to pay (attention)",
+        "context": {
+          "term": "賦る",
+          "reading": "くばる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 11,
+        "source": "to disseminate (warnings)",
+        "context": {
+          "term": "賦る",
+          "reading": "くばる"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "as 気を〜, 目を〜, etc.",
+        "context": {
+          "term": "賦る",
+          "reading": "くばる"
+        }
+      }
+    ],
+    "g": [
+      "to distribute",
+      "to hand out",
+      "to deliver",
+      "to deal out",
+      "to serve out",
+      "to allot",
+      "to allocate",
+      "to place (staff, soldiers, etc.)",
+      "to station",
+      "to direct (attention, care, etc.)",
+      "to pay (attention)",
+      "to disseminate (warnings)"
+    ],
+    "g_th": [
+      "แจกจ่าย",
+      "แจกจ่าย",
+      "ส่งมอบ",
+      "แจกจ่าย",
+      "ตักเสิร์ฟ, แบ่งแจก",
+      "จัดสรร",
+      "แบ่งสรร",
+      "จัดวาง (พนักงาน ทหาร ฯลฯ)",
+      "ประจำการ",
+      "มุ่ง (ความสนใจ การดูแล เป็นต้น)",
+      "ใส่ใจ",
+      "เผยแพร่ (คำเตือน)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "as 気を〜, 目を〜, etc."
+    ],
+    "n_th": [
+      "ใช้ในสำนวน 気を〜, 目を〜 เป็นต้น"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_44.json",
+    "bank_index": 257,
+    "entry_key": "売り込み",
+    "term": "売り込み",
+    "reading": "うりこみ",
+    "seq": 1473840,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "sales promotion",
+        "context": {
+          "term": "売り込み",
+          "reading": "うりこみ"
+        }
+      }
+    ],
+    "g": [
+      "sales promotion",
+      "hard selling"
+    ],
+    "g_th": [
+      "การส่งเสริมการขาย",
+      "การขายแบบยัดเยียด, การตื๊อขาย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_44.json",
+    "bank_index": 279,
+    "entry_key": "売り渡す",
+    "term": "売り渡す",
+    "reading": "うりわたす",
+    "seq": 1473890,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to sell out",
+        "context": {
+          "term": "売り渡す",
+          "reading": "うりわたす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to betray and hand over (to an enemy)",
+        "context": {
+          "term": "売り渡す",
+          "reading": "うりわたす"
+        }
+      }
+    ],
+    "g": [
+      "to sell over to",
+      "to sell out",
+      "to betray and hand over (to an enemy)"
+    ],
+    "g_th": [
+      "ขายต่อให้แก่ผู้อื่น",
+      "ขายออกหมด",
+      "ทรยศและส่งมอบ (ให้ศัตรู)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "財産目当てに結婚するものは自由を売り渡すものである。",
+        "en": "He that marries for wealth sells his liberty."
+      }
+    ],
+    "ex_th": [
+      "คนที่แต่งงานเพื่อหวังสมบัติคือผู้ที่ยอมขายอิสรภาพของตน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_44.json",
+    "bank_index": 280,
+    "entry_key": "売渡す",
+    "term": "売渡す",
+    "reading": "うりわたす",
+    "seq": 1473890,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to sell out",
+        "context": {
+          "term": "売渡す",
+          "reading": "うりわたす"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to betray and hand over (to an enemy)",
+        "context": {
+          "term": "売渡す",
+          "reading": "うりわたす"
+        }
+      }
+    ],
+    "g": [
+      "to sell over to",
+      "to sell out",
+      "to betray and hand over (to an enemy)"
+    ],
+    "g_th": [
+      "ขายต่อให้แก่ผู้อื่น",
+      "ขายออกหมด",
+      "ทรยศและส่งมอบ (ให้ศัตรู)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "財産目当てに結婚するものは自由を売り渡すものである。",
+        "en": "He that marries for wealth sells his liberty."
+      }
+    ],
+    "ex_th": [
+      "คนที่แต่งงานเพื่อหวังสมบัติคือผู้ที่ยอมขายอิสรภาพของตน"
+    ]
+  },
+  {
+    "bank_file": "term_bank_44.json",
+    "bank_index": 703,
+    "entry_key": "爆弾",
+    "term": "爆弾",
+    "reading": "ばくだん",
+    "seq": 1475870,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "bomb",
+        "context": {
+          "term": "爆弾",
+          "reading": "ばくだん"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "deep-fried fishcake containing a boiled egg (used in oden)",
+        "context": {
+          "term": "爆弾",
+          "reading": "ばくだん"
+        }
+      }
+    ],
+    "g": [
+      "bomb",
+      "alcohol with liquor added (esp. wine-based shōchū highball, also beer with whiskey)",
+      "deep-fried fishcake containing a boiled egg (used in oden)"
+    ],
+    "g_th": [
+      "ระเบิด",
+      "เครื่องดื่มแอลกอฮอล์ผสมเหล้าเข้มข้น (เช่น โชจูไฮบอลผสมไวน์ หรือเบียร์ผสมวิสกี้)",
+      "ลูกชิ้นปลาทอดที่มีไข่ต้มอยู่ข้างใน (ใช้ในโอเด้ง)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "この爆弾はたくさんの人を殺すことができる。",
+        "en": "This bomb can kill many people."
+      }
+    ],
+    "ex_th": [
+      "ระเบิดลูกนี้สามารถคร่าชีวิตผู้คนได้เป็นจำนวนมาก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_44.json",
+    "bank_index": 704,
+    "entry_key": "バクダン",
+    "term": "バクダン",
+    "reading": "バクダン",
+    "seq": 1475870,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "bomb",
+        "context": {
+          "term": "バクダン",
+          "reading": "バクダン"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "deep-fried fishcake containing a boiled egg (used in oden)",
+        "context": {
+          "term": "バクダン",
+          "reading": "バクダン"
+        }
+      }
+    ],
+    "g": [
+      "bomb",
+      "alcohol with liquor added (esp. wine-based shōchū highball, also beer with whiskey)",
+      "deep-fried fishcake containing a boiled egg (used in oden)"
+    ],
+    "g_th": [
+      "ระเบิด",
+      "เครื่องดื่มแอลกอฮอล์ผสมเหล้าเข้มข้น (เช่น โชจูไฮบอลผสมไวน์ หรือเบียร์ผสมวิสกี้)",
+      "ลูกชิ้นปลาทอดที่มีไข่ต้มอยู่ข้างใน (ใช้ในโอเด้ง)"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "この爆弾はたくさんの人を殺すことができる。",
+        "en": "This bomb can kill many people."
+      }
+    ],
+    "ex_th": [
+      "ระเบิดลูกนี้สามารถคร่าชีวิตผู้คนได้เป็นจำนวนมาก"
+    ]
+  },
+  {
+    "bank_file": "term_bank_44.json",
+    "bank_index": 1667,
+    "entry_key": "反物",
+    "term": "反物",
+    "reading": "たんもの",
+    "seq": 1480930,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "fabric",
+        "context": {
+          "term": "反物",
+          "reading": "たんもの"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "cloth",
+        "context": {
+          "term": "反物",
+          "reading": "たんもの"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "drapery",
+        "context": {
+          "term": "反物",
+          "reading": "たんもの"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "dry-goods",
+        "context": {
+          "term": "反物",
+          "reading": "たんもの"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "piece goods",
+        "context": {
+          "term": "反物",
+          "reading": "たんもの"
+        }
+      }
+    ],
+    "g": [
+      "fabric",
+      "cloth",
+      "textiles",
+      "drapery",
+      "dry-goods",
+      "piece goods",
+      "measure of kimono material"
+    ],
+    "g_th": [
+      "ผ้า",
+      "ผืนผ้า",
+      "สิ่งทอ",
+      "ผ้าม่าน; ผ้าตกแต่ง",
+      "สินค้าแห้ง",
+      "ผ้าขายเป็นหลา",
+      "ม้วนผ้าสำหรับตัดกิโมโน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_44.json",
+    "bank_index": 1668,
+    "entry_key": "段物",
+    "term": "段物",
+    "reading": "たんもの",
+    "seq": 1480930,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "fabric",
+        "context": {
+          "term": "段物",
+          "reading": "たんもの"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "cloth",
+        "context": {
+          "term": "段物",
+          "reading": "たんもの"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "drapery",
+        "context": {
+          "term": "段物",
+          "reading": "たんもの"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "dry-goods",
+        "context": {
+          "term": "段物",
+          "reading": "たんもの"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "piece goods",
+        "context": {
+          "term": "段物",
+          "reading": "たんもの"
+        }
+      }
+    ],
+    "g": [
+      "fabric",
+      "cloth",
+      "textiles",
+      "drapery",
+      "dry-goods",
+      "piece goods",
+      "measure of kimono material"
+    ],
+    "g_th": [
+      "ผ้า",
+      "ผืนผ้า",
+      "สิ่งทอ",
+      "ผ้าม่าน; ผ้าตกแต่ง",
+      "สินค้าแห้ง",
+      "ผ้าขายเป็นหลา",
+      "ม้วนผ้าสำหรับตัดกิโมโน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_45.json",
+    "bank_index": 0,
+    "entry_key": "蛮的",
+    "term": "蛮的",
+    "reading": "ばんてき",
+    "seq": 1482550,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "savage",
+        "context": {
+          "term": "蛮的",
+          "reading": "ばんてき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "barbarous",
+        "context": {
+          "term": "蛮的",
+          "reading": "ばんてき"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "rustic",
+        "context": {
+          "term": "蛮的",
+          "reading": "ばんてき"
+        }
+      }
+    ],
+    "g": [
+      "savage",
+      "barbarous",
+      "rustic"
+    ],
+    "g_th": [
+      "ป่าเถื่อน",
+      "ป่าเถื่อน",
+      "บ้านนอก; เรียบง่าย"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_45.json",
+    "bank_index": 6,
+    "entry_key": "蛮勇",
+    "term": "蛮勇",
+    "reading": "ばんゆう",
+    "seq": 1482580,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "foolhardiness",
+        "context": {
+          "term": "蛮勇",
+          "reading": "ばんゆう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "recklessness",
+        "context": {
+          "term": "蛮勇",
+          "reading": "ばんゆう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "brute courage",
+        "context": {
+          "term": "蛮勇",
+          "reading": "ばんゆう"
+        }
+      }
+    ],
+    "g": [
+      "foolhardiness",
+      "recklessness",
+      "savage valour",
+      "savage valor",
+      "brute courage"
+    ],
+    "g_th": [
+      "ความบ้าบิ่น",
+      "ความหุนหันพลันแล่น",
+      "ความกล้าแบบบ้าระห่ำ",
+      "ความห้าวหาญเถื่อน",
+      "ความกล้าบ้าบิ่น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_45.json",
+    "bank_index": 8,
+    "entry_key": "蛮力",
+    "term": "蛮力",
+    "reading": "ばんりょく",
+    "seq": 1482590,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "brute force",
+        "context": {
+          "term": "蛮力",
+          "reading": "ばんりょく"
+        }
+      }
+    ],
+    "g": [
+      "brute force"
+    ],
+    "g_th": [
+      "กำลังดิบ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_45.json",
+    "bank_index": 14,
+    "entry_key": "匪賊",
+    "term": "匪賊",
+    "reading": "ひぞく",
+    "seq": 1482620,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "bandit",
+        "context": {
+          "term": "匪賊",
+          "reading": "ひぞく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "rebel",
+        "context": {
+          "term": "匪賊",
+          "reading": "ひぞく"
+        }
+      }
+    ],
+    "g": [
+      "bandit",
+      "rebel"
+    ],
+    "g_th": [
+      "โจร",
+      "กบฏ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_45.json",
+    "bank_index": 17,
+    "entry_key": "匪徒",
+    "term": "匪徒",
+    "reading": "ひと",
+    "seq": 1482640,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "bandit",
+        "context": {
+          "term": "匪徒",
+          "reading": "ひと"
+        }
+      }
+    ],
+    "g": [
+      "bandit"
+    ],
+    "g_th": [
+      "โจร"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_45.json",
+    "bank_index": 19,
+    "entry_key": "卑しい",
+    "term": "卑しい",
+    "reading": "いやしい",
+    "seq": 1482660,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "lowborn",
+        "context": {
+          "term": "卑しい",
+          "reading": "いやしい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "humble",
+        "context": {
+          "term": "卑しい",
+          "reading": "いやしい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "lowly",
+        "context": {
+          "term": "卑しい",
+          "reading": "いやしい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "vulgar",
+        "context": {
+          "term": "卑しい",
+          "reading": "いやしい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "coarse",
+        "context": {
+          "term": "卑しい",
+          "reading": "いやしい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "crude",
+        "context": {
+          "term": "卑しい",
+          "reading": "いやしい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "mean",
+        "context": {
+          "term": "卑しい",
+          "reading": "いやしい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "base",
+        "context": {
+          "term": "卑しい",
+          "reading": "いやしい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "despicable",
+        "context": {
+          "term": "卑しい",
+          "reading": "いやしい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "dirty",
+        "context": {
+          "term": "卑しい",
+          "reading": "いやしい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 11,
+        "source": "unfair",
+        "context": {
+          "term": "卑しい",
+          "reading": "いやしい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 12,
+        "source": "shabby",
+        "context": {
+          "term": "卑しい",
+          "reading": "いやしい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 13,
+        "source": "poor-looking",
+        "context": {
+          "term": "卑しい",
+          "reading": "いやしい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 14,
+        "source": "greedy",
+        "context": {
+          "term": "卑しい",
+          "reading": "いやしい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 15,
+        "source": "gluttonous",
+        "context": {
+          "term": "卑しい",
+          "reading": "いやしい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 16,
+        "source": "avaricious",
+        "context": {
+          "term": "卑しい",
+          "reading": "いやしい"
+        }
+      }
+    ],
+    "g": [
+      "lowborn",
+      "humble",
+      "lowly",
+      "vulgar",
+      "coarse",
+      "crude",
+      "mean",
+      "base",
+      "vile",
+      "despicable",
+      "dirty",
+      "unfair",
+      "shabby",
+      "poor-looking",
+      "greedy",
+      "gluttonous",
+      "avaricious"
+    ],
+    "g_th": [
+      "ชาติกำเนิดต่ำต้อย",
+      "ต่ำต้อย",
+      "ต่ำต้อย",
+      "หยาบคาย",
+      "หยาบ",
+      "หยาบกระด้าง",
+      "ใจต่ำ; เลวทราม",
+      "ต่ำช้า",
+      "เลวทราม",
+      "น่ารังเกียจ",
+      "สกปรก",
+      "ไม่ยุติธรรม",
+      "เก่าซอมซ่อ",
+      "ดูซอมซ่อ",
+      "โลภ",
+      "ตะกละ",
+      "ละโมบ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "卑しいことは絶対にしない。",
+        "en": "He is above all meanness."
+      }
+    ],
+    "ex_th": [
+      "เขาไม่มีวันทำเรื่องต่ำช้าเด็ดขาด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_45.json",
+    "bank_index": 20,
+    "entry_key": "賤しい",
+    "term": "賤しい",
+    "reading": "いやしい",
+    "seq": 1482660,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "lowborn",
+        "context": {
+          "term": "賤しい",
+          "reading": "いやしい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "humble",
+        "context": {
+          "term": "賤しい",
+          "reading": "いやしい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "lowly",
+        "context": {
+          "term": "賤しい",
+          "reading": "いやしい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "vulgar",
+        "context": {
+          "term": "賤しい",
+          "reading": "いやしい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "coarse",
+        "context": {
+          "term": "賤しい",
+          "reading": "いやしい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "crude",
+        "context": {
+          "term": "賤しい",
+          "reading": "いやしい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "mean",
+        "context": {
+          "term": "賤しい",
+          "reading": "いやしい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 7,
+        "source": "base",
+        "context": {
+          "term": "賤しい",
+          "reading": "いやしい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 9,
+        "source": "despicable",
+        "context": {
+          "term": "賤しい",
+          "reading": "いやしい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 10,
+        "source": "dirty",
+        "context": {
+          "term": "賤しい",
+          "reading": "いやしい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 11,
+        "source": "unfair",
+        "context": {
+          "term": "賤しい",
+          "reading": "いやしい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 12,
+        "source": "shabby",
+        "context": {
+          "term": "賤しい",
+          "reading": "いやしい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 13,
+        "source": "poor-looking",
+        "context": {
+          "term": "賤しい",
+          "reading": "いやしい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 14,
+        "source": "greedy",
+        "context": {
+          "term": "賤しい",
+          "reading": "いやしい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 15,
+        "source": "gluttonous",
+        "context": {
+          "term": "賤しい",
+          "reading": "いやしい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 16,
+        "source": "avaricious",
+        "context": {
+          "term": "賤しい",
+          "reading": "いやしい"
+        }
+      }
+    ],
+    "g": [
+      "lowborn",
+      "humble",
+      "lowly",
+      "vulgar",
+      "coarse",
+      "crude",
+      "mean",
+      "base",
+      "vile",
+      "despicable",
+      "dirty",
+      "unfair",
+      "shabby",
+      "poor-looking",
+      "greedy",
+      "gluttonous",
+      "avaricious"
+    ],
+    "g_th": [
+      "ชาติกำเนิดต่ำต้อย",
+      "ต่ำต้อย",
+      "ต่ำต้อย",
+      "หยาบคาย",
+      "หยาบ",
+      "หยาบกระด้าง",
+      "ใจต่ำ; เลวทราม",
+      "ต่ำช้า",
+      "เลวทราม",
+      "น่ารังเกียจ",
+      "สกปรก",
+      "ไม่ยุติธรรม",
+      "เก่าซอมซ่อ",
+      "ดูซอมซ่อ",
+      "โลภ",
+      "ตะกละ",
+      "ละโมบ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "卑しいことは絶対にしない。",
+        "en": "He is above all meanness."
+      }
+    ],
+    "ex_th": [
+      "เขาไม่มีวันทำเรื่องต่ำช้าเด็ดขาด"
+    ]
+  },
+  {
+    "bank_file": "term_bank_45.json",
+    "bank_index": 23,
+    "entry_key": "卑しむ",
+    "term": "卑しむ",
+    "reading": "いやしむ",
+    "seq": 1482670,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to despise",
+        "context": {
+          "term": "卑しむ",
+          "reading": "いやしむ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to disdain",
+        "context": {
+          "term": "卑しむ",
+          "reading": "いやしむ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to scorn",
+        "context": {
+          "term": "卑しむ",
+          "reading": "いやしむ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to hold in contempt",
+        "context": {
+          "term": "卑しむ",
+          "reading": "いやしむ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to look down on",
+        "context": {
+          "term": "卑しむ",
+          "reading": "いやしむ"
+        }
+      }
+    ],
+    "g": [
+      "to despise",
+      "to disdain",
+      "to scorn",
+      "to hold in contempt",
+      "to look down on"
+    ],
+    "g_th": [
+      "ดูหมิ่น",
+      "รังเกียจดูแคลน",
+      "เหยียดหยาม",
+      "ดูหมิ่น",
+      "ดูถูก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_45.json",
+    "bank_index": 24,
+    "entry_key": "賤しむ",
+    "term": "賤しむ",
+    "reading": "いやしむ",
+    "seq": 1482670,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "to despise",
+        "context": {
+          "term": "賤しむ",
+          "reading": "いやしむ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to disdain",
+        "context": {
+          "term": "賤しむ",
+          "reading": "いやしむ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to scorn",
+        "context": {
+          "term": "賤しむ",
+          "reading": "いやしむ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "to hold in contempt",
+        "context": {
+          "term": "賤しむ",
+          "reading": "いやしむ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "to look down on",
+        "context": {
+          "term": "賤しむ",
+          "reading": "いやしむ"
+        }
+      }
+    ],
+    "g": [
+      "to despise",
+      "to disdain",
+      "to scorn",
+      "to hold in contempt",
+      "to look down on"
+    ],
+    "g_th": [
+      "ดูหมิ่น",
+      "รังเกียจดูแคลน",
+      "เหยียดหยาม",
+      "ดูหมิ่น",
+      "ดูถูก"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_45.json",
+    "bank_index": 26,
+    "entry_key": "卑しめる",
+    "term": "卑しめる",
+    "reading": "いやしめる",
+    "seq": 1482680,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to despise",
+        "context": {
+          "term": "卑しめる",
+          "reading": "いやしめる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to treat with contempt",
+        "context": {
+          "term": "卑しめる",
+          "reading": "いやしめる"
+        }
+      }
+    ],
+    "g": [
+      "to demean",
+      "to despise",
+      "to treat with contempt",
+      "to abase"
+    ],
+    "g_th": [
+      "ลดศักดิ์ศรี",
+      "ดูหมิ่น",
+      "ปฏิบัติอย่างดูหมิ่น",
+      "เหยียดหยาม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_45.json",
+    "bank_index": 27,
+    "entry_key": "賤しめる",
+    "term": "賤しめる",
+    "reading": "いやしめる",
+    "seq": 1482680,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "to despise",
+        "context": {
+          "term": "賤しめる",
+          "reading": "いやしめる"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "to treat with contempt",
+        "context": {
+          "term": "賤しめる",
+          "reading": "いやしめる"
+        }
+      }
+    ],
+    "g": [
+      "to demean",
+      "to despise",
+      "to treat with contempt",
+      "to abase"
+    ],
+    "g_th": [
+      "ลดศักดิ์ศรี",
+      "ดูหมิ่น",
+      "ปฏิบัติอย่างดูหมิ่น",
+      "เหยียดหยาม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_45.json",
+    "bank_index": 29,
+    "entry_key": "いやしん坊",
+    "term": "いやしん坊",
+    "reading": "いやしんぼう",
+    "seq": 1482690,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "gluttonous",
+        "context": {
+          "term": "いやしん坊",
+          "reading": "いやしんぼう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "greedy",
+        "context": {
+          "term": "いやしん坊",
+          "reading": "いやしんぼう"
+        }
+      }
+    ],
+    "g": [
+      "gluttonous",
+      "greedy"
+    ],
+    "g_th": [
+      "ตะกละ",
+      "โลภ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_45.json",
+    "bank_index": 30,
+    "entry_key": "卑しん坊",
+    "term": "卑しん坊",
+    "reading": "いやしんぼう",
+    "seq": 1482690,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "gluttonous",
+        "context": {
+          "term": "卑しん坊",
+          "reading": "いやしんぼう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "greedy",
+        "context": {
+          "term": "卑しん坊",
+          "reading": "いやしんぼう"
+        }
+      }
+    ],
+    "g": [
+      "gluttonous",
+      "greedy"
+    ],
+    "g_th": [
+      "ตะกละ",
+      "โลภ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_45.json",
+    "bank_index": 85,
+    "entry_key": "否",
+    "term": "否",
+    "reading": "ひ",
+    "seq": 1482860,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "disapproval",
+        "context": {
+          "term": "否",
+          "reading": "ひ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "disagreement",
+        "context": {
+          "term": "否",
+          "reading": "ひ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "no",
+        "context": {
+          "term": "否",
+          "reading": "ひ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "not ...",
+        "context": {
+          "term": "否",
+          "reading": "ひ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "dis-",
+        "context": {
+          "term": "否",
+          "reading": "ひ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 6,
+        "source": "un-",
+        "context": {
+          "term": "否",
+          "reading": "ひ"
+        }
+      },
+      {
+        "field": "n_th",
+        "index": 0,
+        "source": "in voting",
+        "context": {
+          "term": "否",
+          "reading": "ひ"
+        }
+      }
+    ],
+    "g": [
+      "disapproval",
+      "disagreement",
+      "no",
+      "the noes",
+      "not ...",
+      "dis-",
+      "un-"
+    ],
+    "g_th": [
+      "ความไม่เห็นด้วย",
+      "ความขัดแย้ง",
+      "ไม่",
+      "ฝ่ายคัดค้าน",
+      "ไม่...",
+      "ไม่-; ตรงข้ามกับ-",
+      "ไม่-; ไร้-"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [
+      "in voting"
+    ],
+    "n_th": [
+      "ใช้ในการลงคะแนนเสียง"
+    ],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_45.json",
+    "bank_index": 151,
+    "entry_key": "あいつ",
+    "term": "あいつ",
+    "reading": "あいつ",
+    "seq": 1483160,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "he",
+        "context": {
+          "term": "あいつ",
+          "reading": "あいつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "she",
+        "context": {
+          "term": "あいつ",
+          "reading": "あいつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "that guy",
+        "context": {
+          "term": "あいつ",
+          "reading": "あいつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "that",
+        "context": {
+          "term": "あいつ",
+          "reading": "あいつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "that one",
+        "context": {
+          "term": "あいつ",
+          "reading": "あいつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "that thing",
+        "context": {
+          "term": "あいつ",
+          "reading": "あいつ"
+        }
+      }
+    ],
+    "g": [
+      "he",
+      "she",
+      "that guy",
+      "that",
+      "that one",
+      "that thing"
+    ],
+    "g_th": [
+      "เขา",
+      "เธอ",
+      "หมอนั่น",
+      "นั่น",
+      "คนนั้น; สิ่งนั้น",
+      "สิ่งนั้น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "あいつには二度と会いたくない。",
+        "en": "I never want to see that guy again."
+      }
+    ],
+    "ex_th": [
+      "ไม่อยากเจอหน้าหมอนั่นอีกเป็นครั้งที่สองเลย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_45.json",
+    "bank_index": 152,
+    "entry_key": "彼奴",
+    "term": "彼奴",
+    "reading": "あいつ",
+    "seq": 1483160,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "he",
+        "context": {
+          "term": "彼奴",
+          "reading": "あいつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "she",
+        "context": {
+          "term": "彼奴",
+          "reading": "あいつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "that guy",
+        "context": {
+          "term": "彼奴",
+          "reading": "あいつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "that",
+        "context": {
+          "term": "彼奴",
+          "reading": "あいつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 4,
+        "source": "that one",
+        "context": {
+          "term": "彼奴",
+          "reading": "あいつ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 5,
+        "source": "that thing",
+        "context": {
+          "term": "彼奴",
+          "reading": "あいつ"
+        }
+      }
+    ],
+    "g": [
+      "he",
+      "she",
+      "that guy",
+      "that",
+      "that one",
+      "that thing"
+    ],
+    "g_th": [
+      "เขา",
+      "เธอ",
+      "หมอนั่น",
+      "นั่น",
+      "คนนั้น; สิ่งนั้น",
+      "สิ่งนั้น"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "あいつには二度と会いたくない。",
+        "en": "I never want to see that guy again."
+      }
+    ],
+    "ex_th": [
+      "ไม่อยากเจอหน้าหมอนั่นอีกเป็นครั้งที่สองเลย"
+    ]
+  },
+  {
+    "bank_file": "term_bank_45.json",
+    "bank_index": 1022,
+    "entry_key": "百合",
+    "term": "百合",
+    "reading": "ゆり",
+    "seq": 1488160,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "comics or novels about female homosexuality",
+        "context": {
+          "term": "百合",
+          "reading": "ゆり"
+        }
+      }
+    ],
+    "g": [
+      "lily (Lilium spp.)",
+      "yuri"
+    ],
+    "g_th": [
+      "ดอกลิลลี่ (สกุลลิลิอุม)",
+      "ยูริ"
+    ],
+    "ig": [
+      "genre of comics and novels about female homosexuality"
+    ],
+    "ig_th": [
+      "แนวการ์ตูนและนิยายเกี่ยวกับความรักระหว่างผู้หญิงกับผู้หญิง"
+    ],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "comics or novels about female homosexuality"
+    ],
+    "xr_th": [
+      "การ์ตูนหรือนิยายเกี่ยวกับหญิงรักหญิง"
+    ],
+    "ex": [
+      {
+        "ja": "ユリの香りが部屋に満ちていた。",
+        "en": "A smell of lilies filled the room."
+      }
+    ],
+    "ex_th": [
+      "กลิ่นหอมของดอกลิลลี่อบอวลไปทั่วห้อง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_45.json",
+    "bank_index": 1023,
+    "entry_key": "ユリ",
+    "term": "ユリ",
+    "reading": "ユリ",
+    "seq": 1488160,
+    "needs": [
+      {
+        "field": "xr_th",
+        "index": 0,
+        "source": "comics or novels about female homosexuality",
+        "context": {
+          "term": "ユリ",
+          "reading": "ユリ"
+        }
+      }
+    ],
+    "g": [
+      "lily (Lilium spp.)",
+      "yuri"
+    ],
+    "g_th": [
+      "ดอกลิลลี่ (สกุลลิลิอุม)",
+      "ยูริ"
+    ],
+    "ig": [
+      "genre of comics and novels about female homosexuality"
+    ],
+    "ig_th": [
+      "แนวการ์ตูนและนิยายเกี่ยวกับความรักระหว่างผู้หญิงกับผู้หญิง"
+    ],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "comics or novels about female homosexuality"
+    ],
+    "xr_th": [
+      "การ์ตูนหรือนิยายเกี่ยวกับหญิงรักหญิง"
+    ],
+    "ex": [
+      {
+        "ja": "ユリの香りが部屋に満ちていた。",
+        "en": "A smell of lilies filled the room."
+      }
+    ],
+    "ex_th": [
+      "กลิ่นหอมของดอกลิลลี่อบอวลไปทั่วห้อง"
+    ]
+  },
+  {
+    "bank_file": "term_bank_45.json",
+    "bank_index": 1033,
+    "entry_key": "百人一首",
+    "term": "百人一首",
+    "reading": "ひゃくにんいっしゅ",
+    "seq": 1488230,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "(Ogura) Hyakunin Isshu",
+        "context": {
+          "term": "百人一首",
+          "reading": "ひゃくにんいっしゅ"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "hyakunin isshu karuta",
+        "context": {
+          "term": "百人一首",
+          "reading": "ひゃくにんいっしゅ"
+        }
+      },
+      {
+        "field": "ig_th",
+        "index": 0,
+        "source": "classical Japanese anthology of one hundred Japanese waka by one hundred poets",
+        "context": {
+          "term": "百人一首",
+          "reading": "ひゃくにんいっしゅ"
+        }
+      }
+    ],
+    "g": [
+      "(Ogura) Hyakunin Isshu",
+      "hyakunin isshu karuta",
+      "hyakunin isshu poetry cards"
+    ],
+    "g_th": [
+      "(โอกูระ) เฮียะคุนินอิชชู",
+      "ไพ่คารุตะเฮียะคุนินอิชชู",
+      "ไพ่บทกวีเฮียกุนินอิชชุ"
+    ],
+    "ig": [
+      "classical Japanese anthology of one hundred Japanese waka by one hundred poets",
+      "deck of 200 cards, the 100 waka of the Hyakunin Isshu split between them, to be matched together during the game"
+    ],
+    "ig_th": [
+      "รวมบทกวีวากะญี่ปุ่นคลาสสิกหนึ่งร้อยบทจากกวีหนึ่งร้อยคน",
+      "สำรับไพ่ 200 ใบ ซึ่งแบ่งบทกวีวากะ 100 บทของเฮียกุนินอิชชุออกเป็นสองส่วนเพื่อจับคู่กันระหว่างเล่นเกม"
+    ],
+    "n": [],
+    "n_th": [],
+    "xr": [
+      "karuta"
+    ],
+    "xr_th": [
+      "คารุตะ"
+    ],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_46.json",
+    "bank_index": 1,
+    "entry_key": "不動明王",
+    "term": "不動明王",
+    "reading": "ふどうみょうおう",
+    "seq": 1494260,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "Acala (Wisdom King)",
+        "context": {
+          "term": "不動明王",
+          "reading": "ふどうみょうおう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "Acalanatha",
+        "context": {
+          "term": "不動明王",
+          "reading": "ふどうみょうおう"
+        }
+      },
+      {
+        "field": "ig_th",
+        "index": 0,
+        "source": "fierce Buddhist deity",
+        "context": {
+          "term": "不動明王",
+          "reading": "ふどうみょうおう"
+        }
+      }
+    ],
+    "g": [
+      "Acala (Wisdom King)",
+      "Acalanatha",
+      "Fudō Myōō (Myō-ō)"
+    ],
+    "g_th": [
+      "อจละ (ราชาแห่งปัญญา)",
+      "อจลนาถ",
+      "ฟุโดเมียวโอ"
+    ],
+    "ig": [
+      "fierce Buddhist deity"
+    ],
+    "ig_th": [
+      "เทพพุทธผู้ดุดัน"
+    ],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_46.json",
+    "bank_index": 2,
+    "entry_key": "不同",
+    "term": "不同",
+    "reading": "ふどう",
+    "seq": 1494270,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "difference",
+        "context": {
+          "term": "不同",
+          "reading": "ふどう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "diversity",
+        "context": {
+          "term": "不同",
+          "reading": "ふどう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "irregularity",
+        "context": {
+          "term": "不同",
+          "reading": "ふどう"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "disorder",
+        "context": {
+          "term": "不同",
+          "reading": "ふどう"
+        }
+      }
+    ],
+    "g": [
+      "difference",
+      "diversity",
+      "irregularity",
+      "disorder"
+    ],
+    "g_th": [
+      "ความแตกต่าง",
+      "ความหลากหลาย",
+      "ความไม่สม่ำเสมอ",
+      "ความผิดปกติ"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_46.json",
+    "bank_index": 3,
+    "entry_key": "不同意",
+    "term": "不同意",
+    "reading": "ふどうい",
+    "seq": 1494280,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "disagreement",
+        "context": {
+          "term": "不同意",
+          "reading": "ふどうい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "disapproval",
+        "context": {
+          "term": "不同意",
+          "reading": "ふどうい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "objection",
+        "context": {
+          "term": "不同意",
+          "reading": "ふどうい"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 3,
+        "source": "dissent",
+        "context": {
+          "term": "不同意",
+          "reading": "ふどうい"
+        }
+      }
+    ],
+    "g": [
+      "disagreement",
+      "disapproval",
+      "objection",
+      "dissent",
+      "non-consent"
+    ],
+    "g_th": [
+      "ความขัดแย้ง",
+      "ความไม่เห็นด้วย",
+      "การคัดค้าน",
+      "ความเห็นแย้ง",
+      "การไม่ยินยอม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_46.json",
+    "bank_index": 8,
+    "entry_key": "不道徳",
+    "term": "不道徳",
+    "reading": "ふどうとく",
+    "seq": 1494320,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "immorality",
+        "context": {
+          "term": "不道徳",
+          "reading": "ふどうとく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "iniquity",
+        "context": {
+          "term": "不道徳",
+          "reading": "ふどうとく"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "impropriety",
+        "context": {
+          "term": "不道徳",
+          "reading": "ふどうとく"
+        }
+      }
+    ],
+    "g": [
+      "immorality",
+      "iniquity",
+      "impropriety"
+    ],
+    "g_th": [
+      "การผิดศีลธรรม",
+      "ความชั่วร้าย",
+      "ความไม่เหมาะสม"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "軍備競争の狂気と不道徳に終止符を打つ時が、人類にやってきた。",
+        "en": "The time has come for mankind to put an end to the madness and immorality of the arms race."
+      }
+    ],
+    "ex_th": [
+      "ถึงเวลาแล้วที่มนุษยชาติจะต้องยุติความบ้าคลั่งและความไร้ศีลธรรมของการแข่งขันสะสมอาวุธ"
+    ]
+  },
+  {
+    "bank_file": "term_bank_46.json",
+    "bank_index": 10,
+    "entry_key": "不道理",
+    "term": "不道理",
+    "reading": "ふどうり",
+    "seq": 1494330,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "unreasonableness",
+        "context": {
+          "term": "不道理",
+          "reading": "ふどうり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 1,
+        "source": "absurdity",
+        "context": {
+          "term": "不道理",
+          "reading": "ふどうり"
+        }
+      },
+      {
+        "field": "g_th",
+        "index": 2,
+        "source": "irrationality",
+        "context": {
+          "term": "不道理",
+          "reading": "ふどうり"
+        }
+      }
+    ],
+    "g": [
+      "unreasonableness",
+      "absurdity",
+      "irrationality"
+    ],
+    "g_th": [
+      "ความไม่มีเหตุผล",
+      "ความไร้สาระ",
+      "ความไม่สมเหตุสมผล"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [],
+    "ex_th": []
+  },
+  {
+    "bank_file": "term_bank_46.json",
+    "bank_index": 11,
+    "entry_key": "不得意",
+    "term": "不得意",
+    "reading": "ふとくい",
+    "seq": 1494340,
+    "needs": [
+      {
+        "field": "g_th",
+        "index": 0,
+        "source": "one's weak point",
+        "context": {
+          "term": "不得意",
+          "reading": "ふとくい"
+        }
+      }
+    ],
+    "g": [
+      "one's weak point"
+    ],
+    "g_th": [
+      "จุดอ่อนของตน"
+    ],
+    "ig": [],
+    "ig_th": [],
+    "n": [],
+    "n_th": [],
+    "xr": [],
+    "xr_th": [],
+    "ex": [
+      {
+        "ja": "概して、日本の人々は外国語が不得意だ。",
+        "en": "As a rule, Japanese people are not good at foreign languages."
+      }
+    ],
+    "ex_th": [
+      "โดยทั่วไปแล้ว คนญี่ปุ่นไม่ค่อยถนัดภาษาต่างประเทศ"
+    ]
+  }
+]

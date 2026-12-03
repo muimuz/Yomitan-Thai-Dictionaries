@@ -1,0 +1,2734 @@
+[
+  {
+    "seq": 1541850,
+    "term": "誘いをかける",
+    "reading": "さそいをかける",
+    "pos": [
+      "exp",
+      "v1"
+    ],
+    "g": [
+      "to invite",
+      "to call out"
+    ]
+  },
+  {
+    "seq": 1541860,
+    "term": "誘いかける",
+    "reading": "さそいかける",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "g": [
+      "to ask (someone to do)",
+      "to invite",
+      "to tempt",
+      "to entice",
+      "to allure"
+    ]
+  },
+  {
+    "seq": 1541870,
+    "term": "誘い合う",
+    "reading": "さそいあう",
+    "pos": [
+      "v5u"
+    ],
+    "g": [
+      "to ask each other"
+    ]
+  },
+  {
+    "seq": 1541880,
+    "term": "誘い出す",
+    "reading": "さそいだす",
+    "pos": [
+      "v5s",
+      "vt"
+    ],
+    "g": [
+      "to lure",
+      "to invite out"
+    ]
+  },
+  {
+    "seq": 1541910,
+    "term": "おびき出す",
+    "reading": "おびきだす",
+    "pos": [
+      "v5s",
+      "vt"
+    ],
+    "g": [
+      "to lure (someone) out",
+      "to lure away",
+      "to decoy out"
+    ],
+    "ex": [
+      {
+        "ja": "彼女を夫の手からおびき出した。",
+        "en": "He lured her away from her husband."
+      }
+    ]
+  },
+  {
+    "seq": 1541940,
+    "term": "誘拐犯",
+    "reading": "ゆうかいはん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "kidnapper",
+      "kidnaper",
+      "abductor"
+    ],
+    "ex": [
+      {
+        "ja": "誘拐犯は降参する気配を見せなかった。",
+        "en": "The kidnappers showed no sign of giving up."
+      }
+    ]
+  },
+  {
+    "seq": 1541950,
+    "term": "誘拐犯人",
+    "reading": "ゆうかいはんにん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "a kidnapper",
+      "an abductor"
+    ],
+    "ex": [
+      {
+        "ja": "彼は私が誘拐犯人と接触出来るようにしてくれた。",
+        "en": "He put me in touch with the kidnappers."
+      }
+    ]
+  },
+  {
+    "seq": 1541960,
+    "term": "誘起",
+    "reading": "ゆうき",
+    "pos": [
+      "n",
+      "vs"
+    ],
+    "g": [
+      "evocation",
+      "inducement",
+      "giving rise to"
+    ]
+  },
+  {
+    "seq": 1541980,
+    "term": "誘電",
+    "reading": "ゆうでん",
+    "pos": [
+      "n",
+      "vs",
+      "adj-no",
+      "adj-f"
+    ],
+    "g": [
+      "induction",
+      "induced electricity",
+      "dielectric",
+      "inductive"
+    ]
+  },
+  {
+    "seq": 1541990,
+    "term": "誘電正接",
+    "reading": "ゆうでんせいせつ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "dielectric tangent"
+    ]
+  },
+  {
+    "seq": 1542000,
+    "term": "誘電体",
+    "reading": "ゆうでんたい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "dielectric"
+    ]
+  },
+  {
+    "seq": 1542010,
+    "term": "誘電率",
+    "reading": "ゆうでんりつ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "dielectric constant",
+      "permittivity",
+      "conductivity"
+    ]
+  },
+  {
+    "seq": 1542050,
+    "term": "誘惑物",
+    "reading": "ゆうわくもの",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "lure"
+    ]
+  },
+  {
+    "seq": 1542060,
+    "term": "遊ばせ言葉",
+    "reading": "あそばせことば",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "polite language used by women"
+    ]
+  },
+  {
+    "seq": 1542090,
+    "term": "遊び心",
+    "reading": "あそびごころ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "playfulness",
+      "playful mood",
+      "imaginativeness"
+    ]
+  },
+  {
+    "seq": 1542100,
+    "term": "遊び人",
+    "reading": "あそびにん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "playboy",
+      "libertine",
+      "profligate",
+      "debauchee",
+      "(professional) gambler",
+      "person without a steady job",
+      "idler",
+      "freeloader"
+    ]
+  },
+  {
+    "seq": 1542120,
+    "term": "遊び道具",
+    "reading": "あそびどうぐ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "plaything",
+      "toy"
+    ]
+  },
+  {
+    "seq": 1542130,
+    "term": "遊び半分",
+    "reading": "あそびはんぶん",
+    "pos": [
+      "adj-na",
+      "adj-no"
+    ],
+    "g": [
+      "half in fun"
+    ],
+    "ex": [
+      {
+        "ja": "遊び半分に学校へ来るな。",
+        "en": "Don't come to school to lark around."
+      }
+    ]
+  },
+  {
+    "seq": 1542140,
+    "term": "遊び歩く",
+    "reading": "あそびあるく",
+    "pos": [
+      "v5k",
+      "vi"
+    ],
+    "g": [
+      "to walk about",
+      "to go out (here and there)",
+      "to gad about"
+    ]
+  },
+  {
+    "seq": 1542180,
+    "term": "遊郭",
+    "reading": "ゆうかく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "(licensed) red light district"
+    ]
+  },
+  {
+    "seq": 1542210,
+    "term": "遊興",
+    "reading": "ゆうきょう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "g": [
+      "merrymaking (esp. wine and women)",
+      "pleasures"
+    ]
+  },
+  {
+    "seq": 1542240,
+    "term": "遊撃戦",
+    "reading": "ゆうげきせん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "guerrilla warfare",
+      "unconventional warfare"
+    ]
+  },
+  {
+    "seq": 1542250,
+    "term": "遊撃隊員",
+    "reading": "ゆうげきたいいん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "irregular forces"
+    ]
+  },
+  {
+    "seq": 1542260,
+    "term": "遊女",
+    "reading": "ゆうじょ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "prostitute",
+      "harlot"
+    ]
+  },
+  {
+    "seq": 1542280,
+    "term": "遊底",
+    "reading": "ゆうてい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "breechblock (of a gun)"
+    ]
+  },
+  {
+    "seq": 1542290,
+    "term": "遊蕩",
+    "reading": "ゆうとう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "g": [
+      "self-indulgent pleasure"
+    ]
+  },
+  {
+    "seq": 1542300,
+    "term": "遊歩道",
+    "reading": "ゆうほどう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "promenade",
+      "esplanade"
+    ],
+    "ex": [
+      {
+        "ja": "市は遊歩道を拡張する計画だ。",
+        "en": "The city is planning to extend the boardwalk."
+      }
+    ]
+  },
+  {
+    "seq": 1542320,
+    "term": "遊覧船",
+    "reading": "ゆうらんせん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "pleasure boat",
+      "sightseeing boat",
+      "tour boat",
+      "excursion boat"
+    ],
+    "ex": [
+      {
+        "ja": "遊覧船が出てるらしいよ。",
+        "en": "It looks like there's a pleasure boat."
+      }
+    ]
+  },
+  {
+    "seq": 1542330,
+    "term": "遊里",
+    "reading": "ゆうり",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "red light district"
+    ]
+  },
+  {
+    "seq": 1542340,
+    "term": "遊離",
+    "reading": "ゆうり",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "g": [
+      "separation",
+      "isolation",
+      "extrication",
+      "release",
+      "isolation"
+    ]
+  },
+  {
+    "seq": 1542360,
+    "term": "郵政大臣",
+    "reading": "ゆうせいだいじん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "Minister of Posts and Telecommunications"
+    ]
+  },
+  {
+    "seq": 1542370,
+    "term": "郵税",
+    "reading": "ゆうぜい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "postage"
+    ]
+  },
+  {
+    "seq": 1542390,
+    "term": "郵送料",
+    "reading": "ゆうそうりょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "postage",
+      "mailing costs",
+      "postal charges",
+      "shipping cost"
+    ],
+    "ex": [
+      {
+        "ja": "価格には郵送料が含まれている。",
+        "en": "The price includes the postage charge."
+      }
+    ]
+  },
+  {
+    "seq": 1542400,
+    "term": "郵袋",
+    "reading": "ゆうたい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "mailbag"
+    ],
+    "ex": [
+      {
+        "ja": "印刷物には、特別郵袋印刷物というのがあります。",
+        "en": "Included in the printed matter category is what is called 'special mailbag printed matter'."
+      }
+    ]
+  },
+  {
+    "seq": 1542410,
+    "term": "郵便為替",
+    "reading": "ゆうびんかわせ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "postal money order"
+    ],
+    "ex": [
+      {
+        "ja": "１０ドルの郵便為替にしていただきたいのですが。",
+        "en": "I'd like a money order for ten dollars."
+      }
+    ]
+  },
+  {
+    "seq": 1542420,
+    "term": "郵便屋",
+    "reading": "ゆうびんや",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "postman",
+      "mailman",
+      "mail carrier",
+      "letter carrier",
+      "postie"
+    ],
+    "n": [
+      "usu. 〜さん"
+    ],
+    "ex": [
+      {
+        "ja": "犬が郵便屋さんに吠えた。",
+        "en": "The dog barked at the mailman."
+      }
+    ]
+  },
+  {
+    "seq": 1542440,
+    "term": "郵便私書箱",
+    "reading": "ゆうびんししょばこ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "post office box"
+    ]
+  },
+  {
+    "seq": 1542450,
+    "term": "郵便袋",
+    "reading": "ゆうびんぶくろ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "mail bag"
+    ]
+  },
+  {
+    "seq": 1542460,
+    "term": "郵便貯金",
+    "reading": "ゆうびんちょきん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "postal savings (deposit)"
+    ]
+  },
+  {
+    "seq": 1542470,
+    "term": "郵便配達",
+    "reading": "ゆうびんはいたつ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "postal delivery",
+      "mail delivery",
+      "postman",
+      "mailman",
+      "mail carrier"
+    ],
+    "xr": [
+      "mailman; postman; mail carrier; post carrier"
+    ],
+    "ex": [
+      {
+        "ja": "郵便配達の人があの犬にかみつかれた。",
+        "en": "The postman was bitten by that dog."
+      }
+    ]
+  },
+  {
+    "seq": 1542480,
+    "term": "郵便番号",
+    "reading": "ゆうびんばんごう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "postal code"
+    ],
+    "ex": [
+      {
+        "ja": "ニューヨークの郵便番号を教えていただけますか。",
+        "en": "Can you tell me what the zip code is for New York?"
+      }
+    ]
+  },
+  {
+    "seq": 1542490,
+    "term": "郵便物",
+    "reading": "ゆうびんぶつ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "mail",
+      "postal matter",
+      "postal item"
+    ],
+    "ex": [
+      {
+        "ja": "あなたに来た郵便物は取りに来られるまで保管しておきます。",
+        "en": "Mail for you will be held until you call for it."
+      }
+    ]
+  },
+  {
+    "seq": 1542500,
+    "term": "郵便料金",
+    "reading": "ゆうびんりょうきん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "postage",
+      "postal charges"
+    ],
+    "ex": [
+      {
+        "ja": "その値段は郵便料金を含みます。",
+        "en": "The price includes postage."
+      }
+    ]
+  },
+  {
+    "seq": 1542530,
+    "term": "雄叫び",
+    "reading": "おたけび",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "roar",
+      "cry (esp. of triumph)",
+      "battle cry",
+      "war cry",
+      "screech (of a bird)",
+      "scream",
+      "yawp"
+    ]
+  },
+  {
+    "seq": 1542550,
+    "term": "雄鶏",
+    "reading": "おんどり",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "male bird",
+      "cock",
+      "rooster"
+    ],
+    "n": [
+      "esp. 雄鶏"
+    ],
+    "xr": [
+      "① female bird",
+      "② hen (female chicken)"
+    ],
+    "ex": [
+      {
+        "ja": "おんどりに時を告げさせるのは、めんどりである。",
+        "en": "It is the hen that makes the rooster crow."
+      }
+    ]
+  },
+  {
+    "seq": 1542570,
+    "term": "雄弁家",
+    "reading": "ゆうべんか",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "orator",
+      "eloquent speaker",
+      "accomplished orator"
+    ],
+    "ex": [
+      {
+        "ja": "彼はキケロの様な雄弁家だ。",
+        "en": "He is a Cicero in eloquence."
+      }
+    ]
+  },
+  {
+    "seq": 1542580,
+    "term": "融解",
+    "reading": "ゆうかい",
+    "pos": [
+      "n",
+      "vs",
+      "vt",
+      "vi"
+    ],
+    "g": [
+      "melting",
+      "fusion",
+      "liquefaction"
+    ]
+  },
+  {
+    "seq": 1542610,
+    "term": "融除",
+    "reading": "ゆうじょ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "ablation shield (rocket)"
+    ]
+  },
+  {
+    "seq": 1542620,
+    "term": "融雪",
+    "reading": "ゆうせつ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "melted snow",
+      "melting of snow"
+    ]
+  },
+  {
+    "seq": 1542630,
+    "term": "融通がきく",
+    "reading": "ゆうずうがきく",
+    "pos": [
+      "exp",
+      "v5k"
+    ],
+    "g": [
+      "to be flexible",
+      "to be accommodating"
+    ]
+  },
+  {
+    "seq": 1542660,
+    "term": "夕まぐれ",
+    "reading": "ゆうまぐれ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "evening twilight"
+    ]
+  },
+  {
+    "seq": 1542670,
+    "term": "夕闇",
+    "reading": "ゆうやみ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "dusk",
+      "twilight"
+    ],
+    "ex": [
+      {
+        "ja": "夕闇が次第に深まっていった。",
+        "en": "The twilight merged into darkness."
+      }
+    ]
+  },
+  {
+    "seq": 1542680,
+    "term": "夕映え",
+    "reading": "ゆうばえ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "sunset glow"
+    ]
+  },
+  {
+    "seq": 1542700,
+    "term": "夕顔",
+    "reading": "ゆうがお",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "bottle gourd (Lagenaria siceraria var. hispida)",
+      "calabash",
+      "moonflower (Ipomoea alba)"
+    ],
+    "xr": [
+      "moonflower (Ipomoea alba)"
+    ]
+  },
+  {
+    "seq": 1542740,
+    "term": "夕食後",
+    "reading": "ゆうしょくご",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "g": [
+      "after dinner"
+    ],
+    "ex": [
+      {
+        "ja": "夕食後にピアノを弾きます。",
+        "en": "I play the piano after supper."
+      }
+    ]
+  },
+  {
+    "seq": 1542760,
+    "term": "夕風",
+    "reading": "ゆうかぜ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "evening breeze"
+    ]
+  },
+  {
+    "seq": 1542780,
+    "term": "夕暮れ族",
+    "reading": "ゆうぐれぞく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "couple with older man and younger woman",
+      "May-December romance"
+    ]
+  },
+  {
+    "seq": 1542840,
+    "term": "夕涼み",
+    "reading": "ゆうすずみ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "g": [
+      "cooling oneself outdoors on a summer evening",
+      "enjoying the evening cool"
+    ]
+  },
+  {
+    "seq": 1542880,
+    "term": "予科",
+    "reading": "よか",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "preparatory course",
+      "preparatory department"
+    ]
+  },
+  {
+    "seq": 1542890,
+    "term": "予科生",
+    "reading": "よかせい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "preparatory-department student"
+    ]
+  },
+  {
+    "seq": 1542900,
+    "term": "予覚",
+    "reading": "よかく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "g": [
+      "hunch",
+      "foreboding",
+      "premonition"
+    ]
+  },
+  {
+    "seq": 1542930,
+    "term": "予見",
+    "reading": "よけん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "g": [
+      "foresight",
+      "foreknowledge",
+      "divination"
+    ],
+    "ex": [
+      {
+        "ja": "いつ戦争が終わるかだれにも予見できない。",
+        "en": "Nobody can foresee when the war will end."
+      }
+    ]
+  },
+  {
+    "seq": 1542940,
+    "term": "預言者",
+    "reading": "よげんしゃ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "prophet",
+      "predictor",
+      "prognosticator"
+    ],
+    "ex": [
+      {
+        "ja": "キリストでもなく、エリヤでもなく、またあの預言者でもないなら、なぜ、あなたはバプテスマを授けているのですか。",
+        "en": "Why then do you baptize if you are not the Christ, nor Elijah, nor the Prophet?"
+      }
+    ]
+  },
+  {
+    "seq": 1542950,
+    "term": "予後",
+    "reading": "よご",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "prognosis",
+      "recuperation",
+      "convalescence"
+    ]
+  },
+  {
+    "seq": 1542960,
+    "term": "予稿",
+    "reading": "よこう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "preliminary draft",
+      "abstract"
+    ]
+  },
+  {
+    "seq": 1542970,
+    "term": "予行",
+    "reading": "よこう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "g": [
+      "rehearsal"
+    ]
+  },
+  {
+    "seq": 1542980,
+    "term": "予行演習",
+    "reading": "よこうえんしゅう",
+    "pos": [
+      "n",
+      "vs"
+    ],
+    "g": [
+      "dry run",
+      "rehearsal"
+    ],
+    "xr": [
+      "dry run; rehearsal"
+    ]
+  },
+  {
+    "seq": 1543010,
+    "term": "予算案",
+    "reading": "よさんあん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "draft budget"
+    ],
+    "ex": [
+      {
+        "ja": "誰も予算案に賛成の投票をしないだろう。",
+        "en": "No one will vote for the budget."
+      }
+    ]
+  },
+  {
+    "seq": 1543020,
+    "term": "予算外",
+    "reading": "よさんがい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "outside the budget"
+    ]
+  },
+  {
+    "seq": 1543030,
+    "term": "予算上",
+    "reading": "よさんじょう",
+    "pos": [
+      "adj-no"
+    ],
+    "g": [
+      "budgetary"
+    ]
+  },
+  {
+    "seq": 1543040,
+    "term": "予算措置",
+    "reading": "よさんそち",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "budgetary provision"
+    ]
+  },
+  {
+    "seq": 1543050,
+    "term": "予算不足",
+    "reading": "よさんぶそく",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "g": [
+      "budget deficit"
+    ]
+  },
+  {
+    "seq": 1543060,
+    "term": "予示",
+    "reading": "よじ",
+    "pos": [
+      "n",
+      "vs"
+    ],
+    "g": [
+      "showing signs of",
+      "foreshadow"
+    ]
+  },
+  {
+    "seq": 1543080,
+    "term": "予審",
+    "reading": "よしん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "preliminary examination",
+      "pretrial hearing"
+    ]
+  },
+  {
+    "seq": 1543090,
+    "term": "予審廷",
+    "reading": "よしんてい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "court of first instance"
+    ]
+  },
+  {
+    "seq": 1543100,
+    "term": "予震",
+    "reading": "よしん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "preliminary tremor"
+    ]
+  },
+  {
+    "seq": 1543120,
+    "term": "予選会",
+    "reading": "よせんかい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "qualifying tournament",
+      "preliminaries",
+      "trials",
+      "primaries"
+    ]
+  },
+  {
+    "seq": 1543140,
+    "term": "予想屋",
+    "reading": "よそうや",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "tipster (in horse racing, etc.)",
+      "dopester",
+      "tout"
+    ]
+  },
+  {
+    "seq": 1543160,
+    "term": "予想高",
+    "reading": "よそうだか",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "estimate"
+    ]
+  },
+  {
+    "seq": 1543170,
+    "term": "予想収穫高",
+    "reading": "よそうしゅうかくだか",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "crop estimate"
+    ]
+  },
+  {
+    "seq": 1543180,
+    "term": "予想通り",
+    "reading": "よそうどおり",
+    "pos": [
+      "adv",
+      "adj-no"
+    ],
+    "g": [
+      "as expected",
+      "as predicted"
+    ],
+    "ex": [
+      {
+        "ja": "それは予想通りでした。",
+        "en": "It went just as we expected."
+      }
+    ]
+  },
+  {
+    "seq": 1543190,
+    "term": "予想利益",
+    "reading": "よそうりえき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "estimated profits"
+    ]
+  },
+  {
+    "seq": 1543230,
+    "term": "予知夢",
+    "reading": "よちむ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "precognitive dream",
+      "foresight dream",
+      "prophetic dream"
+    ]
+  },
+  {
+    "seq": 1543250,
+    "term": "予定案",
+    "reading": "よていあん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "program",
+      "programme",
+      "prospectus"
+    ]
+  },
+  {
+    "seq": 1543260,
+    "term": "予定期限",
+    "reading": "よていきげん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "target date"
+    ]
+  },
+  {
+    "seq": 1543270,
+    "term": "予定期日",
+    "reading": "よていきじつ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "prearranged date"
+    ]
+  },
+  {
+    "seq": 1543280,
+    "term": "予定説",
+    "reading": "よていせつ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "predestination"
+    ]
+  },
+  {
+    "seq": 1543290,
+    "term": "予定通り",
+    "reading": "よていどおり",
+    "pos": [
+      "adv",
+      "adj-no",
+      "n"
+    ],
+    "g": [
+      "as planned",
+      "according to plan"
+    ],
+    "ex": [
+      {
+        "ja": "アップルの新型ノートは予定通りに発表されるだろうか。",
+        "en": "Will Apple's new model notebook be announced on schedule?"
+      }
+    ]
+  },
+  {
+    "seq": 1543300,
+    "term": "予定日",
+    "reading": "よていび",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "scheduled date",
+      "expected date",
+      "date a baby is due",
+      "expected delivery date",
+      "due date"
+    ],
+    "xr": [
+      "date a baby is due; expected delivery date; due date"
+    ],
+    "ex": [
+      {
+        "ja": "船積みの予定日をご連絡ください。",
+        "en": "Would you please inform me of the expected shipping date?"
+      }
+    ]
+  },
+  {
+    "seq": 1543310,
+    "term": "予納",
+    "reading": "よのう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "g": [
+      "advance payment"
+    ]
+  },
+  {
+    "seq": 1543330,
+    "term": "予備員",
+    "reading": "よびいん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "reserve men"
+    ]
+  },
+  {
+    "seq": 1543340,
+    "term": "予備運動",
+    "reading": "よびうんどう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "limbering up"
+    ]
+  },
+  {
+    "seq": 1543350,
+    "term": "予備科",
+    "reading": "よびか",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "preparatory course"
+    ]
+  },
+  {
+    "seq": 1543360,
+    "term": "予備会議",
+    "reading": "よびかいぎ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "preliminary conference"
+    ]
+  },
+  {
+    "seq": 1543370,
+    "term": "予備会談",
+    "reading": "よびかいだん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "preliminary discussion"
+    ]
+  },
+  {
+    "seq": 1543380,
+    "term": "予備艦隊",
+    "reading": "よびかんたい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "reserve fleet"
+    ]
+  },
+  {
+    "seq": 1543390,
+    "term": "予備協約",
+    "reading": "よびきょうやく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "preliminary agreement"
+    ]
+  },
+  {
+    "seq": 1543400,
+    "term": "予備金",
+    "reading": "よびきん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "reserve fund",
+      "emergency fund"
+    ]
+  },
+  {
+    "seq": 1543410,
+    "term": "予備交渉",
+    "reading": "よびこうしょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "preliminary negotiations"
+    ]
+  },
+  {
+    "seq": 1543420,
+    "term": "予備工作",
+    "reading": "よびこうさく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "spade work",
+      "preliminaries"
+    ]
+  },
+  {
+    "seq": 1543440,
+    "term": "予備座席",
+    "reading": "よびざせき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "rumble seat"
+    ]
+  },
+  {
+    "seq": 1543450,
+    "term": "予備士官学校",
+    "reading": "よびしかんがっこう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "reserve officers' cadet school"
+    ]
+  },
+  {
+    "seq": 1543460,
+    "term": "予備試験",
+    "reading": "よびしけん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "preliminary examination"
+    ]
+  },
+  {
+    "seq": 1543470,
+    "term": "予備室",
+    "reading": "よびしつ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "spare room"
+    ],
+    "ex": [
+      {
+        "ja": "我々はすべての本をひとまとめにして予備室に入れた。",
+        "en": "We gathered all the books together and put them in the spare room."
+      }
+    ]
+  },
+  {
+    "seq": 1543480,
+    "term": "予備将校",
+    "reading": "よびしょうこう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "reserve officers"
+    ]
+  },
+  {
+    "seq": 1543490,
+    "term": "予備選手",
+    "reading": "よびせんしゅ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "reserve player"
+    ]
+  },
+  {
+    "seq": 1543500,
+    "term": "予備装置",
+    "reading": "よびそうち",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "reserve equipment",
+      "backup unit",
+      "spare"
+    ]
+  },
+  {
+    "seq": 1543510,
+    "term": "予備隊",
+    "reading": "よびたい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "reserve corps"
+    ]
+  },
+  {
+    "seq": 1543520,
+    "term": "予備知識",
+    "reading": "よびちしき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "background knowledge",
+      "prerequisite knowledge"
+    ],
+    "ex": [
+      {
+        "ja": "彼女はそのことに関して何の予備知識もなかったのに、いつもきちんと理解した。",
+        "en": "She had no rule of thumb about it, but she got it right every time."
+      }
+    ]
+  },
+  {
+    "seq": 1543530,
+    "term": "予備的",
+    "reading": "よびてき",
+    "pos": [
+      "adj-na"
+    ],
+    "g": [
+      "preliminary",
+      "preparatory"
+    ]
+  },
+  {
+    "seq": 1543540,
+    "term": "予備馬",
+    "reading": "よびば",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "spare horse"
+    ]
+  },
+  {
+    "seq": 1543550,
+    "term": "予備判事",
+    "reading": "よびはんじ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "supernumerary judge"
+    ]
+  },
+  {
+    "seq": 1543570,
+    "term": "予備錨",
+    "reading": "よびいかり",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "spare anchor"
+    ]
+  },
+  {
+    "seq": 1543580,
+    "term": "予備品",
+    "reading": "よびひん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "spares",
+      "reserve supply"
+    ]
+  },
+  {
+    "seq": 1543590,
+    "term": "予備部品",
+    "reading": "よびぶひん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "spare parts"
+    ]
+  },
+  {
+    "seq": 1543600,
+    "term": "予備兵",
+    "reading": "よびへい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "reservist"
+    ]
+  },
+  {
+    "seq": 1543610,
+    "term": "予備役",
+    "reading": "よびえき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "service in the first reserve"
+    ]
+  },
+  {
+    "seq": 1543620,
+    "term": "予表",
+    "reading": "よひょう",
+    "pos": [
+      "n",
+      "vs",
+      "adj-no"
+    ],
+    "g": [
+      "prefiguring",
+      "foreshadowing"
+    ]
+  },
+  {
+    "seq": 1543640,
+    "term": "予報音",
+    "reading": "よほうおん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "telephone time-warning sound"
+    ]
+  },
+  {
+    "seq": 1543650,
+    "term": "予謀",
+    "reading": "よぼう",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "g": [
+      "premeditation",
+      "aforethought"
+    ]
+  },
+  {
+    "seq": 1543670,
+    "term": "予防医学",
+    "reading": "よぼういがく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "preventive medicine",
+      "prophylactic"
+    ]
+  },
+  {
+    "seq": 1543680,
+    "term": "予防策",
+    "reading": "よぼうさく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "preventive measure",
+      "precautionary measure"
+    ]
+  },
+  {
+    "seq": 1543700,
+    "term": "予防戦争",
+    "reading": "よぼうせんそう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "preventive war"
+    ]
+  },
+  {
+    "seq": 1543710,
+    "term": "予防線",
+    "reading": "よぼうせん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "defensive perimeter",
+      "defence line",
+      "defense line",
+      "defensive measures",
+      "precaution",
+      "safeguard",
+      "safety measure"
+    ],
+    "n": [
+      "usu. as 予防線を張る"
+    ],
+    "xr": [
+      "to take precautions; to set a guard against attack"
+    ]
+  },
+  {
+    "seq": 1543720,
+    "term": "予防注射",
+    "reading": "よぼうちゅうしゃ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "immunization",
+      "immunisation",
+      "shots",
+      "inoculation",
+      "preventive injection"
+    ]
+  },
+  {
+    "seq": 1543730,
+    "term": "予防法",
+    "reading": "よぼうほう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "precautionary measures"
+    ]
+  },
+  {
+    "seq": 1543740,
+    "term": "予防薬",
+    "reading": "よぼうやく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "prophylactic (drug)",
+      "preventive medicine"
+    ]
+  },
+  {
+    "seq": 1543760,
+    "term": "予約語",
+    "reading": "よやくご",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "reserved word",
+      "keyword"
+    ]
+  },
+  {
+    "seq": 1543770,
+    "term": "予約済み",
+    "reading": "よやくずみ",
+    "pos": [
+      "adj-no",
+      "n"
+    ],
+    "g": [
+      "reserved",
+      "engaged"
+    ],
+    "ex": [
+      {
+        "ja": "掲示には「全席予約済み」とあった。",
+        "en": "\"Fully booked\" was on the notice."
+      }
+    ]
+  },
+  {
+    "seq": 1543780,
+    "term": "予約者",
+    "reading": "よやくしゃ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "person who makes a booking or reservation",
+      "booker",
+      "subscriber (e.g. to a magazine)"
+    ]
+  },
+  {
+    "seq": 1543790,
+    "term": "予約出版",
+    "reading": "よやくしゅっぱん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "publication after securing subscriptions"
+    ]
+  },
+  {
+    "seq": 1543800,
+    "term": "予約名簿",
+    "reading": "よやくめいぼ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "subscription list"
+    ]
+  },
+  {
+    "seq": 1543810,
+    "term": "予令",
+    "reading": "よれい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "preparatory command"
+    ]
+  },
+  {
+    "seq": 1543820,
+    "term": "予鈴",
+    "reading": "よれい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "bell signalling that work, class, etc. will formally begin shortly",
+      "first bell",
+      "warning bell"
+    ],
+    "xr": [
+      "bell signalling that work, class, etc. has formally begun"
+    ],
+    "ex": [
+      {
+        "ja": "予鈴だ。校門の辺りにいた生徒たちが一斉に足を速める。",
+        "en": "It's the class bell. The pupils that had been around the school gate quickened their steps as one."
+      }
+    ]
+  },
+  {
+    "seq": 1543830,
+    "term": "予饌会",
+    "reading": "よせんかい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "farewell meeting",
+      "send-off"
+    ]
+  },
+  {
+    "seq": 1543840,
+    "term": "余",
+    "reading": "よ",
+    "pos": [
+      "adj-no",
+      "n",
+      "n-suf",
+      "pn"
+    ],
+    "g": [
+      "other",
+      "another",
+      "remaining",
+      "leftover",
+      "over",
+      "more than",
+      "I",
+      "me",
+      "(royal) we"
+    ],
+    "xr": [
+      "I; me; (royal) we"
+    ],
+    "ex": [
+      {
+        "ja": "うるさいなっ！少しの頭痛くらい我慢しろ。余は魔力がすっからかんだ。それもこれも姫のせいだぞ。",
+        "en": "Shurrup! Don't make such a fuss over a little headache. I'm flat out of magical power - this is all your fault!"
+      }
+    ]
+  },
+  {
+    "seq": 1543850,
+    "term": "余し物",
+    "reading": "あましもの",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "something not needed",
+      "person who is in the way"
+    ]
+  },
+  {
+    "seq": 1543870,
+    "term": "余すところなく",
+    "reading": "あますところなく",
+    "pos": [
+      "exp",
+      "adv"
+    ],
+    "g": [
+      "fully",
+      "thoroughly"
+    ]
+  },
+  {
+    "seq": 1543880,
+    "term": "余の儀",
+    "reading": "よのぎ",
+    "pos": [
+      "exp"
+    ],
+    "g": [
+      "another method",
+      "another problem"
+    ]
+  },
+  {
+    "seq": 1543895,
+    "term": "余りにも",
+    "reading": "あまりにも",
+    "pos": [
+      "adv"
+    ],
+    "g": [
+      "too much",
+      "excessive",
+      "too"
+    ],
+    "ex": [
+      {
+        "ja": "それは彼にとってはあまりにも易しすぎる仕事だ。",
+        "en": "It is too easy a task for him."
+      }
+    ]
+  },
+  {
+    "seq": 1543900,
+    "term": "余り物",
+    "reading": "あまりもの",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "leftovers",
+      "remains",
+      "leavings",
+      "remnant",
+      "surplus"
+    ],
+    "ex": [
+      {
+        "ja": "スキーシーズンも終わりに近づいて、ウエアとかのバーゲンやっているけど、余り物しかなくて丁度いいサイズのモノがない。",
+        "en": "Since ski season is almost over, the ski wear that's on sale is all leftovers, so there's nothing that's just my size."
+      }
+    ]
+  },
+  {
+    "seq": 1543920,
+    "term": "余意",
+    "reading": "よい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "implied meaning"
+    ]
+  },
+  {
+    "seq": 1543940,
+    "term": "余韻嫋々",
+    "reading": "よいんじょうじょう",
+    "pos": [
+      "adj-no",
+      "adj-t",
+      "adv-to"
+    ],
+    "g": [
+      "(sound) lingering in the air",
+      "trailing notes (of a bell, etc.)"
+    ]
+  },
+  {
+    "seq": 1543950,
+    "term": "余栄",
+    "reading": "よえい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "posthumous honors",
+      "posthumous honours"
+    ]
+  },
+  {
+    "seq": 1543960,
+    "term": "余炎",
+    "reading": "よえん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "burning embers"
+    ]
+  },
+  {
+    "seq": 1543970,
+    "term": "余煙",
+    "reading": "よえん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "lingering smoke"
+    ]
+  },
+  {
+    "seq": 1543990,
+    "term": "余角",
+    "reading": "よかく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "complementary angle"
+    ]
+  },
+  {
+    "seq": 1544000,
+    "term": "余寒",
+    "reading": "よかん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "lingering winter"
+    ]
+  },
+  {
+    "seq": 1544010,
+    "term": "余儀",
+    "reading": "よぎ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "another method",
+      "another problem"
+    ]
+  },
+  {
+    "seq": 1544030,
+    "term": "余技",
+    "reading": "よぎ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "avocation",
+      "hobby"
+    ]
+  },
+  {
+    "seq": 1544040,
+    "term": "余興",
+    "reading": "よきょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "performance (at a party or banquet, etc.)",
+      "side show",
+      "entertainment"
+    ]
+  },
+  {
+    "seq": 1544050,
+    "term": "余業",
+    "reading": "よぎょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "side line",
+      "avocation"
+    ]
+  },
+  {
+    "seq": 1544060,
+    "term": "余業無く",
+    "reading": "よぎょうなく",
+    "pos": [
+      "adv"
+    ],
+    "g": [
+      "unavoidably",
+      "necessarily",
+      "inevitably"
+    ]
+  },
+  {
+    "seq": 1544070,
+    "term": "余薫",
+    "reading": "よくん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "lingering odor",
+      "lingering odour"
+    ]
+  },
+  {
+    "seq": 1544080,
+    "term": "余慶",
+    "reading": "よけい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "fortunate heredity",
+      "blessings",
+      "the rewards of virtue",
+      "something bequeathed to posterity"
+    ],
+    "xr": [
+      "trouble brought on by sins of forebears"
+    ]
+  },
+  {
+    "seq": 1544100,
+    "term": "余計なお世話",
+    "reading": "よけいなおせわ",
+    "pos": [
+      "exp",
+      "n"
+    ],
+    "g": [
+      "none of your business",
+      "not your concern"
+    ],
+    "ex": [
+      {
+        "ja": "そんなことは余計なお世話だ。",
+        "en": "Mind your own business."
+      }
+    ]
+  },
+  {
+    "seq": 1544110,
+    "term": "余弦",
+    "reading": "よげん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "cosine"
+    ]
+  },
+  {
+    "seq": 1544120,
+    "term": "余光",
+    "reading": "よこう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "afterglow",
+      "lingering light"
+    ]
+  },
+  {
+    "seq": 1544130,
+    "term": "余香",
+    "reading": "よこう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "lingering odor",
+      "lingering odour"
+    ]
+  },
+  {
+    "seq": 1544140,
+    "term": "余罪",
+    "reading": "よざい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "other crimes",
+      "further offenses",
+      "further offences"
+    ]
+  },
+  {
+    "seq": 1544150,
+    "term": "余財",
+    "reading": "よざい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "spare cash",
+      "available funds",
+      "remaining fortune"
+    ]
+  },
+  {
+    "seq": 1544160,
+    "term": "余事",
+    "reading": "よじ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "other things",
+      "the rest",
+      "leisure tasks"
+    ]
+  },
+  {
+    "seq": 1544170,
+    "term": "余習",
+    "reading": "よしゅう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "old remaining customs"
+    ]
+  },
+  {
+    "seq": 1544180,
+    "term": "余臭",
+    "reading": "よしゅう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "lingering odor",
+      "lingering odour"
+    ]
+  },
+  {
+    "seq": 1544200,
+    "term": "よそ事",
+    "reading": "よそごと",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "another's affair",
+      "matter of no concern",
+      "nothing to do with one"
+    ]
+  },
+  {
+    "seq": 1544210,
+    "term": "よそ者",
+    "reading": "よそもの",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "stranger",
+      "outsider"
+    ],
+    "ex": [
+      {
+        "ja": "村人は、そのよそ者を自分たちの敵とみなした。",
+        "en": "The villagers regarded the stranger as their enemy."
+      }
+    ]
+  },
+  {
+    "seq": 1544220,
+    "term": "余所ながら",
+    "reading": "よそながら",
+    "pos": [
+      "adv"
+    ],
+    "g": [
+      "while at a distance",
+      "indirectly",
+      "casually"
+    ]
+  },
+  {
+    "seq": 1544230,
+    "term": "余所聞き",
+    "reading": "よそぎき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "reputation",
+      "respectability"
+    ]
+  },
+  {
+    "seq": 1544240,
+    "term": "よそ目",
+    "reading": "よそめ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "another's eyes",
+      "other people's eyes",
+      "casual observer"
+    ],
+    "n": [
+      "usu. よそ目に"
+    ]
+  },
+  {
+    "seq": 1544250,
+    "term": "よそよそしい",
+    "reading": "よそよそしい",
+    "pos": [
+      "adj-i"
+    ],
+    "g": [
+      "distant",
+      "cold",
+      "formal"
+    ],
+    "ex": [
+      {
+        "ja": "最初は彼がよそよそしいように見えた。",
+        "en": "He looked unfriendly at first."
+      }
+    ]
+  },
+  {
+    "seq": 1544270,
+    "term": "余情",
+    "reading": "よじょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "suggestiveness (of a poem)",
+      "lingering charm",
+      "lasting impression"
+    ]
+  },
+  {
+    "seq": 1544280,
+    "term": "余色",
+    "reading": "よしょく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "complementary color",
+      "complementary colour"
+    ]
+  },
+  {
+    "seq": 1544300,
+    "term": "余塵",
+    "reading": "よじん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "trailing dust",
+      "aftereffects"
+    ]
+  },
+  {
+    "seq": 1544310,
+    "term": "余水吐",
+    "reading": "よすいはき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "spillway"
+    ]
+  },
+  {
+    "seq": 1544320,
+    "term": "余水路",
+    "reading": "よすいろ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "spillway"
+    ]
+  },
+  {
+    "seq": 1544330,
+    "term": "余勢",
+    "reading": "よせい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "surplus power",
+      "momentum",
+      "impetus",
+      "inertia"
+    ]
+  },
+  {
+    "seq": 1544350,
+    "term": "余賊",
+    "reading": "よぞく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "remaining bandits",
+      "unconquered rebels",
+      "escaped thieves"
+    ]
+  },
+  {
+    "seq": 1544360,
+    "term": "余沢",
+    "reading": "よたく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "blessings",
+      "benefits (of modern civilization, civilisation)"
+    ]
+  },
+  {
+    "seq": 1544390,
+    "term": "余滴",
+    "reading": "よてき",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "drippings"
+    ]
+  },
+  {
+    "seq": 1544400,
+    "term": "余党",
+    "reading": "よとう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "remnants",
+      "survivors",
+      "refugees",
+      "pocket (of resistance)"
+    ]
+  },
+  {
+    "seq": 1544410,
+    "term": "余得",
+    "reading": "よとく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "emoluments",
+      "additional profits"
+    ]
+  },
+  {
+    "seq": 1544420,
+    "term": "余徳",
+    "reading": "よとく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "influence of great virtue",
+      "influence of ancestors"
+    ]
+  },
+  {
+    "seq": 1544430,
+    "term": "余日",
+    "reading": "よじつ",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "g": [
+      "remaining time",
+      "days left"
+    ]
+  },
+  {
+    "seq": 1544440,
+    "term": "余熱",
+    "reading": "よねつ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "waste heat",
+      "remaining heat",
+      "residual heat"
+    ]
+  },
+  {
+    "seq": 1544460,
+    "term": "余念無く",
+    "reading": "よねんなく",
+    "pos": [
+      "adv"
+    ],
+    "g": [
+      "earnestly",
+      "intently",
+      "attentively",
+      "wholeheartedly"
+    ],
+    "xr": [
+      "earnestly; intently; attentively; wholeheartedly"
+    ]
+  },
+  {
+    "seq": 1544480,
+    "term": "余白",
+    "reading": "よはく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "blank space",
+      "margin",
+      "blank canvas"
+    ],
+    "ex": [
+      {
+        "ja": "彼は作文の余白に自分の論評を書いた。",
+        "en": "He wrote his comments in the margin of the composition."
+      }
+    ]
+  },
+  {
+    "seq": 1544490,
+    "term": "余白注",
+    "reading": "よはくちゅう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "marginal notes",
+      "glosses"
+    ]
+  },
+  {
+    "seq": 1544500,
+    "term": "余病",
+    "reading": "よびょう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "secondary disease",
+      "complications"
+    ]
+  },
+  {
+    "seq": 1544510,
+    "term": "余風",
+    "reading": "よふう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "surviving custom",
+      "holdover influence"
+    ]
+  },
+  {
+    "seq": 1544530,
+    "term": "余憤",
+    "reading": "よふん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "pent-up anger",
+      "rage"
+    ]
+  },
+  {
+    "seq": 1544540,
+    "term": "余聞",
+    "reading": "よぶん",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "gossip",
+      "rumor",
+      "rumour"
+    ]
+  },
+  {
+    "seq": 1544550,
+    "term": "余弊",
+    "reading": "よへい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "resulting evil",
+      "holdover"
+    ]
+  },
+  {
+    "seq": 1544560,
+    "term": "余芳",
+    "reading": "よほう",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "lingering fragrance",
+      "continuing fame (after death)"
+    ]
+  },
+  {
+    "seq": 1544580,
+    "term": "余命いくばくもない",
+    "reading": "よめいいくばくもない",
+    "pos": [
+      "exp",
+      "adj-i"
+    ],
+    "g": [
+      "having a short time to live",
+      "having not much longer to live",
+      "having little time left",
+      "(one's) days are numbered"
+    ]
+  },
+  {
+    "seq": 1544600,
+    "term": "余裕綽々",
+    "reading": "よゆうしゃくしゃく",
+    "pos": [
+      "adj-na",
+      "adj-no",
+      "adj-t",
+      "adv-to"
+    ],
+    "g": [
+      "calm and collected",
+      "with composure",
+      "having enough and to spare"
+    ],
+    "ex": [
+      {
+        "ja": "彼は余裕綽々と落ち着いている。",
+        "en": "He seems to have much in reserve."
+      }
+    ]
+  },
+  {
+    "seq": 1544630,
+    "term": "余類",
+    "reading": "よるい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "remnants of a party or a gang"
+    ]
+  },
+  {
+    "seq": 1544640,
+    "term": "余齢",
+    "reading": "よれい",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "life expectancy"
+    ]
+  },
+  {
+    "seq": 1544650,
+    "term": "余烈",
+    "reading": "よれつ",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "ancestor's meritorious deeds",
+      "the evil effects of the lives of our predecessors"
+    ]
+  },
+  {
+    "seq": 1544655,
+    "term": "余禄",
+    "reading": "よろく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "additional gain"
+    ]
+  },
+  {
+    "seq": 1544660,
+    "term": "余録",
+    "reading": "よろく",
+    "pos": [
+      "n"
+    ],
+    "g": [
+      "unofficial record",
+      "rumour",
+      "rumor"
+    ]
+  }
+]
