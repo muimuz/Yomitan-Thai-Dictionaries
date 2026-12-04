@@ -1,22 +1,21 @@
 ---
 name: dictionary-origin-sync
-description: Check, refresh, and audit upstream source ZIPs for the project's DOJG, Jitendex, and KANJIDIC translations. Use when asked whether an origin dictionary has a newer release or to sync an updated source.
+description: Use when checking or syncing upstream English-source ZIPs for the project's Jitendex and KANJIDIC Thai dictionaries.
 ---
 
 # Dictionary Origin Updates
 
-Use this skill for the project's three English-source dictionaries:
+This workflow checks the project's two upstream-maintained English-source dictionaries. DOJG remains in the project but is intentionally excluded from routine origin checks.
 
 | CLI name | Local origin ZIP |
 | --- | --- |
-| `dojg` | `dictionaries/source/dojg-consolidated-v1_01.zip` |
 | `jitendex` | `dictionaries/source/jitendex-yomitan.zip` |
 | `kanjidic` | `dictionaries/source/KANJIDIC_english.zip` |
 
 ## Check for an upstream update
 
-1. Read each local ZIP's `index.json` and record its revision/title/date. Compare against the latest source published by the upstream provider, using the `indexUrl` and `downloadUrl` in that metadata when present. Check provider release pages when useful; don't treat a third-party list or stale search snippet as authoritative.
-2. DOJG may have no live update feed. Check for a newer source distribution, but report “no newer version found” only when evidence supports it; otherwise say that the latest version could not be verified.
+1. Read each of the two local ZIPs' `index.json` and record its revision/title/date. Compare against the latest source published by the upstream provider, using the `indexUrl` and `downloadUrl` in that metadata when present. Check provider release pages when useful; don't treat a third-party list or stale search snippet as authoritative.
+2. If an upstream feed or source distribution cannot be verified, report that limitation instead of claiming no update exists.
 3. Distinguish a newer release date from changed dictionary content. When the newer source ZIP is available, compare its SHA-256 with the local ZIP. Do not replace a local origin or run sync during a check-only request.
 4. Report local and upstream revisions/dates, evidence links, and whether content changes were confirmed. If no verifiable upstream source exists, state that limitation.
 
@@ -27,7 +26,6 @@ Only refresh an origin ZIP when the user asks to update/download it. Keep the do
 Run sync only for the dictionary or dictionaries the user requested, from the repository root:
 
 ```powershell
-.venv\Scripts\python.exe -m src.yomitan_tool.cli sync dojg
 .venv\Scripts\python.exe -m src.yomitan_tool.cli sync jitendex
 .venv\Scripts\python.exe -m src.yomitan_tool.cli sync kanjidic
 ```
@@ -48,4 +46,4 @@ Without `--run-id`, `changes` shows the latest run. Its normal display is limite
 - A successful sync against unchanged sources means no new entry translation work was found; include the added/modified/removed/unchanged counts and run IDs.
 - A sync only compares the ZIP files currently in the workspace. It does not check upstream releases or download newer files.
 - Do not claim that the upstream was refreshed when only a local sync was run.
-- Keep dictionary checks separate in the report so the user can see which sources changed.
+- Keep Jitendex and KANJIDIC checks separate in the report so the user can see which sources changed.
