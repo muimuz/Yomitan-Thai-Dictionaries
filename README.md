@@ -10,6 +10,20 @@
 - [KANJIDIC — คันจิ](https://github.com/muimuz/Yomitan-Thai-Dictionaries/releases/latest/download/KANJIDIC_thai.zip)
 - [Jitendex — คำศัพท์](https://github.com/muimuz/Yomitan-Thai-Dictionaries/releases/latest/download/jitendex-thai.zip)
 
+# ตัวอย่าง
+
+## DOJG — ไวยากรณ์ญี่ปุ่น
+
+![ตัวอย่างพจนานุกรม DOJG ภาษาไทย](docs/images/dojg-example.png)
+
+## KANJIDIC — คันจิ
+
+![ตัวอย่างพจนานุกรม KANJIDIC ภาษาไทย](docs/images/kanjidic-example.png)
+
+## Jitendex — คำศัพท์
+
+![ตัวอย่างพจนานุกรม Jitendex ภาษาไทย](docs/images/jitendex-example.png)
+
 # วิธีใช้งาน
 
 ## นำพจนานุกรมเข้า Yomitan
